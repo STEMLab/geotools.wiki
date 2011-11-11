@@ -1,7 +1,3 @@
-GeoTools GitHub Repository ReadME
----------------------------------
-
-
 Linking back to Subverison
 --------------------------
 
