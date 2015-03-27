@@ -61,7 +61,28 @@ Voting has not started yet:
 
 _This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success_
 
-1. 
+1. Update implementation
+2. Verify with test case
+3. Remove deprecated code
+4. Documentation changes
+   
+   * API change make a note [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
+   * Update the user guide with code example
 
+## API Change
 
-```
+Before:
+
+    import org.geotools.filter.Filter;
+    public void exampleMethod( DataStore store, Filter filter){
+        FeatureCollection collection = store.getFeatures( filter )
+        ...   
+    }
+
+After:
+
+    import org.opengis.filter.Filter;
+    public void exampleMethod( Source source, Filter filter){
+        Collection collection = source.content( filter )
+        ...   
+    }
