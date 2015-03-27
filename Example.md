@@ -1,11 +1,9 @@
-# Name of Proposal
-
 * Contact: whoami
 * Tracker: GEOT-1234
 * TLDR: one line description
 * Branch: https://github.com/geotools/geotools/tree/matrix
 
-## Description
+# Description
 
 _Describe your proposal here, if needed you can provide background information, reference OGC documents, include class diagrams or code examples, etc.. Try and provide context if you have a deadline, customer, and any additional information (if you have a design document you can attach it to the page as a PDF)._
 
@@ -18,7 +16,7 @@ References:
 * [geotools-devel email discussion](http://osgeo-org.1560.x6.nabble.com/Replacing-Vecmath-td5185578.html)
 * [GeoTools change proposal](http://docs.geotools.org/latest/developer/procedures/proposal.html)
 
-## Status
+# Status
 
 Choose one of:
 
@@ -38,18 +36,18 @@ Voting:
 * Jody Garnett
 * Simone Giannecchini
 
-## Tasks
+# Tasks
 
-_This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success_
+_This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success. Use initials to indicate volunteer, or :warning: where volunteer is neededs. Proposals that lack resources to be successful are unlikely to be approved._
 
-1. Update implementation
-2. Verify with test case
-3. Remove deprecated code
-4. Documentation changes
+* [ ] Update implementation
+* [ ] Verify with test case
+* [ ] Remove deprecated code
+* [ ] Documentation changes
    * API change make a note [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
    * Update the user guide with code example
 
-## API Change
+# API Change
 
 Before:
 
