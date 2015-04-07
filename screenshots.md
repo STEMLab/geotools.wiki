@@ -73,7 +73,7 @@ http://en.geopublishing.org/AtlasStyler
 
 [[attachments/screenshots/atlasStyler4.png]]
 
-[[attachments/screenshots/atlasStyler5.png]]
+[[attachments/screenshots/AtlasStyler5.png]]
 
 AtlasStyler SLD editor
 
