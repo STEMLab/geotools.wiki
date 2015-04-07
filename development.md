@@ -1,13 +1,8 @@
-
 Welcome to GeoTools Development - this page gathers up the work of the development community:
 
--   Formal [Proposals](Proposals)<span
-    style="line-height: 1.4285715;"> being [planned](http://docs.codehaus.org/display/GEOTOOLS/Planning),
-    currently [inflight](Inflight), or [withdrawn](Withdrawn)</span>
--   <span style="line-height: 1.4285715;">Completed features (organized by release) along with
-    appropriate any design notes</span>
--   <span style="line-height: 1.4285715;">Finally [Technical Debt](Technical-Debt)
-    capturing tasks that ran out of budget before being completed</span>
+-   Formal [[Proposals]] being planned, currently [inflight](Inflight), or [withdrawn](Withdrawn)
+-   Completed features (organized by release) along with appropriate any design notes
+-   Finally [Technical Debt](Technical-Debt) capturing tasks that ran out of budget before being completed
 
 Contents:
 
@@ -36,40 +31,14 @@ Taking part in GeoTools Development:
     are new to working on the GeoTools library itself.
 -   If you would just like to use the GeoTools library please consult our [user
     guide](http://docs.geotools.org/latest/userguide/)
--   <span>If you would like a scratch pad for wild new ideas visit our
-    </span>[RnD](http://docs.codehaus.org/display/GEOTOOLS/RnD)<span> page. Reader beware!</span>
--   <span>We would like to [thank](http://docs.codehaus.org/display/GEOTOOLS/Thanks) all the
-    organizations that support this project by providing facilities.</span>
+-   If you would like a scratch pad for wild new ideas visit our [[RnD]] page. Reader beware!
+-   We would like to [thank](http://docs.codehaus.org/display/GEOTOOLS/Thanks) all the
+    organizations that support this project by providing facilities.
 
+Attachments
+-----------
 
-
-
-Attachments: {#attachments .pageSectionTitle}
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2885.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2888.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2890.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2892.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2895.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.pdf](attachments/16158/2896.pdf) (application/pdf)\
- ![](images/icons/bullet_blue.gif) [Individual Contributor
-Agreement.pdf](attachments/16158/2894.pdf) (application/pdf)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2921.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GTSteering.pdf](attachments/16158/2920.pdf) (application/pdf)\
- ![](images/icons/bullet_blue.gif) [GTSteering.pdf](attachments/16158/2893.pdf) (application/pdf)\
- ![](images/icons/bullet_blue.gif) [GTSteering.odt](attachments/16158/2882.odt)
-(application/vnd.oasis.opendocument.text)\
-
-
-
-
-
+* [[attachments/development/GTSteering.odt]]
+* [[attachments/development/Individual Contributor
+Agreement.pdf]]
+* [[attachments/development/GTSteering.pdf]]
