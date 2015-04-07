@@ -1,33 +1,29 @@
-
-WFS DataStore Design {#WFSGMLDataStore-WFSDataStoreDesign}
+WFS DataStore Design
 ====================
 
+* Prepared by: David Zwiers, Refractions Research
 
-Prepared by:
-
-David Zwiers, Refractions Research
-
-
-Introduction {#WFSGMLDataStore-Introduction}
+Introduction
 ------------
 
 For the upcoming uDig project we intend to create a WFS DataStore following the GeoTools DataStore
 API. This document outlines an overview of the design for the proposed DataStore, as well as
 documenting the effects this will have on other GeoTools modules.
 
-Module Overview {#WFSGMLDataStore-ModuleOverview}
+Module Overview
 ---------------
 
 Currently GML is parsed using the GMLDataSource. It is my understanding that this is to be phased
 out. As such I intend to create a new module with a set of GML parsers, GML Writers, a GMLDataStore
 and a WFSDataStore. An overview of the module interactions can be seen in the following diagram:\
- ![](attachments/2960/101.gif)
+
+[[attachments/gml-datastore/101.gif]]
 
 As can be seen in the preceding diagram, the GMLDataStore and WFSDataStore both use the GML parsers
 and writers. We can also see that there is not a functional dependence between the parsers and
 writers, or the GMLDataStore and the WFSDataStore.
 
-### Schedule {#WFSGMLDataStore-Schedule}
+### Schedule
 
 GMLDataStore for Milestone 1 / Geotools 2.0 rc1\
  WFSDataStore for Milestone 2 / Geotools 2.1 branch
@@ -54,10 +50,13 @@ Other non-functional development goals for this module include:
 ### Parser Class Diagram {#WFSGMLDataStore-ParserClassDiagram}
 
 At this time we envision the GMLParser module to resemble the class structure depicted in the
-following Figure.\
- ![](attachments/2960/100.gif)
+following Figure.
 
-GML Writer {#WFSGMLDataStore-GMLWriter}
+[[attachments/gml-datastore/100.gif]]
+
+[[attachments/gml-datastore/parser.gif]]
+
+GML Writer
 ----------
 
 Although a complete GML Writer is not required, our parser should as a minimum print the following
@@ -76,13 +75,14 @@ Other non-functional development goals for this module include:
 -   Scaleable
 -   Streamable
 
-### Writer Class Diagram {#WFSGMLDataStore-WriterClassDiagram}
+### Writer Class Diagram
 
 At this time we envision the GMLWriter module to resemble the class structure depicted in the
-following Figure.\
- ![](attachments/2960/102.gif)
+following Figure.
 
-GMLDataStore {#WFSGMLDataStore-GMLDataStore}
+[[attachments/gml-datastore/102.gif]]
+
+GMLDataStore
 ------------
 
 The GMLDataStore is intended to provide access to GML parser/writer in a convenient way. For the
@@ -98,10 +98,11 @@ GMLDataStore functional requirements:
 ### GMLDataStore Class Diagram {#WFSGMLDataStore-GMLDataStoreClassDiagram}
 
 At this time we envision the GMLDataStore module to resemble the class structure depicted in the
-following Figure.\
- ![](attachments/2960/103.gif)
+following Figure.
 
-WFSDataStore {#WFSGMLDataStore-WFSDataStore}
+[[attachments/gml-datastore/103.gif]]
+
+WFSDataStore
 ------------
 
 The WFSDataStore is a new module indented to communicate with OGC compliant WFS servers. This module
@@ -117,35 +118,26 @@ will make extensive use of the GML parsers, and will implement the DataSource AP
     -   LockFeature
     -   Transaction
 
-### WFSDataStore non-functional requirements: {#WFSGMLDataStore-WFSDataStorenon-functionalrequirements:}
+### WFSDataStore non-functional requirements 
 
 -   Scaleable
 -   Streamable
 -   Self-initializing
 
-### WFSDataStore Class Diagram {#WFSGMLDataStore-WFSDataStoreClassDiagram}
+### WFSDataStore Class Diagram
 
 At this time we envision the WFSDataStore module to resemble the class structure depicted in the
-following Figure.\
- ![](attachments/2960/104.gif)
+following Figure.
 
+[[attachments/gml-datastore/104.gif]]
 
-
-
-Attachments: {#attachments .pageSectionTitle}
+Attachments:
 ------------
 
-
-
-![](images/icons/bullet_blue.gif) [WFS-Design.doc](attachments/2960/98.doc) (application/msword)\
- ![](images/icons/bullet_blue.gif) [parser.gif](attachments/2960/99.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [image004.gif](attachments/2960/100.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [image002.gif](attachments/2960/101.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [image006.gif](attachments/2960/102.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [image008.gif](attachments/2960/103.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [image010.gif](attachments/2960/104.gif) (image/gif)\
-
-
-
-
-
+* [[attachments/gml-datastore/WFS-Design.doc]]
+* [[attachments/gml-datastore/parser.gif]]
+* [[attachments/gml-datastore/100.gif]]
+* [[attachments/gml-datastore/101.gif]]
+* [[attachments/gml-datastore/102.gif]]
+* [[attachments/gml-datastore/103.gif]]
+* [[attachments/gml-datastore/104.gif]]
