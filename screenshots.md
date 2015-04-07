@@ -1,6 +1,5 @@
-
-(this section is a place where putting some screenshots - the most beautiful if possible - of what
-we can do really nice with Geotools... Please contribute)
+This section is a place where putting some screenshots - the most beautiful if possible - of what
+we can do really nice with Geotools... Please contribute.
 
 
 +---------------------------+---------------------------+---------------------------+---------------------------+
@@ -75,33 +74,86 @@ Attachments: {#attachments .pageSectionTitle}
 ------------
 
 
+## UDIG Application
 
-![](images/icons/bullet_blue.gif) [Application.gif](attachments/16372/648.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [spearfish.jpeg](attachments/16372/691.jpeg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [image002.jpg](attachments/16372/736.jpg) (image/pjpeg)\
- ![](images/icons/bullet_blue.gif) [worldimagereaderrocks!!!.jpg](attachments/16372/857.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [jnx-sample1.jpg](attachments/16372/888.jpg) (image/pjpeg)\
- ![](images/icons/bullet_blue.gif) [virtualGIS2\_small.jpg](attachments/16372/1938.jpg)
-(image/pjpeg)\
- ![](images/icons/bullet_blue.gif) [Screenshot.jpg](attachments/16372/10944531.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [sc3.jpg](attachments/16372/10944532.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [halo.jpg](attachments/16372/10944533.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [spatialDataIntegrator.png](attachments/16372/77889537.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [atlasStyler3.png](attachments/16372/93224979.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [atlasStyler4.png](attachments/16372/93224980.png) (image/png)\
- ![](images/icons/bullet_blue.gif)
-[Geopublisher16\_MapComposerDialog.png](attachments/16372/189300738.png) (image/png)\
- ![](images/icons/bullet_blue.gif)
-[Geopublisher16\_MapComposerDialog.png](attachments/16372/189300737.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [AtlasStyler5.png](attachments/16372/189300739.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [AtlasStyler connected to deegree3
-WFS.png](attachments/16372/189300740.png) (image/png)\
- ![](images/icons/bullet_blue.gif)
-[GeopublisherChartGeostatistics.png](attachments/16372/189300741.png) (image/png)\
+[[attachments/screenshots/Application.gif]]
+
+http://udig.refractions.net
+
+## Spearfish Tutorial
+
+[[attachments/screenshots/spearfish.jpeg]]
+
+Spearfish tutorial screen snapshot.
+
+## Sound Velocity
+
+[[attachments/screenshots/736.jpg]]
+
+Sound Velocity component model ran over Elba Island (Italy).
+
+## World Image Reader
+
+[[attachments/screenshots/worldimagereaderrocks.jpg]]
+
+WorldImageReader rocks!!!
+
+## Java NEXRAD Viewer
+
+[[attachments/screenshots/jnx-sample1.jpg]]
+
+NOAA/NCDC Java NEXRAD Viewer Hurrcane Charley, Florida, USA - August 13, 2004 (http://www.ncdc.noaa.gov/oa/radar/jnx/)
+
+## Virtual GIS village
+
+[[attachments/screenshots/virtualGIS2_small.jpg]]
+
+Virtual GIS village (http://ferzurcal.homelin
+ux.com)
+
+## Balloon Project
+
+[[attachments/screenshots/Screenshot.jpg]]
+
+Transports in Catalonia.
+
+Shapefile color edit.                    
+
+[[attachments/screenshots/sc3.jpg]]
+
+BMNG with world limits.                  
+
+[[attachments/screenshots/halo.jpg]]
+
+## Spatial Data Integrator
+
+[[attachments/screenshots/spatialDataIntegrator.png]]
+
+Spatial Data Integrator (http://spatialdataintegrator.org)
+
+## Atlas Styler
+
+[[attachments/screenshots/atlasStyler3.png]]
+
+[[attachments/screenshots/atlasStyler4.png]]
+
+[[attachments/screenshots/atlasStyler5.png]]
+
+AtlasStyler SLD editor (http://en.geopublishing.org/AtlasStyler)
+
+AtlasStyler connected to deegree3 WFS.
+
+[[attachments/screenshots/AtlasStyler6.png]]
 
 
+## GeoPublisher
 
+http://en.geopublishing.org
 
+[[attachments/screenshots/Geopublisher16_MapComposerDialog1.png]]
 
+Geopublisher 1.6 editing a map of Benin 
+
+[[attachments/screenshots/GeopublisherChartGeostatistics.png]]
+
+Geostatistical charts
