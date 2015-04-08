@@ -61,15 +61,15 @@ Basically in term of approaches to cover the above goals we managed this three p
  Debate lead to people asking for actual code examples so the three were spiked:
 
 1.  Generics + DataStore superclass
-    -   code: <http://svn.geotools.org/geotools/trunk/spike/jdeolive/api>
-    -   example: <http://svn.geotools.org/geotools/trunk/spike/jdeolive/example>
+    -   code: <https://github.com/geotools/geotools/tree/master/spike/jdeolive/api>
+    -   example: <https://github.com/geotools/geotools/tree/master/spike/jdeolive/example>
 
 2.  Generics + FeatureSource Hierarchy
-    -   code: <http://svn.geotools.org/geotools/trunk/spike/gabriel/api-hierarchy>
+    -   code: <https://github.com/geotools/geotools/tree/master/spike/gabriel/api-hierarchy>
     -   example: package org.geotools.data.sample
 
 3.  Nogenerics
-    -   code: <http://svn.geotools.org/geotools/trunk/spike/gabriel/api-nogenerics>
+    -   code: <https://github.com/geotools/geotools/tree/master/spike/gabriel/api-nogenerics>
     -   example: package org.geotools.data.sample
 
 4.  Hybrid\

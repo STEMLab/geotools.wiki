@@ -24,22 +24,22 @@ This proposal is based on a split between Content, Type and Schema. The exciting
 are working with "SimpleFeatures" you don't have look at any of the Descriptor information (it
 simply does not apply to your problem domain).
 
--   [feature](http://svn.geotools.org/geotools/trunk/spike/opengis/src/org/opengis/feature/)
--   [feature/type](http://svn.geotools.org/geotools/trunk/spike/opengis/src/org/opengis/feature/type/)
--   [feature/schema](http://svn.geotools.org/geotools/trunk/spike/opengis/src/org/opengis/feature/schema/)
+-   [feature](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/)
+-   [feature/type](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/type/)
+-   [feature/schema](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/schema/)
 
-![](attachments/30791/1252.gif)
+![](attachments/feature-model-proposal/1252.gif)
 
 (Javadocs have not been generated at this time)
 
 #### Goal Simple API for Simple Content 
 
--   [feature/simple](http://svn.geotools.org/geotools/trunk/spike/opengis/src/org/opengis/feature/simple)
+-   [feature/simple](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/simple)
 
 I would like to "reward" those with simple content with a simple API. If your data is a shapefile
 (or otherwise "Flat"), you should be able to ignore all Complex & Multiplicity issues.
 
-![](attachments/30791/1393.gif)
+![](attachments/feature-model-proposal/1393.gif)
 
 The gold standard would be able to work from the Type description, ignore the middle layer and
 actually have the simple content view of life that XPath maintains:
@@ -242,13 +242,13 @@ Attachments:
 
 
 
-![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1285.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1295.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1360.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1362.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1392.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/30791/1252.gif) (image/gif)\
- ![](images/icons/bullet_blue.gif) [simple.gif](attachments/30791/1393.gif) (image/gif)\
+![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1285.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1295.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1360.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1362.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1392.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [featuremodel.gif](attachments/feature-model-proposal/1252.gif) (image/gif)\
+ ![](images/icons/bullet_blue.gif) [simple.gif](attachments/feature-model-proposal/1393.gif) (image/gif)\
 
 
 

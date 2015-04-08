@@ -175,7 +175,7 @@ Documentation Changes
 -   [Data Module](http://docs.codehaus.org/display/GEOTOOLS/Data+Module) from the [Module
     matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
 -   [Upgrade to 2.5](Upgrade-to-2.5)
--   <http://svn.geotools.org/geotools/trunk/gt/demo/example/>
+-   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
 -   [Home](http://docs.codehaus.org/display/GEOT/Home)
 

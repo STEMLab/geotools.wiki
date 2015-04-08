@@ -18,9 +18,9 @@ imagination:
 
 For real chats:
 
-* [Feature Model IRC Chat 1](http://old.geotools.org/Feature-Model-IRC-Chat-1_30786.html)\
-* [Feature Model IRC Chat 2](http://old.geotools.org/Feature-Model-IRC-Chat-2_30785.html)\
-* [Feature Model IRC Chat 3](http://old.geotools.org/Feature-Model-IRC-Chat-3_31254.html)\
+* [Feature Model IRC Chat 1](http://old.geotools.org/Feature-Model-IRC-Chat-1_30786.html)
+* [Feature Model IRC Chat 2](http://old.geotools.org/Feature-Model-IRC-Chat-2_30785.html)
+* [Feature Model IRC Chat 3](http://old.geotools.org/Feature-Model-IRC-Chat-3_31254.html)
 * [Feature Model IRC Chat 4](http://old.geotools.org/Feature-Model-IRC-Chat-4_31410.html) - Geometry / Assoication / Super
 
 Remaining Issues: (see [Feature Model Design
@@ -289,7 +289,7 @@ At first draft we had the following from:
 ----------:|--------------------------------------------|---------------------------|---------------------------
  Content  | Object, Complex, Feature,FeatureCollection | Attribtue, Feature        | Object, Feature, FeatureCollection
  Schema   | Schema, ...               | Schema, ...               | AttributeType, FeatureAttributeType
- Type:    | Type, ComplexType, FeatureType, FeatureCollectionType | AttributeType, FeatureType  | FeatureType               |
+ Type     | Type, ComplexType, FeatureType, FeatureCollectionType | AttributeType, FeatureType  | FeatureType               |
 
 The two drafts mostly differ in:
 

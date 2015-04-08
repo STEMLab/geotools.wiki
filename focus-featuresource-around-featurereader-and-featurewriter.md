@@ -161,7 +161,7 @@ interface FeatureStore2 extends FeatureStore {
 As for `FeatureCollection`, with this additional api it is possible to create a single
 implementation which delegates to the `DataStore` and `FeatureSource` api. Such an implementation
 can be found
-[here](http://svn.geotools.org/geotools/trunk/gt/modules/library/data/src/main/java/org/geotools/data/store/ContentFeatureCollection.java).
+[here](https://github.com/geotools/geotools/tree/master/gt/modules/library/data/src/main/java/org/geotools/data/store/ContentFeatureCollection.java).
 
 The `ContentDataStore` class is an experimental abstract datastore implementation which is based on
 the api changes presented in this proposal. It is the base of the new jdbc datastore which has been

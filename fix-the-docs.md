@@ -301,7 +301,7 @@ Transformation is at the core of the geo aspect of the library. I\
 
 This page is great:\
 
-<http://svn.geotools.org/geotools/trunk/gt/demo/referencing/src/org/geotools/demo/referencing/CTSTutorial.java>\
+<https://github.com/geotools/geotools/tree/master/gt/demo/referencing/src/org/geotools/demo/referencing/CTSTutorial.java>\
  but not so much as a snippet.
 
 This would result in a simple projection converter:\

@@ -4,18 +4,18 @@ We made some recomendations for long term handling of plug-ins and extensions.\
 
 Repository:
 
--   <http://svn.geotools.org/geotools/trunk/gt>
--   <http://svn.geotools.org/geotools/trunk/arcsde>
--   <http://svn.geotools.org/geotools/trunk/geomediaimplemenation> (what is geomedia?)
--   <http://svn.geotools.org/geotools/trunk/gtopo30>
--   <http://svn.geotools.org/geotools/trunk/mysql>
--   <http://svn.geotools.org/geotools/trunk/oracle>
--   <http://svn.geotools.org/geotools/trunk/postgis>
--   <http://svn.geotools.org/geotools/trunk/shapefile>
--   <http://svn.geotools.org/geotools/trunk/tiger>
--   <http://svn.geotools.org/geotools/trunk/graph>
--   <http://svn.geotools.org/geotools/trunk/validation>
--   <http://svn.geotools.org/geotools/trunk/demos>
+-   <https://github.com/geotools/geotools/tree/master/gt>
+-   <https://github.com/geotools/geotools/tree/master/arcsde>
+-   <https://github.com/geotools/geotools/tree/master/geomediaimplemenation> (what is geomedia?)
+-   <https://github.com/geotools/geotools/tree/master/gtopo30>
+-   <https://github.com/geotools/geotools/tree/master/mysql>
+-   <https://github.com/geotools/geotools/tree/master/oracle>
+-   <https://github.com/geotools/geotools/tree/master/postgis>
+-   <https://github.com/geotools/geotools/tree/master/shapefile>
+-   <https://github.com/geotools/geotools/tree/master/tiger>
+-   <https://github.com/geotools/geotools/tree/master/graph>
+-   <https://github.com/geotools/geotools/tree/master/validation>
+-   <https://github.com/geotools/geotools/tree/master/demos>
 
 The structure of the **gt** project:
 

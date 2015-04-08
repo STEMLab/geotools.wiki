@@ -69,8 +69,8 @@ be introspected, and a finder to lookup them up given a map of parameters.
 Instead of pasting the interfaces here, I'll refer the current prototype implementation in svn.\
  Here are the main SPI interface and the associated finder:
 
--   [DataSourceFactorySPI](http://svn.geotools.org/geotools/trunk/gt/modules/unsupported/h2/src/main/java/org/geotools/data/jdbc/ds/DataSourceFactorySpi.java)
--   [DataSourceFinder](http://svn.geotools.org/geotools/trunk/gt/modules/unsupported/h2/src/main/java/org/geotools/data/jdbc/ds/DataSourceFinder.java)
+-   [DataSourceFactorySPI](https://github.com/geotools/geotools/tree/master/gt/modules/unsupported/h2/src/main/java/org/geotools/data/jdbc/ds/DataSourceFactorySpi.java)
+-   [DataSourceFinder](https://github.com/geotools/geotools/tree/master/gt/modules/unsupported/h2/src/main/java/org/geotools/data/jdbc/ds/DataSourceFinder.java)
 
 And here are the default DBCP and JNDI implementation, as well as their base abstract class:
 

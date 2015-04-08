@@ -194,7 +194,7 @@ Documentation Changes
 
 -   <http://www.geotools.org/>
 -   [Upgrade to 2.7](Upgrade-to-2.7)
--   <http://svn.geotools.org/geotools/trunk/gt/demo/example/>
+-   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
 -   [Home](http://docs.codehaus.org/display/GEOT/Home)
 

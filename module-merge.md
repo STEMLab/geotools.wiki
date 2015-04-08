@@ -58,7 +58,7 @@ just ensure the orphaning process.
 
 Repository:
 
--   <http://svn.geotools.org/geotools/trunk/geotools>
+-   <https://github.com/geotools/geotools/tree/master/geotools>
 
 Where above geotools directory contains:
 

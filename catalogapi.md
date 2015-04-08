@@ -105,7 +105,7 @@ implementation is only against Features. Both things are totally fixable.
 
 Status:
 
--   <http://svn.geotools.org/geotools/trunk/spike/gtapi/>
+-   <https://github.com/geotools/geotools/tree/master/spike/gtapi/>
 
 Issues 
 ------

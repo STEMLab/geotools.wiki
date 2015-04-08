@@ -459,7 +459,7 @@ Documentation Changes
 
 *list the pages effected by this proposal*
 
--   <http://svn.geotools.org/geotools/trunk/gt/demo/example/>
+-   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
 
 
