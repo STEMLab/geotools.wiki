@@ -127,7 +127,7 @@ legal.
 We also need to expose the types of related features through the API because it is necessary to
 formulate requests - e.g. find roads that join junction B33454
 
-# XML/[GML Schema support requirements](GML-Schema-support-requirements) 
+# XML/GML Schema support requirements
 
 To support the mapping of a GML schema, the FeatureType API needs at least to support the basic XML
 Schema types.\
@@ -166,7 +166,7 @@ space.
 This sections contains a review of the relevant XML Schema types that the API should support in
 order to allow a bidirectional mapping of an XML Schema and a FeatureType instance.
 
-#[](attachments/featuretype-survey/1216.gif)
+[[attachments/featuretype-survey/1216.gif]]
 
 This diagram shows primitive and derived built in data type of XML Schema that needs to be
 supported by the AttributeType model for strongly mapping a GML schema.
@@ -250,7 +250,7 @@ Instead, value instances may validate against one of the member data types of th
 
 #### String data types 
 
-Type name: [ID](http://www.w3.org/TR/xmlschema-2/#ID)
+##### [ID](http://www.w3.org/TR/xmlschema-2/#ID)
 
 A string that represents the ID attribute in XML.The BNF for an ID attribute is as follows:\
  NCName ::= (Letter |'\_') (NCNameChar)\* /\* An XML Name, minus the ":" \*/\
@@ -267,13 +267,13 @@ Restrictions:
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-Type name: [normalizedString](http://www.w3.org/TR/xmlschema-2/#normalizedString)
+##### [normalizedString](http://www.w3.org/TR/xmlschema-2/#normalizedString)
 
 A string that does not contain line feeds, carriage returns, or tabs
 
 Restrictions: none
 
-Type name: [string](http://www.w3.org/TR/xmlschema-2/#string)
+##### [string](http://www.w3.org/TR/xmlschema-2/#string)
 
 A string
 
@@ -288,7 +288,7 @@ Restrictions: none
 
 #### Temporal data types 
 
-Type name: [date](http://www.w3.org/TR/xmlschema-2/#date)
+##### [date](http://www.w3.org/TR/xmlschema-2/#date)
 
 Defines a date value
 
@@ -302,41 +302,41 @@ Restrictions:
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-Type name: [dateTime](http://www.w3.org/TR/xmlschema-2/#dateTime)
+##### [dateTime](http://www.w3.org/TR/xmlschema-2/#dateTime)
 
 Defines a date and time value
 
-Type name: [duration](http://www.w3.org/TR/xmlschema-2/#duration)
+##### [duration](http://www.w3.org/TR/xmlschema-2/#duration)
 
 Defines a time interval
 
-Type name: [gDay](http://www.w3.org/TR/xmlschema-2/#gDay)
+##### [gDay](http://www.w3.org/TR/xmlschema-2/#gDay)
 
 Defines a part of a date - the day (DD)
 
-Type name: [gMonth](http://www.w3.org/TR/xmlschema-2/#gMonth)
+##### [gMonth](http://www.w3.org/TR/xmlschema-2/#gMonth)
 
 Defines a part of a date - the month (MM)
 
-Type name: [gMonthDay](http://www.w3.org/TR/xmlschema-2/#gMonthDay)
+##### [gMonthDay](http://www.w3.org/TR/xmlschema-2/#gMonthDay)
 
 Defines a part of a date - the month and day (MM-DD)
 
-Type name: [gYear](http://www.w3.org/TR/xmlschema-2/#gYear)
+##### [gYear](http://www.w3.org/TR/xmlschema-2/#gYear)
 
 Defines a part of a date - the year (YYYY)
 
-Type name: [gYearMonth](http://www.w3.org/TR/xmlschema-2/#gYearMonth)
+##### [gYearMonth](http://www.w3.org/TR/xmlschema-2/#gYearMonth)
 
 Defines a part of a date - the year and month (YYYY-MM)
 
-Type name: [time](http://www.w3.org/TR/xmlschema-2/#time)
+##### [time](http://www.w3.org/TR/xmlschema-2/#time)
 
 Defines a time value
 
 #### Numeric data types 
 
-Type name: [byte](http://www.w3.org/TR/xmlschema-2/#byte)
+##### [byte](http://www.w3.org/TR/xmlschema-2/#byte)
 
 A signed 8-bit integer
 
@@ -352,39 +352,39 @@ Restrictions:
 -   [totalDigits](http://www.w3.org/TR/xmlschema-2/#rf-totalDigits)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-Type name: [float](http://www.w3.org/TR/xmlschema-2/#float)
+##### [float](http://www.w3.org/TR/xmlschema-2/#float)
 
 IEEE single-precision 32-bit floating point type
 
-Type name: [double](http://www.w3.org/TR/xmlschema-2/#double)
+##### [double](http://www.w3.org/TR/xmlschema-2/#double)
 
 IEEE double-precision 64-bit floating point type
 
-Type name: [decimal](http://www.w3.org/TR/xmlschema-2/#decimal)
+##### [decimal](http://www.w3.org/TR/xmlschema-2/#decimal)
 
 A decimal value
 
-Type name: [int](http://www.w3.org/TR/xmlschema-2/#int)
+##### [int](http://www.w3.org/TR/xmlschema-2/#int)
 
 A signed 32-bit integer
 
-Type name: [integer](http://www.w3.org/TR/xmlschema-2/#integer)
+##### [integer](http://www.w3.org/TR/xmlschema-2/#integer)
 
 An integer value whose value space is the infinite set
 
-Type name: [long](http://www.w3.org/TR/xmlschema-2/#long)
+##### [long](http://www.w3.org/TR/xmlschema-2/#long)
 
 A signed 64-bit integer. long is derived from integer by setting the value of maxInclusive to be 9223372036854775807 and minInclusive to be -9223372036854775808.
 
-Type name: [negativeInteger](http://www.w3.org/TR/xmlschema-2/#negativeInteger)
+##### [negativeInteger](http://www.w3.org/TR/xmlschema-2/#negativeInteger)
 
 An integer \<= -1
 
-Type name: [nonNegativeInteger](http://www.w3.org/TR/xmlschema-2/#nonNegativeInteger)
+##### [nonNegativeInteger](http://www.w3.org/TR/xmlschema-2/#nonNegativeInteger)
 
 An integer \>= 0
 
-Type name: [nonPositiveInteger](http://www.w3.org/TR/xmlschema-2/#nonPositiveInteger)
+##### [nonPositiveInteger](http://www.w3.org/TR/xmlschema-2/#nonPositiveInteger)
 
 An integer \<= 0
 
@@ -392,7 +392,7 @@ An integer \<= 0
 
 An integer \<= 1
 
-Type name: [short](http://www.w3.org/TR/xmlschema-2/#short)
+##### [short](http://www.w3.org/TR/xmlschema-2/#short)
 
 A signed 16-bit integer
 
@@ -400,21 +400,21 @@ A signed 16-bit integer
 
 An unsigned 64-bit integer
 
-Type name: [unsignedInt](http://www.w3.org/TR/xmlschema-2/#unsignedInt)
+##### [unsignedInt](http://www.w3.org/TR/xmlschema-2/#unsignedInt)
 
 An unsigned 32-bit integer
 
-Type name: [unsignedShort](http://www.w3.org/TR/xmlschema-2/#unsignedShort)
+##### [unsignedShort](http://www.w3.org/TR/xmlschema-2/#unsignedShort)
 
 An unsigned 16-bit integer
 
-Type name: [unsignedByte](http://www.w3.org/TR/xmlschema-2/#unsignedByte)
+##### [unsignedByte](http://www.w3.org/TR/xmlschema-2/#unsignedByte)
 
 An unsigned 8-bit integer
 
 #### Miscellaneous data types 
 
-Type name: [boolean](http://www.w3.org/TR/xmlschema-2/#boolean)
+##### [boolean](http://www.w3.org/TR/xmlschema-2/#boolean)
 
 boolean has the - value space- required to support the mathematical concept of binary-valued logic:
 {true, false, 1, 0}.
@@ -424,7 +424,7 @@ Restrictions:
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-Type name: [base64Binary](http://www.w3.org/TR/xmlschema-2/#base64Binary)
+##### [base64Binary](http://www.w3.org/TR/xmlschema-2/#base64Binary)
 
 represents Base64-encoded arbitrary binary data
 
@@ -438,11 +438,11 @@ Restrictions:
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-Type name: [hexBinary](http://www.w3.org/TR/xmlschema-2/#hexBinary)
+##### [hexBinary](http://www.w3.org/TR/xmlschema-2/#hexBinary)
 
 represents arbitrary hex-encoded binary data
 
-Type name: [anyURI](http://www.w3.org/TR/xmlschema-2/#anyURI)
+##### [anyURI](http://www.w3.org/TR/xmlschema-2/#anyURI)
 
 represents a Uniform Resource Identifier Reference (URI)
 
