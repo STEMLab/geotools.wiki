@@ -118,7 +118,7 @@ in GeoTools. However the two interfaces have fundamental differences:
 
 
 
-     
+```java
     ProgressListener:
       public abstract String getDescription();
       public abstract void setDescription(final String description);
@@ -138,8 +138,7 @@ in GeoTools. However the two interfaces have fundamental differences:
       public void subTask(String name);
       public void worked(int work);
       (public void internalWorked(double work);)
-
-
+```
 
 One difference is that ProgressListener (as well as the Swing ProgressMonitor BTW) work cumulative,
 whereas a caller to IProgressMonitor just tells how much work was just done, not how much total work
@@ -188,7 +187,7 @@ What format should images returned by info objects. The following is the uDig im
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class IServiceInfo {
    ...
    public org.eclipse.jface.resource.ImageDescriptor getIcon();
@@ -234,7 +233,7 @@ Client code can do things like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    IServiceInfo info = ...;
    ImageDescriptor id = info.adapt(ImageDescriptor.class):
 ```
@@ -247,7 +246,7 @@ Client code can do things like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    IServiceInfo info = ...;
    Image image = info.adapt(Image.class):
 ```
