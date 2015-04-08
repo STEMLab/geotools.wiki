@@ -1,7 +1,5 @@
-
 This is a draft letter to send out to GeoTools committers (as an example James Macgill founded the
 GeoTools project):
-
 
 
 Dear James Macgill:
@@ -48,7 +46,7 @@ Thanks for your support of GeoTools,\
 
 Attachement:
 
--   [[attachments/committer-contact-letter/GeotoolsAssignmentToOSGeo.pd]]
+-   [GeotoolsAssignmentToOSGeo.pd](attachments/committer-contact-letter/GeotoolsAssignmentToOSGeo.pd)
 
 
 
