@@ -37,7 +37,7 @@ Tagline:
 
 
 
-Description {#ViewsManagementremoval-Description}
+Description 
 ===========
 
 This proposal aims on removing the Views Management on the **GridCoverage2D** class.
@@ -53,7 +53,7 @@ transformation, different views management and automatic scaling capabilities.
 We will always deal with data values as they are stored in the underlying dataset: packed, native,
 photographic, geophysics concepts will no be supported anymore.
 
-Implementation {#ViewsManagementremoval-Implementation}
+Implementation 
 --------------
 
 These modifications involve for the major part the **gt-coverage** module and, specifically, the
@@ -79,7 +79,7 @@ will be removed, since their change will not affect the public APIs.</span>
 It also should be pointed out that, since the *getSampleToGeophysics* method is not part of the OGC
 specification, it will be deprecated from the **SampleDimension** interface.
 
-Status {#ViewsManagementremoval-Status}
+Status 
 ======
 
 Voting has not started yet:
@@ -92,7 +92,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#ViewsManagementremoval-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -127,10 +127,10 @@ volunteer needed
 5.  Update Views Management Tests :white_check_mark:
 6.  Remove Views related documentation
 
-API Changes {#ViewsManagementremoval-APIChanges}
+API Changes 
 ===========
 
-Category {#ViewsManagementremoval-Category}
+Category 
 --------
 
 BEFORE:
@@ -275,7 +275,7 @@ public Category geophysics(final boolean geo) {...}
 
 
 
-SampleDimension {#ViewsManagementremoval-SampleDimension}
+SampleDimension 
 ---------------
 
 AFTER:
@@ -290,7 +290,7 @@ MathTransform1D getSampleToGeophysics();
 
 
 
-GridSampleDimension {#ViewsManagementremoval-GridSampleDimension}
+GridSampleDimension 
 -------------------
 
 BEFORE:
@@ -330,7 +330,7 @@ public GridSampleDimension rescale(final double scale, final double offset) {...
 
 
 
-Calculator2D {#ViewsManagementremoval-Calculator2D}
+Calculator2D 
 ------------
 
 AFTER:
@@ -344,7 +344,7 @@ public abstract class Calculator2D extends GridCoverage2D {...}
 
 
 
-ViewType {#ViewsManagementremoval-ViewType}
+ViewType 
 --------
 
 AFTER:
@@ -358,7 +358,7 @@ public enum ViewType {...}
 
 
 
-GridCoverage2D {#ViewsManagementremoval-GridCoverage2D}
+GridCoverage2D 
 --------------
 
 BEFORE:
@@ -389,7 +389,7 @@ public synchronized Set<ViewType> getViewTypes() {...}
 
  
 
-CoverageUtilities {#ViewsManagementremoval-CoverageUtilities}
+CoverageUtilities 
 -----------------
 
 BEFORE:
@@ -430,7 +430,7 @@ public static ViewType preferredViewAfterOperation(final GridCoverage2D coverage
 
  
 
-Documentation Changes {#ViewsManagementremoval-DocumentationChanges}
+Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*

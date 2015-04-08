@@ -18,7 +18,7 @@ lexify this (bad object pun)
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#ProvideParsersinaconsistentfashion-Description}
+Description 
 -----------
 
 We have both some text parsing (CQL and WKT) and XML parsing (filter, gml) incoming. This proposal
@@ -72,7 +72,7 @@ Module breakdown of xml binding plugins is not in scope - we would need a sepera
 
 
 
-#### Status {#ProvideParsersinaconsistentfashion-Status}
+#### Status 
 
 
 
@@ -107,7 +107,7 @@ supported</span>
 
 
 
-#### Resources {#ProvideParsersinaconsistentfashion-Resources}
+#### Resources 
 
 
 
@@ -152,7 +152,7 @@ File description
 
 
 
-Tasks {#ProvideParsersinaconsistentfashion-Tasks}
+Tasks 
 -----
 
 
@@ -271,10 +271,10 @@ verify user documentation
 include in release
 
 
-API Changes {#ProvideParsersinaconsistentfashion-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#ProvideParsersinaconsistentfashion-BEFORE}
+#### BEFORE 
 
 This change introduces new API:
 
@@ -292,7 +292,7 @@ public void exampleMethod( ... ){
 
 
 
-#### AFTER {#ProvideParsersinaconsistentfashion-AFTER}
+#### AFTER 
 
 
 
@@ -317,7 +317,7 @@ public void exampleMethod( ... ){
 
 
 
-Documentation Changes {#ProvideParsersinaconsistentfashion-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

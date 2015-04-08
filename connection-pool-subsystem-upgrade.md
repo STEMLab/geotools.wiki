@@ -15,7 +15,7 @@ Tracker:
 Tagline:
 
 
-Description {#Connectionpoolsubsystemupgrade-Description}
+Description 
 -----------
 
 Current Geotools JDBC data stores use a home grown ConnectionPool class which is showing its
@@ -42,7 +42,7 @@ dependent).
 More information and discussion can be found [on the associated research
 page](http://docs.codehaus.org/display/GEOTOOLS/J2EE+and+Connection+Pools).
 
-### Overall Design {#Connectionpoolsubsystemupgrade-OverallDesign}
+### Overall Design 
 
 The proposed change revolves under a main modification in the JDBC data stores and factories, and
 two new SPI:
@@ -60,7 +60,7 @@ To better test and develop this approach a new branch has been created,
 <http://svn.geotools.org/geotools/branches/2.4-ds>, where all the above steps are being attempted
 and new insights can be gained.
 
-### DataSourceFactorySPI {#Connectionpoolsubsystemupgrade-DataSourceFactorySPI}
+### DataSourceFactorySPI 
 
 DataSource generators will be pluggable. Since each DataSource can take lots of parameters to be
 created, we propose the same design as DataStoreFactorySpi, that is, an SPI with parameters that can
@@ -82,7 +82,7 @@ The unit test show example usage of both:
 
 -   [DataSourceFinderTest](http://svn.geotools.org/geotools/branches/2.4-ds/modules/library/jdbc/src/test/java/org/geotools/data/jdbc/ds/DataSourceFinderTest.java)
 
-### Unwrapper {#Connectionpoolsubsystemupgrade-Unwrapper}
+### Unwrapper 
 
 As stated, some `DataStore` implementations (Oracle) need to access the native connection, and some
 others (PostGis) need native Statement instead, whilst the pooling data sources always return
@@ -108,7 +108,7 @@ And here is a sample usage in a unit test:
 
 -   [UnWrapperTest](http://svn.geotools.org/geotools/branches/2.4-ds/modules/library/jdbc/src/test/java/org/geotools/data/jdbc/ds/UnWrapperTest.java)
 
-#### Status {#Connectionpoolsubsystemupgrade-Status}
+#### Status 
 
 
 
@@ -138,7 +138,7 @@ supported</span>
 
 
 
-#### Resources {#Connectionpoolsubsystemupgrade-Resources}
+#### Resources 
 
 
 
@@ -183,7 +183,7 @@ File description
 
 
 
-Tasks {#Connectionpoolsubsystemupgrade-Tasks}
+Tasks 
 -----
 
 
@@ -280,7 +280,7 @@ Provide unwrapper implementation documentation for JDBC Guide
 Example JNDI DataSource setup for Tomcat, JBoss, etc...
 
 
-API Changes {#Connectionpoolsubsystemupgrade-APIChanges}
+API Changes 
 -----------
 
 Old public API users won't notice any change, since the old JDBC factories will be kept in place. If
@@ -347,7 +347,7 @@ DataStore store = DataStoreFinder.getDataStore(map);
 
 
 
-Documentation Changes {#Connectionpoolsubsystemupgrade-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

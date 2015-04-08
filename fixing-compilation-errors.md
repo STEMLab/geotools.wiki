@@ -3,10 +3,10 @@ The transition to Java 5 allows us to add generic types in GeoTools code base. T
 usually transparent. However there is a few cases where it may cause compilation failures. This page
 list the errors and how to fix them.
 
-Compilation errors related to generic types {#Fixingcompilationerrors-Compilationerrorsrelatedtogenerictypes}
+Compilation errors related to generic types 
 -------------------------------------------
 
-### cannot find symbol symbol : constructor FactoryCreator(List\<Class\>) {#Fixingcompilationerrors-cannotfindsymbolsymbol:constructorFactoryCreator(List<Class>)}
+### cannot find symbol symbol : constructor FactoryCreator(List\<Class\>) 
 
 In codes like below:
 
@@ -22,18 +22,18 @@ FactoryRegistry registry = new FactoryCreator(Arrays.asList(new Class[] {
 
 The `new Class[]` statement needs to be replaced by `new Class<?>[]`.
 
-### reference to Hints is ambiguous, both method Hints(Map) and Hints(RenderingHints) match {#Fixingcompilationerrors-referencetoHintsisambiguous,bothmethodHints(Map)andHints(RenderingHints)match}
+### reference to Hints is ambiguous, both method Hints(Map) and Hints(RenderingHints) match 
 
 Replace the call to `new Hints(null)` by `new Hints()`.
 
-Other compilation errors {#Fixingcompilationerrors-Othercompilationerrors}
+Other compilation errors 
 ------------------------
 
-### cannot find symbol symbol : class FactoryConfigurationError {#Fixingcompilationerrors-cannotfindsymbolsymbol:classFactoryConfigurationError}
+### cannot find symbol symbol : class FactoryConfigurationError 
 
 This exception was deprecated in GeoTools 2.4 and replaced by `FactoryRegistryException`.
 
-### cannot find symbol symbol : method getServiceProviders(Class) {#Fixingcompilationerrors-cannotfindsymbolsymbol:methodgetServiceProviders(Class)}
+### cannot find symbol symbol : method getServiceProviders(Class) 
 
 This method was deprecated in GeoTools 2.4 and replaced by
 `getServiceProviders(Class, Filter, Hints)`. Just adding two `null` arguments will be enough. We

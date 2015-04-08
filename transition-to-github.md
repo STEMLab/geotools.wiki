@@ -71,7 +71,7 @@ Switching to Git is Great
 
 The poll generated 212 votes (this is greater than our number of comitters!)
 
-Description {#TransitiontoGitHub-Description}
+Description 
 ===========
 
 This is not a suggestion to move to git - it is a proposal to move to github:\
@@ -108,7 +108,7 @@ Checklist form justin:
 -   decide on hosting, are we ok with github?
 
 
-Status {#TransitiontoGitHub-Status}
+Status 
 ======
 
 This proposal is under construction; and won't be submitted until the tasks are sorted out and
@@ -124,7 +124,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks {#TransitiontoGitHub-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and

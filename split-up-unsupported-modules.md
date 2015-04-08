@@ -36,7 +36,7 @@ Children:
 
 
 
-Description {#Splitupunsupportedmodules-Description}
+Description 
 ===========
 
 Back in March there was a discussion on the developers' list about splitting up the unsupported
@@ -94,7 +94,7 @@ dependencies not hosted in Maven Central. This seems like another good reason to
 -   widgets-swing
 -   widgets-swing-pending
 
-Status {#Splitupunsupportedmodules-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -110,7 +110,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Splitupunsupportedmodules-Tasks}
+Tasks 
 -----
 
 

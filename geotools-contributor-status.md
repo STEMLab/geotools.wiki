@@ -6,7 +6,7 @@ or are waiting for permission:
 
 If two ids are given the second one refers to the osgeo user id.
 
-SVN {#GeoToolsContributorStatus-SVN}
+SVN 
 ---
 
 :no_entry: Arbonaut
@@ -150,7 +150,7 @@ Members at Large:
 -   :no_entry: dblasby - cannot sign for himself, expects to be
     covered by Open Planning Project
 
-CVS {#GeoToolsContributorStatus-CVS}
+CVS 
 ---
 
 From Source Forge: bulk email sent out ...

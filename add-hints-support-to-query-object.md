@@ -18,7 +18,7 @@ Query,Hint,Generalization,Fetch
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Motivation {#AddhintssupporttoQueryobject-Motivation}
+Motivation 
 ----------
 
 Allow result objects customization and general behaviour settings
@@ -37,7 +37,7 @@ requests, that DataStore implementors can try to honor, or simply ignore, as the
 to the available capabilities. This would allow for gradual pick up of extra functionality, as well
 as datastore specific hints.
 
-Status {#AddhintssupporttoQueryobject-Status}
+Status 
 ------
 
 **Proposal passed, implementation pending.**
@@ -51,7 +51,7 @@ Voting status:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Discarded alternatives {#AddhintssupporttoQueryobject-Discardedalternatives}
+Discarded alternatives 
 ----------------------
 
 Two classes seem to provide an initial support for this kind of idea:
@@ -75,7 +75,7 @@ Transaction does not seem to fit the bill for a few reasons (all of these can be
     separately, since a user could legitimately want to specify a transaction in order to access the
     state of features that have been modified during a specific transaction).
 
-Proposal {#AddhintssupporttoQueryobject-Proposal}
+Proposal 
 --------
 
 [Hints](http://www.geotools.fr/javadoc/snapshot/org/geotools/factory/Hints.html) already has the
@@ -111,10 +111,10 @@ resort to custom tests to assess the hints was supported for real.
 
 
 
-API Changes {#AddhintssupporttoQueryobject-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#AddhintssupporttoQueryobject-BEFORE}
+#### BEFORE 
 
 
 
@@ -130,7 +130,7 @@ API Changes {#AddhintssupporttoQueryobject-APIChanges}
 
 
 
-#### AFTER {#AddhintssupporttoQueryobject-AFTER}
+#### AFTER 
 
 
 
@@ -154,7 +154,7 @@ public void exampleMethodFeatureSource source, Filter filter){
 
 
 
-Documentation Changes {#AddhintssupporttoQueryobject-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 
@@ -186,7 +186,7 @@ Issue Tracker:
 
 -   check related issues to see of problems are affected
 
-Tasks {#AddhintssupporttoQueryobject-Tasks}
+Tasks 
 -----
 
 The scope of this proposal is just to have the hints infrastructure ready for 2.4.0 release, so that

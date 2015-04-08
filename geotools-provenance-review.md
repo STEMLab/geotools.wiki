@@ -23,7 +23,7 @@ This page gathers up the provenance review performed from 2006-2008 on the geoto
 
 This work was undertaken as an OSGeo incubation requirement.
 
-Summary {#GeoToolsProvenanceReview-Summary}
+Summary 
 =======
 
 -   We removed ArcSDE and Oracle support from the library due to difficulties distribution the jars
@@ -40,20 +40,20 @@ Summary {#GeoToolsProvenanceReview-Summary}
     issues](GeoTools-Provenance-Review) concern checking where test case data
     originated from.
 
-Provenance Review {#GeoToolsProvenanceReview-ProvenanceReview}
+Provenance Review 
 =================
 
-Developers Guide {#GeoToolsProvenanceReview-DevelopersGuide}
+Developers Guide 
 ----------------
 
 -   [5.1.1 Coding Conventions](http://docs.codehaus.org/display/GEOT/5.1.1+Coding+Conventions)
 
-Users Guide {#GeoToolsProvenanceReview-UsersGuide}
+Users Guide 
 -----------
 
 -   [User Guide](http://docs.geotools.org/latest/userguide/index.html)
 
-Source Code {#GeoToolsProvenanceReview-SourceCode}
+Source Code 
 -----------
 
 [The review
@@ -83,7 +83,7 @@ The following issues apply to all modules:
 See further below for the status of the various JIRA tasks which have been filed. Several of them
 have already been closed.
 
-### Library modules {#GeoToolsProvenanceReview-Librarymodules}
+### Library modules 
 
 -   [API](http://maven.geotools.fr/reports/modules/library/api/review.html).
 -   [Coverage](http://maven.geotools.fr/reports/modules/library/coverage/review.html).
@@ -104,7 +104,7 @@ have already been closed.
 -   [XML](http://maven.geotools.fr/reports/modules/library/xml/review.html).
     [GEOT-1877](http://jira.codehaus.org/browse/GEOT-1877)
 
-### Plugin modules {#GeoToolsProvenanceReview-Pluginmodules}
+### Plugin modules 
 
 -   [Arcgrid](http://maven.geotools.fr/reports/modules/plugin/arcgrid/review.html).
 -   [Arcsde](http://maven.geotools.fr/reports/modules/plugin/arcsde/review.html).
@@ -140,7 +140,7 @@ have already been closed.
 -   [WMS](http://maven.geotools.fr/reports/modules/plugin/wms/review.html).
     [GEOT-1891](http://jira.codehaus.org/browse/GEOT-1891)
 
-### Extension modules {#GeoToolsProvenanceReview-Extensionmodules}
+### Extension modules 
 
 These modules are built on top of the geotools library and add additional analysis and functionality
 around the abstractions captured by the core library.
@@ -156,7 +156,7 @@ around the abstractions captured by the core library.
 -   [Widgets-swing](http://maven.geotools.fr/reports/modules/extension/widgets-swing/review.html).
 -   XSD (review pending) [GEOT-1910](http://jira.codehaus.org/browse/GEOT-1910)
 
-### Demo modules {#GeoToolsProvenanceReview-Demomodules}
+### Demo modules 
 
 These files are used as teaching aids. We are considering releasing them as public domain to
 aliviate any initial adotpion concerns. They are all available under a public domain license.
@@ -170,7 +170,7 @@ aliviate any initial adotpion concerns. They are all available under a public do
 -   [SVG support demo](http://maven.geotools.fr/reports/demo/svgsupport/review.html).
 -   XML-po (review pending)
 
-### Unsupported modules {#GeoToolsProvenanceReview-Unsupportedmodules}
+### Unsupported modules 
 
 These extensions and plug-ins work with the GeoTools library, but do not yet meet their QA and
 Provenance Review checks. While this is mostly to prevent duplication of development effort, the
@@ -226,7 +226,7 @@ unsupported modules that have completed a provenance review can be distributed f
 -   [WPS](http://maven.geotools.fr/reports/modules/unsupported/wps/review.html).
 -   [XML-gpx](http://maven.geotools.fr/reports/modules/unsupported/xml-gpx/review.html).
 
-### Build Tools {#GeoToolsProvenanceReview-BuildTools}
+### Build Tools 
 
 These are internal to the library and not distributed.
 
@@ -239,7 +239,7 @@ These are internal to the library and not distributed.
 -   <http://maven.geotools.fr/reports/build/maven/jar-collector/review.html>
 -   <http://maven.geotools.fr/reports/build/maven/jjtree-javacc/review.html>
 
-### Spike {#GeoToolsProvenanceReview-Spike}
+### Spike 
 
 Experiments and Summer of Code projects sometimes take place in an experimental spike directory.
 
@@ -247,7 +247,7 @@ We are not intersted in distributing this code; but we have found a couple issue
 
 -   <http://jira.codehaus.org/browse/GEOT-1897>
 
-Known Issues {#GeoToolsProvenanceReview-KnownIssues}
+Known Issues 
 ============
 
 The main issue tracking the rest is: [JIRA GEOT-1873](http://jira.codehaus.org/browse/GEOT-1873),
@@ -256,12 +256,12 @@ these are all shown below.
 All issues should have been filed under the [admin
 component](http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&&pid=10270&component=10520).
 
-Actions Taken {#GeoToolsProvenanceReview-ActionsTaken}
+Actions Taken 
 =============
 
 The following actions have been taken in response to issues raised during the incubation process.
 
-Turning Off Downloads {#GeoToolsProvenanceReview-TurningOffDownloads}
+Turning Off Downloads 
 ---------------------
 
 After a public email on the GeoServer list, we have chosen to turn off historical downloads of the
@@ -270,13 +270,13 @@ geotools platform, and produced a new download that does not contain ArcSDE supp
 We may choose to turn historical downloads on again, or issue a patch for each stable branch,
 depending on community needs and involvement.
 
-Contact EPSG Providers {#GeoToolsProvenanceReview-ContactEPSGProviders}
+Contact EPSG Providers 
 ----------------------
 
 Frank was kind enough to contact the providers of the EPSG dataset and inform them of our
 difficulties in delivering the content verbatium for databases such as HSQL.
 
-Multi License code {#GeoToolsProvenanceReview-MultiLicensecode}
+Multi License code 
 ------------------
 
 Some code has been donated to the the project under a range of conditions, we have chosen to include

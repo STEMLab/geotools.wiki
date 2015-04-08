@@ -35,7 +35,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#QueryasClass-Description}
+Description 
 ===========
 
 Query is an interface with a single implementation ... DefaultQuery. As such it is not earning its
@@ -63,7 +63,7 @@ class DefaultQuery extends Query {
 Patch is available on the attached bug report; it also updates the query Java docs (something else
 that can be improved without a proposal).
 
-Status {#QueryasClass-Status}
+Status 
 ======
 
 This proposal is ready; there is a patch that can be applied.
@@ -79,7 +79,7 @@ We are done and the patch has been applied to 2.7.x!
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#QueryasClass-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and

@@ -47,7 +47,7 @@ Children:
 
 
 
-Description {#FeatureCollectionforJava5-Description}
+Description 
 -----------
 
 Over the past two years, the FeatureCollection interface has been a constant source of problems. The
@@ -75,14 +75,14 @@ FeatureCollection.
 This is a proposal to fix all this. The primary goal of which is to come up with a simple as
 possible api in which people can actually implement.
 
-Status {#FeatureCollectionforJava5-Status}
+Status 
 ------
 
 This proposal was never completed and voted on; the work required to\
  prevent FeatureCollection being used by Java 5 "for each" syntax was completed as documented by the
 tasks section.
 
-Proposal {#FeatureCollectionforJava5-Proposal}
+Proposal 
 --------
 
 The FeatureCollection interface can be made much simpler by removing the restriction that a
@@ -159,7 +159,7 @@ the interface and are open to feedback and discussion.
 Compatibility](FeatureCollection-for-Java-5) section for additional notes on
 maintaining backwards compatibility.
 
-### Filtering {#FeatureCollectionforJava5-Filtering}
+### Filtering 
 
 The ability to filter a feature collection on the fly:
 
@@ -171,7 +171,7 @@ The ability to filter a feature collection on the fly:
 
 
 
-### Sorting {#FeatureCollectionforJava5-Sorting}
+### Sorting 
 
 The ability to sort a feature collection on the fly:
 
@@ -183,7 +183,7 @@ The ability to sort a feature collection on the fly:
 
 
 
-### Write Access :no_entry: {#FeatureCollectionforJava5-WriteAccess}
+### Write Access :no_entry: 
 
 Using an iterator from a FeatureCollection is a alternative to using a FeatureReader. And there are
 indeed many implementations which back a FeatureReader directly onto a FeatureCollection iterator,
@@ -290,7 +290,7 @@ while( writer.hasNext() ) {
 
 
 
-### Random Access {#FeatureCollectionforJava5-RandomAccess}
+### Random Access 
 
 Ability to index a feature collection, as an extension:
 
@@ -308,7 +308,7 @@ interface RandomAccessFeatureCollection extends FeatureCollection {
 
 <span id="FeatureCollectionforJava5-contains" class="confluence-anchor-link"></span>
 
-### contains() {#FeatureCollectionforJava5-contains()}
+### contains() 
 
 The proposed FeatureCollection interface above does not include the `contains` method. A case could
 be made for this method providing a quick way to do the lookup of a feature. An implementation could
@@ -324,10 +324,10 @@ boolean contains( SimpleFeature feature );
 
 <span id="FeatureCollectionforJava5-backwardCompatibility" class="confluence-anchor-link"></span>
 
-Backward Compatibility {#FeatureCollectionforJava5-BackwardCompatibility}
+Backward Compatibility 
 ----------------------
 
-### Client API {#FeatureCollectionforJava5-ClientAPI}
+### Client API 
 
 As with any change, we would like to minimize the amount of client api breakage. For the most part
 we can follow a standard deprecate remove cycle. However there no explicit way of deprecating the
@@ -370,7 +370,7 @@ the method.
 So the bottom line is that impact on client code is negligible. And any api we do end up breaking we
 can cleanly with a deprecation cycle.
 
-### Internal API {#FeatureCollectionforJava5-InternalAPI}
+### Internal API 
 
 Part of this proposal is cleaning up the internal api. As stated above the internal api for feature
 collections is a mess. Ideally, we would like to transform the class diagram shown above into this:
@@ -417,7 +417,7 @@ All the rest of the operations are performed in terms of iterators. Even for `si
 `getBounds()`, default implementation might even be implemented by the base class which fall back on
 creating an iterator and calculating manually.
 
-Tasks {#FeatureCollectionforJava5-Tasks}
+Tasks 
 -----
 
 GeoTools 2.5 - the follow tasks are needed right now to prevent users tripping over the Java
@@ -435,7 +435,7 @@ for/each syntax (see: [GEOT-1922](http://jira.codehaus.org/browse/GEOT-1922) )
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

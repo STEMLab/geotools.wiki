@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#DetailedArgumentandReturnInfoforFunctionName-Description}
+Description 
 ===========
 
 Currently the FunctionName interface only represents some limited information about a function in
@@ -54,7 +54,7 @@ included in a filter capabilities document when describing supported functions.
 The current patch implementing this proposal can be found
 [here](http://jira.codehaus.org/secure/attachment/55041/GEOT-3569.patch).
 
-Status {#DetailedArgumentandReturnInfoforFunctionName-Status}
+Status 
 ======
 
 Voting has not started yet:
@@ -67,7 +67,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) (current OSGeo representative): +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#DetailedArgumentandReturnInfoforFunctionName-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -103,10 +103,10 @@ volunteer needed
 -   [GEOT-3569](https://jira.codehaus.org/browse/GEOT-3569) Add detailed information about Function
     arguments and return type to FunctionName  
 
-API Changes {#DetailedArgumentandReturnInfoforFunctionName-APIChanges}
+API Changes 
 ===========
 
-FunctionName {#DetailedArgumentandReturnInfoforFunctionName-FunctionName}
+FunctionName 
 ------------
 
 BEFORE:
@@ -185,7 +185,7 @@ interace FunctionName {
 
 
 
-FilterFactory2 {#DetailedArgumentandReturnInfoforFunctionName-FilterFactory2}
+FilterFactory2 
 --------------
 
 AFTER:
@@ -200,7 +200,7 @@ New method:
 
 
 
-Existing Functions {#DetailedArgumentandReturnInfoforFunctionName-ExistingFunctions}
+Existing Functions 
 ==================
 
 In order to take advantage of the new api function implementations will have to be migrated in order
@@ -251,7 +251,7 @@ public class StringInFunction extends FunctionImpl {
 The `functionName` method is static and avaialble to all subclasses of `FunctionImpl` and
 `FunctionExpressionImpl`.
 
-Variable Arguments {#DetailedArgumentandReturnInfoforFunctionName-VariableArguments}
+Variable Arguments 
 ==================
 
 Since arguments declare min/max occurrences it is possible to have variable arguments (ie. arguments
@@ -264,7 +264,7 @@ Java language in that only the last argument to a function may be variable or op
 convention is enforced with the help of a convenience method on the function base class
 FunctionImpl.
 
-Sanity check - Existing Variable Length Functions {#DetailedArgumentandReturnInfoforFunctionName-Sanitycheck-ExistingVariableLengthFunctions}
+Sanity check - Existing Variable Length Functions 
 -------------------------------------------------
 
 Note **existing** variable length functions from app-schema and Symbology Encoding (concatenate,

@@ -40,7 +40,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#MovetoanotherServer-Description}
+Description 
 ===========
 
 [Refractions Research](http://refractions.net) has been kind enough to host our svn since around
@@ -75,14 +75,14 @@ Comments:
 -   [Jody Garnett](https://github.com/jodygarnett) This problem is not specific to the
     GeoTools project, I will bring these options up in the uDig meeting on Thursday as well.
 
-Volunteers Needed! {#MovetoanotherServer-VolunteersNeeded!}
+Volunteers Needed! 
 ------------------
 
 Please understand we are running a couple of days downtime a month; I would rather spend two days up
 front to improve the situation (and thus be able to plan for it) then have my project deadlines in
 danger.
 
-Status {#MovetoanotherServer-Status}
+Status 
 ======
 
 Voting for this proposal was carried out with the choice between OSGeo and CodeHaus hardware.
@@ -134,7 +134,7 @@ Codehaus
 With this in mind the proposal is accepted with OSGEo hardware as the intended location for the
 move.
 
-Tasks {#MovetoanotherServer-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -185,10 +185,10 @@ Updating the docs and communicating the change:
     Bedward](http://docs.codehaus.org/display/~mbedward) can help with this
 3.  Update GeoServer and uDig builds (they can actually do that at anytime when they are ready)
 
-API Changes {#MovetoanotherServer-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#MovetoanotherServer-BEFORE}
+### BEFORE 
 
 pom.xml
 
@@ -225,7 +225,7 @@ pom.xml
 
 
 
-### AFTER {#MovetoanotherServer-AFTER}
+### AFTER 
 
 Move to osgeo servers:
 
@@ -253,7 +253,7 @@ Move to osgeo servers:
 
 
 
-Documentation Changes {#MovetoanotherServer-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [Home](http://docs.codehaus.org/display/GEOT/Home) SVN checkout instructions need to be updated

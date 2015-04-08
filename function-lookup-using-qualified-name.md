@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#FunctionlookupusingqualifiedName-Description}
+Description 
 ===========
 
 We have officially reached the limits of function lookup using a simple String. This limitation is
@@ -48,7 +48,7 @@ Rather than add a namespace; we are going to recycle out **Name** class which is
 feature types; attribute types, process and anywhere else we need a qualified name. The **Name**
 class is similar to Java **QName** but more lightweight and easier to hack with.
 
-Status {#FunctionlookupusingqualifiedName-Status}
+Status 
 ======
 
 This proposal is being fast tracked as it is holding up the existing [Join
@@ -64,7 +64,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#FunctionlookupusingqualifiedName-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -100,10 +100,10 @@ volunteer needed
 4.  :warning: update CQL parser to respect qualified name
     (example "se:interpolate" )
 
-API Changes {#FunctionlookupusingqualifiedName-APIChanges}
+API Changes 
 ===========
 
-Filter {#FunctionlookupusingqualifiedName-Filter}
+Filter 
 ------
 
 BEFORE:
@@ -179,7 +179,7 @@ Expression expr = ff.function("jts:buffer",ff.property("geom"), ff.literal(0.3),
 
 
 
-Documentation Changes {#FunctionlookupusingqualifiedName-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 The following documentation pages need attention after this change:

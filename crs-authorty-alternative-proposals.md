@@ -14,7 +14,7 @@ alternatives - but since it does not let me do pictures here we are.
 
 The star above indicates the current proposal.
 
-Worker DAO Pool {#CRSAuthortyAlternativeProposals-WorkerDAOPool}
+Worker DAO Pool 
 ===============
 
 -   Threads: [CRS Authority Allowing Multiple Users\#Recomendation Use an ObjectPool of
@@ -39,7 +39,7 @@ Cons:
 
 -   DAO cannot be wrapped in any of the decorators we have hanging around
 
-#### Question: Do we really need this complexity? {#CRSAuthortyAlternativeProposals-Question:Dowereallyneedthiscomplexity?}
+#### Question: Do we really need this complexity? 
 
 A disadvantage that I see about OracleEPSGDefinitionDAO is that going through a Map intermediate
 seems to introduce a lot of complexity to me for no obvious benefit (unless I miss the point). I
@@ -61,7 +61,7 @@ metadata, we reach "real" object and the story become a little bit different.
 
 -   So by reviewing the sequence diagram for Datum we chose too easy of an example.
 
-### Allowing Multiple Users {#CRSAuthortyAlternativeProposals-AllowingMultipleUsers}
+### Allowing Multiple Users 
 
 `OracleEPSGAuthority` allows multiple threads, making use of `ReferencingObjectCache` in order to
 return objects previously constructed and an `ObjectPool` of **workers** to supply definitions in
@@ -73,7 +73,7 @@ construction. The defined instances is (using the `ReferencingObjectFactory` whi
 CanonicalSet to prevent duplicates) and placed into the cache. The Semaphore is asked to release any
 waiting threads (all of which can now get a cache hit).
 
-### Cache Handling {#CRSAuthortyAlternativeProposals-CacheHandling}
+### Cache Handling 
 
 The cache has been isolated into a single class - `ReferencingObjectCache`. This class is
 responsible for storing strong references to objects already created and released to code outside of
@@ -82,7 +82,7 @@ created during the use of **find** method.
 
 This class is thread safe.
 
-### Connection Issues {#CRSAuthortyAlternativeProposals-ConnectionIssues}
+### Connection Issues 
 
 `OracleEPSGAuthority` is the keeper of a **dataSource** which is used when creating
 `OracleEPSGDefinitionDAO` to populate the `ObjectPool`. The `OracleEPSGDefinitionDAO` use their
@@ -104,7 +104,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Worker Pool {#CRSAuthortyAlternativeProposals-WorkerPool}
+Worker Pool 
 ===========
 
 Threads: Use ObjectPool to manage multiple workers\
@@ -115,12 +115,12 @@ provided DataSource
 
 ![](attachments/79813/3856.png)
 
-#### Question: How will 2 threads would know that the same object is under construction? {#CRSAuthortyAlternativeProposals-Question:Howwill2threadswouldknowthatthesameobjectisunderconstruction?}
+#### Question: How will 2 threads would know that the same object is under construction? 
 
 The first thread will place a Semaphore into the Map, the second thread will block on it. See Cache
 Handling below.
 
-### Allowing Multiple Users {#CRSAuthortyAlternativeProposals-AllowingMultipleUsers.1}
+### Allowing Multiple Users 
 
 `OracleEPSGAuthority` allows multiple threads, making use of `ReferencingObjectCache` in order to
 return objects previously constructed and an `ObjectPool` of **workers** to create new content in
@@ -129,7 +129,7 @@ the event of a cache miss.
 To build compound objects the workers will need to share the cache (or use a back pointer to call
 the parent) - we have chosen to let them share the cache.
 
-### Cache Handling {#CRSAuthortyAlternativeProposals-CacheHandling.1}
+### Cache Handling 
 
 The cache has been isolated into a single class - `ReferencingObjectCache`. This class is
 responsible for storing strong references to objects already created and released to code outside of
@@ -138,7 +138,7 @@ created during the use of **find** method.
 
 This class is thread safe, and populated by the workers when they create objects.
 
-### Connection Issues {#CRSAuthortyAlternativeProposals-ConnectionIssues.1}
+### Connection Issues 
 
 `OracleEPSGAuthority` is the keeper of a **dataSource** which is used when creating
 `OracleEPSGDefinitionDAO` to populate the `ObjectPool`. The `OracleEPSGDefinitionDAO` use their
@@ -160,7 +160,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Fire and Forget {#CRSAuthortyAlternativeProposals-FireandForget}
+Fire and Forget 
 ===============
 
 -   Threads: Create a FactoryUsingOracleSQL as needed in a "Fire and Forget" manner
@@ -179,7 +179,7 @@ Cons:
 -   Not assured of a prepared statement cache ... so performance may be terrible in some
     configurations
 
-#### Are the prepared statements worth it? {#CRSAuthortyAlternativeProposals-Arethepreparedstatementsworthit?}
+#### Are the prepared statements worth it? 
 
 Make no mistake about it - the design would get a lot more simple, and would be normal Java EE best
 practise if we were not holding on to our connections. We could throw away the workers the moment we
@@ -195,7 +195,7 @@ performance gain.
 
 We should perform some measurements before evaluating further.
 
-#### Why are you doing this - use the DataSource to cache prepared statements? {#CRSAuthortyAlternativeProposals-Whyareyoudoingthis-usetheDataSourcetocachepreparedstatements?}
+#### Why are you doing this - use the DataSource to cache prepared statements? 
 
 They can do that? Wow they can ...
 
@@ -210,7 +210,7 @@ DataSource provided by the application container so we are in a bit of a conflic
 manage them ourselves in an ObjectPool - and the DataSource keeps them alive even longer we get the
 best of both worlds.
 
-Just do It {#CRSAuthortyAlternativeProposals-JustdoIt}
+Just do It 
 ----------
 
 -   Threads: Create a Collection of Workers and manage it ourselves, keeping track of the Thread so
@@ -221,7 +221,7 @@ Just do It {#CRSAuthortyAlternativeProposals-JustdoIt}
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

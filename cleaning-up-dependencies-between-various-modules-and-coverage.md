@@ -20,7 +20,7 @@ a good main is hard to find
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-Description}
+Description 
 -----------
 
 This proposal is all about moving some code into a more appropriate module:
@@ -41,7 +41,7 @@ leverage on them from other modules (like for doing Region of Interestes in Cove
 This change is similar to the recent requests to break out **data** and **jdbc** modules from
 **main**; this time however an appropriate location is already available.
 
-#### Status {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-Status}
+#### Status 
 
 This proposal has been submitted, simboss is working on it. Here below you can find  a tasks list
 that can be used to track the advancement  of this work.
@@ -54,7 +54,7 @@ supported</span>
 
 
 \
-#### Resources {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-Resources}
+#### Resources 
 
 
 
@@ -107,7 +107,7 @@ File description
 
 
 
-Tasks {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-Tasks}
+Tasks 
 -----
 
 
@@ -208,7 +208,7 @@ test and release
 update documentation
 
 
-API Changes {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-APIChanges}
+API Changes 
 -----------
 
 
@@ -278,7 +278,7 @@ Move to spike/imageio/\*\
  
 
 
-Documentation Changes {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

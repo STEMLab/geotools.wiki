@@ -1,5 +1,5 @@
 
-Key Accomplishments {#AnnualReport2010-KeyAccomplishments}
+Key Accomplishments 
 -------------------
 
 Releases:
@@ -35,7 +35,7 @@ Documentation:
 
 -   A large effort on improving documentation and introductory tutorials - thanks Michael and Jody
 
-Areas for Improvement {#AnnualReport2010-AreasforImprovement}
+Areas for Improvement 
 ---------------------
 
 -   The use of the CodeHaus wiki for user docs has tapered off due to restrictive controls designed
@@ -44,7 +44,7 @@ Areas for Improvement {#AnnualReport2010-AreasforImprovement}
     the delay in 52N upgrading to a modern version of the library, and in the balance of active
     developers drawing from early adopters.
 
-Opportunities to Help {#AnnualReport2010-OpportunitiestoHelp}
+Opportunities to Help 
 ---------------------
 
 The GeoTools community would like to thank contributors that provided parches, our users for their
@@ -59,7 +59,7 @@ A few specific call outs:
 -   This year we are looking for editors, sensible questions and ideas for the GeoTools user guide.
 -   As always patches make open source great, please contribute in code!
 
-Outlook for 2011 {#AnnualReport2010-Outlookfor2011}
+Outlook for 2011 
 ----------------
 
 GeoTools is shaping up for an excellent year in 2011, you can get a sneak peak by viewing the change

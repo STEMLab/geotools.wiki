@@ -9,7 +9,7 @@ This proposal has been accepted and is the subject of the following active devel
 This proposal was completed in the [2.2.x](2.2.x) time frame, and is the subject of
 development in [2.3.x](2.3.x)
 
-### Proposal {#FeatureModelProposal-Proposal}
+### Proposal 
 
 Based on tre [Feature Model Discussion](Feature-Model-Discussion) we are having a bit of
 fun making the separation of schema from type.
@@ -32,7 +32,7 @@ simply does not apply to your problem domain).
 
 (Javadocs have not been generated at this time)
 
-#### Goal Simple API for Simple Content {#FeatureModelProposal-GoalSimpleAPIforSimpleContent}
+#### Goal Simple API for Simple Content 
 
 -   [feature/simple](http://svn.geotools.org/geotools/trunk/spike/opengis/src/org/opengis/feature/simple)
 
@@ -66,7 +66,7 @@ AttributeType, SimpleFeatureType
 
 This is pure extention and does not impact on the modeling "power" of the Feature Model.
 
-#### Complex Hello World {#FeatureModelProposal-ComplexHelloWorld}
+#### Complex Hello World 
 
 Consider the following information: [name="Hello World"]
 
@@ -85,7 +85,7 @@ When you consider the complete Schema, the picture would look like this.
 
 
 
-#### Simple Hello World {#FeatureModelProposal-SimpleHelloWorld}
+#### Simple Hello World 
 
 Given the 1 to 1 restriction for SimpleFeature we can\
  just consider the following:
@@ -102,7 +102,7 @@ Given the 1 to 1 restriction for SimpleFeature we can\
 
 
 
-### Schedule {#FeatureModelProposal-Schedule}
+### Schedule 
 
 There are four main projects that need to be kept in the loop for this proposal to be a success:
 
@@ -163,19 +163,19 @@ Entries already denoted by:\
 Part of the reason we are able to ask the GeoTools/GeoServer/UDIG community to consider this
 proposal is for the oppertunity to harmonize with GeoAPI.
 
-##### July 22nd - Completed {#FeatureModelProposal-July22nd-Completed}
+##### July 22nd - Completed 
 
 **1 CD** Alignment of complex sco branch with trunk
 
 -   Update previous GeoServer 1.2 work to GeoServer 1.3 trunk
 
-##### August 30th, Completed {#FeatureModelProposal-August30th,Completed}
+##### August 30th, Completed 
 
 **2 GT** Feature Type mappings suite
 
 -   reports with real life examples of GML schemas and documents
 
-##### September 9th, Completed {#FeatureModelProposal-September9th,Completed}
+##### September 9th, Completed 
 
 **3 GT** - FeatureType survey, description of current, limitiations to be fixed, proposed aritecture
 
@@ -183,7 +183,7 @@ proposal is for the oppertunity to harmonize with GeoAPI.
 -   The aritecture proposal is complete, we are struggling with a few design issues right as part of
     the next step
 
-##### September 15th {#FeatureModelProposal-September15th}
+##### September 15th 
 
 **3 GT** FeatureType test suite - implementation of proposed architecture with JUNIT tests proving
 the approach\
@@ -195,7 +195,7 @@ complete overhaul)\
 
 (gs:--) GeoServer 1.3.0 released freeing up resources for GeoServer 1.4.x
 
-##### October 1st {#FeatureModelProposal-October1st}
+##### October 1st 
 
 *4 GA* Intrgration with GeoAPI\
  *4.1 GA* move interface into geoapi pending\
@@ -205,12 +205,12 @@ complete overhaul)\
  **4.6 GT** implementation of postgis\
  **4.7 GT** ComplexDataStore, a datastore able to query from JDBC to complex (origional 9-16th!)
 
-##### October 15th {#FeatureModelProposal-October15th}
+##### October 15th 
 
 *5 GA* OGC Change Request\
  **5.1** Port of remainging datastores (only WFS should be hard)
 
-##### November 1st {#FeatureModelProposal-November1st}
+##### November 1st 
 
 **6 GT** merge with gt trunk, milestone release to community\
  6.1 GS start of geoserver changeover to milestone release/trunk\
@@ -218,18 +218,18 @@ complete overhaul)\
  6.3 UD start of udig changeover to milestone release/trunk\
  **6.4 GT** GML Production enhancements, let geotools write out GML (origional 9-29th!)
 
-##### November 15th {#FeatureModelProposal-November15th}
+##### November 15th 
 
 *7 GA* OGC Meeting, presentation to Working Group\
  7.1 GS ongoing geoserver changeover, this time with focus GML production\
  7.2 UD ongoing udig changeover, this time on random access?
 
-##### December 1st {#FeatureModelProposal-December1st}
+##### December 1st 
 
 8.1 GS initial release of geoserver 1.4.0-M0\
  8.2 UD initial release of udig 1.3.0-M0
 
-##### Feb 1st {#FeatureModelProposal-Feb1st}
+##### Feb 1st 
 
 9.1 UD target release for 1.3.0 w/ complex type support\
  9.2 GS target for release of 1.4.0 w/ complex type support
@@ -237,7 +237,7 @@ complete overhaul)\
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -31,7 +31,7 @@ Children:
 
 
 
-Description {#TimedRelease-Description}
+Description 
 ===========
 
 Switch to a timed release cycle for GeoTools.
@@ -63,7 +63,7 @@ Community support:
 -   uDig PSC supports this release cycle, will remain on trunk and may issue the occasional
     "milestone" release
 
-Status {#TimedRelease-Status}
+Status 
 ======
 
 This proposal has the support of:
@@ -76,7 +76,7 @@ This proposal has the support of:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#TimedRelease-Tasks}
+Tasks 
 =====
 
  

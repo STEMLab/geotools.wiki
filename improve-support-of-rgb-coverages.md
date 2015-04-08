@@ -13,21 +13,21 @@ Tracker:
 TBD
 
 
-Description {#ImprovesupportofRGBcoverages-Description}
+Description 
 -----------
 
-Status {#ImprovesupportofRGBcoverages-Status}
+Status 
 ------
 
 This proposal is currently under construction (it was listed against 2.5.x but has no history).
 
-Tasks {#ImprovesupportofRGBcoverages-Tasks}
+Tasks 
 =====
 
-API Change {#ImprovesupportofRGBcoverages-APIChange}
+API Change 
 ==========
 
-BEFORE {#ImprovesupportofRGBcoverages-BEFORE}
+BEFORE 
 ------
 
 
@@ -40,7 +40,7 @@ class GridCoverage2D {
 
 
 
-AFTER {#ImprovesupportofRGBcoverages-AFTER}
+AFTER 
 -----
 
 

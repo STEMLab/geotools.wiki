@@ -14,7 +14,7 @@ Tracker:
 Tagline:
 
 
-Description {#AddadisposemethodtoDataStoreAPI-Description}
+Description 
 -----------
 
 The DataStore API is missing a dispose() method that would allow the various datastores holding some
@@ -23,7 +23,7 @@ kind of resource reference to release it. Notable examples are:
 -   ArcSDE and JDBC datastores, that hold onto a connection pool
 -   caching datastore wrappers, that hold onto a in memory or disk based cache
 
-#### Status {#AddadisposemethodtoDataStoreAPI-Status}
+#### Status 
 
 This proposal is ready for discussion.
 
@@ -36,7 +36,7 @@ Voting:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#AddadisposemethodtoDataStoreAPI-Tasks}
+Tasks 
 -----
 
 
@@ -118,10 +118,10 @@ Forward port ArcSDE changes
 Update demos/example and user guide
 
 
-API Changes {#AddadisposemethodtoDataStoreAPI-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#AddadisposemethodtoDataStoreAPI-BEFORE}
+#### BEFORE 
 
 Before datastore users could only release the connection and hope the datastore would clean up after
 itself somehow (usually letting the garbage collector tear down whatever resource was held into
@@ -139,7 +139,7 @@ memory):
 
 
 
-#### AFTER {#AddadisposemethodtoDataStoreAPI-AFTER}
+#### AFTER 
 
 The proposed change is:
 
@@ -179,7 +179,7 @@ Sample use:
 
 
 
-Documentation Changes {#AddadisposemethodtoDataStoreAPI-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Please list the pages effected by this proposal.

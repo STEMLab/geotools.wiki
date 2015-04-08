@@ -10,7 +10,7 @@ Alternatives to consider:
 -   [\#Alternative Use Fire and Forget Worker
     Factory](CRS-Authority-Allowing-Multiple-Users) - Acceptable
 
-Recomendation Use an ObjectPool of FactoryUsingOracleSQL {#CRSAuthorityAllowingMultipleUsers-RecomendationUseanObjectPoolofFactoryUsingOracleSQL}
+Recomendation Use an ObjectPool of FactoryUsingOracleSQL 
 --------------------------------------------------------
 
 Handle many users by modifying FactoryOnOracleSQL to store an ObjectPool of FactoryUsingOracleSQL
@@ -28,17 +28,17 @@ no threads waiting for the FactoryUsingOracleSQL - but we can keep it open if it
 right away. We can also make use of the eviction timeout to control when the connection is returned
 (for brunswick this would be set to 0, for a desktop application 20 mins).
 
-#### Pros {#CRSAuthorityAllowingMultipleUsers-Pros}
+#### Pros 
 
 Simple, Clean, the same 20min functionality requested by desktop applications can be reproduced as a
 configuration options, we have optimal use of connections in the case of many blocked threads.
 FactoryUsingOracleSQL maintains its mandate of only supporting one thread at a time.
 
-#### Cons {#CRSAuthorityAllowingMultipleUsers-Cons}
+#### Cons 
 
 The relationship between buffered and a cache miss needs to be worked out.
 
-Alternative Make FactoryUsingOracleSQL Threadsafe {#CRSAuthorityAllowingMultipleUsers-AlternativeMakeFactoryUsingOracleSQLThreadsafe}
+Alternative Make FactoryUsingOracleSQL Threadsafe 
 -------------------------------------------------
 
 We can relax the synchronization check around the public create methods - allowing multiple threads
@@ -61,12 +61,12 @@ Object Diagram
 ![](attachments/79810/3845.jpg)
 
 
-#### Pros {#CRSAuthorityAllowingMultipleUsers-Pros.1}
+#### Pros 
 
 This proposal is Simple, tuning is directly available via DataSource configuration. The amount of
 code modification required is moderate.
 
-#### Cons {#CRSAuthorityAllowingMultipleUsers-Cons.1}
+#### Cons 
 
 We would lose a lot of performance from FactoryUsingOracleSQL, the reuse of PrepairedStatements
 results in a 2 to 3 times speed difference - something we would no longer enjoy. In a J2EE
@@ -76,7 +76,7 @@ more and more content.
 We would need to provide a stratagy object for the Connection/PrepairedStatement policy in order to
 allow community applications to maintain their current performance.
 
-Alternative Use Fire and Forget Worker Factory {#CRSAuthorityAllowingMultipleUsers-AlternativeUseFireandForgetWorkerFactory}
+Alternative Use Fire and Forget Worker Factory 
 ----------------------------------------------
 
 We could handle multiple threads by using FactoryUsingOracleSQL strictly a wrapper around a
@@ -91,13 +91,13 @@ Object Diagram
 FactoryOnOracle would be responsible for using the DataSource to create a connection, creating a
 FactoryUsingOracleSQL to handle the request, and finally closing the connection.
 
-#### Pros {#CRSAuthorityAllowingMultipleUsers-Pros.2}
+#### Pros 
 
 Simple, Clean, less coding at the end of the day. FactoryUsingOracleSQL maintains its mandate of
 only supporting one thread at a time. The ability to keep the prepaired statement performance
 advantage.
 
-#### Cons {#CRSAuthorityAllowingMultipleUsers-Cons.2}
+#### Cons 
 
 The relationship between buffered and a cache miss needs to be worked out. Performance suffers as we
 lose the statements cache.
@@ -105,7 +105,7 @@ lose the statements cache.
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

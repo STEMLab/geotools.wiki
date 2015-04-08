@@ -42,7 +42,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#CleanupStyleInterfaceDeprecations-Description}
+Description 
 ===========
 
 A previous withdrawn proposal, [Upgrading styles with GeoAPI
@@ -72,7 +72,7 @@ interface) the GeoTools codebase will continue to make use of the GeoTools inter
 offer a read-write extension. This arrangement allows us to use the excellent work that went into
 producing Symbology Encoding 1.1 interfaces while preserving our current work flow.
 
-Status {#CleanupStyleInterfaceDeprecations-Status}
+Status 
 ======
 
 This proposal is ready to go; however there is no paid contract work behind it; as such it will need
@@ -96,7 +96,7 @@ Community support:
 
 -   jeichar
 
-Tasks {#CleanupStyleInterfaceDeprecations-Tasks}
+Tasks 
 -----
 
 
@@ -137,13 +137,13 @@ Unexpected developments:
 -   Clone - the style classes are clonable; but not very well done. I have reports of people using
     this in the field so I am hard pressed to know how to kill it
 
-API Changes {#CleanupStyleInterfaceDeprecations-APIChanges}
+API Changes 
 -----------
 
 The following lists one example (ContrastEnhancement); the same approach will be used to update all
 of the interfaces including the Symbolizers and FeatureTypeStyle.
 
-### Current GeoTools 2.5 Interface {#CleanupStyleInterfaceDeprecations-CurrentGeoTools2.5Interface}
+### Current GeoTools 2.5 Interface 
 
 Currently all set methods are deprecated; and any method with a planned replacement is also
 deprecated.
@@ -168,7 +168,7 @@ public interface ContrastEnhancement {
 
 
 
-### AFTER GeoTools 2.5 Change {#CleanupStyleInterfaceDeprecations-AFTERGeoTools2.5Change}
+### AFTER GeoTools 2.5 Change 
 
 Minimal change will be performed to line up GeoTools 2.5 with intended result; no sense deprecating
 a method that is going to be maintained. We also need to restore any method for which the
@@ -204,7 +204,7 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
 
 
 
-### AFTER: Final GeoAPI 2.6 interface {#CleanupStyleInterfaceDeprecations-AFTER:FinalGeoAPI2.6interface}
+### AFTER: Final GeoAPI 2.6 interface 
 
 Any geoapi interfaces that need to be extended (or type narrowed) are sorted out. Any overrides are
 supliemented with our own javadoc (getters) and a mutibility allowed (addition of a setter method).
@@ -252,7 +252,7 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
 
 
 
-Documentation Changes {#CleanupStyleInterfaceDeprecations-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 The rendering and style section of the user guide can be updated after this work is complete.

@@ -40,7 +40,7 @@ complicated.
 
 
 
-Description {#CleanupGenericsfromDataStore-Description}
+Description 
 ===========
 
 The [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore) had a
@@ -48,7 +48,7 @@ couple of options for introducing geoapi feature into the codebase; and chose to
 minimal number of clasess. To accomplish this the use of generics was used to allow those classes to
 be specific.
 
-The Mess {#CleanupGenericsfromDataStore-TheMess}
+The Mess 
 --------
 
 Current relationship:
@@ -91,7 +91,7 @@ String typeName = newDataStore.getTypeNames()[0];
 
 It get's worse when you add FeatureCollection\<SimpleFeatureType,SimpleFeature\> into the mix...
 
-Introduce SimpleFeatureSource {#CleanupGenericsfromDataStore-IntroduceSimpleFeatureSource}
+Introduce SimpleFeatureSource 
 -----------------------------
 
 The other option for [DataAccess super class for
@@ -150,7 +150,7 @@ implementations the above patch takes care of it.
 There is small patch for just the change up to this point:
 <http://jira.codehaus.org/browse/GEOT-3051> patch simplefeaturesource.patch
 
-Introduce SimpleFeatureCollection {#CleanupGenericsfromDataStore-IntroduceSimpleFeatureCollection}
+Introduce SimpleFeatureCollection 
 ---------------------------------
 
 The other half of the mess is all the generics around the use of FeatureCollection.
@@ -198,7 +198,7 @@ Branch:
 -   contains both of the above patches
 -   based on email discussion SimpleFeatureIterator was added into the mix
 
-Status {#CleanupGenericsfromDataStore-Status}
+Status 
 ======
 
 This proposal is made on April 25th, given the nature of the patch I would like to move quickly on
@@ -219,7 +219,7 @@ Voting has started:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#CleanupGenericsfromDataStore-Tasks}
+Tasks 
 -----
 
 

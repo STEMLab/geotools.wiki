@@ -40,7 +40,7 @@ Children:
 This proposal does not change our project project procedures or policy, it reflects confidence in
 our approach.
 
-Description {#SkipGeoTools3-Description}
+Description 
 ===========
 
 The proposal is to skip GeoTools 3 (and the clean break with compatibility it represents) and go
@@ -62,7 +62,7 @@ As a team we have:
 
 In short we are tough, confident, and careful of our user community.
 
-Drop the 2 {#SkipGeoTools3-Dropthe2}
+Drop the 2 
 ----------
 
 This entire project was started as GeoTools "2":
@@ -75,7 +75,7 @@ This entire project was started as GeoTools "2":
 -   Consider it as a request to pull a Java 5 (JDK 1.5 was published as Java 5 for marketing
     reasons).
 
-Version Numbers {#SkipGeoTools3-VersionNumbers}
+Version Numbers 
 ---------------
 
 Even though I said this proposal would not change our project procedures, the developers\
@@ -119,7 +119,7 @@ The following change reflects version numbers applying to the library as a whole
 In the distant past we considered allowing modules to keep their own version number; this threat was
 cause for confusion / concern / angst / and possibility for failure.
 
-Release Examples {#SkipGeoTools3-ReleaseExamples}
+Release Examples 
 ----------------
 
 We can also offer the examples used in [how to cut a
@@ -223,7 +223,7 @@ Example of svn commands:
 
 
 
-Status {#SkipGeoTools3-Status}
+Status 
 ======
 
 This proposal has been approved for [8.x](8.x).
@@ -243,7 +243,7 @@ Community feedback:
 
 -   Joachim Van der Auwera +1
 
-Tasks {#SkipGeoTools3-Tasks}
+Tasks 
 -----
 
 
@@ -279,7 +279,7 @@ volunteer needed
     Downloads](http://docs.codehaus.org/display/GEOTOOLS/8+Downloads)
 7.  Issue a blog post describing the change
 
-API Changes {#SkipGeoTools3-APIChanges}
+API Changes 
 -----------
 
 There is no api change.

@@ -38,7 +38,7 @@ Children:
 
 
 
-Description {#PublishtoMavenCentralRepository-Description}
+Description 
 ===========
 
 We have published GeoTools, over the years, to any number of different repositories. And then moved
@@ -68,7 +68,7 @@ Reference:
 
 -   <http://docs.codehaus.org/display/HAUSMATES/Maven+Guide>
 
-Status {#PublishtoMavenCentralRepository-Status}
+Status 
 ======
 
 This proposal is stalled waiting for volunteers to sign up to the tasks section.
@@ -84,7 +84,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#PublishtoMavenCentralRepository-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -130,10 +130,10 @@ volunteer needed
     -   Ask refractions to shut off the old repository?\
          Or should we not care since it uses "gt2" prefix?
 
-API Changes {#PublishtoMavenCentralRepository-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#PublishtoMavenCentralRepository-BEFORE}
+### BEFORE 
 
 trunk/pom.xml
 
@@ -160,7 +160,7 @@ trunk/pom.xml
 
 
 
-### AFTER {#PublishtoMavenCentralRepository-AFTER}
+### AFTER 
 
 Change to codehaus for publication
 
@@ -187,7 +187,7 @@ Change to codehaus for publication
 
 
 
-Documentation Changes {#PublishtoMavenCentralRepository-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

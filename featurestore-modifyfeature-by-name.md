@@ -32,7 +32,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#FeatureStoremodifyFeaturebyName-Description}
+Description 
 ===========
 
 I have a bug assigned to me, [GEOT-2376](http://jira.codehaus.org/browse/GEOT-2376) covering what
@@ -54,7 +54,7 @@ To back up this bug a code review of all feature store implementations show that
 -   i the case of JDBCDataStore they look up the correct attribute descriptor by Name and silently
     substitute.
 
-API CHANGE {#FeatureStoremodifyFeaturebyName-APICHANGE}
+API CHANGE 
 ----------
 
 Before:
@@ -102,7 +102,7 @@ Related:
 -   It would be kind to add SimpleFeatureStore implementations that take a String should that
     proposal be accepted.
 
-Status {#FeatureStoremodifyFeaturebyName-Status}
+Status 
 ======
 
 This bug report now needs a proposal as it reflects an api change; the patch is ready.
@@ -118,7 +118,7 @@ Proposal accepted; applied to trunk:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#FeatureStoremodifyFeaturebyName-Tasks}
+Tasks 
 -----
 
 

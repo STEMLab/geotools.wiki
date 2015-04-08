@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#Migrateshapefiletoshapefile-ng-Description}
+Description 
 ===========
 
 The current shapefile datastore is based on AbstractDataStore, a base class that while not
@@ -79,7 +79,7 @@ shapefile data store specific methods:
     are in order
 
 
-Status {#Migrateshapefiletoshapefile-ng-Status}
+Status 
 ======
 
 This proposal is open for discussion and voting.
@@ -94,7 +94,7 @@ Current voting status:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#Migrateshapefiletoshapefile-ng-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -134,10 +134,10 @@ volunteer needed
 
 5.  Initial pull request <https://github.com/geotools/geotools/pull/176>
 
-API Changes {#Migrateshapefiletoshapefile-ng-APIChanges}
+API Changes 
 ===========
 
-Using ShapefileDataStore directly {#Migrateshapefiletoshapefile-ng-UsingShapefileDataStoredirectly}
+Using ShapefileDataStore directly 
 ---------------------------------
 
 BEFORE:

@@ -1,10 +1,10 @@
 
-GeoTools {#AnnualReport2008-GeoTools}
+GeoTools 
 ========
 
 Contact name: **Jody Garnett**
 
-### Key Accomplishments {#AnnualReport2008-KeyAccomplishments}
+### Key Accomplishments 
 
 -   We have graduated from the OSGeo incubation process. This is a major accomplishment given the
     maturity of the GeoTools library and the complexity of the questions raised over the course of
@@ -26,7 +26,7 @@ Contact name: **Jody Garnett**
 -   The GeoAPI project (which we use as a source of stable interfaces) has renewed its mandate, as
     such we will continue to monitor our involvement
 
-### Areas for Improvement {#AnnualReport2008-AreasforImprovement}
+### Areas for Improvement 
 
 -   The success of the change proposal process has reduced the usefulness weekly IRC meetings
 -   The library is meeting the needs of our core contributors at the moment - while this offers a
@@ -42,14 +42,14 @@ Contact name: **Jody Garnett**
     the source of confusion on the user list
 -   We need to define procedures around the use of distributed version control systems
 
-### Opportunities to Help {#AnnualReport2008-OpportunitiestoHelp}
+### Opportunities to Help 
 
 Our user community has been very vocal about the need to construct swing widgets around the geotools
 library. If this is an area that is of interest to you please volunteers. There are also several
 unsupported modules that are in need of a friend; if you find yourself with the time and ability to
 adopt a section of code we would love your support.
 
-### Outlook for 2009 {#AnnualReport2008-Outlookfor2009}
+### Outlook for 2009 
 
 GeoTools is starting 2009 with a renewed vigor - key contributors are emerging from the work that
 has gone into making GeoTools 2.5.0 such an amazing release.

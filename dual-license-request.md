@@ -1,5 +1,5 @@
 
-Description {#DualLicenseRequest-Description}
+Description 
 ===========
 
 We have a received a [reques](Dual-License-Request)t on geotools-devel to relicense a
@@ -14,7 +14,7 @@ subset of the codebase available under a dual license.
 The GeoTools project makes use of several apache projects, and is familiar with the requested Apache
 License.
 
-Proposal {#DualLicenseRequest-Proposal}
+Proposal 
 --------
 
 To meet the above request:
@@ -41,7 +41,7 @@ respecting those who contributed to the GeoTools project with the understanding 
 placed under community control.
 
 
-Discussion {#DualLicenseRequest-Discussion}
+Discussion 
 ----------
 
 Discussion on this topic has taken place on several geotools email lists:
@@ -125,7 +125,7 @@ Questions:
     A: The quick answer is that he can do almost anything except relicense the work, as changing the
     license is listed as a board responsibility. 
 
-Status {#DualLicenseRequest-Status}
+Status 
 ------
 
 This proposal is in up for review:
@@ -143,7 +143,7 @@ Contributor support:
 -   Martin Desruisseaux
 -   add your name here
 
-Tasks {#DualLicenseRequest-Tasks}
+Tasks 
 -----
 
 1.  Determine what assurances the Apache Foundation needs in order to proceed\
@@ -157,10 +157,10 @@ Tasks {#DualLicenseRequest-Tasks}
     -   An email sent to geotools-devel notifying of the requested file, followed by approval from
         any PMC member
 
-API Changes {#DualLicenseRequest-APIChanges}
+API Changes 
 ===========
 
-Apache 2.0 License {#DualLicenseRequest-Apache2.0License}
+Apache 2.0 License 
 ------------------
 
 BEFORE:
@@ -219,7 +219,7 @@ AFTER (using wording of current apache license):
 
 
 
-Code Contribution Reference Material {#DualLicenseRequest-CodeContributionReferenceMaterial}
+Code Contribution Reference Material 
 ====================================
 
 <span id="DualLicenseRequest-contrib" class="confluence-anchor-link"></span>This initial request is
@@ -348,7 +348,7 @@ Agreement</span> with respect to such Submissions.</span>
 
 
 
-Request {#DualLicenseRequest-Request}
+Request 
 -------
 
 Initial Request:<span id="DualLicenseRequest-request" class="confluence-anchor-link"></span>

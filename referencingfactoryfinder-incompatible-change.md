@@ -25,7 +25,7 @@ compatibility, at the cost of being less explicit and more "magic".
 
 
 
-Description {#ReferencingFactoryFinderincompatiblechange-Description}
+Description 
 -----------
 
 Initial investigation suggests that GEOT-1659 is caused by global (system-wide) hints. Sometime the
@@ -63,7 +63,7 @@ ReferencingFactoryFinder.DEFAULT.getFooFactory(...)
 We can do that with a search-and-replace tool like we did for `Logging` (actually it is easier than
 `Logging`, since there is no import statement or class name to change).
 
-Transition path {#ReferencingFactoryFinderincompatiblechange-Transitionpath}
+Transition path 
 ---------------
 
 `ReferencingFactoryFinder` has been introduced on 2.4, which is not yet released. On the 2.4 branch,
@@ -71,7 +71,7 @@ the deprecated `FactoryFinder` class would stay as-is: static methods delegating
 `ReferencingFactoryFinder.DEFAULT`. So the "deprecate" cycle would be respected, but very late since
 it is so close to 2.4 release.
 
-Status {#ReferencingFactoryFinderincompatiblechange-Status}
+Status 
 ------
 
 This proposal is currently underconstruction:
@@ -84,7 +84,7 @@ This proposal is currently underconstruction:
 -   [Richard Gould](http://docs.codehaus.org/display/~rgould)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#ReferencingFactoryFinderincompatiblechange-Tasks}
+Tasks 
 =====
 
 1.  Fix up ReferencingFactoryFinder with new methods.
@@ -94,10 +94,10 @@ Tasks {#ReferencingFactoryFinderincompatiblechange-Tasks}
 4.  Update the Referencing User docs: [07
     Referencing](http://docs.codehaus.org/display/GEOTDOC/07+Referencing)
 
-API Change {#ReferencingFactoryFinderincompatiblechange-APIChange}
+API Change 
 ==========
 
-BEFORE {#ReferencingFactoryFinderincompatiblechange-BEFORE}
+BEFORE 
 ------
 
 
@@ -140,7 +140,7 @@ CRSAuthorityFactory crsAuthority = ReferencingFactoryFinder.getCRSAuthorityFacto
 
 
 
-AFTER {#ReferencingFactoryFinderincompatiblechange-AFTER}
+AFTER 
 -----
 
 

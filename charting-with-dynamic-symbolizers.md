@@ -1,5 +1,5 @@
 
-Introduction {#Chartingwithdynamicsymbolizers-Introduction}
+Introduction 
 ------------
 
 The dynamic symbolizers proposal opened the door to the possibility of developing custom,
@@ -44,7 +44,7 @@ known data source given a search key.
 Point 3 should be addressed by having an in process charting system. This would also provide a
 definitive solution for point 1 and 2.
 
-The DeeGree way {#Chartingwithdynamicsymbolizers-TheDeeGreeway}
+The DeeGree way 
 ---------------
 
 DeeGree has introduced charting abilities in its own WMS and presented it at FOSS4G 2008:
@@ -73,7 +73,7 @@ to specify how the chart is actually built. There are no examples, but the parsi
 ideas on what it might look like:
 <https://svn.wald.intevation.org/svn/deegree/base/trunk/src/org/deegree/graphics/charts/ChartConfig.java>
 
-Interesting links {#Chartingwithdynamicsymbolizers-Interestinglinks}
+Interesting links 
 -----------------
 
 Eastwood charts reimplements the Google Charts API on top of the JFreeChart library:
@@ -81,7 +81,7 @@ Eastwood charts reimplements the Google Charts API on top of the JFreeChart libr
 the best bang for the buck, it's already able to chew URL's, uses a well documented API, and can be
 directly exposed to the net as a service already.
 
-Summary {#Chartingwithdynamicsymbolizers-Summary}
+Summary 
 -------
 
 To sum up:
@@ -96,7 +96,7 @@ To sum up:
     those information directly from an external data source given a query and the attributes to be
     used for building up the data series
 
-Pipe dream ideas {#Chartingwithdynamicsymbolizers-Pipedreamideas}
+Pipe dream ideas 
 ----------------
 
 -   Chart conflict resolution (mixed with labels, too)

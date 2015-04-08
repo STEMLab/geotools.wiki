@@ -38,7 +38,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#Addbundleinformationtojarmanifest-Description}
+Description 
 ===========
 
 Currently, uDig wraps up the GeoTools library (and all its jars) into a single bundle. This has been
@@ -79,7 +79,7 @@ There are a number of organizational prerequisites:
     number of split packages and the use of META-INF/services. In some cases, one has to be prepared
     for extra manual work when external libraries have split packages or cyclic dependencies.)
 
-Status {#Addbundleinformationtojarmanifest-Status}
+Status 
 ======
 
 This proposal is open for discussion.
@@ -93,7 +93,7 @@ Voting has not started yet:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Addbundleinformationtojarmanifest-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -129,7 +129,7 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-POM  Changes {#Addbundleinformationtojarmanifest-POMChanges}
+POM  Changes 
 ------------
 
 1.  Identify an OSGi compliant Maven artifact for each external dependency of Geotools.
@@ -142,12 +142,12 @@ POM  Changes {#Addbundleinformationtojarmanifest-POMChanges}
     a header Eclipse-BuddyPolicy: registered.
 4.  Configure the Maven archiver to use the provided manifests.
 
-API Changes {#Addbundleinformationtojarmanifest-APIChanges}
+API Changes 
 -----------
 
 None.
 
-Documentation Changes {#Addbundleinformationtojarmanifest-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Pages affected by this proposal:

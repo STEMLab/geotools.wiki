@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#Separategeneralcomplexfeatureclassesfromgt-app-schema-Description}
+Description 
 ===========
 
 The idea is to split the app-schema module in three:
@@ -75,7 +75,7 @@ Considering the 'partly' ported classes.
 
 The gt-complex module will have a dependency on the module gt-app-schema-resolver.
 
-Status {#Separategeneralcomplexfeatureclassesfromgt-app-schema-Status}
+Status 
 ======
 
 This proposal is currently being voted on:
@@ -88,7 +88,7 @@ This proposal is currently being voted on:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Separategeneralcomplexfeatureclassesfromgt-app-schema-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -127,12 +127,12 @@ volunteer needed
 4.  NC: review the geotools documentation and update
     -   upgrade instructions for 9.x will need to mention this new dependency
 
-API Changes {#Separategeneralcomplexfeatureclassesfromgt-app-schema-APIChanges}
+API Changes 
 ===========
 
 The API will not change because of this.
 
-Documentation Changes {#Separategeneralcomplexfeatureclassesfromgt-app-schema-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 gt-complex should get its own page in the GeoTools User Documentation. ** The application-schema

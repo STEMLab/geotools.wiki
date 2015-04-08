@@ -1,5 +1,5 @@
 
-2006 Geotools decides to join OSGeo {#OSGeoMembership-2006GeotoolsdecidestojoinOSGeo}
+2006 Geotools decides to join OSGeo 
 ===================================
 
 In 2006, the Project Management Committee (PMC) governing the Geotools project decided to join the
@@ -8,7 +8,7 @@ newly formed [Open Source Geospatial Foundation](http://www.osgeo.org), known in
 OSGeo currently aims to serve as an umbrella organization for free and open source software projects
 in the domain of Geographic Information Systems.
 
-2006-2008 Geotools in OSGeo incubation {#OSGeoMembership-2006-2008GeotoolsinOSGeoincubation}
+2006-2008 Geotools in OSGeo incubation 
 ======================================
 
 Starting in 2006, Geotools has been undergoing the OSGeo incubation process during which all new
@@ -22,7 +22,7 @@ license of all the materials. Geotools has been working concurrently on two aspe
 2.  The formal review of the provenance and licensing of all the project material, principally the
     code.
 
-Copyright Assignment Agreement {#OSGeoMembership-CopyrightAssignmentAgreement}
+Copyright Assignment Agreement 
 ------------------------------
 
 Many Geotools contributors had assigned their copyright to the Geotools Project Management
@@ -43,7 +43,7 @@ Format](attachments/9765352/53903361.odt).
 In late january 2008, a proposal will be made to have all core contributors sign the document and
 thus bring the bulk of the copyright to the OSGeo foundation.
 
-Provenance Review {#OSGeoMembership-ProvenanceReview}
+Provenance Review 
 -----------------
 
 The provenance of the Geotools code has undergone a complete review between releases 2.2 and 2.4 to
@@ -60,7 +60,7 @@ origins are unknown or unclear.
 Geotools plans to address all of the issues documented in the "review.txt" files so as to formally
 document the origins of all the code in the Geotools code base.
 
-### License {#OSGeoMembership-License}
+### License 
 
 The license terms covering the Geotools code has also undergone a complete review along with the
 provenance review. The bulk of the Geotools code is licensed under the Lesser General Public
@@ -77,7 +77,7 @@ Geotools plans to address all of the issues documented in the "review.txt" files
 that all the code in Geotools can eventually be distributed under the terms of the LGPL. Where
 necessary existing code will be rewritten.
 
-### Copyright {#OSGeoMembership-Copyright}
+### Copyright 
 
 The copyright of the Geotools code has traditionally rested predominantly with the "Geotools Project
 Management Committee." Unfortunately, this entity does not have any legal standing so cannot legally
@@ -107,7 +107,7 @@ the copyright over their contributions.
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -41,7 +41,7 @@ Children:
 
 
 
-Description {#XPathNamespaceSupport-Description}
+Description 
 ===========
 
 The goal is to enable the following code example that uses xpath namespaces:
@@ -134,7 +134,7 @@ Discussion:
     in a sax support structure. The alternative interface, NamespaceContext is hard to locate a good
     non deprecated implementation (gabriel was still looking at the time of writing)
 
-Status {#XPathNamespaceSupport-Status}
+Status 
 ======
 
 Work has completed; the jira was marked as resolved.
@@ -150,7 +150,7 @@ Voting is open:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#XPathNamespaceSupport-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -186,10 +186,10 @@ volunteer needed
 5.  :white_check_mark: NC: Migrate app-schema to use FilterFactory2 method
 6.  :white_check_mark: NC: review user documentation for any needed changes
 
-API Changes {#XPathNamespaceSupport-APIChanges}
+API Changes 
 -----------
 
-### FilterFactory2 {#XPathNamespaceSupport-FilterFactory2}
+### FilterFactory2 
 
 BEFORE:
 
@@ -220,7 +220,7 @@ interface FilterFactory2 extends FilterFactory {
 
 
 
-### Query {#XPathNamespaceSupport-Query}
+### Query 
 
 BEFORE:
 
@@ -274,7 +274,7 @@ public class Query {
 
 
 
-### PropertyName {#XPathNamespaceSupport-PropertyName}
+### PropertyName 
 
 Pending the acceptance of [Refactor OpenGIS](Refactor-OpenGIS).
 

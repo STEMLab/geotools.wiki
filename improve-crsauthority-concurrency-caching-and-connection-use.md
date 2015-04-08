@@ -20,7 +20,7 @@ Got CRS?
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-Description}
+Description 
 -----------
 
 Currently, GeoTools is tuned for use by a very small number of concurrent users. When deploying this
@@ -34,7 +34,7 @@ subsystem in a highly threaded environment with thousands of users some shortcom
     implementation making use of an EPSG Database, we need to ensure that supporting multiple
     threads does not result in Connections being leaked from the `java.sql.DataSource` provided.
 
-#### Status {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-Status}
+#### Status 
 
 This proposal has been accepted; implemented and is waiting the attentions of the Module Maintainer
 for referencing. We are currently running **two** implementations of the various base classes.
@@ -78,7 +78,7 @@ supported</span>
 
 
 
-#### Resources {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-Resources}
+#### Resources 
 
 
 
@@ -103,7 +103,7 @@ For background reading on the design of the GeoTools referencing system:
 
 
 
-Tasks {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-Tasks}
+Tasks 
 -----
 
 
@@ -187,17 +187,17 @@ volunteer needed
 4.  :no_entry: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Bring oracle-epsg up to supported status |
 
-API Changes {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-APIChanges}
+API Changes 
 -----------
 
-#### Public API change {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-PublicAPIchange}
+#### Public API change 
 
 This results in **no change** to client code - all client code should be making use of one of
 `AuthorityFactory` sub-interfaces or the CRS facade as documented here:
 
 -   [01 CRS Helper Class](http://docs.codehaus.org/display/GEOTDOC/01+CRS+Helper+Class)
 
-#### Internal API change {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-InternalAPIchange}
+#### Internal API change 
 
 So what is this change about then? This change request is for the internals of the **referencing**
 module, and the relationship between the super classes defined therein and the plug in modules
@@ -426,13 +426,13 @@ Uses weak references to store set contents
 Isolate toUnique method in order to implement "intern" functionality
 
 
-Design Changes {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-DesignChanges}
+Design Changes 
 --------------
 
 We are documenting this as a refactoring with BEFORE and AFTER pictures. For design alternatives
 please review the comments of [GEOT-1286](http://jira.codehaus.org/browse/GEOT-1286)
 
-### BEFORE {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-BEFORE}
+### BEFORE 
 
 
 Runtime Overview
@@ -454,7 +454,7 @@ For background reading on the design of the GeoTools referencing system:
 -   [3 Authorities backed by the EPSG
     Database](http://docs.codehaus.org/display/GEOTDOC/3+Authorities+backed+by+the+EPSG+Database)
 
-#### Allowing Multiple Users {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-AllowingMultipleUsers}
+#### Allowing Multiple Users 
 
 `FactoryOnOracle` (ie a `BufferedAuthorityFactory`) allows multiple threads, making use of a an
 internal **pool** as a cache for objects already constructed. In the event of a cache miss the
@@ -469,7 +469,7 @@ When creating compound objects will make a recursive call to its parent **buffer
 
 A Timer is used to dispose of the backingStore when no longer in use.
 
-#### Cache Handling {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-CacheHandling}
+#### Cache Handling 
 
 `FactoryOnOracle` (ie a `BufferedAuthorityFactory`) makes use a **pool** (a `HashMap` of strong and
 weak references) in order to track referencing objects created for use by client code. By default,
@@ -479,7 +479,7 @@ to keep temporary referencing objects created during the use of the find method.
 
 The garbage collector is used to clean out weak references as needed.
 
-#### Connection Issues {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-ConnectionIssues}
+#### Connection Issues 
 
 A single **connection** is opened by `FactoryOnOracle`, and handed over to the backingStore (ie
 `FactoryUsingSQL`) on construction. This connection is closed after a 20 mins idle perriod (at which
@@ -487,7 +487,7 @@ point the entire backingStore is shut down). This work is performed by a timer t
 `DeferredAuthorityFactory`, not to be confused with the thread **shutdown** in `DefaultFactory`,
 which is a shutdown hook used to ensure the connection is closed at JVM shutdown time.
 
-### AFTER {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-AFTER}
+### AFTER 
 
 The referencing module functions as normal, classes have been renamed according to function:
 
@@ -552,7 +552,7 @@ From the apache commons library, used to manage worker lifecycle
 A "Builder" that uses the definitions provided by the EPSG database loaded into oracle tables
 
 
-#### Allowing Multiple Users {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-AllowingMultipleUsers.1}
+#### Allowing Multiple Users 
 
 `EPSGOracleThreadedAuthority` allows multiple threads, making use of `ReferencingObjectCache` in
 order to return objects previously constructed and an `ObjectPool` of workers to create new content
@@ -603,7 +603,7 @@ Sequence Diagram
 ![](attachments/79550/3880.png)
 
 
-#### Cache Handling {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-CacheHandling.1}
+#### Cache Handling 
 
 The cache has been isolated into a single class - `ReferencingObjectCache`. This class is
 responsible for storing strong references to objects already created and released to code outside of
@@ -681,7 +681,7 @@ with the same definition being in circulation. The internal pool makes use of we
 
 
 \
-#### Connection Issues {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-ConnectionIssues.1}
+#### Connection Issues 
 
 `EPSGOracleThreadedAuthority` is the keeper of a `DataSource` which is provided to
 `EPSGOracleDirectAuthority` workers on construction. The `EPSGOracleDirectAuthority` workers use
@@ -703,7 +703,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Documentation Changes {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Update [Module matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) pages
@@ -728,7 +728,7 @@ Issue Tracker:
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

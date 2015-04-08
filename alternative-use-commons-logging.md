@@ -19,7 +19,7 @@ Use commons logging across the board
 This page represents a counter proposal to [Allow redirection to alternate logging
 API](Allow-redirection-to-alternate-logging-API).
 
-Description {#AlternativeUseCommonsLogging-Description}
+Description 
 -----------
 
 The use of java logging hampers our ability to work in several environments; most notably
@@ -27,7 +27,7 @@ application containers. The defacto standard in this case is for libraries to us
 commons-logging API; which allows\
  for integration with several logging frameworks.
 
-#### Status {#AlternativeUseCommonsLogging-Status}
+#### Status 
 
 
 
@@ -55,7 +55,7 @@ supported</span>
 
 
 
-Tasks {#AlternativeUseCommonsLogging-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -88,10 +88,10 @@ volunteer needed
 3.  Deprecate CommonLogger and Logging methods associated to it!
 4.  Update developers guide
 
-API Changes {#AlternativeUseCommonsLogging-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#AlternativeUseCommonsLogging-BEFORE}
+#### BEFORE 
 
 This is a change in dependency only, as such it will effect client projects pom.xml.
 
@@ -113,7 +113,7 @@ LOGGER.logrb(Level.FINE, "org.geotools.myClass", "myMethod", "myResourceBundle",
 
 
 
-#### AFTER {#AlternativeUseCommonsLogging-AFTER}
+#### AFTER 
 
 
 
@@ -133,7 +133,7 @@ if(LOGGER.isWarningEnabled())
 
 
 
-Documentation Changes {#AlternativeUseCommonsLogging-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [02 Integration Basics](http://docs.codehaus.org/display/GEOTDOC/02+Integration+Basics)

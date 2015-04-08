@@ -10,7 +10,7 @@
 -   [\#Removal of the Legacy Modules](Upgrade-to-2.2)
 -   [\#Make your own JMapPane](Upgrade-to-2.2)
 
-Removal of the Legacy Modules {#Upgradeto2.2-RemovaloftheLegacyModules}
+Removal of the Legacy Modules 
 =============================
 
 The removal of the legacy modules included the loss of all the modules which depended on the legacy
@@ -20,7 +20,7 @@ simple GUI classes such as the popular **MapPane** swing class.
 For this release, users must implement all of the GUI objects on their own without any examples.
 This is unfortunate and the GeoTools team understands the importance of this code for new users.
 
-Make your own JMapPane {#Upgradeto2.2-MakeyourownJMapPane}
+Make your own JMapPane 
 ======================
 
 The user list is working on bringing this functionality back into the library, this time based on

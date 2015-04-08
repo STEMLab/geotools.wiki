@@ -38,7 +38,7 @@ Tagline:
 
 
 
-Description {#JAI-EXTintegrationinGeoTools-Description}
+Description 
 ===========
 
 This proposal would like to integrate **JAI-EXT** project into **GeoTools**.
@@ -66,7 +66,7 @@ thrown when switching from JAI-EXT to JAI operation and continuing to use  ROI 
 More information about JAI-EXT may be found at the [JAI-EXT Wiki
 page](https://github.com/geosolutions-it/jai-ext/wiki).
 
-Implementation {#JAI-EXTintegrationinGeoTools-Implementation}
+Implementation 
 --------------
 
 This proposal provides various modifications on the GeoTools modules in order to replace all the
@@ -97,7 +97,7 @@ JAI-EXT project.
 
 Also this proposal will upgrade Guava dependency to 17.0 like for GeoServer and GeoWebCache.
 
-Status {#JAI-EXTintegrationinGeoTools-Status}
+Status 
 ======
 
 Voting has not started yet:
@@ -110,7 +110,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#JAI-EXTintegrationinGeoTools-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -144,10 +144,10 @@ volunteer needed
 3.  Move JAI related code from GeoTools to JAI-EXT :white_check_mark:
 4.  Update the user guide
 
-API Changes {#JAI-EXTintegrationinGeoTools-APIChanges}
+API Changes 
 ===========
 
-ImageWorker {#JAI-EXTintegrationinGeoTools-ImageWorker}
+ImageWorker 
 -----------
 
 AFTER:
@@ -247,7 +247,7 @@ public Histogram getHistogram(int[] numBins, double[] lowValues, double[] highVa
 These are only a part of the various methods added to the ImageWorker class. We added only the most
 important ones.
 
-<span>ImagingParameterDescriptors</span> {#JAI-EXTintegrationinGeoTools-ImagingParameterDescriptors}
+<span>ImagingParameterDescriptors</span> 
 ----------------------------------------
 
 BEFORE:
@@ -282,7 +282,7 @@ private static final Object[] AUTHORITIES = {
 <span>\
 </span>
 
-CoverageProcessor {#JAI-EXTintegrationinGeoTools-CoverageProcessor}
+CoverageProcessor 
 -----------------
 
 BEFORE:
@@ -361,7 +361,7 @@ protected void removeOperation(final Operation operation) {
 
 
 
-GridCoverage2DRIA {#JAI-EXTintegrationinGeoTools-GridCoverage2DRIA}
+GridCoverage2DRIA 
 -----------------
 
 BEFORE:
@@ -427,7 +427,7 @@ static class GridCoverage2DRIAPropertyGenerator extends PropertyGeneratorImpl {.
 
 
 
-OperationJAI {#JAI-EXTintegrationinGeoTools-OperationJAI}
+OperationJAI 
 ------------
 
 AFTER:
@@ -523,7 +523,7 @@ protected void extractSources(final ParameterValueGroup parameters,
 
 
 
-Crop {#JAI-EXTintegrationinGeoTools-Crop}
+Crop 
 ----
 
 BEFORE:
@@ -596,7 +596,7 @@ public static final ParameterDescriptor<double[]> DEST_NODATA = new DefaultParam
 
 
 
-CoverageUtilities {#JAI-EXTintegrationinGeoTools-CoverageUtilities}
+CoverageUtilities 
 -----------------
 
 AFTER:
@@ -649,7 +649,7 @@ public static void setROIProperty(Map<String, Object> properties, ROI roi){
 
 
 
-modules/library/coverage/pom.xml {#JAI-EXTintegrationinGeoTools-modules/library/coverage/pom.xml}
+modules/library/coverage/pom.xml 
 --------------------------------
 
 AFTER:
@@ -764,7 +764,7 @@ AFTER:
 
  
 
-Documentation Changes {#JAI-EXTintegrationinGeoTools-DocumentationChanges}
+Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*

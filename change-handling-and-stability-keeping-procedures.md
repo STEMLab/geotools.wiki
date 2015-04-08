@@ -18,7 +18,7 @@ Keep trunk stabled like an elephant
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#Changehandlingandstabilitykeepingprocedures-Description}
+Description 
 -----------
 
 This proposal working on trunk more controlled and managed:
@@ -32,7 +32,7 @@ directly followed by projects such as Geoserver or uDig.\
  Rules try to strike a balance that allows evolution, but forbids controversial changes and
 situations that may lead into long term instability of the trunk itself.
 
-#### Change Management {#Changehandlingandstabilitykeepingprocedures-ChangeManagement}
+#### Change Management 
 
 Significant change to the Geotools API must be subjected to the following procedure:
 
@@ -73,7 +73,7 @@ If the change is successfully voted, every code example in trunk shall be modifi
 API. This is, again, responsibility of whoever proposed the change. Once code samples are modifed,
 the issue can be closed.
 
-#### Full Continuous build {#Changehandlingandstabilitykeepingprocedures-FullContinuousbuild}
+#### Full Continuous build 
 
 Trunk must be subject to a continuous build process with online tests enabled, in order to catch
 whichever breakage occurred as a result of hacking.
@@ -89,7 +89,7 @@ errors.
 If a change is applied that extensive build break is foreseen, it shall be discussed and organised
 on the mailing list to PMC satisfaction before being undertaken. 
 
-#### Status {#Changehandlingandstabilitykeepingprocedures-Status}
+#### Status 
 
 
 
@@ -116,7 +116,7 @@ supported</span>
 
 
 
-#### Resources {#Changehandlingandstabilitykeepingprocedures-Resources}
+#### Resources 
 
 
 
@@ -163,7 +163,7 @@ File description
 
 
 
-Tasks / Mandate {#Changehandlingandstabilitykeepingprocedures-Tasks/Mandate}
+Tasks / Mandate 
 ---------------
 
 
@@ -270,12 +270,12 @@ Review modified developers guide and remove "pending" tags
 Included modified developers guide in 2.4.0 release
 
 
-API Changes {#Changehandlingandstabilitykeepingprocedures-APIChanges}
+API Changes 
 -----------
 
 This is a process change, no API will be harmed.
 
-Documentation Changes {#Changehandlingandstabilitykeepingprocedures-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

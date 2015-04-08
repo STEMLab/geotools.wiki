@@ -28,7 +28,7 @@ Datastore capabilities
     -   [Documentation Changes](#DatastoreCapabilitiesAPI-DocumentationChanges)
 
 
-Description {#DatastoreCapabilitiesAPI-Description}
+Description 
 ===========
 
 Dealing with datastores often means adding instanceof and try/catch blocks around the code to figure
@@ -92,7 +92,7 @@ public class DataCapabilities {
 DataCapabilities has been defined as a class so that it can be extended in the future without
 breaking the API.
 
-Status {#DatastoreCapabilitiesAPI-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -108,7 +108,7 @@ Voting has started:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#DatastoreCapabilitiesAPI-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -144,10 +144,10 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes {#DatastoreCapabilitiesAPI-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#DatastoreCapabilitiesAPI-BEFORE}
+### BEFORE 
 
 This is some bits of code trying to create a schema and then trying to insert some data
 
@@ -180,7 +180,7 @@ This is some bits of code trying to create a schema and then trying to insert so
 
 
 
-### AFTER {#DatastoreCapabilitiesAPI-AFTER}
+### AFTER 
 
 By quering the capabilities it's possible to know in advance what can be done without\
  having to actually try to do it, meaning it's possible to build a GUI that only has the\
@@ -218,7 +218,7 @@ By quering the capabilities it's possible to know in advance what can be done wi
 
 
 
-Documentation Changes {#DatastoreCapabilitiesAPI-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 We may need to update the demos.

@@ -35,7 +35,7 @@ Children:
 
 
 
-Description {#FilterFactorycleanup-Description}
+Description 
 ===========
 
 Out of discussion with Micheal Bedward it seems that FilterFactory2 is the cause for some confusion.
@@ -49,7 +49,7 @@ Taking a look at the issue today I also note that many methods accept a literal 
  since we don't use that in practice this results in a lot of useless methods that nobody\
  will ever call.
 
-Status {#FilterFactorycleanup-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -65,7 +65,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#FilterFactorycleanup-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -102,7 +102,7 @@ volunteer needed
 
 3.  Update default implementation
 
-API Changes {#FilterFactorycleanup-APIChanges}
+API Changes 
 -----------
 
 BEFORE
@@ -146,7 +146,7 @@ public interface FilterFactory2 extends FilterFactory {
 
 
 
-Documentation Changes {#FilterFactorycleanup-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *Code examples won't be effected by this proposal.*

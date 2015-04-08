@@ -22,7 +22,7 @@ This page describes the work that is being carried out in order to replace the a
 new one. For the moment it just tries to capture what people are doing as well as the various
 opinions and feedback.
 
-Description {#ReplacingtheOLDGCEinterfaces-Description}
+Description 
 -----------
 
 This proposal:
@@ -37,7 +37,7 @@ This proposal:
     -   ISO 19108
     -   ISO 19103
 
-Status {#ReplacingtheOLDGCEinterfaces-Status}
+Status 
 ======
 
 This proposal is under construction; please help put it together. You may find the previous proposal
@@ -54,7 +54,7 @@ Voting has not started yet:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#ReplacingtheOLDGCEinterfaces-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -89,7 +89,7 @@ volunteer needed
     -   as a wrapper around existing GridCoverageReaders / GridCoverageWriter implementations
     -   or direct implementation of CoverageStore / CoverageSource and CoverageStore
 
-API {#ReplacingtheOLDGCEinterfaces-API}
+API 
 ---
 
  A UML diagram capturing the actual version of the API can be found here below:\
@@ -181,7 +181,7 @@ javadoc](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/or
 **Javadocs** are available at <ftp://ftp.geo-solutions.it> as anonymous user, under
 /incoming/javadoc/coverage-api-docs.zip
 
-##### UML Diagrams  {#ReplacingtheOLDGCEinterfaces-UMLDiagrams}
+##### UML Diagrams  
 
 Here below, more detailed UML class diagrams with available methods:\
 \
@@ -196,7 +196,7 @@ Here below, more detailed UML class diagrams with available methods:\
 
 ![](attachments/37912609/117833732.png)\
 
-Out of scope {#ReplacingtheOLDGCEinterfaces-Outofscope}
+Out of scope 
 ------------
 
 The following extentions are possible:
@@ -204,7 +204,7 @@ The following extentions are possible:
 -   GridServiceInfo - we will wait for experience to dictate what extra information is useful
 -   GridResourceInfo - we will wait for experience to dictate what extra information is useful
 
-Documentation Changes {#ReplacingtheOLDGCEinterfaces-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*
@@ -215,7 +215,7 @@ Documentation Changes {#ReplacingtheOLDGCEinterfaces-DocumentationChanges}
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -32,7 +32,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#RetireIRCMeetings-Description}
+Description 
 ===========
 
 We introduced a change procedure a couple of years ago in order to be accountable and focus on
@@ -44,7 +44,7 @@ longer being useful (or attended).
 
 As such I would like to end the weekly IRC meetings.
 
-Status {#RetireIRCMeetings-Status}
+Status 
 ======
 
 Voting has completed:
@@ -56,7 +56,7 @@ Voting has completed:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#RetireIRCMeetings-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -86,7 +86,7 @@ volunteer needed
 
 1.  Update the developers guide
 
-Documentation Changes {#RetireIRCMeetings-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [3.1 Internet Relay Chat](http://docs.codehaus.org/display/GEOT/3.1+Internet+Relay+Chat)

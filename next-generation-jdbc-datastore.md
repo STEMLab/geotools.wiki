@@ -42,7 +42,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#NextGenerationJDBCDataStore-Description}
+Description 
 ===========
 
 This proposal presents the plan to use a new set of support classes for jdbc based data stores. The
@@ -62,7 +62,7 @@ from the hibernate architecture) is introduced.
 The dialect interface encapsulates all the operations specific to a particular database
 implementation.
 
-Status {#NextGenerationJDBCDataStore-Status}
+Status 
 ======
 
 Elements of this proposal were committed to 2.6.x (and the former implementation should be slated
@@ -77,10 +77,10 @@ for retirement in 2.7.x or 2.8.x):
 -   [Simone Giannecchini](https://github.com/simboss)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
 
-Supported Checklist {#NextGenerationJDBCDataStore-SupportedChecklist}
+Supported Checklist 
 -------------------
 
-### Module Rating {#NextGenerationJDBCDataStore-ModuleRating}
+### Module Rating 
 
 Using the 5 start module rating system:
 
@@ -101,14 +101,14 @@ docs. :no_entry:
 
 Rating = 4/5
 
-### Test Coverage {#NextGenerationJDBCDataStore-TestCoverage}
+### Test Coverage 
 
 ![](attachments/107347978/123895860.jpg)
 
 Note: This is somewhat inaccurate since it only shows the test results of the non prepared statement
 path. So in actuality test coverage is higher. But regardless it meets the requirements.
 
-Tasks {#NextGenerationJDBCDataStore-Tasks}
+Tasks 
 -----
 
 
@@ -140,13 +140,13 @@ volunteer needed
 5.  Update or provided sample code in demo
 6.  review user documentation
 
-API Changes {#NextGenerationJDBCDataStore-APIChanges}
+API Changes 
 -----------
 
 There are no api changes from the client point of view. The dialect api is a private api for
 developers, not for users. The regular datastore api remains uncahnged.
 
-### BEFORE {#NextGenerationJDBCDataStore-BEFORE}
+### BEFORE 
 
 
 
@@ -164,7 +164,7 @@ public class OracleDataStore extends JDBCDataStore {
 
 
 
-### AFTER {#NextGenerationJDBCDataStore-AFTER}
+### AFTER 
 
 
 
@@ -186,7 +186,7 @@ public final class JDBCDataStore {
 
 
 
-Documentation Changes {#NextGenerationJDBCDataStore-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Documentation for JDBC datstores will need to be updated for the new modules. Basically everything
@@ -194,7 +194,7 @@ under:
 
 <http://docs.codehaus.org/display/GEOTDOC/11+JDBC>
 
-Module Changes {#NextGenerationJDBCDataStore-ModuleChanges}
+Module Changes 
 --------------
 
 Currently all the new code lives in the unsupported module. And all the old code remains in library
@@ -246,7 +246,7 @@ unsupported/
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

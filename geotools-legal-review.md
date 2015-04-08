@@ -3,7 +3,7 @@ This page attempts to summarize the work being done to formalize the legal statu
 library prior to acceptance as a formal project of the Open Source Geospatial Foundation. The page
 was started summer/fall 2007.
 
-Overview {#GeotoolsLegalReview-Overview}
+Overview 
 ========
 
 Geotools started as a personal computing project during doctoral studies at the University of Leeds.
@@ -32,7 +32,7 @@ interests of contributors in any legal forum. The formal legal status obtained b
 within the OSGeo Foundation would shield contributors from lawsuits of licensees, and would enable
 OSGeo to bring suit to enforce the licensing terms of the code.
 
-OSGeo Requirements {#GeotoolsLegalReview-OSGeoRequirements}
+OSGeo Requirements 
 ==================
 
 Among the steps required of a project to be accepted by the OSGeo foundation, projects must review:
@@ -75,7 +75,7 @@ However, this strategy required a **document** through which an incoming OSGeo p
 copyright to the foundation. At the time we started there was no such document but OSGeo eventually
 created a first document for this assignment.
 
-The Project Copyright Assignment document. {#GeotoolsLegalReview-TheProjectCopyrightAssignmentdocument.}
+The Project Copyright Assignment document. 
 ==========================================
 
 This was seen as a good draft but was considered to suffer from a number of legal mistakes,
@@ -121,13 +121,13 @@ indicated it would be receptive to ameliorations of its document. Geotools was t
 need the document and OSGeo works by volunteer labour so Geotools volunteers took this on. This
 process has taken over a year. In that time the Geotools volunteers have offered three documents.
 
-Draft 1: A bad document {#GeotoolsLegalReview-Draft1:Abaddocument}
+Draft 1: A bad document 
 =======================
 
 The first document offered for consideration was bad and was therefore rejected with good reason.
 That draft will not be discussed further here.
 
-Draft 2: Based on the FSF Eu Fiduciary License Agreement {#GeotoolsLegalReview-Draft2:BasedontheFSFEuFiduciaryLicenseAgreement}
+Draft 2: Based on the FSF Eu Fiduciary License Agreement 
 ========================================================
 
 The second document offered for discussion was based on the Free Software Foundation Europe's
@@ -142,7 +142,7 @@ mark, Geotools volunteers re-drafted the document to explain, section by section
 achieve, to provide suggested language, and to provide similar language from other sources. This
 most recent document is described below.
 
-Draft 3: Collaboration with the OSGeo Lawyers — SUCCESS {#GeotoolsLegalReview-Draft3:CollaborationwiththeOSGeoLawyers—SUCCESS}
+Draft 3: Collaboration with the OSGeo Lawyers — SUCCESS 
 =======================================================
 
 Through collaboration with Heather Meeker, acting lawyer for OSGeo, we developed
@@ -152,7 +152,7 @@ OSGeo board for approval.
 In January 2008, the document was accepted by the OSGeo board and the core contributors of Geotools
 decided to use it to assign their copyright to the OSGeo foundation.
 
-Governance {#GeotoolsLegalReview-Governance}
+Governance 
 ==========
 
 Beyond the document, there are some governance issues which remain:
@@ -165,7 +165,7 @@ Beyond the document, there are some governance issues which remain:
     Will yearly renewal documents for both the license agreement and copyright assignment documents
     be prepared as well?
 
-After the Document is finished. {#GeotoolsLegalReview-AftertheDocumentisfinished.}
+After the Document is finished. 
 ===============================
 
 Geotools, once the OSGeo copyright assignment document is available, must undertake a few final
@@ -192,7 +192,7 @@ Jan 22nd 2008
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -40,7 +40,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#OnlineTestCasesupportforfailureonfailedconnection-Description}
+Description 
 ===========
 
 OnlineTestCase provides infrastructure for configuring online test case fixtures. The current
@@ -60,7 +60,7 @@ To have exceptions thrown by `connect()` and `disconnect()` cause tests to fail,
  set `skip.on.failure=false` in the fixture property file. This restores the\
  traditional behaviour of unit tests, that is, that exceptions cause unit tests to fail.
 
-Discussion {#OnlineTestCasesupportforfailureonfailedconnection-Discussion}
+Discussion 
 ==========
 
 -   <http://n2.nabble.com/Prevent-silent-failures-of-online-tests-td1954287.html>
@@ -70,7 +70,7 @@ Announcement of this proposal, and following discussion:
 
 -   <http://n2.nabble.com/Proposal%3A-OnlineTestCase-support-for-failure-on-failed-connection-td2261751.html>
 
-Status {#OnlineTestCasesupportforfailureonfailedconnection-Status}
+Status 
 ======
 
 This proposal has been accepted. The implementation is complete.
@@ -84,7 +84,7 @@ Voting was:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#OnlineTestCasesupportforfailureonfailedconnection-Tasks}
+Tasks 
 -----
 
 -   :white_check_mark: Update implementation (patch attached to Jira issue
@@ -92,7 +92,7 @@ Tasks {#OnlineTestCasesupportforfailureonfailedconnection-Tasks}
 -   :white_check_mark: Commit changes to subversion.
 -   :white_check_mark: Update documentation.
 
-Implementation Changes {#OnlineTestCasesupportforfailureonfailedconnection-ImplementationChanges}
+Implementation Changes 
 ----------------------
 
 The optional key `skip.on.failure` may be added to an `OnlineTestCase` fixture property file. For
@@ -108,7 +108,7 @@ skip.on.failure = false
 
 If this key is absent or set to `true`, the original behaviour is retained.
 
-Documentation Changes {#OnlineTestCasesupportforfailureonfailedconnection-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 A note will be added to the testing page to record this optional behaviour:

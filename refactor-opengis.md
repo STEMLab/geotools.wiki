@@ -29,7 +29,7 @@ Children:
 
 
 
-Description {#RefactorOpenGIS-Description}
+Description 
 ===========
 
 GeoTools is currently using GeoAPI 2.3-M2; this proposal is to copy the contents of both geoapi and
@@ -41,7 +41,7 @@ allow [XPath NamespaceSupport](XPath-NamespaceSupport) to proceed efficiently.
 
 IMPORTANT: This does not represent any API change
 
-Discussion {#RefactorOpenGIS-Discussion}
+Discussion 
 ----------
 
 The JIRA issue GEOT-3364 above considered two alternatives:
@@ -69,7 +69,7 @@ Related discussion:
     directory all represent material under the OGC banner and license. This was rejected as it hid
     core interfaces and abstraction out of sight.
 
-Status {#RefactorOpenGIS-Status}
+Status 
 ======
 
 This proposal has been updated in response to email discussion and is ready for voting:
@@ -83,7 +83,7 @@ This proposal has been updated in response to email discussion and is ready for 
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#RefactorOpenGIS-Tasks}
+Tasks 
 -----
 
 

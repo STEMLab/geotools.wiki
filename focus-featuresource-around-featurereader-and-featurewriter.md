@@ -43,10 +43,10 @@ Children:
 
 
 
-Description {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Description}
+Description 
 -----------
 
-### The Problem {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-TheProblem}
+### The Problem 
 
 Currently our data access api presents two ways to access data:
 
@@ -56,13 +56,13 @@ Currently our data access api presents two ways to access data:
 While providing two modes of data access does have some advantages in terms of flexibility it has
 some major problems:
 
-#### API Confusion {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-APIConfusion}
+#### API Confusion 
 
 Having two apis for accessing data makes it harder to approach for users. Either method does not
 present any decisive advantage over the other. Its just "more than one way to do it" (to coin a
 phrase from perl), which has led to more headache than benefit.
 
-#### Duplication {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Duplication}
+#### Duplication 
 
 `FeatureCollection` duplicates much of what was originally created in
 `FeatureReader`/`FeatureWriter`. The biggest violation being iterators. Not only does
@@ -77,7 +77,7 @@ illustrates:
 
 ![](attachments/65208355/66486273.png)
 
-#### Implementation Complexity {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-ImplementationComplexity}
+#### Implementation Complexity 
 
 Having two data access apis to implement makes it very hard to create a clean datastore, which
 ultimately leads to a high cost of maintainence. This had led to a mass of unsupported format
@@ -89,7 +89,7 @@ disaster. The following diagram illustrates:
 
 ![](attachments/65208355/66486274.gif)
 
-### The Solution {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-TheSolution}
+### The Solution 
 
 The approach presented in this proposal is two fold:
 
@@ -167,7 +167,7 @@ The `ContentDataStore` class is an experimental abstract datastore implementatio
 the api changes presented in this proposal. It is the base of the new jdbc datastore which has been
 used in GeoServer and is fully cite compliant (so we know it works).
 
-#### Status {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Status}
+#### Status 
 
 This proposal is under construction.
 
@@ -180,7 +180,7 @@ Voting has not started yet:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Tasks}
+Tasks 
 -----
 
 
@@ -219,7 +219,7 @@ GeoTools 2.7.x
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

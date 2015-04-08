@@ -50,7 +50,7 @@ Children:
 
 
 
-Description {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Description}
+Description 
 ===========
 
 The proposal is to modify the following filters:
@@ -139,14 +139,14 @@ possible combinations. For example, if we compare the following values
 
 the result will be true if x=a OR x=b OR y=a OR y=b OR z=a OR z=b.
 
-Plan {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Plan}
+Plan 
 ----
 
-### MatchAction {#SupportMulti-ValuedAttributesinFilterComparisonOperators-MatchAction}
+### MatchAction 
 
 The plan is to introduce an Enum MatchAction for ANY, ALL, ONE.
 
-### Update Filter with getMatchAction() methods {#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterwithgetMatchAction()methods}
+### Update Filter with getMatchAction() methods 
 
 The update is limited to:
 
@@ -155,7 +155,7 @@ The update is limited to:
 -   PropertyisLike
 -   SpatialOperator
 
-### Update FilterFactory {#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterFactory}
+### Update FilterFactory 
 
 Update FilterFactory and FilterFactory2 interfaces to allow MatchAction to be supplied.
 
@@ -181,7 +181,7 @@ Filter filter4 = ff.equals( expr1, expr2, true, MatchCase.ONE );
 
 
 
-### Update Filter implementations {#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterimplementations}
+### Update Filter implementations 
 
 Inside the implementation of equals we will need to update the code to expect a List of values
 (rather than a single value).
@@ -233,7 +233,7 @@ public abstract boolean evaluateInternal(Object value1, Object value2);
 
 
 
-Status {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Status}
+Status 
 ======
 
 Proposal accepted, work is proceeding on the 8.x branch:
@@ -246,7 +246,7 @@ Proposal accepted, work is proceeding on the 8.x branch:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Tasks}
+Tasks 
 -----
 
 
@@ -288,10 +288,10 @@ volunteer needed
     -   Update pictures in images/ folder using ObjectAID eclipse plugin
     -   bonus: add example for matchCase since that was not done
 
-API Changes {#SupportMulti-ValuedAttributesinFilterComparisonOperators-APIChanges}
+API Changes 
 -----------
 
-### FilterFactory {#SupportMulti-ValuedAttributesinFilterComparisonOperators-FilterFactory}
+### FilterFactory 
 
 BEFORE:
 
@@ -326,7 +326,7 @@ PropertyIsEqualTo equal(Expression expr1, Expression expr2, boolean matchCase, M
 
 (This is done for any filter that supports matchAction).
 
-### Filters {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Filters}
+### Filters 
 
 BEFORE:
 

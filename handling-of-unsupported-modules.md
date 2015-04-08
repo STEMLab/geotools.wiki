@@ -45,7 +45,7 @@ modules supported.
 
 
 
-Description {#HandlingofUnsupportedModules-Description}
+Description 
 ===========
 
 We introduced the "modules/unsupported" directory in an effort to help prevent the development
@@ -71,7 +71,7 @@ The goals here are several fold:
 -   Continue to foster new development
 -   Ensure that GeoTools always builds in a reasonable amount of time
 
-Status {#HandlingofUnsupportedModules-Status}
+Status 
 ======
 
 We would like to close up this issue in a timely fashion for the 2.5.0 release:
@@ -88,7 +88,7 @@ Discussion
 -   <http://docs.codehaus.org/display/GEOTOOLS/2008/08/18/>
 -   <http://docs.codehaus.org/display/GEOTOOLS/2008/08/11/>
 
-Tasks {#HandlingofUnsupportedModules-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -121,10 +121,10 @@ volunteer needed
 2.  (jive) Update the developers guide and ask for review
 3.  Ask a module to step through the process in order to "debug" the procedure
 
-API Changes {#HandlingofUnsupportedModules-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#HandlingofUnsupportedModules-BEFORE}
+### BEFORE 
 
 Currently all children of unsupported/pom.xml are included in the build (or they are placed into a
 profile like "archive" if the code does not compile).
@@ -192,7 +192,7 @@ profile like "archive" if the code does not compile).
 
 
 
-### AFTER {#HandlingofUnsupportedModules-AFTER}
+### AFTER 
 
 We need to place the majority of unsupported modules into individual profiles; activated with a
 common -Dall command line setting:
@@ -311,7 +311,7 @@ common -Dall command line setting:
 
 
 
-Documentation Changes {#HandlingofUnsupportedModules-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 This proposal requires modification to the Developers Guide:

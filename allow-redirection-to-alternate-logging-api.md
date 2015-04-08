@@ -17,7 +17,7 @@ Tagline:
 You are debugging GeoTools, in a J2EE application, do you know where your logs are?
 
 
-Description {#AllowredirectiontoalternateloggingAPI-Description}
+Description 
 -----------
 
 GeoTools currently uses Java Logging directly and allows for redirection to other logging systems
@@ -98,7 +98,7 @@ The initial implementation will introduce two log factories:
 Users are then free to add their own redirection factories mimicking the code provided in
 `CommonsLogger.Factory` and `Log4JLogger.Factory`
 
-#### Status {#AllowredirectiontoalternateloggingAPI-Status}
+#### Status 
 
 This proposal is ready for discussion.
 
@@ -112,7 +112,7 @@ Voting:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#AllowredirectiontoalternateloggingAPI-Tasks}
+Tasks 
 -----
 
 
@@ -151,10 +151,10 @@ GeoTools 2.5 and 2.4:
 -   :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Update developers guide
 
-API Changes {#AllowredirectiontoalternateloggingAPI-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#AllowredirectiontoalternateloggingAPI-BEFORE}
+#### BEFORE 
 
 This example shows how redirection to Log4J is setup and how logging is used.\
  The example talks about commons logging, but since commons logging by default can redirect to java
@@ -175,7 +175,7 @@ private static final Logger LOGGER = Logger.getLogger("org.geotools.rendering");
 
 
 
-#### AFTER {#AllowredirectiontoalternateloggingAPI-AFTER}
+#### AFTER 
 
 
 
@@ -192,7 +192,7 @@ private static final Logger LOGGER = Logging.getLogger("org.geotools.rendering")
 
 
 
-Documentation Changes {#AllowredirectiontoalternateloggingAPI-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [02 Integration Basics](http://docs.codehaus.org/display/GEOTDOC/02+Integration+Basics) -

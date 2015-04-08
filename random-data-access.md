@@ -1,5 +1,5 @@
 
-Goal {#RandomDataAccess-Goal}
+Goal 
 ----
 
 The uDig project (an OpenGIS based gt2 client w/ WFS+WMS support) is expected to provide an influx
@@ -9,7 +9,7 @@ Our streaming approach will threaten to isolate them, and in general itterators 
 quickly hack with then arrays. We do **know** we are stuck with them - iterators (or visitor) is
 required when dealing with large data sets.
 
-Solution {#RandomDataAccess-Solution}
+Solution 
 --------
 
 I think we can get 90% of the way there with convience methods. Similar to getBounds(), getCount()
@@ -19,7 +19,7 @@ The idea is that users can keep fids rather than array indexs (requires a simple
 getFeature/setFeature API). The other mode of use I see people using is bounding box queries,
 providing optimized access to based on BBox would solve a lot of woes.
 
-Proposed API Changes {#RandomDataAccess-ProposedAPIChanges}
+Proposed API Changes 
 --------------------
 
 So FeatureSource would add the following methods:
@@ -39,7 +39,7 @@ And an extension to FeatureResults that handles writing .... FeatureSet (peer of
 
 -   writer() - grab a writer for the FeatureSet
 
-Expected Benifit {#RandomDataAccess-ExpectedBenifit}
+Expected Benifit 
 ----------------
 
 With the above api we can provide optimized implementations based on random file or database result
@@ -49,7 +49,7 @@ Any GIS based data solution worth it's salt provides spatial indexing allowing t
 queries to really move. I would also assume that the choice of FID aligns well with something that
 is quickish (like row based access for shapefile, or primary key for a database).
 
-Aside: Weither FeatureResults? {#RandomDataAccess-Aside:WeitherFeatureResults?}
+Aside: Weither FeatureResults? 
 ------------------------------
 
 The split between FeatureResults and FeatureSource is bluring on me as people try and construct
@@ -57,16 +57,16 @@ FeatureSources that are limited by a Query. If this continues we may need to smu
 which case we lose the visiablity of optimiations), or rename FeatureResults to FeatureView to make
 it more obviously useful.
 
-Feedback {#RandomDataAccess-Feedback}
+Feedback 
 --------
 
 IanS: so for a ds which doesn't provide random access, you can iterate off a file or use an
 in-memory cache (taking the appropriate performance hit)
 
-Status Update - December 15th {#RandomDataAccess-StatusUpdate-December15th}
+Status Update - December 15th 
 =============================
 
-#### Research {#RandomDataAccess-Research}
+#### Research 
 
 -   [RandomAccess](http://java.sun.com/j2se/1.4.2/docs/api/java/util/RandomAccess.html)
 -   [Learning From Code: Fast Random
@@ -74,7 +74,7 @@ Status Update - December 15th {#RandomDataAccess-StatusUpdate-December15th}
 -   [Faster List Iterator with RandomAccess
     Interface](http://www.onjava.com/pub/a/onjava/2001/10/23/optimization.html)
 
-#### Isolating Resource Maintance {#RandomDataAccess-IsolatingResourceMaintance}
+#### Isolating Resource Maintance 
 
 I have set up ResourceCollection and AbstractResourceCollection to be the following:
 
@@ -114,7 +114,7 @@ And purge is used to clean up after others:
 
 All of this is in the Javadocs.
 
-#### Feedback on DataFeatureCollection {#RandomDataAccess-FeedbackonDataFeatureCollection}
+#### Feedback on DataFeatureCollection 
 
 Please note as it stands right now the existing implementation of DataFeatureCollection is a second
 class citizen, may of the traditional collection methods are still just stubbed. By extending
@@ -125,7 +125,7 @@ work.
 Also implemented two FeatureIterators directly wrapping FeatureWriter and FeatureReader
 respectively. Change made to DataFeatureCollection.
 
-#### Setting things Up {#RandomDataAccess-SettingthingsUp}
+#### Setting things Up 
 
 As it stands I am subclassing AbstractResourceCollection to implement ....
 
@@ -161,7 +161,7 @@ Finally the existing implementations of DefaultFeatureCollection and DataFeature
 themselves as AbstractFeatureCollection to the XML world, and offer up a single attribute (in index
 0) which is a normal List containing all of their contents.
 
-#### The Future of FeatureState {#RandomDataAccess-TheFutureofFeatureState}
+#### The Future of FeatureState 
 
 Aka stuff I won't be able to work on right now - but I would like to adjust FeatureState at a later
 time to:

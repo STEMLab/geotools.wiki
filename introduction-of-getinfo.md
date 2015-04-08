@@ -15,7 +15,7 @@ What is this? No really...
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#IntroductionofgetInfo-Description}
+Description 
 -----------
 
 We need to access a description of what a spatial resources is. The goal is to make this information
@@ -26,12 +26,12 @@ available to GeoTools developers:
     anonymous subclasses: JDBC DataStores often subclassed for connection, WFSDataStore subclassed
     for capabilities information.
 
-#### This is NOT catalog {#IntroductionofgetInfo-ThisisNOTcatalog}
+#### This is NOT catalog 
 
 Previous work focused on making the description available for searching, this proposal is about
 making the description available on the classes directly.
 
-#### What is the Description {#IntroductionofgetInfo-WhatistheDescription}
+#### What is the Description 
 
 What the description is is well understood; it is: "Dublin Core plus a little bit more" (ie bounds
 and crs). In GeoTools 2.4.x this ideas is represented as
@@ -264,7 +264,7 @@ There have been two suggestions on how to extend this core set:
 -   add a Map of some kind to the data structure, with static final constants for known keys
 -   extend the interface specifically
 
-Status {#IntroductionofgetInfo-Status}
+Status 
 ------
 
 This proposal has been accepted:
@@ -282,7 +282,7 @@ Community support:
 -   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
 -   [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net) +1
 
-Tasks {#IntroductionofgetInfo-Tasks}
+Tasks 
 -----
 
 
@@ -327,10 +327,10 @@ volunteer needed
 9.  :white_check_mark: Provide an example use in the user
     guide: <http://docs.geotools.org/latest/userguide/library/api/datastore.html>
 
-API Changes {#IntroductionofgetInfo-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#IntroductionofgetInfo-BEFORE}
+#### BEFORE 
 
 
 
@@ -354,7 +354,7 @@ interface GeoResourceInfo {
 
 
 
-#### AFTER {#IntroductionofgetInfo-AFTER}
+#### AFTER 
 
 Move ServiceInfo to org.geotools.data.ServiceInfo
 
@@ -454,7 +454,7 @@ class Layer {
 
 
 
-Documentation Changes {#IntroductionofgetInfo-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

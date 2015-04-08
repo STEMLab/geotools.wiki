@@ -34,7 +34,7 @@ Children:
 
 
 
-Description {#Supportforthree-dimensionalenvelopesandboundingboxfilters-Description}
+Description 
 ===========
 
 
@@ -78,7 +78,7 @@ In order to accomplish this, Geotools must support
 
 
 
-Status {#Supportforthree-dimensionalenvelopesandboundingboxfilters-Status}
+Status 
 ======
 
 Voting has started:
@@ -91,7 +91,7 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks {#Supportforthree-dimensionalenvelopesandboundingboxfilters-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -337,7 +337,7 @@ occasional bug report)
 for your deadline)
 
 
-API Changes {#Supportforthree-dimensionalenvelopesandboundingboxfilters-APIChanges}
+API Changes 
 ===========
 
 The changes are API additions, rather than changes.\
@@ -377,7 +377,7 @@ BBOX filter in a generic way (see last example below).
 
 These implications must all be documented.
 
-Filter {#Supportforthree-dimensionalenvelopesandboundingboxfilters-Filter}
+Filter 
 ------
 
 BEFORE:
@@ -414,7 +414,7 @@ BBOX filter = filterfac.bbox(propertyName, otherfilter.getBounds());
 
 
 
-Documentation Changes {#Supportforthree-dimensionalenvelopesandboundingboxfilters-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

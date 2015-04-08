@@ -1,10 +1,10 @@
 
-Changes required before 2.2.0 release {#Tasksfor2.2.0release-ChangesINLINErequiredbefore2.2.0release}
+Changes required before 2.2.0 release 
 -------------------------------------
 
 -   actual release (1 day of effort)
 
-### Already done {#Tasksfor2.2.0release-Alreadydone}
+### Already done 
 
 -   deprecated classes from Geotools-2.0 need to be removed (scan the javadocs and compare
     deprecated classes and existing ones -- approx 3 days effort)

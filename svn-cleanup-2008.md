@@ -13,7 +13,7 @@ Tagline:
 SVN CLEANUP
 
 
-This proposal is now complete! {#SvnCleanup2008-Thisproposalisnowcomplete!}
+This proposal is now complete! 
 ==============================
 
 The SVN has been cleaned out and refactored as of revision 30258. The new SVN repo went live on
@@ -23,7 +23,7 @@ The geotools \*repository is now: <http://svn.geotools.org/>
 
 The main branch of development, "trunk", is available as <http://svn.geotools.org/trunk/>.
 
-Description {#SvnCleanup2008-Description}
+Description 
 -----------
 
 The svn repo is huge to the point of being uweildy, mixes both uDig and Geotools, contains big image
@@ -49,7 +49,7 @@ Going forward, we expect uDig to undergo a similar cleanup and also move off to 
 which point geotools can reclaim the svn.geotools.org domain (although by then we may also move on
 to OSGeo).
 
-Proposed work {#SvnCleanup2008-Proposedwork}
+Proposed work 
 -------------
 
 We have developed a multi-step process to clean the repo. We start with an 'svn dump
@@ -80,26 +80,26 @@ This proposal does not address the desire to move to a newer version of the svn 
 refractions has internal constraints that prevent it. That can be our incentive to move to OSGeo
 infrastructure.
 
-Needed coordination. {#SvnCleanup2008-Neededcoordination.}
+Needed coordination. 
 --------------------
 
 We need consensus from the major participants in the Geotools community and then need to coordinate
 with refractions, with the uDig community and with Geotools developers and users to schedule the
 actual work.
 
-Status {#SvnCleanup2008-Status}
+Status 
 ------
 
 The work is tentatively scheduled for the week of the 12th of May 2008, subject to Refractions'
 ability.
 
-DONE {#SvnCleanup2008-DONE}
+DONE 
 ----
 
 The svn repo has been split from the common geotools/uDig/geovista repo. The current SVN is about
 half the size of the old.
 
-Resources {#SvnCleanup2008-Resources}
+Resources 
 ---------
 
 
@@ -328,7 +328,7 @@ Children:
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

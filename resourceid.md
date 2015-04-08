@@ -43,7 +43,7 @@ References:
 
 -   OGC 09-0261r1 OpenGIS Filter 2.0 Encoding Standard
 
-Description {#ResourceId-Description}
+Description 
 ===========
 
 As part of the WFS 2.0 specification we are offered a greater ability to interact with revisions for
@@ -65,7 +65,7 @@ The GeoTools FeatureId comes from an earlier version of these concepts as shown:
 Note that **FeatureId** and **ObjectId** do not appear anywhere in the WFS 2.0 and Filter 2.0
 specifications; these concepts have been orphaned and/or renamed.
 
-ResourceId Proposal {#ResourceId-ResourceIdProposal}
+ResourceId Proposal 
 -------------------
 
 This proposal maintains the clean separation of Data Model / Query Model / MetaData:
@@ -134,7 +134,7 @@ class Query {
 
 
 
-Code Examples {#ResourceId-CodeExamples}
+Code Examples 
 -------------
 
 Checking if version is suppported:
@@ -276,7 +276,7 @@ into ChangeSets:
 
 
 
-Implementation {#ResourceId-Implementation}
+Implementation 
 --------------
 
 ![](attachments/227051928/227148011.png)
@@ -307,7 +307,7 @@ interface FilterFactory2 {
 
 
 
-Status {#ResourceId-Status}
+Status 
 ======
 
 This proposal is under discussion; with work slated for Oct 24th.
@@ -325,7 +325,7 @@ Community support:
 -   groldan +1
 -   mleslie +1 (with patch)
 
-Tasks {#ResourceId-Tasks}
+Tasks 
 =====
 
 
@@ -380,12 +380,12 @@ Nice to have:
 
 2.  Update PropertyDataStore tutorial
 
-Alternatives Considered {#ResourceId-AlternativesConsidered}
+Alternatives Considered 
 =======================
 
 The following options have been considered during the course of this proposal.
 
-Specification provided by Filter 2.0 and WFS 2.0 Resource ID {#ResourceId-SpecificationprovidedbyFilter2.0andWFS2.0ResourceID}
+Specification provided by Filter 2.0 and WFS 2.0 Resource ID 
 ------------------------------------------------------------
 
 **Filter 2.0**
@@ -421,7 +421,7 @@ expectations:
 -   "TYPENAMES parameter may be omitted because each feature instance can be identified by its
     resource identifier"
 
-Original ResourceId Patch (jdeolive) {#ResourceId-OriginalResourceIdPatch(jdeolive)}
+Original ResourceId Patch (jdeolive) 
 ------------------------------------
 
 ![](attachments/227051928/227147999.png)
@@ -480,7 +480,7 @@ ResourceId resourceId = factory.resourceId(fid, featureVersion, previousRid, ver
 
 
 
-Just use FeatureId (jody) {#ResourceId-JustuseFeatureId(jody)}
+Just use FeatureId (jody) 
 -------------------------
 
 ![](attachments/227051928/227148000.png)
@@ -664,7 +664,7 @@ into ChangeSets:
 
 
 
-Clean Data / Query Split (groldan) {#ResourceId-CleanData/QuerySplit(groldan)}
+Clean Data / Query Split (groldan) 
 ----------------------------------
 
 Gabriel has proposed a clean split between:
@@ -766,7 +766,7 @@ Grabbing the history for an area::
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

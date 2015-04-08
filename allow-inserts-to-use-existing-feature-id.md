@@ -17,7 +17,7 @@ Tagline:
 Insert using existing FIDs
 
 
-Description {#AllowinsertstouseexistingfeatureID-Description}
+Description 
 ===========
 
 GeoTools data stores always generate a new feature id when a new feature is being inserted. In some
@@ -94,7 +94,7 @@ Implementation wise the JDBC data stores and the property data store will be mod
 [GEOT-3120](http://jira.codehaus.org/browse/GEOT-3120) contains a full working patch to implement
 the above.
 
-Status {#AllowinsertstouseexistingfeatureID-Status}
+Status 
 ======
 
 This proposal has been implemented
@@ -110,10 +110,10 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Usage example {#AllowinsertstouseexistingfeatureID-Usageexample}
+Usage example 
 -------------
 
-### AFTER {#AllowinsertstouseexistingfeatureID-AFTER}
+### AFTER 
 
 The following unit tests shows checking for `USE_EXISTING_FID` hint support and asking the FID to be
 used during insertion.
@@ -164,7 +164,7 @@ public void testAddFeaturesUseExisting() throws IOException {
 
 
 
-Documentation Changes {#AllowinsertstouseexistingfeatureID-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 The following page already documents the above (as modified by Jody):

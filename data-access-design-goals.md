@@ -12,13 +12,13 @@ Goals:
 -   Admit to Reality: something like FeatureReader and FeatureWriter exist; make them available even
     if it does not fit with some grand vision
 
-Consistent Approach {#DataAccessDesignGoals-ConsistentApproach}
+Consistent Approach 
 -------------------
 
 We would like all of our data access interfaces to have a similar approach and operate in a similar
 style.
 
-#### An Interface to Represent the Service {#DataAccessDesignGoals-AnInterfacetoRepresenttheService}
+#### An Interface to Represent the Service 
 
 An interface should be defined to represent the service being offered. To be consistent with the
 info proposal it should have the following methods (by convention).
@@ -41,7 +41,7 @@ getInfo(Name): ResourceInfo
 describe the contents
 
 
-#### Explicit Methods to Access Resources {#DataAccessDesignGoals-ExplicitMethodstoAccessResources}
+#### Explicit Methods to Access Resources 
 
 There should be explicit methods to access the resources served up by the service; if the service
 offers multiple levels of support then several methods may be needed.
@@ -67,7 +67,7 @@ GetFeatureLocking( Name ): FeatureLocking
 With methods based on optional locking support
 
 
-#### Allow for Multiple Services {#DataAccessDesignGoals-AllowforMultipleServices}
+#### Allow for Multiple Services 
 
 As an example ArcGridAccess could implement:
 

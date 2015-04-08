@@ -41,7 +41,7 @@ Children:
 
 
 
-Description {#EfficientsupportformultiplecoveragesinGridCoverageReader-Description}
+Description 
 ===========
 
 The current implementation status of the GridCoveargeReader normally associates a single reader with
@@ -98,7 +98,7 @@ implementation of **AbstractGridCoverage2DReader **will be changed so that impl
 current API won't be affected by the change, but allowing new multi-coverage readers to get full
 benefit from the new API
 
-### An outlook into the future {#EfficientsupportformultiplecoveragesinGridCoverageReader-Anoutlookintothefuture}
+### An outlook into the future 
 
 This work is meant as a stepping stone to allow a smooth transition between old style coverage APIs
 (based on current GridCoverageReader which doesn't have proper logic to deal with time/elevation
@@ -116,7 +116,7 @@ wrapped in the GridCoverage2DReader one, and that similarly old implementations 
 the new one, allowing for a period of transition between the two programming styles.
 
 
-Status {#EfficientsupportformultiplecoveragesinGridCoverageReader-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -131,7 +131,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) è1
 
-Tasks {#EfficientsupportformultiplecoveragesinGridCoverageReader-Tasks}
+Tasks 
 =====
 
 
@@ -168,7 +168,7 @@ volunteer needed
         style="color: rgb(0,0,0);">AbstractGridCoverage2DReader)</span> 
     -   Make up an example on how to access more than one coverage
 
-GridCoverageReader {#EfficientsupportformultiplecoveragesinGridCoverageReader-GridCoverageReader}
+GridCoverageReader 
 ------------------
 
 BEFORE:
@@ -377,7 +377,7 @@ public interface GridCoverageReader {
 
 
 
-GridCoverage2DReader (new interface extending GridCoverageReader) {#EfficientsupportformultiplecoveragesinGridCoverageReader-GridCoverage2DReader(newinterfaceextendingGridCoverageReader)}
+GridCoverage2DReader (new interface extending GridCoverageReader) 
 -----------------------------------------------------------------
 
 
@@ -634,10 +634,10 @@ public interface GridCoverage2DReader extends GridCoverageReader {
 
 
 
-Default implementation changes {#EfficientsupportformultiplecoveragesinGridCoverageReader-Defaultimplementationchanges}
+Default implementation changes 
 ==============================
 
-AbstractGridCoverage2DReader {#EfficientsupportformultiplecoveragesinGridCoverageReader-AbstractGridCoverage2DReader}
+AbstractGridCoverage2DReader 
 ----------------------------
 
 BEFORE:
@@ -790,7 +790,7 @@ public String[] getMetadataValue(final String coverageName, final String name) {
 
 
 
-Code Examples {#EfficientsupportformultiplecoveragesinGridCoverageReader-CodeExamples}
+Code Examples 
 -------------
 
 BEFORE:
@@ -845,7 +845,7 @@ public void testMultipleCoverageReader() {
 
 
 
-Documentation Changes {#EfficientsupportformultiplecoveragesinGridCoverageReader-DocumentationChanges}
+Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*

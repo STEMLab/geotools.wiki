@@ -35,7 +35,7 @@ Implement RasterSymbolizer support for the GeoTools rendering system.
 -   [Tasks](#RasterSymbolizersupport-Tasks)
 
 
-Discussion {#RasterSymbolizersupport-Discussion}
+Discussion 
 ==========
 
 **RasterSymbolizer** defines a set of rules on how the client can instruct the renderer to create a
@@ -44,7 +44,7 @@ consequently on raster data, like band selection, recolor, contrast enhancement 
 1.1](http://www.opengeospatial.org/standards/symbol) and [SLD
 1.0](http://portal.opengeospatial.org/files/?artifact_id=1188) 1.0 for reference).
 
-The Current Situation {#RasterSymbolizersupport-TheCurrentSituation}
+The Current Situation 
 ---------------------
 
 The actual GeoTools SLD Raster Symbolizer implementation is rather poor and takes in account a very
@@ -59,7 +59,7 @@ Categories for the Coverage. Obviously, this approach only takes into account 
 operation, also the result is not guaranted for all the cases, due to the fact that an input
 coverage may have no categories at all hence the recolorCoverage method may fail.
 
-The Proposed Implementation {#RasterSymbolizersupport-TheProposedImplementation}
+The Proposed Implementation 
 ---------------------------
 
 We describe here the approach we have followed to improve support for the RasterSymbolizer.
@@ -112,7 +112,7 @@ as an image.\
 
 Note that [javadoc](attachments/73302189/79462425.zip)s  for this work are attached.
 
-Tests and Code Coverage  {#RasterSymbolizersupport-TestsandCodeCoverage}
+Tests and Code Coverage  
 ------------------------
 
 As shown by the picture below particular care has been put on testing the provided capabilities.
@@ -121,13 +121,13 @@ suggestions from the community we cannot guarantee to be 100% bug free (click to
 
 ![](attachments/73302189/79462421.png)
 
-Usage {#RasterSymbolizersupport-Usage}
+Usage 
 -----
 
 From the user point of view, the Raster Symbolizer intervention support is fully transparent since
 it is hidden within the GridCoverageRender. Let's show some example how usage.
 
-### Symbolizing Sea Bottom Data {#RasterSymbolizersupport-SymbolizingSeaBottomData}
+### Symbolizing Sea Bottom Data 
 
 The following code provides an example of applying raster symbolizer on a sea bottom coverage
 through parsing of an SLD file.
@@ -212,7 +212,7 @@ Symbolized Image
 ![](attachments/73302189/73400349.png)
 
 
-### Applying SLD to DEM data {#RasterSymbolizersupport-ApplyingSLDtoDEMdata}
+### Applying SLD to DEM data 
 
 The SLD used:
 
@@ -285,7 +285,7 @@ http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd?" version="1.0.0"
 ![](attachments/73302189/73400352.png)
 
 
-### An example using an input ASCII-Grid file produced by the SWAN processing {#RasterSymbolizersupport-AnexampleusinganinputASCII-GridfileproducedbytheSWANprocessing}
+### An example using an input ASCII-Grid file produced by the SWAN processing 
 
 A snippet of the original file:
 
@@ -409,7 +409,7 @@ Portrayal using an& SLD with Color Map and Gray Channel selection
 Sample output:\
  ![](attachments/73302189/73400357.png)
 
-Final Remarks {#RasterSymbolizersupport-FinalRemarks}
+Final Remarks 
 -------------
 
 The proposed approach should be backward compatible, since it does not require any kind of intrusive
@@ -418,7 +418,7 @@ class.The diagram depicted at the beginning of the document will change as shown
 
 ![](attachments/73302189/73400332.png)
 
-Status {#RasterSymbolizersupport-Status}
+Status 
 ======
 
 Actually the Raster Symbolizer stuff presented here, is implemented on the GeoTools 2.4.x-RS branch.
@@ -437,7 +437,7 @@ Voting has not started yet:
 
 -   Chris Holmes
 
-Tasks {#RasterSymbolizersupport-Tasks}
+Tasks 
 =====
 
 
@@ -472,7 +472,7 @@ volunteer needed
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

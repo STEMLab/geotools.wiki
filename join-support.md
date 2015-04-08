@@ -37,7 +37,7 @@ Children:
 
 
 
-Description {#JoinSupport-Description}
+Description 
 ===========
 
 Joins are a powerful construct for analyzing relationships among datasets. In the geo domain it gets
@@ -51,7 +51,7 @@ historically has been driven in part by requirements of WFS. Joins are the lates
 
 This proposal is to enhance the existing Query api to support joins.
 
-Join Model {#JoinSupport-JoinModel}
+Join Model 
 ----------
 
 A join query consists of a single query object, like in a non join query, and multiple join objects.
@@ -138,7 +138,7 @@ The above join illustrates the use of an "alias". Both the Park and Lake feature
 attribute named "geom". That makes any comparison between the two ambiguous. Therefore we must use
 an alias for the joined feature type and use it to qualify the property name in the join filter.
 
-Returned Feature Schema {#JoinSupport-ReturnedFeatureSchema}
+Returned Feature Schema 
 -----------------------
 
 The response to a join query are features with the following structure. The feature contains all the
@@ -166,7 +166,7 @@ Park(geom:Polygon, name:String, l:SimpleFeature, POI:SimpleFeature)
 
 
 
-Status {#JoinSupport-Status}
+Status 
 ======
 
 This proposal is completed.
@@ -181,7 +181,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#JoinSupport-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -217,17 +217,17 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes {#JoinSupport-APIChanges}
+API Changes 
 ===========
 
-Join {#JoinSupport-Join}
+Join 
 ----
 
 A new
 [Join](https://github.com/jdeolive/geotools/blob/joins/modules/library/api/src/main/java/org/geotools/data/Join.java)
 class is added.
 
-Query {#JoinSupport-Query}
+Query 
 -----
 
 The `Query` class is modified with a list of `Join`.
@@ -246,7 +246,7 @@ public class Query {
 
 
 
-QueryCapabilities {#JoinSupport-QueryCapabilities}
+QueryCapabilities 
 -----------------
 
 The `QueryCapabilities` class is modified with a new method `isJoiningSupports()`.
@@ -265,7 +265,7 @@ public class QueryCapabilities {
 
 
 
-Documentation Changes {#JoinSupport-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*
@@ -276,7 +276,7 @@ Documentation Changes {#JoinSupport-DocumentationChanges}
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -1,5 +1,5 @@
 
-Ideas {#EventsforStyles-Ideas}
+Ideas 
 =====
 
 Right now it is very hard to track changes that are made to objects in a style tree. There are a
@@ -11,7 +11,7 @@ unique objects and simplifying the addition of a style system\
  3) Leave everything as it is but use crazy dynamic proxy code to add events into the existing
 structure.
 
-First Attempt! {#EventsforStyles-FirstAttempt!}
+First Attempt! 
 --------------
 
 James - My current approch is No 3). It may not be the best (2 probably is) but is easy to implement
@@ -24,10 +24,10 @@ performance. Details to follow...
 Jody - your branch was amsuing (he made a DynamicProxy that added PropertyChange events to every set
 method)!
 
-Second Attempt! Success {#EventsforStyles-SecondAttempt!Success}
+Second Attempt! Success 
 -----------------------
 
-### Problems {#EventsforStyles-Problems}
+### Problems 
 
 Before we could even start we ran into a number of problems:
 
@@ -37,7 +37,7 @@ Before we could even start we ran into a number of problems:
 -   Requests for Custom Hacks (like TextSymbolizer.getGraphic() ) needed to be out of the way of SLD
     conformant interfaces
 
-#### Style Interface/Factory/FactoryFinder {#EventsforStyles-StyleInterface/Factory/FactoryFinder}
+#### Style Interface/Factory/FactoryFinder 
 
 This was a simple mistake of the undone kind, everything is set up as expected now.
 
@@ -60,7 +60,7 @@ TODO:
 -   FactoryFinder uses direct cut and paste of previous code, should be updated with respect to non
     depricated code from referencing
 
-#### Exploring Support for multiple versions {#EventsforStyles-ExploringSupportformultipleversions}
+#### Exploring Support for multiple versions 
 
 Wrote an article on supporting multiple versions:
 
@@ -113,7 +113,7 @@ TODO:
 -   enquire about move to lists
 -   Ask GeoAPI to rollback to SLD 1.0 support?
 
-#### Requests for Custom Hacks {#EventsforStyles-RequestsforCustomHacks}
+#### Requests for Custom Hacks 
 
 This is a related problem to that above, but we can have more success because\
  no interaction with GeoAPI is needed.
@@ -129,7 +129,7 @@ This is a related problem to that above, but we can have more success because\
 
 This is consistent w/ Java use, interested Renderers can use an instanceof check and a cast.
 
-### Events! {#EventsforStyles-Events!}
+### Events! 
 
 We grabbed the even system from Catalog and made a copy, changing everything over to Style.\
  StyleLayerDescritor has the add/remove listener code. It has a event system suitable to changes\

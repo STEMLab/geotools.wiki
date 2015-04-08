@@ -108,7 +108,7 @@ Review
 :white_check_mark: okay :warning:
 work in progress :no_entry: work stopped
 
-Quickstart {#GeoSpatialforJavaTutorial-Quickstart}
+Quickstart 
 ==========
 
 API changes:
@@ -119,12 +119,12 @@ API changes:
     layer with a crs provided)
 -   Allowed addLayer to take a null Style; a default will be created based on feature type
 
-NetBeans Quickstart {#GeoSpatialforJavaTutorial-NetBeansQuickstart}
+NetBeans Quickstart 
 -------------------
 
 Covers setting up with jars from geotools download; and using maven.
 
-Eclipse Quickstart {#GeoSpatialforJavaTutorial-EclipseQuickstart}
+Eclipse Quickstart 
 ------------------
 
 Covers setting up with jars from geotools download; and using command line maven.
@@ -132,7 +132,7 @@ Covers setting up with jars from geotools download; and using command line maven
 Goals - get something on screen quickly with the minimum number of lines of code. We have taken a
 minimal "shapelab"
 
-CSV2SHP {#GeoSpatialforJavaTutorial-CSV2SHP}
+CSV2SHP 
 =======
 
 This is now out second example; and the first introduction to Feature and FeatureType. This is now a
@@ -143,7 +143,7 @@ understand the data model when building things up that you created yourself.
 
 This is also nice in that they can use the Quickstart to view the results of their CSV2SHP run.
 
-Filter Lab {#GeoSpatialforJavaTutorial-FilterLab}
+Filter Lab 
 ==========
 
 Formall "PostGIS lab" we really want to focus on typing in CQL expressions and seeing the result in
@@ -151,7 +151,7 @@ a table.
 
 We will also introduce "connection parameters" and go through changing from a shapefile to postgis.
 
-GeometryCRS {#GeoSpatialforJavaTutorial-GeometryCRS}
+GeometryCRS 
 ===========
 
 A quick and easy visual for CRS; idea is to open up the BC dataset; and modify the CRS of the
@@ -159,20 +159,20 @@ MapContext. The idea is to show what a CRS does.
 
 The example has been extended to export a shapefile showing how to process a geometry.
 
-ImageLab {#GeoSpatialforJavaTutorial-ImageLab}
+ImageLab 
 ========
 
 Go through map context and add:
 
 -   raster geotiff or world+image
 
-Bonus: WMS Layer {#GeoSpatialforJavaTutorial-Bonus:WMSLayer}
+Bonus: WMS Layer 
 ----------------
 
 Add WMS layer. For first cut we will just show the api that is involved; or provide a small code
 snippet.
 
-Style {#GeoSpatialforJavaTutorial-Style}
+Style 
 =====
 
 Set up a map context with 1) raster base map 2) countries shapefile.
@@ -185,7 +185,7 @@ Go through a series of exercise with Style covering:
 -   text symbolizer for labels
 -   raster symbolizer to gray scale the background
 
-Bonus: SelectionDemo {#GeoSpatialforJavaTutorial-Bonus:SelectionDemo}
+Bonus: SelectionDemo 
 --------------------
 
 Bring it all together and click on a map location to dynamically create a style showing the

@@ -1,5 +1,5 @@
 
-Description {#ExtendedReleaseSchedule-Description}
+Description 
 ===========
 
 Change to the release schedule:
@@ -96,7 +96,7 @@ There is a google doc with [alternate
 scheduled](https://docs.google.com/spreadsheet/ccc?key=0Aq3GF1EnUyHEdE9sVG54VzFpWHpXMmNlNkV0QjZVblE&usp=sharing)that
 were considered. The above schedule was the easiest to understand.
 
-Status {#ExtendedReleaseSchedule-Status}
+Status 
 ======
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
@@ -107,7 +107,7 @@ Status {#ExtendedReleaseSchedule-Status}
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#ExtendedReleaseSchedule-Tasks}
+Tasks 
 =====
 
 1.  Update developers guide release procedure

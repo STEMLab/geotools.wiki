@@ -18,7 +18,7 @@ Do you know where your geometry is?
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#GeomeryFactoryFinderProposal-Description}
+Description 
 -----------
 
 We now have two implementations of ISO19107 Geometry interfaces, and we need to add a FactoryFinder
@@ -37,7 +37,7 @@ such, it will not break or disrupt other modules on trunk.
      An unsupported module donated by SYS Technologies, this work remained on a branch for years and
     is now available as as beta software.
 
-#### Status {#GeomeryFactoryFinderProposal-Status}
+#### Status 
 
 
 
@@ -59,7 +59,7 @@ Voting is open:
 
 
 
-API Changes {#GeomeryFactoryFinderProposal-APIChanges}
+API Changes 
 -----------
 
 To make GeometryFactory instances available in GeoTools we need a "Factory Finder":
@@ -105,7 +105,7 @@ as you go, it will look up the correct factory implementations as needed. Please
 GeometryBuilder cannot implement the Factory interfaces directly (as builders are not stateless or
 threadsafe).
 
-#### Code Example {#GeomeryFactoryFinderProposal-CodeExample}
+#### Code Example 
 
 
 
@@ -122,7 +122,7 @@ Point point2 = build.createPoint( 48.44, -123.37 );
 
 
 
-Documentation Changes {#GeomeryFactoryFinderProposal-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

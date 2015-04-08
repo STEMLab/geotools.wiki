@@ -1,11 +1,11 @@
 
-A small step on the long road to internal use of GeoAPI Filters {#SQLEncoderUpgradetoGeoAPIFilters-AsmallsteponthelongroadtointernaluseofGeoAPIFilters}
+A small step on the long road to internal use of GeoAPI Filters 
 ---------------------------------------------------------------
 
 There's a long road to internally using GeoAPI filters rather than Geotools filters. This is just a
 little piece of the work.\
 
-#### My motivation: {#SQLEncoderUpgradetoGeoAPIFilters-Mymotivation:}
+#### My motivation: 
 
 I was itching to get the ArcSDE datastore plugin moved completely off of the "old" filters and
 completely onto the "new" filters.\
@@ -20,7 +20,7 @@ In order to complete this work I had to make two non-trivial decisions that I'd 
 interested parties (particularly the main and jdbc module maintainers: jody and cory!) Currently all
 tests pass and I'm synced to the latest svn revision with no conflicts.
 
-### Current status: {#SQLEncoderUpgradetoGeoAPIFilters-Currentstatus:}
+### Current status: 
 
 Items need to be completed in descending order.
 
@@ -53,7 +53,7 @@ the old SQLUnpacker or SQLEncoder classes and either:
 -   Bugging the maintainer to change it
 -   Changing it myself it it's not maintained (in unsupported)
 
-### Cleaning up SQLEncoder {#SQLEncoderUpgradetoGeoAPIFilters-CleaningupSQLEncoder}
+### Cleaning up SQLEncoder 
 
 Trying to clean up SQLEncoder.java turned out to be a bad idea. There are many datastore plugins
 which subclass this class as a way of getting easy filter-\>SQL encoding support, plus a few
@@ -127,12 +127,12 @@ is living in org.geotools.data.jdbc good enough/better?
 After creating and testing this new class, I then ported the SQLEncoderSDE over to use the new
 class, and everything works great with 100% "new" filters.
 
-### Move from SQLUnpacker to PostPreProcessFilterSplittingVisitor {#SQLEncoderUpgradetoGeoAPIFilters-MovefromSQLUnpackertoPostPreProcessFilterSplittingVisitor}
+### Move from SQLUnpacker to PostPreProcessFilterSplittingVisitor 
 
 Moving from SQLUnpacker to PostPreProcessFilterSplittingVisitor is fairly painless, once you've
 figured out how PPPFSV works. I ported PPPFSV to use the new filters, and it works just fine now.
 
-### The problem of FilterCapabilities {#SQLEncoderUpgradetoGeoAPIFilters-TheproblemofFilterCapabilities}
+### The problem of FilterCapabilities 
 
 FilterCapabilities now represents two things. It represents the capabilites of a filter as expressed
 with **old** filters, and the capabilities of a filter as expressed with **new** filters. This means
@@ -165,7 +165,7 @@ Jody's comment:\
 things (and may need to revise the interfaces - justin already ran into some limitations around
 Function?).'
 
-### A list of files changed and the nature of the changes {#SQLEncoderUpgradetoGeoAPIFilters-Alistoffileschangedandthenatureofthechanges}
+### A list of files changed and the nature of the changes 
 
 deprecation:\
  Index: modules/library/jdbc/src/main/java/org/geotools/filter/SQLEncoder.java\

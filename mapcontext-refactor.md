@@ -46,7 +46,7 @@ Children:
 
 
 
-Summary {#MapContextRefactor-Summary}
+Summary 
 =======
 
 MapContext and MapLayer have really grown over time - and in some cases have diverged from their
@@ -75,7 +75,7 @@ Over the course of the proposal MapContext and DefaultMapContext were also re-fa
 This proposal does not break any existing API; it provides a safe migration path forward (and like
 the Query proposal) makes use of classes directly for a simplified experience.
 
-Status {#MapContextRefactor-Status}
+Status 
 ======
 
 This proposal is ready for voting; initial commit targeted for Sunday June 12th.
@@ -91,7 +91,7 @@ Voting has not started yet:
 -   +1 [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
 -   +0 [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#MapContextRefactor-Tasks}
+Tasks 
 -----
 
 
@@ -157,12 +157,12 @@ Related activities:
 -   :warning: Update gt-swing code to take advantage of new
     classes
 
-Documentation Changes {#MapContextRefactor-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   Target for sphinx documentation
 
-History and Motivation {#MapContextRefactor-HistoryandMotivation}
+History and Motivation 
 ======================
 
 The MapContext (and MapLayer) classes are the last on [Jody
@@ -250,12 +250,12 @@ Notes:
 -   The OSGeo Foundation **standards** list is coming up with OWS Context conventions for more then
     just OGC services (WMS-C, Google Maps etc...)
 
-Proposal {#MapContextRefactor-Proposal}
+Proposal 
 ========
 
 So the proposal is pretty straight forward; a one two punch.
 
-MapLayer to Layer {#MapContextRefactor-MapLayertoLayer}
+MapLayer to Layer 
 -----------------
 
 Here is a plan to tame map layer; while not breaking any existing client code:
@@ -294,7 +294,7 @@ Notes:
 -   New code examples will use the concrete classes directly; however DefaultMapLayer constructors
     will still function
 
-### Planning for DirectLayer {#MapContextRefactor-PlanningforDirectLayer}
+### Planning for DirectLayer 
 
 1.  We can now introduce the concept of "DirectLayer" that is a layer that is responsible for its
     own paint method
@@ -304,7 +304,7 @@ Notes:
 2.  Other concrete Layers
     -   TileSet layers (provided by WMS-C or WMTS etc...)
 
-DefaultMapContext to MapContent {#MapContextRefactor-DefaultMapContexttoMapContent}
+DefaultMapContext to MapContent 
 -------------------------------
 
 Not a lot of thought needed on this one; the Interface/Class has grown over time and can be cut
@@ -322,7 +322,7 @@ back:
 I would like to move to an abstract class here; I can make DefaultMapContext extend it so that there
 is no code breakage.
 
-Discussion and Ideas {#MapContextRefactor-DiscussionandIdeas}
+Discussion and Ideas 
 --------------------
 
 Andrea had a number of ideas, but I could not keep track of them all:
@@ -365,7 +365,7 @@ Use of dispose()
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

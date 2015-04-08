@@ -5,7 +5,7 @@ Related pages:
 
 Disscussion goes here:
 
-Bring back FeatureCollection! {#BringBackFeatureCollection-BringbackFeatureCollection!}
+Bring back FeatureCollection! 
 =============================
 
 Abstract:\

@@ -66,10 +66,10 @@ Content:
 
 
 
-Description {#GraduatefromOSGeo-Description}
+Description 
 ===========
 
-2008 {#GraduatefromOSGeo-2008}
+2008 
 ----
 
 The board has met and approved a letter for us to sign:
@@ -80,7 +80,7 @@ GeoTools IRC Meeting of January 21, 2008 accepted this document and made the dec
 After email discussion, [Jody Garnett](https://github.com/jodygarnett) made the decision to
 require new contributors to sign this document prior to handing out svn access.
 
-2007 {#GraduatefromOSGeo-2007}
+2007 
 ----
 
 Adrian Custer's work leading up to this proposal is found here: [Geotools Legal
@@ -100,7 +100,7 @@ We have received conflicting advice from different board members (along the foll
     contacting all the developers; and the record of the developers is to be found in version
     control.
 
-2006 {#GraduatefromOSGeo-2006}
+2006 
 ----
 
 The providence review of all the files has previously been done to identify the origin and license
@@ -112,7 +112,7 @@ working assumption was that the new headers would all assign copyright, at least
 Open Source Geospatial Foundation. As part of this change, it was assumed that many developers would
 sign a document formally assigning the contributor's copyright over to OSGeo.
 
-Status {#GraduatefromOSGeo-Status}
+Status 
 ======
 
 This proposal has been slapped together based on a number of recent irc meetings. Apparently much of
@@ -154,7 +154,7 @@ assumption; we are no longer accepting new contributors until the sign and send 
 agreement. [Adrian Custer](http://docs.codehaus.org/display/~acuster) was kind enough to update the
 developers guide
 
-Tasks {#GraduatefromOSGeo-Tasks}
+Tasks 
 =====
 
 
@@ -179,7 +179,7 @@ lack mandate/funds/time
 volunteer needed
 
 
-Get a Contributors Agreement and Sign it {#GraduatefromOSGeo-GetaContributorsAgreementandSignit}
+Get a Contributors Agreement and Sign it 
 ----------------------------------------
 
 1.  :white_check_mark: acuster: Attend November 2nd [OSGeo Board
@@ -208,7 +208,7 @@ Get a Contributors Agreement and Sign it {#GraduatefromOSGeo-GetaContributorsAgr
     -   Some members have asked for more time, we will check with osgeo central just before
         graduation and do a final cut
 
-Update Headers {#GraduatefromOSGeo-UpdateHeaders}
+Update Headers 
 --------------
 
 1.  module maintainers: update header as shown
@@ -228,7 +228,7 @@ Update Headers {#GraduatefromOSGeo-UpdateHeaders}
 It would make sense to refresh the providence review at this time; basically a manual sanity check
 of header information. Particularly important for new modules listed above.
 
-Out of Scope - Update License {#GraduatefromOSGeo-OutofScope-UpdateLicense}
+Out of Scope - Update License 
 -----------------------------
 
 We are only worried about OSGeo Graduation (signing the contributors agreement and updating our
@@ -236,10 +236,10 @@ headers by hand as part of a providence review). Changing license to LGPL3 is ou
 update our license in the future chances are we can do it with a search and replace (something that
 is not an option here).
 
-API Changes {#GraduatefromOSGeo-APIChanges}
+API Changes 
 ===========
 
-Updating a Normal Header {#GraduatefromOSGeo-UpdatingaNormalHeader}
+Updating a Normal Header 
 ------------------------
 
 Normal Headers are a mix of boiler plate, initial (c) holders and some license information.
@@ -250,7 +250,7 @@ Normal Headers are a mix of boiler plate, initial (c) holders and some license i
 2.  Add a line to the review.txt file saying the package name and that you updated headers
 3.  Update the review.txt file with your name and the date (so we don't duplicate work)
 
-### BEFORE {#GraduatefromOSGeo-BEFORE}
+### BEFORE 
 
 
 
@@ -276,7 +276,7 @@ package org.geotools.catalog;
 
 
 
-### AFTER {#GraduatefromOSGeo-AFTER}
+### AFTER 
 
 
 
@@ -302,7 +302,7 @@ package org.geotools.catalog;
 
 
 
-Updating an Empty Header {#GraduatefromOSGeo-UpdatinganEmptyHeader}
+Updating an Empty Header 
 ------------------------
 
 Empty Headers are something that was probably just added to the library
@@ -313,7 +313,7 @@ Empty Headers are something that was probably just added to the library
     as containing new files
 3.  Update the review.txt file with your name and the date (so we don't duplicate work)
 
-### BEFORE {#GraduatefromOSGeo-BEFORE.1}
+### BEFORE 
 
 
 
@@ -323,7 +323,7 @@ package org.geotools.demo.example;
 
 
 
-### AFTER {#GraduatefromOSGeo-AFTER.1}
+### AFTER 
 
 
 
@@ -350,7 +350,7 @@ package org.geotools.demo.example;
 
 
 
-Updating Something Odd {#GraduatefromOSGeo-UpdatingSomethingOdd}
+Updating Something Odd 
 ----------------------
 
 Something Odd is usuall one of three things:
@@ -372,7 +372,7 @@ Once again:
 If the license really does not work (ie is non open source), down check the entire module and strip
 it from the pom.xml build.
 
-### BEFORE {#GraduatefromOSGeo-BEFORE.2}
+### BEFORE 
 
 
 
@@ -422,7 +422,7 @@ it from the pom.xml build.
 
 
 
-### AFTER {#GraduatefromOSGeo-AFTER.2}
+### AFTER 
 
 
 
@@ -473,7 +473,7 @@ package org.geotools.feature;
 
 
 
-Documentation Changes {#GraduatefromOSGeo-DocumentationChanges}
+Documentation Changes 
 =====================
 
 Please list the pages effected by this proposal.

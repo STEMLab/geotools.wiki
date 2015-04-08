@@ -38,7 +38,7 @@ Children:
 
 
 
-Description {#Colorblendingandcompositing-Description}
+Description 
 ===========
 
 <span style="color: rgb(0,0,0);">This technical proposal discusses the addition of **color
@@ -152,7 +152,7 @@ value</span></span></span>
 
 
 
-<span style="color: rgb(0,0,0);">Exposing blending and compositing in SLD</span><span style="color: rgb(0,0,0);"> </span> {#Colorblendingandcompositing-ExposingblendingandcompositinginSLD}
+<span style="color: rgb(0,0,0);">Exposing blending and compositing in SLD</span><span style="color: rgb(0,0,0);"> </span> 
 -------------------------------------------------------------------------------------------------------------------------
 
 <span style="color: rgb(0,0,0);">At the SLD level the compositing operation will be exposed either
@@ -204,7 +204,7 @@ symbolizer specific one.</span>
 
     </FeatureTypeStyle>  
 
-<span style="color: rgb(0,0,0);">Exposing blending and compositing in CSS</span> {#Colorblendingandcompositing-ExposingblendingandcompositinginCSS}
+<span style="color: rgb(0,0,0);">Exposing blending and compositing in CSS</span> 
 --------------------------------------------------------------------------------
 
 <span style="color: rgb(0,0,0);">The gt-css CSS syntax will be extended to support compositing at
@@ -223,7 +223,7 @@ exception of the raster case):</span>
 global "composite" property will be used instead.</span>
 
 
-<span style="color: rgb(0,0,0);">Implementing the new blending Composite objects</span> {#Colorblendingandcompositing-ImplementingthenewblendingCompositeobjects}
+<span style="color: rgb(0,0,0);">Implementing the new blending Composite objects</span> 
 ---------------------------------------------------------------------------------------
 
 <div>
@@ -283,7 +283,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Colorblendingandcompositing-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -319,10 +319,10 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes {#Colorblendingandcompositing-APIChanges}
+API Changes 
 ===========
 
-Filter {#Colorblendingandcompositing-Filter}
+Filter 
 ------
 
 BEFORE:
@@ -367,7 +367,7 @@ public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
 
 
 
-Documentation Changes {#Colorblendingandcompositing-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *I cannot find documentation pages talking about styling? There is just a very basic tutorial*

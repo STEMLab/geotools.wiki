@@ -43,12 +43,12 @@ Children:
 
 
 
-Description {#SphinxDocumentationProcess-Description}
+Description 
 ===========
 
 This proposal outlines a process for generating and managing project documentation with Sphinx.
 
-Doc Organization {#SphinxDocumentationProcess-DocOrganization}
+Doc Organization 
 ----------------
 
 Documentation will be organized into three categories:
@@ -73,27 +73,27 @@ trunk/
 
 
 
-Doc Generation {#SphinxDocumentationProcess-DocGeneration}
+Doc Generation 
 --------------
 
 The maven build will be updated to build documentation. This will involve having maven invoke the
 sphinx-build utility (through ant). With this building documentation will be no different than
 building a regular module.
 
-Doc Assembly {#SphinxDocumentationProcess-DocAssembly}
+Doc Assembly 
 ------------
 
 The assembly process that produces the bin and src artifacts will be updated. A third assembly will
 be added for the user guide. And potentially a fourth for the developer guide.
 
-Doc Continuous Build {#SphinxDocumentationProcess-DocContinuousBuild}
+Doc Continuous Build 
 --------------------
 
 The hudson server will be updated to build docs continuously in the same manner the rest of the code
 base is built when changes occur. On successful builds the latest version of the documentation will
 be published.
 
-Status {#SphinxDocumentationProcess-Status}
+Status 
 ======
 
 Completed.
@@ -109,7 +109,7 @@ Voting:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#SphinxDocumentationProcess-Tasks}
+Tasks 
 -----
 
 
@@ -141,12 +141,12 @@ volunteer needed
 5.  Modify doc build to push out new website on updates:white_check_mark:
 6.  Port wiki content :white_check_mark:
 
-API Changes {#SphinxDocumentationProcess-APIChanges}
+API Changes 
 -----------
 
 n/a
 
-Documentation Changes {#SphinxDocumentationProcess-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Docs currently living in `web` will be separated and moved into `docs`.

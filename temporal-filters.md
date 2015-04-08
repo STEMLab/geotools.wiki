@@ -43,7 +43,7 @@ Children:
 
 
 
-Description {#TemporalFilters-Description}
+Description 
 ===========
 
 The new version of the filter encoding specification (FES 2.0) adds 14 filter operators for temporal
@@ -209,7 +209,7 @@ AnyInteracts
 The `gt-temporal` module contains classes that implement many of the parts of .... They are used as
 the basis of implementing above operators.
 
-Status {#TemporalFilters-Status}
+Status 
 ======
 
 This proposal is completed.
@@ -222,7 +222,7 @@ This proposal is completed.
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#TemporalFilters-Tasks}
+Tasks 
 =====
 
 
@@ -256,34 +256,34 @@ volunteer needed
     instructions
 7.  jg: Update the user guide sphinx docs and java examples
 
-#### Roll gt-temporal into gt-main {#TemporalFilters-Rollgt-temporalintogt-main}
+#### Roll gt-temporal into gt-main 
 
 Currently the `gt-temporal` module sits standalone and is not used by any existing module. To
 prevent the proliferation of another core module the classes from `gt-temporal` will be rolled into
 `gt-main`.
 
-#### Add temporal filter interfaces to gt-opengis {#TemporalFilters-Addtemporalfilterinterfacestogt-opengis}
+#### Add temporal filter interfaces to gt-opengis 
 
 The existing filter model interfaces are defined in `gt-opengis`. Following suite the new filter
 interfaces will be defined alongside. This involves the core set of interfaces and updates to
 `FilterFactory`, `FilterVisitor`, and `FilterCapabilities`.
 
-#### Implement filter interfaces in gt-main {#TemporalFilters-Implementfilterinterfacesingt-main}
+#### Implement filter interfaces in gt-main 
 
 To compliment the new interfaces. The filter operations will utilize `gt-temporal` classes... most
 notably `TemporalOrder.relativePosition()` which is used to compute the relatioships described above
 between two temporal objects.
 
-#### Update FilterVisitor implementations {#TemporalFilters-UpdateFilterVisitorimplementations}
+#### Update FilterVisitor implementations 
 
 There are a number of filter visitor implementations that require update with the new methods. In
 some cases where temporal constructs are not supported directly or do not apply to the visitor the
 new methods will simply throw `UnsupportdOperationException`.
 
-API Changes {#TemporalFilters-APIChanges}
+API Changes 
 ===========
 
-FilterVisitor {#TemporalFilters-FilterVisitor}
+FilterVisitor 
 -------------
 
 BEFORE:
@@ -315,7 +315,7 @@ FilterVisitor {
 The only breaking change will be the `FilterVisitor` implementations. All other api changes are
 additions.
 
-Documentation Changes {#TemporalFilters-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   Add to the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) to 8.0

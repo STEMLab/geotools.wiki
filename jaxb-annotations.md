@@ -18,7 +18,7 @@ Attachment:
 [jaxb-metadata.xml](attachments/65732610/75038727.xml) (example of marshalled XML)
 
 
-Description {#JAXBannotations-Description}
+Description 
 -----------
 
 Java objects can be binded to XML using annotations. Many frameworks exist and JAXB is one of them.
@@ -47,7 +47,7 @@ to a standard as possible in Java world. We would not support dependencies towar
 frameworks like Hibernate or XStream in core GeoTools library, but JAXB is special because of its
 inclusion in the JDK.
 
-### Why JAXB annotations {#JAXBannotations-WhyJAXBannotations}
+### Why JAXB annotations 
 
 -   JAXB is a JCP standard, bundled in JDK 6 and supported (according JSR-222 member list) by Sun,
     IBM, *etc.* Because of its status, JAXB is expected to be more "well known" than other
@@ -74,13 +74,13 @@ inclusion in the JDK.
     perspectives in the future. A short term APT could be to compare XML binding against the UML
     names declared in GeoAPI interfaces.
 
-### Inconvenient {#JAXBannotations-Inconvenient}
+### Inconvenient 
 
 -   Increase the metadata JAR size for Java 6 users, since the class files are expanded with
     annotations. Adapters also introduce new non-public classes (invisible to users).
 -   Introduce yet an other XML technology in GeoTools.
 
-Java 5 users {#JAXBannotations-Java5users}
+Java 5 users 
 ------------
 
 We will configure the build in such a way that Java 5 users will not be affected. First, we will
@@ -103,14 +103,14 @@ The metadata module will depends on this temporary `gt2-mock-jaxb` module with
 `<scope>provided</scope>`, which implies that this dependency is used for compilation only and do
 not appears in distributed JAR. Other modules will not inherit this dependency.
 
-Java 6 users {#JAXBannotations-Java6users}
+Java 6 users 
 ------------
 
 Everything described in the previous section do **not** apply to Java 6 users. The `gt2-mock-jaxb`
 module is never declared for Java 6 users, and the metadata classes are compiled with the
 annotations bundled in the JDK.
 
-Status {#JAXBannotations-Status}
+Status 
 ------
 
 This proposal was voted on; added to the 2.5.x series - and then withdrawn due to build issues with
@@ -127,7 +127,7 @@ Community support:
 
 -   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
 
-Tasks {#JAXBannotations-Tasks}
+Tasks 
 =====
 
 
@@ -166,13 +166,13 @@ volunteer needed
 6.  :white_check_mark: User document page for the metadata module showing
     how to parse an XML document
 
-Progression state {#JAXBannotations-Progressionstate}
+Progression state 
 -----------------
 
 Proposal completed; and withdrawn since the build was not stable between Java 6 and Java 5 JAXB
 differences.
 
-API Change {#JAXBannotations-APIChange}
+API Change 
 ==========
 
 The API change consists of the addition of annotations only; as such the functionality of the code
@@ -181,7 +181,7 @@ is used by jaxb when marshalling and unmarshalling.
 
 Only implementations are annotated.
 
-BEFORE {#JAXBannotations-BEFORE}
+BEFORE 
 ------
 
 
@@ -209,7 +209,7 @@ public class CitationImpl extends MetadataEntity implements Citation {
 
 
 
-AFTER {#JAXBannotations-AFTER}
+AFTER 
 -----
 
 
@@ -243,7 +243,7 @@ public class CitationImpl extends MetadataEntity implements Citation {
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

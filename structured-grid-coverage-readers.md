@@ -38,10 +38,10 @@ Children:
 
 
 
-Description {#Structuredgridcoveragereaders-Description}
+Description 
 ===========
 
-#### Exposing structure {#Structuredgridcoveragereaders-Exposingstructure}
+#### Exposing structure 
 
 The current grid coverage API is based on the idea of a coverage reader containing a single
 coverage, which can be, according to the read parameters, subsetted, rescaled, eventually
@@ -74,7 +74,7 @@ the inner structure of a mosaic and allows the caller to work against the single
 it).
 
 
-#### Allowing granule addition/removal {#Structuredgridcoveragereaders-Allowinggranuleaddition/removal}
+#### Allowing granule addition/removal 
 
 <div>
 
@@ -118,7 +118,7 @@ batches of times and elevation, and the mosaic exposes the same three coverages,
 the bits and pieces are split among various source NetCDF files.
 
 
-#### Implementation {#Structuredgridcoveragereaders-Implementation}
+#### Implementation 
 
 <div>
 
@@ -154,7 +154,7 @@ Voting has not started yet:
 
  
 
-Tasks {#Structuredgridcoveragereaders-Tasks}
+Tasks 
 =====
 
  
@@ -194,10 +194,10 @@ volunteer needed
     -   <http://docs.geotools.org/latest/userguide/library/coverage/mosaic.html> (code example)
     -   NetCDF page with code example
 
-API Changes {#Structuredgridcoveragereaders-APIChanges}
+API Changes 
 ===========
 
-StructuredCoverageGridReader {#Structuredgridcoveragereaders-StructuredCoverageGridReader}
+StructuredCoverageGridReader 
 ----------------------------
 
  
@@ -323,7 +323,7 @@ public interface DimensionDescriptor {
 
 
 
-GranuleSource {#Structuredgridcoveragereaders-GranuleSource}
+GranuleSource 
 -------------
 
  
@@ -377,7 +377,7 @@ public interface GranuleSource {
 
 
 
-GranuleStore {#Structuredgridcoveragereaders-GranuleStore}
+GranuleStore 
 ------------
 
 AFTER:
@@ -459,7 +459,7 @@ public interface GranuleStore extends GranuleSource {
 
 
 
-Documentation changes {#Structuredgridcoveragereaders-Documentationchanges}
+Documentation changes 
 =====================
 
 <div>

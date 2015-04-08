@@ -18,7 +18,7 @@ Publish / Find / Bind for EPSG Authority
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#DataSourceHintforEPSG-Description}
+Description 
 -----------
 
 Use of an EPSG Authority implementation in a Java EE container.
@@ -26,7 +26,7 @@ Use of an EPSG Authority implementation in a Java EE container.
 -   Need to supply a Hint that an EPSG Authority can use to look up a DataSource using JNDI
 -   Create seperate EPSGAuthorityFactory for this use
 
-#### Status {#DataSourceHintforEPSG-Status}
+#### Status 
 
 Initial research completed [J2EE and Connection
 Pools](http://docs.codehaus.org/display/GEOTOOLS/J2EE+and+Connection+Pools), this first proposal
@@ -55,7 +55,7 @@ supported</span>
 
 
 
-#### Resources {#DataSourceHintforEPSG-Resources}
+#### Resources 
 
 
 
@@ -100,7 +100,7 @@ File description
 
 
 
-Tasks {#DataSourceHintforEPSG-Tasks}
+Tasks 
 -----
 
 
@@ -183,7 +183,7 @@ verify user documentation
 include in release
 
 
-API Changes {#DataSourceHintforEPSG-APIChanges}
+API Changes 
 -----------
 
 Before this change GeoTools relies on a javadoc comment - to wit: use of the the hard coded JNDI
@@ -209,7 +209,7 @@ class Hints {
 
 
 
-#### BEFORE {#DataSourceHintforEPSG-BEFORE}
+#### BEFORE 
 
 This functionality was based on a documented behaviour - previously the JDBC EPSG Authority
 implementations would be connected based on:
@@ -230,7 +230,7 @@ public CoordinateReferenceSystem acquireCRS(){
 For the above to work only a single epsg authority plugin is allowed to be on the class path, for
 example "epsg-postgres".
 
-#### AFTER {#DataSourceHintforEPSG-AFTER}
+#### AFTER 
 
 We expect the following to work regardless of which epsg authority plugins are included on the
 classpath.
@@ -256,7 +256,7 @@ public CoordinateReferenceSystem acquireCRS(){
 
 It appears that we should control the "default" (ie when Hints is null) by use of a System property.
 
-Documentation Changes {#DataSourceHintforEPSG-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

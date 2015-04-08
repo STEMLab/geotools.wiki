@@ -24,7 +24,7 @@ accross the metadata, referencing and coverage modules. More specifically we sug
 `Default`/`Abstract` prefix scheme used in referencing, and rename all metadata implementation
 classes accordingly.
 
-Why Default/Abstract prefix instead of Impl suffix {#NamingpolicyforGeoAPIimplementationclasses-WhyDefault/AbstractprefixinsteadofImplsuffix}
+Why Default/Abstract prefix instead of Impl suffix 
 ==================================================
 
 -   Prefix allow us to see at a first glance which classes are GeoAPI implementations and which ones
@@ -71,7 +71,7 @@ like the same advantages for metadata.
 -   DefaultVerticalCRS.java
 -   UnprefixedMap.java
 
-Proposed action {#NamingpolicyforGeoAPIimplementationclasses-Proposedaction}
+Proposed action 
 ===============
 
 -   Rename all metadata implementation classes, replacing the `Impl` suffix by `Default` or

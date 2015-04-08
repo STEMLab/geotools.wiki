@@ -38,7 +38,7 @@ Filter Brainstorming at Refractions:
 
 -   [Filter-Brainstorming](attachments/66120/2975.jpg) (2006\_11\_08)
 
-Literal Expressions {#ExpressionImprovements-LiteralExpressions}
+Literal Expressions 
 ===================
 
 Literal expressions (and the Filter/Expression) system are "semi-typed". Literal values can be
@@ -60,7 +60,7 @@ Gabriel has mentioned in email a Jakarta Commons package suitable for handling t
 constants.\
  See <http://jira.codehaus.org/browse/GEOT-602> for more background.
 
-Acceptance Tests {#ExpressionImprovements-AcceptanceTests}
+Acceptance Tests 
 ----------------
 
 
@@ -81,7 +81,7 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests}
 
 Need examples of time range
 
-Literal Evaulation Options {#ExpressionImprovements-LiteralEvaulationOptions}
+Literal Evaulation Options 
 --------------------------
 
 The first thing to note is that handing Literals and Context may be the same problem:
@@ -93,7 +93,7 @@ If we are "Eager" we need to ensure that we handle Literals correctly at parse t
 we can put this off to evaualtion time. Give our uses cases (handling the same literal as both an
 Integer and String) my money is on the lazy approach.
 
-### Alternative 0: Current Implementation {#ExpressionImprovements-Alternative0:CurrentImplementation}
+### Alternative 0: Current Implementation 
 
 ![(minus)](images/icons/emoticons/forbidden.png) Not acceptable\
  The current implementation(s):\
@@ -103,7 +103,7 @@ Integer and String) my money is on the lazy approach.
      AttributeType.parse( Object )
 -   is type and context aware, not effecitvely used during filter encoding
 
-### Alternative 1: Use Apache Commons ConvertUtils {#ExpressionImprovements-Alternative1:UseApacheCommonsConvertUtils}
+### Alternative 1: Use Apache Commons ConvertUtils 
 
 ![(minus)](images/icons/emoticons/forbidden.png) Not implemented
 
@@ -117,7 +117,7 @@ ConvertUtils is somewhat limited:
 
 We have reports of the implementation being based on singletons and generall not being suitable.
 
-### Alternative 2: Roll our own Interface {#ExpressionImprovements-Alternative2:RollourownInterface}
+### Alternative 2: Roll our own Interface 
 
 ![(plus)](images/icons/emoticons/add.png) Implemented
 
@@ -174,7 +174,7 @@ Converter is avilable how can one choose between them?\
 The only way to counter act this is for the client to create a factory directly, or supply some kind
 of hint, liks for instance a date format.
 
-Property Expressions {#ExpressionImprovements-PropertyExpressions}
+Property Expressions 
 ====================
 
 Property expressions need to be able to extract information from a number of sources:
@@ -188,7 +188,7 @@ And they need to implement a subset of XPath (as documented by the Filter specif
 
 JXPath provides us with both needs.
 
-Acceptance Test {#ExpressionImprovements-AcceptanceTest}
+Acceptance Test 
 ---------------
 
 Easy:
@@ -227,7 +227,7 @@ FeatureCollection:
 
 
 
-Property Evaulation Options {#ExpressionImprovements-PropertyEvaulationOptions}
+Property Evaulation Options 
 ---------------------------
 
 ![(plus)](images/icons/emoticons/add.png) This option was implemented
@@ -284,14 +284,14 @@ Tradeoffs:
 -   pros: works, can engage PropertyHandler based on type and xpath
 -   cons: xpath is not the be all and end all, review CSW2.0 to look for other accessors
 
-Evaulation Context {#ExpressionImprovements-EvaulationContext}
+Evaulation Context 
 ==================
 
 We also need to evaulate our expression into the "context" it is expected. As an example when making
 a query against a datastore with an Interger "size" attribute, an expression will need to be sure to
 provide an Integer.
 
-Acceptance Tests {#ExpressionImprovements-AcceptanceTests.1}
+Acceptance Tests 
 ----------------
 
 
@@ -321,12 +321,12 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests.1}
 
 
 
-API Alternatives {#ExpressionImprovements-APIAlternatives}
+API Alternatives 
 ----------------
 
 Here are a couple options for providing "context" to our existing filter evaulation interfaces.
 
-### Context Push / Class Context Alternative (GeoAPI Change) {#ExpressionImprovements-ContextPush/ClassContextAlternative(GeoAPIChange)}
+### Context Push / Class Context Alternative (GeoAPI Change) 
 
 ![(plus)](images/icons/emoticons/add.png) This option was implemented
 
@@ -348,7 +348,7 @@ which type of object to return.
 
 This requires each and every expression (including all functions) to be able to type morph.
 
-### Context Pull / Value Object Alternative (GeoAPI Change) {#ExpressionImprovements-ContextPull/ValueObjectAlternative(GeoAPIChange)}
+### Context Pull / Value Object Alternative (GeoAPI Change) 
 
 ![(minus)](images/icons/emoticons/forbidden.png) This option not implemented
 
@@ -384,7 +384,7 @@ This approach matches the problem in that it let's us put off typing until it is
 value may be used as a "compariable, string, and interger"), but it is not very cool for those
 expecting a real value out of evaualte( Object ), breaking out another method is an option.
 
-### Context Pull / Lazy Value Alternative (Geotools Change) {#ExpressionImprovements-ContextPull/LazyValueAlternative(GeotoolsChange)}
+### Context Pull / Lazy Value Alternative (Geotools Change) 
 
 ![(minus)](images/icons/emoticons/forbidden.png) This option incomplete
 
@@ -397,13 +397,13 @@ Cannot recommend the use of a String internally, Style objects like Stroke often
 and Color.WHITE in time critical code). Since this approach is similar, I would recommend simply
 making use of the above ExpressionValue interface internally for both Cache and Morph.
 
-Evaulation API Options {#ExpressionImprovements-EvaulationAPIOptions}
+Evaulation API Options 
 ----------------------
 
 Since type morphing is mostly covered in the preceeding section on literal I am going to focus on
 the API differences between context push and context pull.
 
-### Context Push Code Examples {#ExpressionImprovements-ContextPushCodeExamples}
+### Context Push Code Examples 
 
 Let's start by isolating the type morphing into a single utility class for implementators:
 
@@ -456,7 +456,7 @@ Tradeoffs:
 -   Con: not sure class will always provide enough context, consider Date Literals perhaps
     additional URI hint is needed?
 
-#### Context Pull Code Example {#ExpressionImprovements-ContextPullCodeExample}
+#### Context Pull Code Example 
 
 Here is what changing Expression to use ExpressionValue would look like:
 
@@ -498,7 +498,7 @@ Tradeoffs:
     Color.WHITE )
 -   Con: Another class visible to end users (never a good thing)
 
-Geometry Filter {#ExpressionImprovements-GeometryFilter}
+Geometry Filter 
 ===============
 
 As we get more and more implementations of Geometry (beyond the basic JTS) it would be nice to keep
@@ -519,7 +519,7 @@ classes, can take the WKB route and not lose accuracy.
 The Applying a Filter part can be handled using the same stratagy as Property Expresion a small
 interface that does what is needed.
 
-Acceptance Tests {#ExpressionImprovements-AcceptanceTests.2}
+Acceptance Tests 
 ----------------
 
 
@@ -537,10 +537,10 @@ All of the above examples need to work with the cross product of:
 -   Oracle Geometry
 -   PostGIS Geometry
 
-Geometry Filter Alternatives {#ExpressionImprovements-GeometryFilterAlternatives}
+Geometry Filter Alternatives 
 ----------------------------
 
-### Geometry Converter to JTS {#ExpressionImprovements-GeometryConvertertoJTS}
+### Geometry Converter to JTS 
 
 Using a WKT (or WKB) Converer to allow the Evaluation Context solution to convert to JTS would let
 the existing Spatial Filter Implementations work out of the box with no further effort. They would
@@ -558,7 +558,7 @@ the existing Spatial Filter Implementations work out of the box with no further 
 this conversion "pull"; although it could be considered part of the process (our pull method simply
 takes a class but that can be changed).
 
-### SpatialStratagy {#ExpressionImprovements-SpatialStratagy}
+### SpatialStratagy 
 
 Letting the Geometry implementations exist at the same level as JTS (and with greater range of
 expression would be a good thing.
@@ -627,7 +627,7 @@ class ContainsUmberImpl implements Contains {
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

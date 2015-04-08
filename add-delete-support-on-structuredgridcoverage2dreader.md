@@ -38,7 +38,7 @@ Children:
 
 
 
-Description {#AdddeletesupportonStructuredGridCoverage2DReader-Description}
+Description 
 ===========
 
 <div>
@@ -81,7 +81,7 @@ As an instance, an ImageMosaic made of NetCDFs, will delegate some cleanup to th
 class="il">delete</span> hidden files and purge quick access DBs.
 
 
-Implementation changes {#AdddeletesupportonStructuredGridCoverage2DReader-Implementationchanges}
+Implementation changes 
 ----------------------
 
 The updated **StructuredGridCoverage2Dreader** will define a new **delete** method to cleanup
@@ -91,7 +91,7 @@ deleting the referred files. Finally, a new ***FileSetManager*** interface will 
 to take note of sidecar/auxiliary files, remove or purge them. Specific FileSystem related
 implementation will also phisically remove or purge files from disk.
 
-Status {#AdddeletesupportonStructuredGridCoverage2DReader-Status}
+Status 
 ======
 
 Voting has started:
@@ -104,7 +104,7 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#AdddeletesupportonStructuredGridCoverage2DReader-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -137,10 +137,10 @@ volunteer needed
 3.  Implement it on imageMosaic and test it against H2 :white_check_mark:
 4.  Update the user guide
 
-API Changes {#AdddeletesupportonStructuredGridCoverage2DReader-APIChanges}
+API Changes 
 ===========
 
-StructuredGridCoverage2DReader {#AdddeletesupportonStructuredGridCoverage2DReader-StructuredGridCoverage2DReader}
+StructuredGridCoverage2DReader 
 ------------------------------
 
 BEFORE:
@@ -185,7 +185,7 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
 
 
 
-FileSetManager {#AdddeletesupportonStructuredGridCoverage2DReader-FileSetManager}
+FileSetManager 
 --------------
 
 AFTER:
@@ -215,7 +215,7 @@ public interface FileSetManager {
 
 
 
-Usage Examples {#AdddeletesupportonStructuredGridCoverage2DReader-UsageExamples}
+Usage Examples 
 --------------
 
 
@@ -230,7 +230,7 @@ Usage Examples {#AdddeletesupportonStructuredGridCoverage2DReader-UsageExamples}
 
 
 
-Documentation Changes {#AdddeletesupportonStructuredGridCoverage2DReader-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

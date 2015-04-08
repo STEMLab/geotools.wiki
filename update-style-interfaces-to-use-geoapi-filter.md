@@ -19,7 +19,7 @@ Keeping stylish
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#UpdateStyleInterfacestouseGeoAPIFilter-Description}
+Description 
 -----------
 
 Avoid deprecated messages
@@ -27,7 +27,7 @@ Avoid deprecated messages
 -   "Style" interfaces still use org.geotools.filter.Filter ..
 -   There is an existing bug report about removing all use of geotools Filter
 
-#### Status {#UpdateStyleInterfacestouseGeoAPIFilter-Status}
+#### Status 
 
 
 
@@ -54,10 +54,10 @@ supported</span>
 
 
 
-API Changes {#UpdateStyleInterfacestouseGeoAPIFilter-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#UpdateStyleInterfacestouseGeoAPIFilter-BEFORE}
+#### BEFORE 
 
 This change effects imports; also a good chance to remove old FactoryFinder code where it is used to
 create literals etc...
@@ -80,7 +80,7 @@ interface AnchorPoint {
 
 
 
-#### AFTER {#UpdateStyleInterfacestouseGeoAPIFilter-AFTER}
+#### AFTER 
 
 
 
@@ -131,7 +131,7 @@ interface AnchorPoint {
 
 
 
-#### Effected Documentation {#UpdateStyleInterfacestouseGeoAPIFilter-EffectedDocumentation}
+#### Effected Documentation 
 
 The follow documentation pages were revised:
 

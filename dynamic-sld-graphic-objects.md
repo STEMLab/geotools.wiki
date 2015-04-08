@@ -33,7 +33,7 @@ This page represents the **current** plan; for discussion please check the track
 -   [Documentation Changes](#DynamicSLDGraphicobjects-DocumentationChanges)
 
 
-Description {#DynamicSLDGraphicobjects-Description}
+Description 
 ===========
 
 Map creation often calls for usage of symbols that are not supported directly by Mark and
@@ -56,7 +56,7 @@ symbols such as PNG or SVG images, but it's a good approach also for dynamic sym
 full styling (color, line width) like the MIL2525 ones (for a short description see [this
 mail](http://www.nabble.com/Re%3A-Well-Known-Name-Icons-p16605715.html)).
 
-Symbol naming {#DynamicSLDGraphicobjects-Symbolnaming}
+Symbol naming 
 -------------
 
 Depending on the case, the symbol/external graphic name may be a pure static string, but often it's
@@ -102,7 +102,7 @@ URL styles may assume various styles. Some could be:
     name or CQL expression as a param, so that the factory can perform different evaluations based
     on the current Feature attributes.
 
-An SLD example {#DynamicSLDGraphicobjects-AnSLDexample}
+An SLD example 
 --------------
 
 
@@ -156,10 +156,10 @@ In the above example above:
     contained in the `symbol` attribute of the current feature.
 -   the
 
-Proposal MarkFactory interfaces {#DynamicSLDGraphicobjects-ProposalMarkFactoryinterfaces}
+Proposal MarkFactory interfaces 
 -------------------------------
 
-### API {#DynamicSLDGraphicobjects-API}
+### API 
 
 Here are the interfaces for Mark and ExternalSymbolizer factories:
 
@@ -219,7 +219,7 @@ Each factory would be registered in the SPI just like DataStore and coverage rea
 special text file contained in META-INF would contain the name of all the factories for the current
 jar (each jar having its own registry file).
 
-Original Suggestion {#DynamicSLDGraphicobjects-OriginalSuggestion}
+Original Suggestion 
 -------------------
 
 Original suggestion to handle MIL2525B was to use WellKnownName and allow the usage of an Expression
@@ -267,7 +267,7 @@ WellKnownNameFactory to generate additional glyphs beyond those provided by the 
 This approach is suitable for emergency response and mil2525B symbols; but is not as clean or as
 extensible as the CQL approach proposed above.
 
-Set of factories being developed {#DynamicSLDGraphicobjects-Setoffactoriesbeingdeveloped}
+Set of factories being developed 
 ================================
 
 Here is a rough idea of what factories could be developed:
@@ -311,7 +311,7 @@ Given an URL like `mil2525b://${mil2525Att`} and a Feature whose mil2525Att valu
 `strConcat("mil2525b://",property("mil2525Att"))` that the style factory will evaluate in order to
 get to `"mil2525b://SFGPUCAAA-*****"`.
 
-Status {#DynamicSLDGraphicobjects-Status}
+Status 
 ======
 
 This proposal has been accepted; the work is done except for the documentation.
@@ -325,7 +325,7 @@ Voting has completed:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) (pending - see email)
 
-Tasks {#DynamicSLDGraphicobjects-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -366,7 +366,7 @@ volunteer needed
 7.  Implement other factories as time permits (out of the scope of this proposal)
 8.  write change proposal for OGC SLD Specification to pass changes to standard
 
-Documentation Changes {#DynamicSLDGraphicobjects-DocumentationChanges}
+Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*

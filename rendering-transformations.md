@@ -19,7 +19,7 @@ Because transforming datasets is more powerful than transforming just geometries
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#Renderingtransformations-Description}
+Description 
 ===========
 
 Geometry transformations have been added almost one year ago to GeoTools to allow the application
@@ -37,7 +37,7 @@ The recent evolutions in processing land suggest we can do these kind of transfo
  to be written that would just change the style on the fly to extract different views\
  out of a given data set (for example, changing on the fly the contour levels to be extracted).
 
-### Step one: transformations as filter functions. {#Renderingtransformations-Stepone:transformationsasfilterfunctions.}
+### Step one: transformations as filter functions. 
 
 The first step is to take FeatureTypeStyle and add a **transformation** field which would\
  specify a source to target transformation applied on the data:
@@ -63,7 +63,7 @@ The transformation would be feeded with the source data, either a FeatureCollect
  a GridCoverage2D, and would return another set of data, agains as a FeatureCollection\
  or a GridCoverage2D
 
-### Step two: bridge with the processes world {#Renderingtransformations-Steptwo:bridgewiththeprocessesworld}
+### Step two: bridge with the processes world 
 
 Now, most of the meaningful rendering transformation can also be considered as valuable\
  stand alone processes. It makes sense to bridge the two worlds so that SLD can call onto\
@@ -122,7 +122,7 @@ This allows to build a transformation in SLD that looks as follows:
 
 
 
-### Step three: optimize rendering {#Renderingtransformations-Stepthree:optimizerendering}
+### Step three: optimize rendering 
 
 One of the major performance points in a rendering chain is reading only the data\
  strictly needed to paint the current request.\
@@ -222,7 +222,7 @@ In case the above support is not available the original data will be read in any
 limits\
  of the current rendering request and at its resolution.
 
-### Step four: build interesting transformations {#Renderingtransformations-Stepfour:buildinterestingtransformations}
+### Step four: build interesting transformations 
 
 Me, Simone and Michael worked together in GeoServer and jaitools to setup transformation that\
  would extract contour lines, polygons surrounding cells withing a certain data range, single\
@@ -232,12 +232,12 @@ The processes are still being worked on and will eventually be backported to Geo
  need to figure out how to best organize the processes into GeoTools plugin modules, as well\
  as moving the process module to supported status, that will require more work and time).
 
-Some examples {#Renderingtransformations-Someexamples}
+Some examples 
 =============
 
 Here are some examples of the rendering transformations we're currently working on.
 
-### Wind arrows {#Renderingtransformations-Windarrows}
+### Wind arrows 
 
 In this case we have a raster layer with two float64 bands containing the u and v\
  components or a wind vector.\
@@ -266,7 +266,7 @@ See how the \<Transformation\> tag invokes the raster -\> points transformation,
  the magnitude and direction of the vector are computed outside of the two u/v components\
  (band1 and band2 respectively in the raster)
 
-### Contour extraction {#Renderingtransformations-Contourextraction}
+### Contour extraction 
 
 In this case the transformation extracts contours out of a DEM at user specified levels and then
 paints them\
@@ -287,7 +287,7 @@ The style used to generate the contours has been attached as
 [gcontour.sld](attachments/191299715/191201441.sld) whilst the one that extracts each single pixel
 value is [gpoints.sld](attachments/191299715/193232897.sld)
 
-### Polygon range extraction {#Renderingtransformations-Polygonrangeextraction}
+### Polygon range extraction 
 
 In this case the transformation extracts the polygons of all the cells between 1300 and 1500m, and a
 second range between 1700 and 1900m.\
@@ -310,7 +310,7 @@ subsequent ranges),\
 The style used to generate this map has been attached as
 [gpolygons.sld](attachments/191299715/191201443.sld)
 
-Target release {#Renderingtransformations-Targetrelease}
+Target release 
 ==============
 
 The work is of medium size, requires one API addition to the FeatureTypeStyle interface\
@@ -328,7 +328,7 @@ Most of the changes are out of the way of the main code paths so we're aiming at
 If needed we can commit just the API changes before the rest of the changes so that\
  no API breaks happen after GeoTools 2.7.0-RC1
 
-Status {#Renderingtransformations-Status}
+Status 
 ======
 
 This proposal was accepted and is present in the 2.7.x series.
@@ -344,12 +344,12 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-API Changes {#Renderingtransformations-APIChanges}
+API Changes 
 -----------
 
 The only API change is the addition of a method in FeatureTypeStyle as described above
 
-Documentation Changes {#Renderingtransformations-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 We plan to document this as the geometry transformations as part of the GeoServer\
@@ -360,7 +360,7 @@ We plan to document this as the geometry transformations as part of the GeoServe
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

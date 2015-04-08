@@ -1,5 +1,5 @@
 
-Key Accomplishments {#AnnualReport2011-KeyAccomplishments style="margin-left: 0.0px;"}
+Key Accomplishments 
 -------------------
 
 Releases:
@@ -27,12 +27,12 @@ Documentation:
 
 -   A large effort on improving documentation and introductory tutorials - thanks Michael and Jody
 
-Areas for Improvement {#AnnualReport2011-AreasforImprovement style="margin-left: 0.0px;"}
+Areas for Improvement 
 ---------------------
 
 -   We continue to do poorly in involving "downstream" projects dependent on GeoTools.
 
-Opportunities to Help {#AnnualReport2011-OpportunitiestoHelp style="margin-left: 0.0px;"}
+Opportunities to Help 
 ---------------------
 
 The GeoTools community would like to thank contributors that provided parches, our users for their
@@ -46,7 +46,7 @@ A few specific call outs:
     the future direction of the library.
 -   As always patches make open source great, please contribute in code!
 
-Outlook for 2012 {#AnnualReport2011-Outlookfor2012 style="margin-left: 0.0px;"}
+Outlook for 2012 
 ----------------
 
 GeoTools is shaping up for an excellent year in 2012, you can get a sneak peak by viewing the change

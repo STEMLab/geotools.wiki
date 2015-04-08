@@ -3,7 +3,7 @@
 
 
 
-About <span style="color: green;">**Geo**</span><span style="">**Tools**</span> {#About-AboutGeoTools}
+About <span style="color: green;">**Geo**</span><span style="">**Tools**</span> 
 -------------------------------------------------------------------------------
 
 -   GeoTools is run by the Project Management Committee (PMC) (a group of volunteers who have made
@@ -39,7 +39,7 @@ See [this page](Graduate-from-OSGeo) for more information.
 
 
 
-### [Web Resources](http://docs.codehaus.org/display/GEOTOOLS/Web+Resources) {#About-WebResourceshttp://docs.codehaus.org/display/GEOTOOLS/Web+Resources}
+### [Web Resources](http://docs.codehaus.org/display/GEOTOOLS/Web+Resources) 
 
 -   [Issue Tracker](http://jira.codehaus.org/secure/BrowseProject.jspa?id=10270)
 -   [SVN Repository](http://svn.osgeo.org/geotools)

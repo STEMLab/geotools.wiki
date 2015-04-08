@@ -27,7 +27,7 @@ JSR-275 is ready
 -   [Documentation Changes](#SwitchfromJSR-108toJSR-275forUnits-DocumentationChanges)
 
 
-Description {#SwitchfromJSR-108toJSR-275forUnits-Description}
+Description 
 ===========
 
 We make use of a Units library for keeping track of the difference between meters and feet etc... We
@@ -42,7 +42,7 @@ The JSR-275 jar is now officially available:
 
 -   <http://download.java.net/maven/2/net/java/dev/jsr-275/>
 
-Status {#SwitchfromJSR-108toJSR-275forUnits-Status}
+Status 
 ------
 
 The work has been completed.
@@ -56,7 +56,7 @@ Voting results:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#SwitchfromJSR-108toJSR-275forUnits-Tasks}
+Tasks 
 =====
 
 This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -90,7 +90,7 @@ volunteer needed
 3.  Update the user guide; there is very little documentation on Units use so this will not take
     long.
 
-API Changes {#SwitchfromJSR-108toJSR-275forUnits-APIChanges}
+API Changes 
 ===========
 
 Change the import; use Quantity package.
@@ -99,7 +99,7 @@ There is one additional change related to Converter. I will document it in this 
 make this change in GeoTools. Since I don't think that many use Converter directly, it will probably
 impact few peoples.
 
-BEFORE {#SwitchfromJSR-108toJSR-275forUnits-BEFORE}
+BEFORE 
 ------
 
 
@@ -118,7 +118,7 @@ UnitFormat.label(PPM, "ppm");
 
 
 
-AFTER {#SwitchfromJSR-108toJSR-275forUnits-AFTER}
+AFTER 
 -----
 
 
@@ -139,7 +139,7 @@ UnitFormat.getInstance().label(PPM, "ppm");
 
 Note the class name change from `Converter` to `UnitConverter`.
 
-Documentation Changes {#SwitchfromJSR-108toJSR-275forUnits-DocumentationChanges}
+Documentation Changes 
 =====================
 
 We will need to change the following:

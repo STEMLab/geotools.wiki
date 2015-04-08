@@ -13,14 +13,14 @@ And one related design consequence raised by switching to DataSource:
 
 -   [\#What to do if you \*need\* an OracleConnection](CRS-Authority-Connection-Use)
 
-#### Shortcomings of the existing Design {#CRSAuthorityConnectionUse-ShortcomingsoftheexistingDesign}
+#### Shortcomings of the existing Design 
 
 -   It violates the expected Java EE contract
 -   In a high use enviornment it would effectivly starve the rest of the Java EE application for
     connections
 -   The connection handling policy cannot be configured (it is fixed at 20 mins)
 
-#### Advantages of the Existing Design {#CRSAuthorityConnectionUse-AdvantagesoftheExistingDesign}
+#### Advantages of the Existing Design 
 
 The ability to cache prepared statements is vital to good performance (it is estimaed that this
 optimization resulted in a 2 to 3 times speed improvement). This ability is especially important
@@ -32,7 +32,7 @@ purpose of the "20 min timeout".
 
 This performance must be maintained by the GeoTools change request we submit.
 
-Use Commons ObjectPool Lifecycle {#CRSAuthorityConnectionUse-UseCommonsObjectPoolLifecycle}
+Use Commons ObjectPool Lifecycle 
 --------------------------------
 
 Modify the FactoryUsingOracleSQL class to create a connection as needed. Impose a lifecycle on the
@@ -49,16 +49,16 @@ Please note that the number of instances allowed in the ObjectPool should be les
 DataSource pools size; we are using the ObjectPool basically to cache the PreparedStatements -
 connections are left as the responsibility of the DataSource.
 
-#### Pros {#CRSAuthorityConnectionUse-Pros}
+#### Pros 
 
 Maintains expected performance, replace complex code in GeoTools that lacks configuration options
 with a plastic-wrapped solution.
 
-#### Cons {#CRSAuthorityConnectionUse-Cons}
+#### Cons 
 
 This is a design change, there is a large impact on the shared cache.
 
-### Swap out Connection for Datasource {#CRSAuthorityConnectionUse-SwapoutConnectionforDatasource}
+### Swap out Connection for Datasource 
 
 This would bring us in line with expected Java EE best practices, connections would be made just as
 needed. The solution does not allow us to keep PreparedStatements around - and as such will perform
@@ -71,15 +71,15 @@ Object Diagram
 ![](attachments/79812/3862.jpg)
 
 
-#### Pros {#CRSAuthorityConnectionUse-Pros.1}
+#### Pros 
 
 Simple and easy to understand, expected Java EE best practice
 
-#### Cons {#CRSAuthorityConnectionUse-Cons.1}
+#### Cons 
 
 A fair amount of code change needed, loss of performance, careful attention needed for concurrency.
 
-##### Use ConnectionPolicy Strategy Object {#CRSAuthorityConnectionUse-UseConnectionPolicyStrategyObject}
+##### Use ConnectionPolicy Strategy Object 
 
 Since we know what we want we could very well "Just Do It"; the problem is that a compromise must be
 reached on the performance gain represented by PreparedStatements. This is a classic place to apply
@@ -90,12 +90,12 @@ the GOF Strategy Pattern - allowing us to explicitly represent (and optimize) th
 This is straight forward object oriented practice; we would need to define a new GeoTools hint to
 allow Brunswick to specify the preferred ConnectionPolicyFactory.
 
-#### Pros {#CRSAuthorityConnectionUse-Pros.2}
+#### Pros 
 
 Obvious solution, gives us the ability to Compromise with GeoTools about connection handling policy
 (20 mins vs close immediately)
 
-#### Cons {#CRSAuthorityConnectionUse-Cons.2}
+#### Cons 
 
 Obvious solution is not always the best, significant amount of code combined with the joy of Hints
 as the only configuration option
@@ -104,7 +104,7 @@ The use of Hints for configuration is not so bad - their default value can be se
 property (either on the command line in simple applications, or most webservices have a
 configuration screen for such things).
 
-#### What to do if you **need** an OracleConnection {#CRSAuthorityConnectionUse-WhattodoifyouneedanOracleConnection}
+#### What to do if you **need** an OracleConnection 
 
 By not making direct use of Oracle DataSource we can no longer be sure that the resulting Connection
 is an OracleConnection (indeed we are sure it is not when working with Tomcat). A specific chalange
@@ -120,7 +120,7 @@ This is a concern holding back DataSource adoption in the GeoTools library.
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -28,7 +28,7 @@ This page represents the **current** plan; for discussion please check the track
 -   [Documentation Changes](#FeaturepagingandQuerycapabilities-DocumentationChanges)
 
 
-Motivation {#FeaturepagingandQuerycapabilities-Motivation}
+Motivation 
 ----------
 
 GeoTools nowadays allows for streaming feature access, meaning that it's possible to efficiently
@@ -43,7 +43,7 @@ times, allows for efficient long lived interactions with the datastore. Examples
     web request needs to use a different datastore connection, and again, the user can page in both
     directions.
 
-Requirements {#FeaturepagingandQuerycapabilities-Requirements}
+Requirements 
 ------------
 
 *Paging requires the following:*
@@ -76,7 +76,7 @@ that they may be FeatureType dependent. Think for example of an aggregating data
 togheter different data sources (directory data store is an example). This kind of datastore will
 have different capabilities depending on what the origin data store can do.
 
-API Changes {#FeaturepagingandQuerycapabilities-APIChanges}
+API Changes 
 -----------
 
 Query interface will sport a new property:
@@ -229,7 +229,7 @@ FeatureSource fs = ...;
 This example shows how a client can use the native offset support, if available, or alternatively
 roll your own (an alternative approach would be to give up and throw an exception).
 
-#### Status {#FeaturepagingandQuerycapabilities-Status}
+#### Status 
 
 This proposal has been voted on and is being implemented
 
@@ -242,7 +242,7 @@ Voting has not started yet:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#FeaturepagingandQuerycapabilities-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -270,7 +270,7 @@ lack mandate/funds/time
 volunteer needed
 
 
-Documentation Changes {#FeaturepagingandQuerycapabilities-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   Developers Guide will need a section on handling QueryCapabilities and Query.offset

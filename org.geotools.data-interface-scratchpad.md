@@ -1,5 +1,5 @@
 
-### **org.geotools.data** Interfaces {#org.geotools.datainterfacescratchpad-org.geotools.dataInterfaces}
+### **org.geotools.data** Interfaces 
 
 The e-mails discussing the various data interfaces (DataStore, FeatureCollection, etc) get pretty
 lengthy. Hopefully this page can serve as a summary of what the interfaces might look like with the
@@ -12,7 +12,7 @@ clarity of writing, but may not actually be used in the "real" interfaces.
 along and finish filling things in...)\
  (Comments inline from James Macgill, marked JRM)
 
-##### DataStore {#org.geotools.datainterfacescratchpad-DataStore}
+##### DataStore 
 
 
 
@@ -40,7 +40,7 @@ interface DataStore {
 
 
 
-##### Feature {#org.geotools.datainterfacescratchpad-Feature}
+##### Feature 
 
 
 
@@ -61,7 +61,7 @@ interface Feature {
 
 
 
-##### FeatureCollection {#org.geotools.datainterfacescratchpad-FeatureCollection}
+##### FeatureCollection 
 
 
 
@@ -117,7 +117,7 @@ interface FeatureCollection extends Feature, Collection {
 
 
 
-##### FeatureType {#org.geotools.datainterfacescratchpad-FeatureType}
+##### FeatureType 
 
 
 
@@ -138,7 +138,7 @@ interface FeatureType {
 
 
 
-##### QName {#org.geotools.datainterfacescratchpad-QName}
+##### QName 
 
 
 
@@ -173,7 +173,7 @@ For a QName describing this Feature, `getNamespaceURI()` would return
 `"http://www.foo.com/data/majorroads"`, `getLocalName()` would return `"MajorRoads"`, and
 `getPreferredPrefix()` could return `"xyz"`.
 
-##### FeatureIterator {#org.geotools.datainterfacescratchpad-FeatureIterator}
+##### FeatureIterator 
 
 It seems like we need some way of calling "close" on an iterator. Relying on garbage collection (and
 implementing `finalize()`) is a bad idea.
@@ -197,7 +197,7 @@ interface FeatureIterator extends Iterator {
 
 
 
-##### FeatureListener {#org.geotools.datainterfacescratchpad-FeatureListener}
+##### FeatureListener 
 
 
 
@@ -211,7 +211,7 @@ interface FeatureListener {
 
 
 
-##### FeatureEvent {#org.geotools.datainterfacescratchpad-FeatureEvent}
+##### FeatureEvent 
 
 
 
@@ -237,11 +237,11 @@ class FeatureEvent extends java.util.EventObject {
 
 
 
-### Usage {#org.geotools.datainterfacescratchpad-Usage}
+### Usage 
 
 Examples of using the interfaces in common situations.
 
-##### Reading features from a datastore {#org.geotools.datainterfacescratchpad-Readingfeaturesfromadatastore}
+##### Reading features from a datastore 
 
 
 
@@ -272,11 +272,11 @@ public class Test {
 
 
 
-##### Writing features to a new datastore {#org.geotools.datainterfacescratchpad-Writingfeaturestoanewdatastore}
+##### Writing features to a new datastore 
 
-##### Appending features to an existing datastore {#org.geotools.datainterfacescratchpad-Appendingfeaturestoanexistingdatastore}
+##### Appending features to an existing datastore 
 
-##### etc. {#org.geotools.datainterfacescratchpad-etc.}
+##### etc. 
 
 
 

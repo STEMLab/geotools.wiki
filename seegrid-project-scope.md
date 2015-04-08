@@ -22,7 +22,7 @@ sections:
 -   <https://www.seegrid.csiro.au/twiki/bin/view/Xmml/InformationModels>
 -   <https://www.seegrid.csiro.au/twiki/bin/view/Xmml/WebFeatureService>
 
-Deliverables {#SEEGridprojectscope-Deliverables}
+Deliverables 
 ------------
 
 Initial project is aimed at supporting "Observations and Measurements" model against relational
@@ -33,12 +33,12 @@ databases.\
 -   related features as attributes (properties)
 -   multi-valued properties
 
-### Desirable: {#SEEGridprojectscope-Desirable:}
+### Desirable: 
 
 -   ability to exploit non-spatial objects containing geometry (x,y,z points in particular)
 -   ability to link features from different feature stores (shapesfiles and db tables for example)
 
-Code base release strategy {#SEEGridprojectscope-Codebasereleasestrategy}
+Code base release strategy 
 --------------------------
 
 Our aim is to work as closely as possible with the mainstream Geoserver community to:
@@ -49,7 +49,7 @@ Our aim is to work as closely as possible with the mainstream Geoserver communit
 -   promulgate the concept of interoperable data, not just protocols
 -   see the outcomes fitted into the core capabilities and release schedules.
 
-### Is this a Geotools or Geoserver Issue? {#SEEGridprojectscope-IsthisaGeotoolsorGeoserverIssue?}
+### Is this a Geotools or Geoserver Issue? 
 
 It is understood that much of the actual coding is likely to take place within the Geotools
 codebase. We have nevertheless initially focussed on the WFS implementation because this set of

@@ -37,7 +37,7 @@ Children:
 
 
 
-Description {#RemoveDataStoregetViewmethod-Description}
+Description 
 ===========
 
 DataStore.getView(Query) returns a SimpleFeatureSource. The javadocs are a bit vague on the purpose
@@ -55,7 +55,7 @@ The patch attached to the Jira issue moves the AbstractDataStore.getView method 
 renaming it to createView. It also updates the DataStore implementations other than the three
 mentioned above. The patch has been tested against trunk.
 
-API Changes {#RemoveDataStoregetViewmethod-APIChanges}
+API Changes 
 -----------
 
 Before:
@@ -82,7 +82,7 @@ SimpleFeatureSource view = DataUtilities.createView( ds, query );
 
 
 
-Status {#RemoveDataStoregetViewmethod-Status}
+Status 
 ======
 
 Done. Patch applied to 2.7.x
@@ -98,7 +98,7 @@ Voting was:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#RemoveDataStoregetViewmethod-Tasks}
+Tasks 
 -----
 
 

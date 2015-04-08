@@ -1,7 +1,7 @@
 
 This work is now complete and is present in GeoTools 2.1
 
-Content {#GridCoverageUpdate-Content}
+Content 
 -------
 
 A refactoring of org.geotools.gc. When the refactoring will be finished, org.geotools.gc will be

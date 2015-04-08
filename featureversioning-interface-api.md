@@ -35,7 +35,7 @@ Children:
 
 
 
-Description {#FeatureVersioninginterfaceapi-Description}
+Description 
 ===========
 
 This is a request for an addition to the GeoTools api to provide a framework for FeatureVersioning.
@@ -43,7 +43,7 @@ This is based largely on a simplified form of the defunct versioned PostGIS proj
 interfaces to use feature instead of simplefeature so that it would be more useful for complex
 features in the future.
 
-Status {#FeatureVersioninginterfaceapi-Status}
+Status 
 ======
 
 This proposal is withdrawn.
@@ -58,7 +58,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#FeatureVersioninginterfaceapi-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -94,10 +94,10 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes {#FeatureVersioninginterfaceapi-APIChanges}
+API Changes 
 ===========
 
-FeatureSourceVersioning {#FeatureVersioninginterfaceapi-FeatureSourceVersioning}
+FeatureSourceVersioning 
 -----------------------
 
 NEW
@@ -119,7 +119,7 @@ public interface FeatureSourceVersioning <T extends FeatureType, F extends Featu
 
 
 
-FeatureVersioning {#FeatureVersioninginterfaceapi-FeatureVersioning}
+FeatureVersioning 
 -----------------
 
 NEW
@@ -137,7 +137,7 @@ public interface FeatureVersioning <T extends FeatureType, F extends Feature>  
 
 
 
-FeatureDiffReader {#FeatureVersioninginterfaceapi-FeatureDiffReader}
+FeatureDiffReader 
 -----------------
 
 NEW
@@ -161,7 +161,7 @@ public interface FeatureDiffReader {
 
 
 
-FeatureDiff {#FeatureVersioninginterfaceapi-FeatureDiff}
+FeatureDiff 
 -----------
 
 NEW
@@ -182,7 +182,7 @@ public interface FeatureDiff {
 
 
 
-Documentation Changes {#FeatureVersioninginterfaceapi-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

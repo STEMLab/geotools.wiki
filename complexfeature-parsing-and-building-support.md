@@ -91,7 +91,7 @@ Labels
 
 
 
-Description {#ComplexFeatureParsingandBuildingSupport-Description}
+Description 
 ===========
 
 GeoTool's lack of support for parsing XML into complex features limits its utility as a GIS toolkit.
@@ -119,12 +119,12 @@ The proposed type hierachies can be seen alongside their previous forms here:
 [ChangedTypeHierarchies.pdf](attachments/229736622/229704096.pdf) ([ChangedTypeHierarchies Seegrid
 Wiki](https://www.seegrid.csiro.au/wiki/ASRDC/ChangedTypeHierarchies)).
 
-Resources {#ComplexFeatureParsingandBuildingSupport-Resources}
+Resources 
 =========
 
 [GML Consumption Library Use cases](https://www.seegrid.csiro.au/wiki/ASRDC/GMLConsumptionLibrary)
 
-Status {#ComplexFeatureParsingandBuildingSupport-Status}
+Status 
 ======
 
 Voting has started:
@@ -137,7 +137,7 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett):
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks {#ComplexFeatureParsingandBuildingSupport-Tasks}
+Tasks 
 =====
 
 
@@ -178,13 +178,13 @@ volunteer needed
 
  
 
-API Changes {#ComplexFeatureParsingandBuildingSupport-APIChanges}
+API Changes 
 ===========
 
-Public API for making WFS request {#ComplexFeatureParsingandBuildingSupport-PublicAPIformakingWFSrequest}
+Public API for making WFS request 
 ---------------------------------
 
-##### BEFORE (Example of SIMPLE feature request) {#ComplexFeatureParsingandBuildingSupport-BEFORE(ExampleofSIMPLEfeaturerequest)}
+##### BEFORE (Example of SIMPLE feature request) 
 
 
 
@@ -237,7 +237,7 @@ try {
 
 
 
-##### AFTER (Example of COMPLEX feature request) {#ComplexFeatureParsingandBuildingSupport-AFTER(ExampleofCOMPLEXfeaturerequest)}
+##### AFTER (Example of COMPLEX feature request) 
 
 
 
@@ -306,13 +306,13 @@ annotate:
     WFSContentDataStore with notable exceptions being its lack of reliance on simple types in
     methods such as getSchema, updateSchema, etc.
 
-Comparison and Contrast between SimpleFeatureBuilder, ComplexFeatureBuilder usage {#ComplexFeatureParsingandBuildingSupport-ComparisonandContrastbetweenSimpleFeatureBuilder,ComplexFeatureBuilderusage}
+Comparison and Contrast between SimpleFeatureBuilder, ComplexFeatureBuilder usage 
 ---------------------------------------------------------------------------------
 
 > The builders are used by their corresponding XML feature parsers to associate attributes with
 > names.
 
-##### SimpleFeatureBuilder {#ComplexFeatureParsingandBuildingSupport-SimpleFeatureBuilder}
+##### SimpleFeatureBuilder 
 
 
 
@@ -335,7 +335,7 @@ SimpleFeature feature = builder.buildFeature(fid);
 The attributeValue, above, is created by a static Converters.convert(...) method which takes a raw
 text value and a binding (Java Class object).
 
-##### ComplexFeatureBuilder {#ComplexFeatureParsingandBuildingSupport-ComplexFeatureBuilder}
+##### ComplexFeatureBuilder 
 
 
 
@@ -358,7 +358,7 @@ Feature feature = builder.buildFeature(fid);
 In the case of ComplexFeatures the propertyValue, above, is constructed with an AttributeBuilder and
 bound to a Java Class object.
 
-Excerpt from ComplexFeatureBuilderTests {#ComplexFeatureParsingandBuildingSupport-ExcerptfromComplexFeatureBuilderTests}
+Excerpt from ComplexFeatureBuilderTests 
 ---------------------------------------
 
 
@@ -500,7 +500,7 @@ public void test_buildFeature_noLocationSet_throwsIllegalStateException() {
 
  
 
-Documentation Changes {#ComplexFeatureParsingandBuildingSupport-DocumentationChanges}
+Documentation Changes 
 =====================
 
 -   New documentation will be required to cover the steps involved in processing a complex WFS
@@ -513,7 +513,7 @@ Documentation Changes {#ComplexFeatureParsingandBuildingSupport-DocumentationCha
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -21,7 +21,7 @@ Expected refactoring, performed during the FOSS4G code sprint
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#ChangetoSimpleFeature-Description}
+Description 
 -----------
 
 We are tired of working with flat features:
@@ -33,7 +33,7 @@ We are tired of working with flat features:
     SimpleFeatureBuilder](/pages/createpage.action?spaceKey=GEOTOOLS&title=Use+SimpleFeatureBuilder&linkCreation=true&fromPageId=79871)
     before this work proceeds
 
-#### Status {#ChangetoSimpleFeature-Status}
+#### Status 
 
 
 
@@ -53,7 +53,7 @@ supported</span>
 
 
 
-#### Resources {#ChangetoSimpleFeature-Resources}
+#### Resources 
 
 
 
@@ -72,7 +72,7 @@ If you would like to be confused:
 
 
 
-Tasks {#ChangetoSimpleFeature-Tasks}
+Tasks 
 -----
 
 
@@ -97,7 +97,7 @@ lack mandate/funds/time
 volunteer needed
 
 
-#### The Strict Plan {#ChangetoSimpleFeature-TheStrictPlan}
+#### The Strict Plan 
 
 We want to prevent a repeat of what happened with Filter, this plan breaks early and breaks often -
 and then relaxes things for client code right before we ship.
@@ -126,10 +126,10 @@ and then relaxes things for client code right before we ship.
     getDescriptor() and getId() )
 12. :white_check_mark: Release 2.5-RC0
 
-API Changes {#ChangetoSimpleFeature-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#ChangetoSimpleFeature-BEFORE}
+#### BEFORE 
 
 
 
@@ -144,7 +144,7 @@ public interface Feature {
 
 
 
-#### AFTER {#ChangetoSimpleFeature-AFTER}
+#### AFTER 
 
 
 
@@ -165,7 +165,7 @@ public interface Feature implements SimpleFeature {
 
 
 
-Documentation Changes {#ChangetoSimpleFeature-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 Website:

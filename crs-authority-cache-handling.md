@@ -17,7 +17,7 @@ cache miss we have no assurance that our origional FactoryUsingOracleSQL would b
 the request. We are open to the possibility of a second FactoryUsingOracleSQL (and a second
 connection) being used.
 
-Isolate Cache into a Separate Object and Inject {#CRSAuthorityCacheHandling-IsolateCacheintoaSeparateObjectandInject}
+Isolate Cache into a Separate Object and Inject 
 -----------------------------------------------
 
 The BufferedAuthorityFactory currently managed cached objects in a Map called **findPool**
@@ -36,32 +36,32 @@ Sequence Diagram
 ![](attachments/79811/3853.png)
 
 
-#### Pros {#CRSAuthorityCacheHandling-Pros}
+#### Pros 
 
 Clean seperation of concerns, isolates cache for stress testing
 
-#### Cons {#CRSAuthorityCacheHandling-Cons}
+#### Cons 
 
 A more significant design change
 
-Reduce Worker to DAO {#CRSAuthorityCacheHandling-ReduceWorkertoDAO}
+Reduce Worker to DAO 
 --------------------
 
 Reduce the worker to just a DAO (producing a Map of properties). The FactoryOnOracleSQL would be
 responsible for object creation - and playing with its internal cache. We would still want to
 isolate the cache code to facilitate debugging.
 
-#### Pros {#CRSAuthorityCacheHandling-Pros.1}
+#### Pros 
 
 Clean seperation of concerns, isolate cache for stress testing. The creatation of a DAO layer is
 more approachable (and normal) senario when working with databases
 
-#### Cons {#CRSAuthorityCacheHandling-Cons.1}
+#### Cons 
 
 The definition of the keys for the map may prove difficult (but since most creation methods seem to
 take a map of properties we should be okay).
 
-Minimize Connection Use Time {#CRSAuthorityCacheHandling-MinimizeConnectionUseTime}
+Minimize Connection Use Time 
 ----------------------------
 
 Basically arrange to be in a situtation where we can ignore the problem. We can reduce the amount of
@@ -77,11 +77,11 @@ Object Diagram
 Actually turning the Map of properties into the the next call to create should darn well occur when
 the connection has been returned).
 
-#### Pros {#CRSAuthorityCacheHandling-Pros.2}
+#### Pros 
 
 Java EE best practice
 
-#### Cons {#CRSAuthorityCacheHandling-Cons.2}
+#### Cons 
 
 Not an acceptable alternative in other environments - we would need to make a ConnectionPolicy
 strategy object
@@ -90,7 +90,7 @@ Any cascading requests having a cache miss would have indeed have to fetch anoth
 FactoryUsingOracleSQL out of the pool, yes it means that we would have more worker factories in use
 then strictly needed, but what the heck if they are not tieing up connections.
 
-Hack Cache to Package Visibility {#CRSAuthorityCacheHandling-HackCachetoPackageVisibility}
+Hack Cache to Package Visibility 
 --------------------------------
 
 We can make the **get** method package visible so FactoryUsingOracleSQL can check the cache, and if
@@ -108,15 +108,15 @@ Sequence Diagram
 ![](attachments/79811/3854.png)
 
 
-#### Pros {#CRSAuthorityCacheHandling-Pros.3}
+#### Pros 
 
 Quick
 
-#### Cons {#CRSAuthorityCacheHandling-Cons.3}
+#### Cons 
 
 Hack
 
-Worker Factory per Thread {#CRSAuthorityCacheHandling-WorkerFactoryperThread}
+Worker Factory per Thread 
 -------------------------
 
 We can maintain a map of Thread to FactoryUsingOracleSQL object, this information can be be used to
@@ -140,11 +140,11 @@ the cache and needs to be retrieved with a seperate query.
 If we do not take this step the **cascade** brought on by cache misses may tie up more than one
 connection (one for each create method).
 
-#### Pros {#CRSAuthorityCacheHandling-Pros.4}
+#### Pros 
 
 It will work.
 
-#### Cons {#CRSAuthorityCacheHandling-Cons.4}
+#### Cons 
 
 We are maintaining a complicated data structure in order to facilitate recursion - it will be
 difficult to debug and maintain.
@@ -152,7 +152,7 @@ difficult to debug and maintain.
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

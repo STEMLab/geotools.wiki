@@ -26,7 +26,7 @@ We add, we update... we don't remove?
     -   [Tasks](#Addabilitytoremovefeaturetypes-Tasks)
 
 
-Description {#Addabilitytoremovefeaturetypes-Description}
+Description 
 ===========
 
 The current DataAccess/DataStore API provides means to create and update a schema, but not a way to
@@ -82,7 +82,7 @@ an UnsupportedOperationException in the common base classes, and making sure all
 on building.\
  Moreover, the support to actually drop the schemas will be implemented in the JDBC data stores.
 
-Status {#Addabilitytoremovefeaturetypes-Status}
+Status 
 ======
 
 This proposal was approved, but has been on hold waiting funding:
@@ -96,7 +96,7 @@ This proposal was approved, but has been on hold waiting funding:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#Addabilitytoremovefeaturetypes-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and

@@ -16,7 +16,7 @@ upgrade master to java 7
 
 It is time to upgrade to Java 7 (since Java 6 is no longer receiving security updates).
 
-Status {#UpgrademastertoJava7-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -31,7 +31,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#UpgrademastertoJava7-Tasks}
+Tasks 
 =====
 
 1.  <span style="line-height: 1.4285715;">**jody:** Upgrade the user guide </span>[build
@@ -51,7 +51,7 @@ Tasks {#UpgrademastertoJava7-Tasks}
     2.  <span style="line-height: 1.4285715;">:white_check_mark: stable and
         maintenance using Oracle Java 6</span>
 
-<span style="line-height: 1.5;">Documentation Changes</span> {#UpgrademastertoJava7-DocumentationChanges}
+<span style="line-height: 1.5;">Documentation Changes</span> 
 ------------------------------------------------------------
 
 *list the pages effected by this proposal*

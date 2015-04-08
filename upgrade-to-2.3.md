@@ -12,14 +12,14 @@ The following is needed when upgrading to 2.3:
 -   [Transition to FeatureCollection](Upgrade-to-2.3)
 -   [\#Transition to GridCoverageRenderer](Upgrade-to-2.3)
 
-Transition to FeatureCollection <span id="Upgradeto2.3-featurecollection" class="confluence-anchor-link"></span> {#Upgradeto2.3-TransitiontoFeatureCollectionfeaturecollection}
+Transition to FeatureCollection <span id="Upgradeto2.3-featurecollection" class="confluence-anchor-link"></span> 
 ----------------------------------------------------------------------------------------------------------------
 
 FeatureResults was deprecated for the 2.1 release, and it is passing out\
  of existence for 2.3. All methods were deprecated and their\
  replacements documented.
 
-#### Before (GeoTools 2.1 Code) {#Upgradeto2.3-Before(GeoTools2.1Code)}
+#### Before (GeoTools 2.1 Code) 
 
 
 
@@ -43,7 +43,7 @@ public example(FeatureSource featureSource) throws IOException ){
 
 
 
-#### Quick Alternative (GeoTools 2.3 Code) {#Upgradeto2.3-QuickAlternative(GeoTools2.3Code)}
+#### Quick Alternative (GeoTools 2.3 Code) 
 
 
 
@@ -77,7 +77,7 @@ public example(FeatureSource featureSource) throws IOException ){
 
 You may need to remove IOException handling code.
 
-#### Recommended Alternative (GeoTools 2.x Code) {#Upgradeto2.3-RecommendedAlternative(GeoTools2.xCode)}
+#### Recommended Alternative (GeoTools 2.x Code) 
 
 You can also transition directly to use of java.util.Iterator; this will put you in better standing
 for the transition to GeoAPI FeatureCollection.
@@ -103,13 +103,13 @@ for the transition to GeoAPI FeatureCollection.
     -   (Feature) reader.next(); // was reader.next();
     -   results.close( reader ); // was reader.close();
 
-Transition to GridCoverageRenderer {#Upgradeto2.3-TransitiontoGridCoverageRenderer}
+Transition to GridCoverageRenderer 
 ----------------------------------
 
 It seems we did not meet our guidlines here and the GridCoveargeAPI has been moved and completly
 changed!
 
-#### BEFORE (GeoTools 2.2 code) {#Upgradeto2.3-BEFORE(GeoTools2.2code)}
+#### BEFORE (GeoTools 2.2 code) 
 
 
 
@@ -123,7 +123,7 @@ renderer.paint(graphics);
 
 
 
-#### AFTER (GeoTools 2.3 code) {#Upgradeto2.3-AFTER(GeoTools2.3code)}
+#### AFTER (GeoTools 2.3 code) 
 
 
 

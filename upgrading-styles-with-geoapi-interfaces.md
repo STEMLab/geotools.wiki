@@ -30,7 +30,7 @@ Style Upgrade
 -   [Tasks](#UpgradingstyleswithGeoAPIInterfaces-Tasks)
 
 
-Description {#UpgradingstyleswithGeoAPIInterfaces-Description}
+Description 
 ===========
 
 Currently, GeoTools styles package is based on OGC SLD 1.0.0.
@@ -108,10 +108,10 @@ To tests on the go-renderer, I committed a basic implementation in the unsupport
     The GeoAPI interfaces are new and have never been implemented before, if while implementing some
     interface raise problems then a solution is to backport changes in GeoAPI.
 
-API {#UpgradingstyleswithGeoAPIInterfaces-API}
+API 
 ===
 
-Style Creation {#UpgradingstyleswithGeoAPIInterfaces-StyleCreation}
+Style Creation 
 --------------
 
 We will be adding additional methods as needed to the GeoTools StyleFactoryImpl. When we are happy
@@ -153,7 +153,7 @@ provide each and every parameter during construction of the immutable objects. F
 we will have two methods; one taking only the required parameters; and one taking each and every
 parameter.
 
-Integration with existing Interfaces {#UpgradingstyleswithGeoAPIInterfaces-IntegrationwithexistingInterfaces}
+Integration with existing Interfaces 
 ------------------------------------
 
 We are making use of type narrowing to allow the GeoTools implementation to implement **both**
@@ -202,7 +202,7 @@ public interface LineSymbolizer extends Symbolizer implements org.opengis.style.
 
 
 
-Direct Collection Use {#UpgradingstyleswithGeoAPIInterfaces-DirectCollectionUse}
+Direct Collection Use 
 ---------------------
 
 We are setting up new methods for direct manipulation of collection based access. Modifications made
@@ -262,7 +262,7 @@ NOTES:
 -   We cannot use the List in the Factory - we will need to use our own collection internally that
     can issue events as contents are added / removed / and moved up and down.
 
-Listeners for Mutable Classes {#UpgradingstyleswithGeoAPIInterfaces-ListenersforMutableClasses}
+Listeners for Mutable Classes 
 -----------------------------
 
 AFTER:
@@ -293,7 +293,7 @@ Notes:
 
 -   Be sure to include oldValue and newValue in the StyleEvent
 
-New Methods for FeatureTypeStyle {#UpgradingstyleswithGeoAPIInterfaces-NewMethodsforFeatureTypeStyle}
+New Methods for FeatureTypeStyle 
 --------------------------------
 
 AFTER:
@@ -342,7 +342,7 @@ NEW METHODS
 
 
 
-New Methods for Symbolizer {#UpgradingstyleswithGeoAPIInterfaces-NewMethodsforSymbolizer}
+New Methods for Symbolizer 
 --------------------------
 
 AFTER:
@@ -378,7 +378,7 @@ NEW METHOD
 
 
 
-API Change for ColorMap {#UpgradingstyleswithGeoAPIInterfaces-APIChangeforColorMap}
+API Change for ColorMap 
 -----------------------
 
 BEFORE :
@@ -440,7 +440,7 @@ NOTES:
 Those are only the most interesting/problematic changes, feel free to explore the interfaces to find
 other changes.
 
-Status {#UpgradingstyleswithGeoAPIInterfaces-Status}
+Status 
 ======
 
 This proposal was started by [Johann Sorel](http://docs.codehaus.org/display/~eclesia) but never
@@ -461,7 +461,7 @@ Community support:
 
 -   [Johann Sorel](http://docs.codehaus.org/display/~eclesia) +1
 
-Tasks {#UpgradingstyleswithGeoAPIInterfaces-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and

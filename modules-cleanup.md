@@ -1,5 +1,5 @@
 
-Introduction {#Modulescleanup-Introduction}
+Introduction 
 ------------
 
 This page has been created to reorganize the Geotools modules, in particular to establish:
@@ -8,7 +8,7 @@ This page has been created to reorganize the Geotools modules, in particular to 
 -   which unmantained modules can get a new mantainer, which ones should be moved to unsupported
     land
 
-Modules table {#Modulescleanup-Modulestable}
+Modules table 
 -------------
 
 This table reports module maintainers that I know are still active and part of the\

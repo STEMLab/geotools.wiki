@@ -1,10 +1,10 @@
 
-GeoTools {#GeoToolsReport2012-GeoTools}
+GeoTools 
 --------
 
 Contact name: **Jody Garnett**
 
-### Key Accomplishments {#GeoToolsReport2012-KeyAccomplishments}
+### Key Accomplishments 
 
 -   The project has switched from subversion to git and is now hosted at GitHub
 -   GeoTools 8.0 was released\
@@ -18,18 +18,18 @@ Contact name: **Jody Garnett**
 -   Extensive FeatureCollection cleanup and Quality Assurance run slated to land for the next major
     release
 
-### Areas for Improvement  {#GeoToolsReport2012-AreasforImprovement}
+### Areas for Improvement  
 
 -   Attract participation from downstream projects
 -   Coordinate with downstream projects around release testing
 -   Contribution License questions have provided some confusion this year
 
-### Opportunities to Help {#GeoToolsReport2012-OpportunitiestoHelp}
+### Opportunities to Help 
 
 -   Volunteers needed to review pull-requests
 -   The transition to GitHub has certainty paid off, join the team and help us keep up!
 
-### Outlook for 2013 {#GeoToolsReport2012-Outlookfor2013}
+### Outlook for 2013 
 
 -   Enjoying active success, and your participation
 

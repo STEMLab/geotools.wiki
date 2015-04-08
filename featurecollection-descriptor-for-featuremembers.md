@@ -39,7 +39,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#FeatureCollectionDescriptorforFeatureMembers-Description}
+Description 
 ===========
 
 In the [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
@@ -67,7 +67,7 @@ This may be tricky where two tables in a database have the same structure. The t
 up as the feature name; the description of the structure would be the type name. By sharing a
 structural description the two tables would be able to reuse Styles definitions.
 
-Status {#FeatureCollectionDescriptorforFeatureMembers-Status}
+Status 
 ======
 
 This proposal is under attack from all sides.
@@ -81,7 +81,7 @@ Voting has not started yet:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#FeatureCollectionDescriptorforFeatureMembers-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -114,10 +114,10 @@ volunteer needed
 3.  Add test cases to each datastore module to verify functionality
 4.  Update user guide with example code
 
-API Changes {#FeatureCollectionDescriptorforFeatureMembers-APIChanges}
+API Changes 
 -----------
 
-### Data Access {#FeatureCollectionDescriptorforFeatureMembers-DataAccess}
+### Data Access 
 
 BEFORE
 
@@ -194,7 +194,7 @@ AFTER
 
 
 
-### FeatureSource {#FeatureCollectionDescriptorforFeatureMembers-FeatureSource}
+### FeatureSource 
 
 BEFORE
 
@@ -214,7 +214,7 @@ AFTER
 
 
 
-### FeatureCollection {#FeatureCollectionDescriptorforFeatureMembers-FeatureCollection}
+### FeatureCollection 
 
 BEFORE
 
@@ -236,7 +236,7 @@ Name getName();
 
 
 
-Documentation Changes {#FeatureCollectionDescriptorforFeatureMembers-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)

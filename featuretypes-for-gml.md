@@ -1,5 +1,5 @@
 
-Proposal for GeoTools Features to more fully handle GML Schemas {#FeatureTypesforGML-ProposalforGeoToolsFeaturestomorefullyhandleGMLSchemas}
+Proposal for GeoTools Features to more fully handle GML Schemas 
 ===============================================================
 
 
@@ -8,7 +8,7 @@ Prepared by:
 Chris Holmes, The Open Planning Project and David Zwiers, Refractions Research
 
 
-Introduction {#FeatureTypesforGML-Introduction}
+Introduction 
 ------------
 
 The GeoTools Feature model was written with the thought of dealing with the full complexity of GML
@@ -19,7 +19,7 @@ is ones with no nested or complex structures. The point of this proposal is to r
 redesign our interfaces and implementations and interfaces to deal with the lacking aspects of our
 Feature model that are highlighted by David's GML parser.
 
-Plan of Attack {#FeatureTypesforGML-PlanofAttack}
+Plan of Attack 
 --------------
 
 We had a few basic goals that we wanted to hit:
@@ -36,7 +36,7 @@ implications of Features that are not simple. The changes should not break any c
 we did allow ourselves to deprecate a few methods, to be removed at a later date, as there were a
 few subtle assumptions about features being simple.
 
-The work {#FeatureTypesforGML-Thework}
+The work 
 --------
 
 The results of our work can be seen on a branch of subversion, called features-exp2. See
@@ -49,7 +49,7 @@ excellent forward thinking to use xpath to specify features. This made everythin
 ended up putting xpath a lot more front and center, to specify how to get out all the new complex
 constructors.
 
-### AttributeType hierarchy {#FeatureTypesforGML-AttributeTypehierarchy}
+### AttributeType hierarchy 
 
 The first step we did was to have FeatureType extend AttributeType. This was already more or less
 done, as there was a DefaultAttributeType.FeatureType static inner class. We just wanted to make the
@@ -80,7 +80,7 @@ DefaultFeatureType still extends NestedAttributeType. NestedAttributeType does r
 useful construct to think about things - an embedded ListFeatureType. A nested attribute is
 basically a Feature, but without a featureid. So this allows various nested complex objects.
 
-### Multiplicity {#FeatureTypesforGML-Multiplicity}
+### Multiplicity 
 
 We decided to not go with explicit Multiplicity classes, but to give all the option to support it.
 We added getMin() and getMax() functions to AttributeType. DefaultAttributeTypes would be 0 and 1,
@@ -98,7 +98,7 @@ our current DataStores, except GML, should then just return SimpleFeatures.
 -   Future Work: I would like to revisit the getAttribute calls a bit, I think they may need a bit
     more hashing out, getting user feedback.
 
-### FeatureCollection as Feature {#FeatureTypesforGML-FeatureCollectionasFeature}
+### FeatureCollection as Feature 
 
 We changed FeatureCollection to extend Feature. This was a good test of the work, seeing if all the
 concepts of a FeatureCollection could be accessed through the Feature interface. What ended up
@@ -116,7 +116,7 @@ how a FeatureCollection is backed.
     do believe we set up the structure to make this possible, someone just needs to spend some good
     time on it.
 
-### AttributeType restrictions (aka XML Facets) {#FeatureTypesforGML-AttributeTyperestrictions(akaXMLFacets)}
+### AttributeType restrictions (aka XML Facets) 
 
 The last piece we wanted to at least get a shot at is XML Facets. Being able to restrict the basic
 types in fairly arbitrary ways. A simple case is setting a string length. This was done in a very
@@ -141,7 +141,7 @@ them will just return Filter.NONE - there is no restriction.
     implementations - if it is a lot of code it may make sense to add a set of
     RestrictionAttributeTypes to the attributeType hierarhcy.
 
-Desired but not completed Work. {#FeatureTypesforGML-DesiredbutnotcompletedWork.}
+Desired but not completed Work. 
 -------------------------------
 
 There were a few requests that were wanted, but that we did not get to. There simply wasn't enough
@@ -160,7 +160,7 @@ not handle. Now that we have set up the structure to handle a much larger percen
 DataStores, I am fine with some meta objects, to handle the really specific stuff, hints and the
 like, that should not be in the core geotools feature model.
 
-Proposal {#FeatureTypesforGML-Proposal}
+Proposal 
 --------
 
 We would very much like to get this work on head this week, as I am taking off for Africa next week.

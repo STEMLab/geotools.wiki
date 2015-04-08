@@ -1,5 +1,5 @@
 
-Overview {#GridCoverageExchangeDesign-Overview}
+Overview 
 --------
 
 This is a implementation for [Grid Coverage
@@ -9,7 +9,7 @@ GeoTools 2.1. This work is now complete.
 A followup project is available here: [Community
 Discussion](http://docs.codehaus.org/display/GEOTOOLS/Community+Discussion)
 
-Initial Idea for an API {#GridCoverageExchangeDesign-InitialIdeaforanAPI}
+Initial Idea for an API 
 -----------------------
 
 GridCoverageExchange
@@ -33,26 +33,26 @@ GridCoverageWriter
 -   write one file or ?
 -   write metadata
 
-Initial proposed API {#GridCoverageExchangeDesign-InitialproposedAPI}
+Initial proposed API 
 --------------------
 
-### GridCoverageExchange {#GridCoverageExchangeDesign-GridCoverageExchange}
+### GridCoverageExchange 
 
 GridCoverageReader getReader( source, format )\
  GridCoverateWRiter getWriter( source, format, GridCoverage )
 
-### GridCoverageReader {#GridCoverageExchangeDesign-GridCoverageReader}
+### GridCoverageReader 
 
 GridCoverage read( name, params )
 
-### Format {#GridCoverageExchangeDesign-Format}
+### Format 
 
 ParameterInfo getReadParameterInfo()\
  ParameterInfo getWriteParameterInfo()
 
 -   needs input params in addition to output params
 
-Questions on API {#GridCoverageExchangeDesign-QuestionsonAPI}
+Questions on API 
 ----------------
 
 Q: (Jessie): use of listSubNames is confusing - could this be implemented as just another parameter
@@ -64,7 +64,7 @@ can we do? Do we need a lower level api that works against inputstreams? Reading
 are expecting an input stream or file channel here? Confused - does this make GridCoverageReaders a
 one shot deal (this would allow dependency to constrain subname processing!)
 
-Catalogish {#GridCoverageExchangeDesign-Catalogish}
+Catalogish 
 ----------
 
 Does the API provide a "discovery" mechanism - the GridCoverageExchange assumes a file system that
@@ -76,17 +76,17 @@ and GridCoverageExchange.
 
 Catalog Abstract Specification:<http://www.opengis.org/docs/99-113.pdf>
 
-Web Map Server Workflow {#GridCoverageExchangeDesign-WebMapServerWorkflow}
+Web Map Server Workflow 
 -----------------------
 
 This workflow assumes that multiple that Multiple GridCoverageExchanges are in play:
 
-#### GridCoverageExchangeFinder {#GridCoverageExchangeDesign-GridCoverageExchangeFinder}
+#### GridCoverageExchangeFinder 
 
 -   created by user
 -   locate GridCoverageExcahnge instance based on URL
 
-#### WMSGridCoverageExchange {#GridCoverageExchangeDesign-WMSGridCoverageExchange}
+#### WMSGridCoverageExchange 
 
 -   created with a get capabilities URL (found by GridCoverageExchangeFinder when provided with a
     get capabilities url)
@@ -96,18 +96,18 @@ This workflow assumes that multiple that Multiple GridCoverageExchanges are in p
 -   contains a getReader( source, Format ) method - where source has been chosen from the
     getContents() method
 
-#### GridFormatFinder: {#GridCoverageExchangeDesign-GridFormatFinder:}
+#### GridFormatFinder: 
 
 -   locate Format (can we call it GridFormat?) based on URL
 -   not really useful for WMS ( more aimed at filesystem)
 
-#### WMSFormat: {#GridCoverageExchangeDesign-WMSFormat:}
+#### WMSFormat: 
 
 -   contains required Params (like bbox)
 -   contains dynamic params from get capabilities request (like roadVisibility, roadStyle,
     riverVisiabley, riverStyle )
 
-    #### WMSGridReader {#GridCoverageExchangeDesign-WMSGridReader}
+    #### WMSGridReader 
 
 -   created with a base getMap URL source object, and the WFSFormat described above
 -   listSubNames() is empty
@@ -116,7 +116,7 @@ This workflow assumes that multiple that Multiple GridCoverageExchanges are in p
 -   read( index, ParamList ) only works for the root aka 0 index
 -   read(subname, ParamList ) is not implemented (or could select a single layer)
 
-#### WMSGridCoverage {#GridCoverageExchangeDesign-WMSGridCoverage}
+#### WMSGridCoverage 
 
 -   combines request information (bbox, crs)
 -   with image from getMap request (may be png, jpeg, or wathever getCaps allows)
@@ -134,13 +134,13 @@ reader actually uses the format as provided We can instead generate a new one wi
 parameters (based on the url). Client code will have to call GridReader.getFormat() to retrive the
 correct reader - this extra level of indirection is complicated.
 
-FileSystem based GridCoverageExchange Workflow {#GridCoverageExchangeDesign-FileSystembasedGridCoverageExchangeWorkflow}
+FileSystem based GridCoverageExchange Workflow 
 ----------------------------------------------
 
 This is the workflow the origional spec was intended for, assumes multiple GridCovageExchanges are
 in play:
 
-#### FileSystemGridCovergeExchange: {#GridCoverageExchangeDesign-FileSystemGridCovergeExchange:}
+#### FileSystemGridCovergeExchange: 
 
 -   requires a directory URL (provided by a GridCoverageExchangeFinder)
 -   provides several formats: ArcGridFormat, GeoTiff, etc...
@@ -149,11 +149,11 @@ in play:
 -   contains a getReader( source, Format ) where Format may be null (in which case it is guessed by
     extension), and source has been chosen from the getContents method
 
-    #### ArcGridFormat: {#GridCoverageExchangeDesign-ArcGridFormat:}
+    #### ArcGridFormat: 
 
 -   contains required Params (like isGRASS?)
 
-    #### ArcGridReader {#GridCoverageExchangeDesign-ArcGridReader}
+    #### ArcGridReader 
 
 -   created with a complete path "directory/filename" source object and the ArcGridFormat described
     above
@@ -162,17 +162,17 @@ in play:
 -   read( subname, ParamList ) is not implemented, can throw exception since client code should
     consult getSubNames
 
-DataStore Extension {#GridCoverageExchangeDesign-DataStoreExtension}
+DataStore Extension 
 -------------------
 
 The following steps may be taken to "intergrate" the DataStore api with the new GridCoverageExchange
 API.
 
-#### DataStoreFactorySpi {#GridCoverageExchangeDesign-DataStoreFactorySpi}
+#### DataStoreFactorySpi 
 
 -   make use of ParameterList (rather than internal Param class)?
 
-    #### DataStore: {#GridCoverageExchangeDesign-DataStore:}
+    #### DataStore: 
 
 -   getContents() is the Catalogish API that replaces getTypeNames()
 -   getTypeNames() becomes convience method for iterating through each CatalogEntry and retriving

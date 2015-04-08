@@ -6,7 +6,7 @@ some fun.
 There are two ways to go about hacking at features these days: FeatureReader (and Iterator) or as an
 entire FeatureCollection (formally FeatureResults)
 
-What is the Point {#FeatureVisitor-WhatisthePoint}
+What is the Point 
 -----------------
 
 I would like to set up a FeatureVisitor extension for making summary calculations. I am going to
@@ -22,7 +22,7 @@ breakdown - or something.
 
 Note: James already has the problem licked for GeoVista
 
-The bad old days {#FeatureVisitor-Thebadolddays}
+The bad old days 
 ----------------
 
 In the bad old days we would need to write a for loop to do something like "count" the number of
@@ -64,7 +64,7 @@ There are a couple things wrong with this picture:
 In a sense it depends on the internal structure of the FeatureCollection and by showing us too much
 of the guts, takes away the FeatureCollection implementors freedom to do magic stuff.
 
-Ah Magic Stuff {#FeatureVisitor-AhMagicStuff}
+Ah Magic Stuff 
 --------------
 
 What kind of magic stuff?
@@ -78,7 +78,7 @@ magic is available for an indexed shapefile vs a local HSQL Database. You may ne
 amount of data collected against any distribution that may be in play (consider a geometric "buffer"
 opperation performed on a remote PostGIS).
 
-So yeah Visitor Pattern {#FeatureVisitor-SoyeahVisitorPattern}
+So yeah Visitor Pattern 
 -----------------------
 
 Normally when you want to hide internal structure you break out the visitor pattern ... see GOF.
@@ -127,7 +127,7 @@ By isolating the traversal of the datastructure and reporting of results, it buy
 freedom. So much freedom we can just pretend to visit, as long as we produce the right results
 nobody will know we generated some SQL on the fly.
 
-Where is this Going? {#FeatureVisitor-WhereisthisGoing?}
+Where is this Going? 
 --------------------
 
 From email:

@@ -16,7 +16,7 @@ Tagline:
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-#### Status {#SupportGetGMLObject-Status}
+#### Status 
 
 
 
@@ -95,7 +95,7 @@ supported</span>
 
 
 
-Description {#SupportGetGMLObject-Description}
+Description 
 -----------
 
 WFS 1.1 comes with the addition of a new operation called **GetGmlObject**. This is relatively
@@ -167,10 +167,10 @@ explained in greater detail in the following sections. The first alternative req
 api extension which will provide additional datastore api for querying specifically for an object.
 The second alternative requires is implemented entirely with existing api and hints.
 
-Proposal {#SupportGetGMLObject-Proposal}
+Proposal 
 --------
 
-### Alternative 1: Extending the DataStore API {#SupportGetGMLObject-Alternative1:ExtendingtheDataStoreAPI}
+### Alternative 1: Extending the DataStore API 
 
 As stated above, the first alternative is centered around an extension to the DataStore api. An
 additional interface called `GmlObjectStore` is added:
@@ -247,7 +247,7 @@ class GetGmlObject {
 
 
 
-### Alternative 2: Hints {#SupportGetGMLObject-Alternative2:Hints}
+### Alternative 2: Hints 
 
 An alternative to extending the datastore api is to use a combination of the old api and the hint
 system. A hint called "GML\_OBJECT\_ID" is added:
@@ -389,14 +389,14 @@ to this is to use "user data" for the data store to report back the type of the 
 
 
 
-API Changes {#SupportGetGMLObject-APIChanges}
+API Changes 
 -----------
 
-### Alternative 1 {#SupportGetGMLObject-Alternative1}
+### Alternative 1 
 
 Addition of the `GmlObjectAware` interface above.
 
-### Alternative 2 {#SupportGetGMLObject-Alternative2}
+### Alternative 2 
 
 Addition of the `GML_OBJECT_ID` hint.
 

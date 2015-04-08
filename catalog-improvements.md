@@ -1,5 +1,5 @@
 
-Description {#CatalogImprovements-Description}
+Description 
 -----------
 
 The existing catalog interface has a description, the following is just for reference.
@@ -17,7 +17,7 @@ If we were forced to drop the word catalog we would be left with:
 
 (I would prefer to stick with Catalog and LocalCatalog)
 
-History {#CatalogImprovements-History}
+History 
 -------
 
 The GeoTools Catalog interfaces has the following history:
@@ -32,13 +32,13 @@ The wheel has now turned full circle and we are looking to share a common API fo
 both GeoServer and uDig. The fact that an implementation will also remove the boiler plate datastore
 managmenent code from our examples (and developer community) is a big plus.
 
-Community Requirements {#CatalogImprovements-CommunityRequirements}
+Community Requirements 
 ----------------------
 
 The following notes have been collected from email, we will try and reduce them to either acceptance
 tests or guidelines when choosing between alternatives.
 
-#### Jesse Eichar {#CatalogImprovements-JesseEichar}
+#### Jesse Eichar 
 
 -   Service and GeoResource is lazy loading.  IE obtaining a reference to them will not block.
 -   There must be a method to obtain error and warning messages.  Such as misconfigurations,
@@ -51,13 +51,13 @@ tests or guidelines when choosing between alternatives.
     client is operating on a FeatureStore within a transaction.  There must be a way to query the
     GeoResource for the bounds and have it return the correct bounds considering the transaction.
 
-#### Jody Garnett {#CatalogImprovements-JodyGarnett}
+#### Jody Garnett 
 
 -   Clear API for developers, I am okay with some complexity for implementers as long as their is a
     strong usability benefit.
 -   Preserve the resource to Style association as a user story
 
-#### Andrea Aime {#CatalogImprovements-AndreaAime}
+#### Andrea Aime 
 
 -   Clean up the current mess that is our config/catalog api
 -   Have a way for people to plug in their special catalog implementations
@@ -66,15 +66,15 @@ tests or guidelines when choosing between alternatives.
     I mean that the API we choose should not go against a db based API, not that we will make one
 -   Have Geoserver scale on the thousands of feature types/coverages.
 
-#### Justin Deolivera {#CatalogImprovements-JustinDeolivera}
+#### Justin Deolivera 
 
 -   ?
 
-#### Chris Holmes {#CatalogImprovements-ChrisHolmes}
+#### Chris Holmes 
 
 -   What is the benefit to users of GeoServer?
 
-#### Alessio Fabiani {#CatalogImprovements-AlessioFabiani}
+#### Alessio Fabiani 
 
 -   I want the Ingestion Engine save the new configuration somewhere (Disk or DB) independently from
     GeoServer, and have the GeoServer catalog always updated.

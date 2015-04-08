@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#Java6-Description}
+Description 
 ===========
 
 Java 5 has gone past it's used by date and is no longer easily available for the developer\
@@ -49,7 +49,7 @@ This combination allows us to check out Java 6 issues early; while reducing the 
 must back port bug fixes. Note this overhead is greater than normal due to the requirement to have
 two separate environments.
 
-Status {#Java6-Status}
+Status 
 ======
 
 Voting is underway:
@@ -62,7 +62,7 @@ Voting is underway:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#Java6-Tasks}
+Tasks 
 =====
 
 
@@ -107,7 +107,7 @@ volunteer needed
     -   :white_check_mark: Quickstart tutorial already advises use of
         latest JDK
 
-Java 5 Volunteers {#Java6-Java5Volunteers}
+Java 5 Volunteers 
 -----------------
 
 The GeoTools 2.7 has the option to grow into a "long term" support target (as was the case with
@@ -120,7 +120,7 @@ If this has happened to your project please join the development list and volunt
  to make an additional release. The release process is well documented and we can help set you up
 with credentials for both maven and source forge.
 
-Community Feedback {#Java6-CommunityFeedback}
+Community Feedback 
 ==================
 
 Developer Community feedback:

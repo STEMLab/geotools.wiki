@@ -29,7 +29,7 @@ Children:
 
 
 
-Description {#AllowbuildwithMaven2orMaven3-Description}
+Description 
 ===========
 
 We increasingly have trouble with people downloading Maven 3 (as it is the latest and has been out a
@@ -40,7 +40,7 @@ Finally Maven 3 is supposed to be faster allowing the build box to consume less 
 
 I propose that the build script be updated to support both Maven 2 and 3.
 
-Status {#AllowbuildwithMaven2orMaven3-Status}
+Status 
 ======
 
 Voting has started, the activity has been scheduled after the change to Java 6:
@@ -53,7 +53,7 @@ Voting has started, the activity has been scheduled after the change to Java 6:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss): +0
 
-Tasks {#AllowbuildwithMaven2orMaven3-Tasks}
+Tasks 
 =====
 
 

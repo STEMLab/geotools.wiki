@@ -32,7 +32,7 @@ Children:
 
 
 
-Description {#MavenCentral-Description}
+Description 
 ===========
 
 I'm interested in publishing geotools artifacts to maven central.  The [maven central
@@ -107,7 +107,7 @@ So it appears all our artifacts are listed under **org.geotools.\*** as require
 Not sure if the internals of each artifact need to match up (as an example the gt-opengis artifact
 contains interfaces from the GeoAPI project).
 
-Research {#MavenCentral-Research}
+Research 
 ========
 
 As a little background the backup plan for any artifact that we cannot resolve automatically with
@@ -219,7 +219,7 @@ jsqlparser:jsqlparser:jar:0.3.14
 
 net.sourceforge.groboutils:groboutils-core:jar:5
 
-Status {#MavenCentral-Status}
+Status 
 ======
 
 Voting has not started yet:
@@ -232,7 +232,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#MavenCentral-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -274,7 +274,7 @@ volunteer needed
     3.  OSGeo? Would need to ask SAC for a Nexus or similar and set up an arrangement between the
         two organizations.
 
-Documentation Changes {#MavenCentral-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*

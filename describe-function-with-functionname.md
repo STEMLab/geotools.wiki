@@ -33,7 +33,7 @@ Children:
 
 
 
-Description {#DescribeFunctionwithFunctionName-Description}
+Description 
 ===========
 
 The gt-opengis interfaces provide the concept of \***FunctionName**\*. We currently make
@@ -54,7 +54,7 @@ See tasks for a description of the current patch.
 The optional part of this proposal has been carved off as a separate undertaking: [FilterFactory
 cleanup](FilterFactory-cleanup)
 
-Status {#DescribeFunctionwithFunctionName-Status}
+Status 
 ======
 
 This proposal needs some discussion; but it already has a patch on the attached JIRA.
@@ -70,7 +70,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#DescribeFunctionwithFunctionName-Tasks}
+Tasks 
 -----
 
 
@@ -109,7 +109,7 @@ volunteer needed
 7.  :white_check_mark: No sample code is effected by this change
 8.  Update the user guide diagram and text for Function
 
-Function API Change {#DescribeFunctionwithFunctionName-FunctionAPIChange}
+Function API Change 
 -------------------
 
 BEFORE
@@ -162,7 +162,7 @@ class FunctionFinder {
 
 
 
-Documentation Changes {#DescribeFunctionwithFunctionName-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   <http://docs.geotools.org/latest/userguide/library/opengis/filter.html>

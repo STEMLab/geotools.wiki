@@ -33,7 +33,7 @@ This page represents the **current** plan; for discussion please check the track
 -   [Resources](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Resources)
 
 
-Description {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Description}
+Description 
 -----------
 
 The CQL format has a couple of limitations we need to break free of:
@@ -44,7 +44,7 @@ The CQL format has a couple of limitations we need to break free of:
 This proposal will create a new query language (called TXT) that looks like CQL but offers support
 for the above two ideas. We would call it WKT but since we are making up is is not yet known.
 
-Status {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Status}
+Status 
 ------
 
 Voting in progress:
@@ -56,7 +56,7 @@ Voting in progress:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) (+1)
 
-Tasks {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -179,7 +179,7 @@ Predicates**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TX
 2.6.1
 
 
-Debate {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Debate}
+Debate 
 ------
 
 We are looking for a better name for the new language
@@ -227,10 +227,10 @@ hard to pronounce
 
 Conclusion: it will be ECQL (thanks everybody)
 
-API Changes {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-APIChanges}
+API Changes 
 -----------
 
-#### Facade Class {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-FacadeClass}
+#### Facade Class 
 
 
 
@@ -247,7 +247,7 @@ class ECQL {
 
 
 
-Documentation Changes {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages affected by this proposal*
@@ -257,7 +257,7 @@ Documentation Changes {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Documentati
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
 -   [TXT Language Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis)
 
-Resources {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Resources}
+Resources 
 ---------
 
 

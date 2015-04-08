@@ -2,7 +2,7 @@
 So we have the go ahead to slice and dice the module structure that has been used by Geotools for
 the 2.0 stream.
 
-### Research {#ModuleMerge-Research}
+### Research 
 
 To provide a guideline for this merge process we are sorting modules into three camps:
 
@@ -17,7 +17,7 @@ To acomplish this we:
     modules
 -   submitied conservative, crazy and wild plans to the list/wiki for review
 
-### Merge Goals {#ModuleMerge-MergeGoals}
+### Merge Goals 
 
 Goals for this merge process:
 
@@ -47,7 +47,7 @@ The gap between short and long term plans is limited by our ability to hack our 
 While it is temping to move to the long terms solution until the build process is in place it would
 just ensure the orphaning process.
 
-### The Great Module Round Up {#ModuleMerge-TheGreatModuleRoundUp}
+### The Great Module Round Up 
 
 -   Everything will stay the same in terms of the build enviornment based on maven.xml
 -   Half the modules are merged together into a single main module.
@@ -166,11 +166,11 @@ Module structure:
 +----------------------------------------------------+----------------------------------------------------+
 
 
-### Merge Branch {#ModuleMerge-MergeBranch}
+### Merge Branch 
 
 Log of actions to acomplish the above on the **merge** branch.
 
-#### prep {#ModuleMerge-prep}
+#### prep 
 
 
 
@@ -183,7 +183,7 @@ Log of actions to acomplish the above on the **merge** branch.
 
 
 
-#### plugin {#ModuleMerge-plugin}
+#### plugin 
 
 
 
@@ -201,7 +201,7 @@ Log of actions to acomplish the above on the **merge** branch.
 
 Pickle was not transfered to the plugin folder (intended for caching).
 
-#### ext {#ModuleMerge-ext}
+#### ext 
 
 
 
@@ -211,7 +211,7 @@ Pickle was not transfered to the plugin folder (intended for caching).
 
 
 
-#### Merge Main {#ModuleMerge-MergeMain}
+#### Merge Main 
 
 
 

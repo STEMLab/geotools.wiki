@@ -32,7 +32,7 @@ This page represents the **current** plan; for discussion please check the track
     -   [Tasks](#ExtendDataStoreFactorySpi.Param-Tasks)
 
 
-Motivation {#ExtendDataStoreFactorySpi.Param-Motivation}
+Motivation 
 ==========
 
 DataStore password parameters can't easily be identified as for using a mask character in ui widgets
@@ -45,14 +45,14 @@ passwords encrypted.
 Hence, the resolution of <http://jira.codehaus.org/browse/GEOS-1793> is holding back on this
 proposal.
 
-Scope {#ExtendDataStoreFactorySpi.Param-Scope}
+Scope 
 =====
 
 The scope of this proposal is just to have this sort of extensions to DataStore parameters for
 client code to query on, both for 2.4.x and trunk, so we don't want to break API at all, but just
 adding some minor stuff.
 
-Status {#ExtendDataStoreFactorySpi.Param-Status}
+Status 
 ------
 
 Proposal has been positively voted and is being implemented
@@ -66,7 +66,7 @@ Voting status:
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Discussion {#ExtendDataStoreFactorySpi.Param-Discussion}
+Discussion 
 ----------
 
 We need to integrate this in the GeoServer 1.6.x series, based on GeoTools 2.4.x. Hence, the
@@ -79,7 +79,7 @@ One possibility would be to abstract out the before mentioned `Parameter` class 
 artifact to the `api` one. This would break API for 2.4.x and since the process proposal is not
 finished yet we're not that sure Parameter will serve all purposes.
 
-Proposal {#ExtendDataStoreFactorySpi.Param-Proposal}
+Proposal 
 --------
 
 We're looking for a cheaper alternative, which may just be adding an extra `isPassword` field to
@@ -87,10 +87,10 @@ We're looking for a cheaper alternative, which may just be adding an extra `isPa
 `DataStoreFactorySpi.Param` with a `Map<String, Object>` of extra metadata accompanied of well known
 keys.
 
-API Changes {#ExtendDataStoreFactorySpi.Param-APIChanges}
+API Changes 
 ===========
 
-BEFORE {#ExtendDataStoreFactorySpi.Param-BEFORE}
+BEFORE 
 ------
 
 
@@ -109,7 +109,7 @@ public interface DataStoreFactorySpi{
 
 
 
-AFTER {#ExtendDataStoreFactorySpi.Param-AFTER}
+AFTER 
 -----
 
 The idea is to introduce a Parameter interface that is used to document a key used in a Map of
@@ -178,7 +178,7 @@ if( Boolean.TRUE.equals( param.metadata( IS_PASSWORD ) ) }{
 
 
 
-Documentation Changes {#ExtendDataStoreFactorySpi.Param-DocumentationChanges}
+Documentation Changes 
 =====================
 
 Website:
@@ -197,7 +197,7 @@ User Guide and User Manual:
 -   No special additions may be needed to the user guide other than mentioning how to get to the
     well known `Param` metadata fields, such as `isPassword()`
 
-Tasks {#ExtendDataStoreFactorySpi.Param-Tasks}
+Tasks 
 -----
 
 

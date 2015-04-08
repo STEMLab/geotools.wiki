@@ -1,5 +1,5 @@
 
-Introduction {#DryRunatDataAccessStory-Introduction}
+Introduction 
 ------------
 
 Over the years a number of efforts wanted to provide complex feature support with different levels
@@ -35,23 +35,23 @@ DataStore API are:
 -   TypeName and Feature name **are not** the same thing, though a common miss-assumption for
     SimpleFeatures
 
-Goals / API {#DryRunatDataAccessStory-Goals/API}
+Goals / API 
 -----------
 
-### Naming {#DryRunatDataAccessStory-Naming}
+### Naming 
 
 At a Source level: Identification should be handled with with a qualified name rather than a
 "TypeName". We are getting too many collisions. For the GeoAPI Feature to be located correcly we
 need to get rid of the idea that TypeName == FeatureName (eg, "topp:states" != "topp:states\_Type".
 They may even be in different namespaces!)
 
-### SimpleFeature/Type backwards compatibility, out of the box usage as the general case {#DryRunatDataAccessStory-SimpleFeature/Typebackwardscompatibility,outoftheboxusageasthegeneralcase}
+### SimpleFeature/Type backwards compatibility, out of the box usage as the general case 
 
 We want current code to keep backwards compatible. This means the library won't break all the code
 written with the SimpleFeature assumptions. And we want all the format drivers written in simple
 terms to be used as the more general Feature/Type out of the box.
 
-Approach(es) {#DryRunatDataAccessStory-Approach(es)}
+Approach(es) 
 ------------
 
 There were good debate, see the following [email
@@ -75,7 +75,7 @@ Basically in term of approaches to cover the above goals we managed this three p
 4.  Hybrid\
      (no spike, see bellow)
 
-### Generics + DataStore superclass {#DryRunatDataAccessStory-Generics+DataStoresuperclass}
+### Generics + DataStore superclass 
 
 Introduce a superclass for `DataStore` and parametrize FeatureSource, FeatureCollection etc, based
 on the type and content it serves (`<FeatureType, Feature>` vs `SimpleFeatureType, SimpleFeature`.
@@ -90,7 +90,7 @@ on the type and content it serves (`<FeatureType, Feature>` vs `SimpleFeatureTyp
  the runtime erasing of generics. Yet, its easily fixable with a regular\
  expression search and replace.
 
-### Generics + FeatureSource Hierarchy {#DryRunatDataAccessStory-Generics+FeatureSourceHierarchy}
+### Generics + FeatureSource Hierarchy 
 
 Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `FeatureSource`,
 `FeatureCollection` but keep the current interfaces with no generics (ie,
@@ -105,7 +105,7 @@ Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `
  String (ie. DataStore.getNames():List\<Name\> vs\
  DataStore.getTypeNames():String[])
 
-### Nogenerics {#DryRunatDataAccessStory-Nogenerics}
+### Nogenerics 
 
 Introduce a full hierarchy by pulling up **non parametrized** versions of `DataStore`,
 `FeatureSource`, `FeatureCollection` and keep the current interfaces as they are, relying on Java5
@@ -145,7 +145,7 @@ interface FeatureStore{
 
 
 
-#### Hybrid {#DryRunatDataAccessStory-Hybrid}
+#### Hybrid 
 
 In this approach we try for a hybrid of (1) and (2) above.
 
@@ -165,7 +165,7 @@ type safety warnings.
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

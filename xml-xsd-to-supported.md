@@ -16,7 +16,7 @@ Tagline:
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#XML-XSDToSupported-Description}
+Description 
 -----------
 
 Moving the new xml parser from unsupported to supported. All the xml modules meet the following
@@ -56,7 +56,7 @@ proposed moves are:
 
 \*\* Involves lumping in xml-xsd with the current xml module
 
-#### Status {#XML-XSDToSupported-Status}
+#### Status 
 
 
 
@@ -84,7 +84,7 @@ supported</span>
 
 
 
-#### Resources {#XML-XSDToSupported-Resources}
+#### Resources 
 
 
 
@@ -129,17 +129,17 @@ File description
 
 
 
-Tasks {#XML-XSDToSupported-Tasks}
+Tasks 
 -----
 
 The
 
-API Changes {#XML-XSDToSupported-APIChanges}
+API Changes 
 -----------
 
 No api changes
 
-Documentation Changes {#XML-XSDToSupported-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 No documentation changes

@@ -37,7 +37,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#Partial3Ddatasupport-Description}
+Description 
 ===========
 
 At the time of writing GeoTools is aggressively making sure only 2 dimensional data enters feature
@@ -88,13 +88,13 @@ The proposed changes to the GeoTools code base are relatively small:
 -   modify the geometry and envelope transformation code so that only the first two dimensions are
     transformed, whilst the other dimensions are carried along unaltered
 
-Previous discussion {#Partial3Ddatasupport-Previousdiscussion}
+Previous discussion 
 ===================
 
 The topic has already been publicly discussed on the mailing list in this thread:
 <http://n2.nabble.com/Handling-2D%2B1-data-in-GeoTools-td2739186.html#a2739186>
 
-Status {#Partial3Ddatasupport-Status}
+Status 
 ======
 
 This proposal is under construction.
@@ -110,7 +110,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Partial3Ddatasupport-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -151,7 +151,7 @@ Updating the datastores to allow returning the third dimension is an activity th
 in time, a datastore that keeps behaving as before won't be broken by the changes and won't affect
 client code either (it will just miss the ability to return multidimensional data).
 
-API Changes {#Partial3Ddatasupport-APIChanges}
+API Changes 
 -----------
 
 Since access to coordinate dimensions is explicit and JTS always offered a Z in the Coordinate
@@ -173,7 +173,7 @@ Also, it is expected ReferencedEnvelope to gain support for further dimensions. 
 already n-dimensional capable, but fields will need to be added to support dimensions over the first
 two.
 
-Documentation Changes {#Partial3Ddatasupport-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   [06 FeatureSource](http://docs.codehaus.org/display/GEOTDOC/06+FeatureSource) should be

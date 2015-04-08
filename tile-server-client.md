@@ -3,7 +3,7 @@
 
 
 
-#### What is a Tile Service? {#TileServerClient-WhatisaTileService?}
+#### What is a Tile Service? 
 
 We are starting to see implementations of servers that are "something" like a web map server. What
 is that something?
@@ -21,7 +21,7 @@ There are a number of these servers available:
 
 
 
-#### Links {#TileServerClient-Links}
+#### Links 
 
 -   [Add-on:Virtual\_Earth](http://www.worldwindcentral.com/wiki/Add-on:Virtual_Earth)
 -   [Virtual Earth (VE) in NASA WorldWind
@@ -29,7 +29,7 @@ There are a number of these servers available:
 -   [Tile\_Map\_Service\_Specification](http://wiki.osgeo.org/index.php/Tile_Map_Service_Specification)
 -   [WMS\_Tiling\_Client\_Recommendation](http://wiki.osgeo.org/index.php/WMS_Tiling_Client_Recommendation)
 
-#### Servers {#TileServerClient-Servers}
+#### Servers 
 
 -   <http://labs.metacarta.com/wms-c/>
 
@@ -37,7 +37,7 @@ There are a number of these servers available:
 
 
 
-TileServer {#TileServerClient-TileServer}
+TileServer 
 ----------
 
 So what does this client interface going to look like:
@@ -50,7 +50,7 @@ So what does this client interface going to look like:
 -   GeoResourceInfo describing the service
     -   TileInfo extension descrbing zoom levels (and anything else needed)
 
-#### TileServer API {#TileServerClient-TileServerAPI}
+#### TileServer API 
 
 Represents a single tile server, actual protocol negotiated by TileStrategy object.
 
@@ -98,7 +98,7 @@ class TileSet {
 
 
 
-### Tile Service/Resource Metadata {#TileServerClient-TileService/ResourceMetadata}
+### Tile Service/Resource Metadata 
 
 Metadata for the TileServer needs to capture enough information for discovery:
 
@@ -144,13 +144,13 @@ class ZoomLevel(){
 
 
 
-Extension Interface for Protocol Support {#TileServerClient-ExtensionInterfaceforProtocolSupport}
+Extension Interface for Protocol Support 
 ----------------------------------------
 
 Individual protocol support is handled by TileStrategy objects. Once again this is similar to the
 WMS implementation.
 
-#### TileStrategy Extention {#TileServerClient-TileStrategyExtention}
+#### TileStrategy Extention 
 
 We need a strategy object capturing the protocol specific behavior:
 
@@ -182,7 +182,7 @@ interface TileStrategyFactory {
 
 
 
-#### TileCache Extension {#TileServerClient-TileCacheExtension}
+#### TileCache Extension 
 
 Part of the fun of having TileRange is the ability to interact smoothly with a Cache.
 

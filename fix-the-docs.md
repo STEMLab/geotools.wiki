@@ -15,13 +15,13 @@ proposal.
 
 -   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
 
- The Proposal {#FixtheDocs-TheProposal}
+ The Proposal 
 =============
 
  A "Programmer's Manual" will be created, similar to the "Developer's Manual," but focused on users
 of the Geotools library rather than those improving the library itself.
 
-Outline: {#FixtheDocs-Outline:}
+Outline: 
 --------
 
 1.  Welcome
@@ -61,7 +61,7 @@ Outline: {#FixtheDocs-Outline:}
 
 7.  Migration Guide to Geotools 2.3 from 2.0 and 2.1 ( If anyone has the heart ).
 
-Focus: {#FixtheDocs-Focus:}
+Focus: 
 ------
 
 The idea of this documentation project is to make a minimum amount of work for maintenance while
@@ -71,7 +71,7 @@ giving users a solid start into the codebase. 
 commitment to keeping the tutorials in functioning order by updating the tutorials when the Geotools
 library changes.</span>
 
-Discussion {#FixtheDocs-Discussion}
+Discussion 
 ==========
 
 Okay so this page gathers together some ideas towards fixing the docs, it will not cover why they
@@ -81,23 +81,23 @@ graduation from the OSGEO inccubation process.
 I would just like to thank the community for the strong show of support for this topic, we all know
 it is important, and this page outlines what is going to be done.
 
-What is off the Table {#FixtheDocs-WhatisofftheTable}
+What is off the Table 
 ---------------------
 
 I also must appologize for my focus here, I am **not** looking for *more*, I am looking for *less*.
 The goal here is to identify what documentation we can maintain and keep up to date as a community,
 we can add additional things later.
 
-#### Technology {#FixtheDocs-Technology}
+#### Technology 
 
 Yes our toys are fun, once they use it they will know.
 
-#### Names {#FixtheDocs-Names}
+#### Names 
 
 They will see us on the email list, the wiki signs our work, svn blame knows all and we thank our
 sponsors on seperate page.
 
-#### ISO {#FixtheDocs-ISO}
+#### ISO 
 
 The user cannot be asked to keep TC211, 19119, 19115 and so on straight, just don't go there girl
 friend!
@@ -105,7 +105,7 @@ friend!
 Tip: use the language as if the user knew what you were talking about. Say Feature and Geometry and
 Metadata.
 
-### Background Knolwedge {#FixtheDocs-BackgroundKnolwedge}
+### Background Knolwedge 
 
 Any thing covered by a specification or a book, we are not an intro. (I feel bad about this but we
 need to get our own house in order before we can try and help people learn GIS, I know you are all
@@ -114,7 +114,7 @@ excited about the field, and many of you teach, but this has got to be a firm re
 We are here to document a library, not explain what is going on. Document as if the reader\
  understands GML3.
 
-### Computer Science {#FixtheDocs-ComputerScience}
+### Computer Science 
 
 Patterns are fun, tradeoffs are fun. Users do not care. I will need to restrain my self.
 
@@ -122,29 +122,29 @@ We are not here to explain why transacction is such a cool use of patterns, or w
 so good. It is obvious that WMS uses the stratagy pattern when you read the class names, the reader
 can understand from WMS1\_1\_0Stratagy class what forces were balanced (and why),
 
-#### Justification {#FixtheDocs-Justification}
+#### Justification 
 
 No time spent on justification, much like the decision to leave ISO 19119 naming this is better
 handled in javadocs. We are focused on use, not defence. This is code, if it runs who cares.
 
-#### UML Diagrams {#FixtheDocs-UMLDiagrams}
+#### UML Diagrams 
 
 No Omondo, No Viso nothing we cannot keep up to date. I know it is next to impossible to explain the
 big picture without a picture. Talk to Andrea about getting diagrams as part of our javadocs.
 
-#### The Big Picture {#FixtheDocs-TheBigPicture}
+#### The Big Picture 
 
 I am not intereted in explaining the big picture right now, we can write some articles later. The
 small picture will do as long as we explain enough small pictures. We can organize our docs bottom
 up however so that by the time we are looking at rendering the SLD will not scare them.
 
-What is on the Table {#FixtheDocs-WhatisontheTable}
+What is on the Table 
 --------------------
 
 So after all that what is left? Here is a set of guidelines that have produced usable docs, and have
 been explicit enought to make writing easy.
 
-#### Getting Started {#FixtheDocs-GettingStarted}
+#### Getting Started 
 
 Yes it looks like we could write a tutorial here, and you can (just not now).
 
@@ -159,7 +159,7 @@ information to introduce the information in the rest of the guide.
 -   Quickstart with Maven 2 Project
 -   Quickstart with Eclipse
 
-#### Concepts {#FixtheDocs-Concepts}
+#### Concepts 
 
 Just the facts, these serve to keep us for explaining what a Feature is badly on many different
 pages. This gives us\
@@ -184,7 +184,7 @@ processes or options behind a procedure, and include links to related task topic
 2.3: No specific goals, just write a page here when you are tempted to explain something\
  2.next: it would be nice to walk through each specification and make sure we have it covered.
 
-#### Tasks {#FixtheDocs-Tasks}
+#### Tasks 
 
 Numbered list indicating how a given task should be performed in prose.
 
@@ -221,7 +221,7 @@ directory. If we can\
 -   inline the svn example
 -   aim to document the 80% benifit, or just to cut down on email
 
-#### Reference {#FixtheDocs-Reference}
+#### Reference 
 
 This is mostly covered by javadocs - go team! This is where many of the articles will go to die,
 anything\
@@ -239,7 +239,7 @@ reference topics.
 
 
 
-And Now for the Scope {#FixtheDocs-AndNowfortheScope}
+And Now for the Scope 
 ---------------------
 
 I am tagging in Adrian here as a champion of the user, his dedication to larning geotools has been
@@ -250,7 +250,7 @@ Now we did spend some time offline on scope, and we are finding some common grou
 
 -   Working on real code examples (small apps not something like styped map pain)
 
-#### Common Ground {#FixtheDocs-CommonGround}
+#### Common Ground 
 
 If we are going to do this well, we must ensure that we have a minimum\
  coverage of all the basic topics: Data Model, Rendering Model, ( not\
@@ -268,7 +268,7 @@ I think we should expect to have a working human readable example+test\
  ![(minus)](images/icons/emoticons/forbidden.png) I am scared of code example for each datastore, I
 would rather have developers use the API
 
-#### Setup {#FixtheDocs-Setup}
+#### Setup 
 
 Much like for uDig, I think you all should put together a full,\
  heavy-weight SDK package which includes all the binary, source and\
@@ -288,9 +288,9 @@ As a corrollary, I would like our examples to end with 'further code\
  ![(plus)](images/icons/emoticons/add.png) Getting Started: Starting a Eclipse Project (using a
 binary and source download)
 
-### Topics {#FixtheDocs-Topics}
+### Topics 
 
-#### Referencing (Transformation) {#FixtheDocs-Referencing(Transformation)}
+#### Referencing (Transformation) 
 
 We can start this now (since referencing is stable for 2.3.x). We can use\
  this as an example for review during Monday's meeting.
@@ -312,7 +312,7 @@ again working as an example.
 ![(minus)](images/icons/emoticons/forbidden.png) We will not have introduced Shapefiles yet, so the
 converter is not going to work as an example
 
-#### Features (actually everything up to Data) {#FixtheDocs-Features(actuallyeverythinguptoData)}
+#### Features (actually everything up to Data) 
 
 We still got to work through this one, Jody wanted this:\
  ![(plus)](images/icons/emoticons/add.png) Introduce FeatureType (aka the Feature Model)\
@@ -348,7 +348,7 @@ Each of these would be a seperate application, we had thought of a simple\
 use the simple.properties\
  to allow the examples to remain independent of shapefile for as long as possible.
 
-#### Rendering {#FixtheDocs-Rendering}
+#### Rendering 
 
 This should obviously wait until they have refactored the renderer. If\
  we need to write the MapPane then let's do it---you have seen how\
@@ -366,7 +366,7 @@ Similarly, I would like a
 ![(plus)](images/icons/emoticons/add.png) Greate we can use this to make earlier examples visible,\
  and then explain how it was done here.
 
-#### Advanced Topics {#FixtheDocs-AdvancedTopics}
+#### Advanced Topics 
 
 These can be more freeform, more compact (snippets) more vague. By the\
  time a user gets to these, she has a solid background in navigating and\

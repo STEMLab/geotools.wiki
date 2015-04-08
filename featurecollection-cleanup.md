@@ -54,7 +54,7 @@ Children:
 
 
 
-History and Motivation {#FeatureCollectioncleanup-HistoryandMotivation}
+History and Motivation 
 ======================
 
 FeatureCollection needs to lighten up to be happy; the original FeatureCollection implementation was
@@ -80,14 +80,14 @@ FeatureWriter](Focus-FeatureSource-around-FeatureReader-and-FeatureWriter), howe
 all we had time for was the bare minimum to make Java 5 not a fatal opportunity for client code to
 leak memory.
 
-Bring back FeatureResult {#FeatureCollectioncleanup-BringbackFeatureResult}
+Bring back FeatureResult 
 ========================
 
 In the spirit of [Bring Back FeatureCollection](Bring-Back-FeatureCollection) here is our
 last minuet 2.7.x request to complete the journey; formally recognise that FeatureCollection is not
 a java.util.Collection and turf Iterator access (and other concepts that mirror in memory storage).
 
-Remove the CollectionListener {#FeatureCollectioncleanup-RemovetheCollectionListener}
+Remove the CollectionListener 
 -----------------------------
 
 First up is the add/remove listeners; a recent code review shows that they are only implemented by
@@ -106,7 +106,7 @@ Note: These listeners have been deprecated as part of  [Clean up
 FeatureEvents](http://docs.codehaus.org/display/GEOTOOLS/Clean+up+FeatureEvents) since this proposal
 was written.
 
-DefaultFeatureCollection {#FeatureCollectioncleanup-DefaultFeatureCollection}
+DefaultFeatureCollection 
 ------------------------
 
 **FeatureCollections.newCollection**
@@ -163,7 +163,7 @@ We may also wish to consider a different implementation for DefaultFeatureCollec
     day to day use?
 -   SpatialIndexFeatureCollection - cannot be modified once made; not a suitable replacement
 
-Remove Iterator Methods {#FeatureCollectioncleanup-RemoveIteratorMethods}
+Remove Iterator Methods 
 -----------------------
 
 The following methods cover the care and feeding of Iterators:
@@ -182,7 +182,7 @@ The following methods cover the care and feeding of Iterators:
 We are removing the close(FeatureIterator) method as well as it already has a serviceable
 FeatureIterator.close() method (the method was only provided to ease transition to FeatureIterator).
 
-Remove Collection Methods {#FeatureCollectioncleanup-RemoveCollectionMethods}
+Remove Collection Methods 
 -------------------------
 
 The following methods are used to update and modify the contents of an in memory Collection and do
@@ -204,7 +204,7 @@ not fit with the "Prepaired Statement" model of a FeatureCollection.
 
 
 
-getSchema and getDescriptor() {#FeatureCollectioncleanup-getSchemaandgetDescriptor()}
+getSchema and getDescriptor() 
 -----------------------------
 
 This is a long standing hole in the API, proposal written in response to questions from Ben:
@@ -228,7 +228,7 @@ Tasks:
 
 -   Added in GeoTools 9.0.x
 
-FeatureCollection {#FeatureCollectioncleanup-FeatureCollection}
+FeatureCollection 
 -----------------
 
 Here is what SimpleFeatureCollection looks like after the change:
@@ -301,7 +301,7 @@ public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeature
 
 
 
-DataUtilities  {#FeatureCollectioncleanup-DataUtilities}
+DataUtilities  
 --------------
 
 During the review process many additional utility methods were added to DataUtilities in order to
@@ -340,7 +340,7 @@ DataUtilities.collectionCast( FeatureCollection ): Collection
 
 
 
-FeatureCollection Implementations {#FeatureCollectioncleanup-FeatureCollectionImplementations}
+FeatureCollection Implementations 
 ---------------------------------
 
 Base FeatureCollection classes available for extending:
@@ -380,7 +380,7 @@ Implementation specific FeatureCollection classes:
     up as a SimpleFeatureCollection
 
 
-Status {#FeatureCollectioncleanup-Status}
+Status 
 ======
 
 This proposal is the subject of a grass roots revolution on the geotools-devel list; indeed the
@@ -397,7 +397,7 @@ Voting has not started yet:
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#FeatureCollectioncleanup-Tasks}
+Tasks 
 -----
 
 1.  :white_check_mark: JG: Deprecate methods for 8.0 release\
@@ -483,7 +483,7 @@ Tasks {#FeatureCollectioncleanup-Tasks}
     5.  :white_check_mark: JG: uDig pull
         request: <https://github.com/uDig/udig-platform/pull/161>
 
-Documentation Changes {#FeatureCollectioncleanup-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 The following documentation needs to be updated:
@@ -496,7 +496,7 @@ The following documentation needs to be updated:
 -   :white_check_mark: Update [feature collection
     examples](http://docs.geotools.org/latest/userguide/library/main/collection.html#performance-options)
 
-Upgrade Instructions {#FeatureCollectioncleanup-UpgradeInstructions}
+Upgrade Instructions 
 --------------------
 
 <div>
@@ -523,7 +523,7 @@ pull request).
 
 
 
-### FeatureCollection Add {#FeatureCollectioncleanup-FeatureCollectionAdd}
+### FeatureCollection Add 
 
 With the FeatureCollection.add method being removed, you will need to use an explicit instance that
 supports adding content.
@@ -593,7 +593,7 @@ else {
 
 
 
-### FeatureCollection Iterator {#FeatureCollectioncleanup-FeatureCollectionIterator}
+### FeatureCollection Iterator 
 
 The deprecated FeatureCollection.iterator() method is no longer available, please use
 FeatureCollection.features() as shown below.
@@ -655,7 +655,7 @@ try ( FeatureIterator i=featureCollection.features()){
 
 
 
-### FeatureCollection close method {#FeatureCollectioncleanup-FeatureCollectionclosemethod}
+### FeatureCollection close method 
 
 We have made FeatureCollection implement closable (for Java 7 try-with-resource compatibility). This
 also provides an excellent replacement for FeatureCollection.close( Iterator ).

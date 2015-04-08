@@ -9,7 +9,7 @@ resulting in the following work:
 
 This discussion is the subject of development in [2.3.x](2.3.x).
 
-Discussion {#FeatureModelDiscussion-Discussion}
+Discussion 
 ----------
 
 This page docuemnts the design discussion used to resolve several of the feature model proposals.
@@ -31,7 +31,7 @@ explaination of options considered)
 -   Facets, as Filter or Expression or something else?
 -   Associations, do we need an explict representation?
 
-### Geometry {#FeatureModelDiscussion-Geometry}
+### Geometry 
 
 Q: We have a question - is Geometry Complex?\
  A: No.
@@ -41,7 +41,7 @@ stil be bound to a Geometry class.\
  We have decided to go with Simple for now, as a consequence we have moved getID to Attribtue (as
 Geometry have IDs)
 
-### Assoication (and Referencing) {#FeatureModelDiscussion-Assoication(andReferencing)}
+### Assoication (and Referencing) 
 
 Q: is assoication directly relizable as Complex? Or does it need to be treated special?\
  A: Yes, association is not special
@@ -140,7 +140,7 @@ longer term solutions such as ApplicationSchema above. Note this does speak to t
 explicitly treat Type and IdentifiableType separatly, right now we are getting by with
 Type.isIdentified().
 
-### ID {#FeatureModelDiscussion-ID}
+### ID 
 
 Q: Does complex need to support ID?\
  A: Yes
@@ -153,7 +153,7 @@ Q: Should it actually move to Attribute?\
  A: Yes :warning: - Moved to Attribute in order to allow
 GeometryAttribute to be represented as non Complex.
 
-### Super {#FeatureModelDiscussion-Super}
+### Super 
 
 Q: Multiple?\
  A: No.
@@ -161,7 +161,7 @@ Q: Multiple?\
 Q: FeatureType ComplexType or Type?\
  A: Type - used to represent Atomic Types
 
-#### Atomic Types {#FeatureModelDiscussion-AtomicTypes}
+#### Atomic Types 
 
 Gabriel would like to capture the XMLSchema atomic types, so that allowable restrictions such as
 length can be reused. What is the best way to acomplish this?
@@ -173,7 +173,7 @@ to delegate to them?\
 Q: Move FeatureType.getSuper() to Type.getSuper()\
  A: ![(plus)](images/icons/emoticons/add.png) We have now done this
 
-#### Understanding Schema - Override vs Extention / Restriction {#FeatureModelDiscussion-UnderstandingSchema-OverridevsExtention/Restriction}
+#### Understanding Schema - Override vs Extention / Restriction 
 
 Q: Do we have to support the XMLSchema concept of Extention and Restriction?\
  A: No, we can provide a way to use plain old "Override" with a set of guidelines
@@ -217,7 +217,7 @@ How to model XML restriction:
 Gabriel needs to ensure that this concept of Override does completly cover his needs for restriction
 and extention support.
 
-### Restrictions {#FeatureModelDiscussion-Restrictions}
+### Restrictions 
 
 Q: Facets or Filters\
  A: Filter - one silly expression language is enough
@@ -255,7 +255,7 @@ interface Expression {
 Gabriel has an excellent breakdown of the GeoTools mappings here: [FeatureType
 Survey\#Restrictionsupport](FeatureType-Survey#FeatureTypeSurvey-Restrictionsupport)
 
-### Schema - or how the heck does Choice work? {#FeatureModelDiscussion-Schema-orhowtheheckdoesChoicework?}
+### Schema - or how the heck does Choice work? 
 
 Q: How do we represent Schema?\
  A: Separation of concerns between Data, Type and Ordering
@@ -309,7 +309,7 @@ The two drafts mostly differ in:
 
 These how now been merged.
 
-First Draft <span id="FeatureModelDiscussion-gabriel" class="confluence-anchor-link"></span> {#FeatureModelDiscussion-FirstDraftgabriel}
+First Draft <span id="FeatureModelDiscussion-gabriel" class="confluence-anchor-link"></span> 
 --------------------------------------------------------------------------------------------
 
 
@@ -327,7 +327,7 @@ Attribtue referes to Schema\
 
 This is a different take on the same problem.
 
-### Q&A {#FeatureModelDiscussion-Q&A}
+### Q&A 
 
 Q: Assoication from Attribute to Node Schema?\
  JG: Should point to Schema (so we can have complex Attribtues)
@@ -363,7 +363,7 @@ Q: Where is ComplexType (or Complex for that matter)?\
  GR: It is not needed ...\
  JG: I don't get it.
 
-Revision of GeoTools 2.1 API <span id="FeatureModelDiscussion-revision" class="confluence-anchor-link"></span> {#FeatureModelDiscussion-RevisionofGeoTools2.1APIrevision}
+Revision of GeoTools 2.1 API <span id="FeatureModelDiscussion-revision" class="confluence-anchor-link"></span> 
 --------------------------------------------------------------------------------------------------------------
 
 :warning: This approach was rejected, as was the revison of
@@ -751,7 +751,7 @@ Note on multiplicity & getAttribute w/ name or attributeType:
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

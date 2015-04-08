@@ -35,7 +35,7 @@ Children:
 
 
 
-Description {#Addpartialsupportforgeometrieswithcircularsegments-Description}
+Description 
 ===========
 
 GeoTools ad the moment provides not support for geometries containing arcs of circle, as described
@@ -56,7 +56,7 @@ The code paths that will make special treatment of the curved geometries will be
 -   Geometry reprojection, limited to the axis flipping case, to avoid the geometries to linearize
     themselves on the fly while generating GML3 outputs compliant with the URN CRS notation)
 
-### Geometric primitives {#Addpartialsupportforgeometrieswithcircularsegments-Geometricprimitives}
+### Geometric primitives 
 
 The new geometry classes would be subclasses of known JTS classes and will auto-linearize themselves
 in case their coordinate sequence, array, or set of points is requested directly, but would also
@@ -137,7 +137,7 @@ As an example, the Ring geometry class will look as follows:
 
     }
 
-### Linearization {#Addpartialsupportforgeometrieswithcircularsegments-Linearization}
+### Linearization 
 
 As suggested above, all the curve geometry classes will linearize themselves when accessed via the
 normal JTS methods (minus envelope calculation of course). All the classes will expose a
@@ -179,7 +179,7 @@ segments (4) and doubling them until the desired tolerance is reached. While thi
 guarantee complete security that a polygon made of circular arcs will be linearized into a valid
 one, it should provide good enough results for practical purposes.
 
-### Store support {#Addpartialsupportforgeometrieswithcircularsegments-Storesupport}
+### Store support 
 
 The only store that will initially deal with curved geometries will be Oracle, and only limited to
 parsing them. No write support is planned at the moment, nor support for other stores, although it
@@ -200,7 +200,7 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Addpartialsupportforgeometrieswithcircularsegments-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -233,7 +233,7 @@ volunteer needed
 2.  Update or provided sample code in demo\
     \
 
-Documentation Changes {#Addpartialsupportforgeometrieswithcircularsegments-DocumentationChanges}
+Documentation Changes 
 =====================
 
 -   A new tutorial describing curved geometries

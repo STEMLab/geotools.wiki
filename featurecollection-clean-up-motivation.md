@@ -1,5 +1,5 @@
 
-### Viewpoints {#FeatureCollectionCleanupMotivation-Viewpoints}
+### Viewpoints 
 
 We have several viewpoints on the problem (each has an interface in GeoTools past that is similar to
 what is needed):
@@ -32,7 +32,7 @@ what is needed):
     with it
     -   This viewpoint is best represented by the Deegree project or gvSig
 
-#### What we can Give Up {#FeatureCollectionCleanupMotivation-WhatwecanGiveUp}
+#### What we can Give Up 
 
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): FeatureCollection extends
     Collection\<Feature\> and associated size(), addAll(), removeAll() etc... methods
@@ -49,7 +49,7 @@ what is needed):
     then lets not pretend we are producing a FeatureCollection in the ISO19107 sense)
 -   [Jody Garnett](https://github.com/jodygarnett): Documentation and Users (if need be)
 
-#### What we must Keep {#FeatureCollectionCleanupMotivation-WhatwemustKeep}
+#### What we must Keep 
 
 -   [Jody Garnett](https://github.com/jodygarnett): FeatureCollection extends Feature, and
     associated getBounds()
@@ -59,9 +59,9 @@ what is needed):
 -   [Jody Garnett](https://github.com/jodygarnett): short code examples (we cannot depend on
     try/catch/finally and boiler plate code)
 
-### Motivation {#FeatureCollectionCleanupMotivation-Motivation}
+### Motivation 
 
-#### Closing Iterators just does not Happen {#FeatureCollectionCleanupMotivation-ClosingIteratorsjustdoesnotHappen}
+#### Closing Iterators just does not Happen 
 
 We cannot implement Collection\<Feature\> and expect to stay happy. The combination of Java 5
 syntatic sugar (like foreach / break) and IDE code completion means that users are forver writing
@@ -105,7 +105,7 @@ Long term:
 -   We want the api to be easy for people to learn, "Having the same methods as Collections will
     make it easier"
 
-#### Working with Real (ie Invalid) Data {#FeatureCollectionCleanupMotivation-WorkingwithReal(ieInvalid)Data}
+#### Working with Real (ie Invalid) Data 
 
 The amount of code needed to protect yourself from invalid data means that almost all client code
 breaks when presented with data that is out of sync with its indicated FeatureType.
@@ -148,16 +148,16 @@ Long term:
 -   Switch to GeoAPI Feature which is capable of representing invalid data
 -   Be forgiving by default, let users engage a "Strict" if needed
 
-#### Timing and Transition {#FeatureCollectionCleanupMotivation-TimingandTransition}
+#### Timing and Transition 
 
 We are switching over to GeoAPI SimpleFeature, this represents our best (possibly only?) opportunity
 to address our problems with FeatureCollection. We should use the bad experience we have now and
 avoid introducing mistakes we know about into the GeoAPI interfaces.
 
-Ideas {#FeatureCollectionCleanupMotivation-Ideas}
+Ideas 
 -----
 
-#### Stop supporting Collection\<Feature\> :white_check_mark: {#FeatureCollectionCleanupMotivation-StopsupportingCollection<Feature>}
+#### Stop supporting Collection\<Feature\> :white_check_mark: 
 
 It really looks like we have to do this, there is too much magic IDE and Java 5 support for
 Collection. The API introduces too much overhead for implementors (hi Justin) and too much risk of
@@ -191,7 +191,7 @@ In both cases the goals are the same
     etc...) that may or may not be applicable
 -   to protect against the use of iterator() without the possibility of close()
 
-#### Split FeatureResults from FeatureCollection again :no_entry: {#FeatureCollectionCleanupMotivation-SplitFeatureResultsfromFeatureCollectionagain}
+#### Split FeatureResults from FeatureCollection again :no_entry: 
 
 We could have FeatureSource.getFeatures( Query ) return a "FeatureResults" class again.
 
@@ -220,7 +220,7 @@ There is too much similarity between this interface and the responsibilities of 
 should instead work on DataStore.getView( typeName, filter ) and ensure that it meets our needs of a
 data access specific API.
 
-#### Visitor vs Iterator :white_check_mark: {#FeatureCollectionCleanupMotivation-VisitorvsIterator}
+#### Visitor vs Iterator :white_check_mark: 
 
 The concept of an Iterator you have to close is not that bad, the trade off between Iterator and
 Visitor is mostly one of style. There are a couple of things to take into account

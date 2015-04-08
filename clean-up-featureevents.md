@@ -18,7 +18,7 @@ What changed where
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Problem {#CleanupFeatureEvents-Problem}
+Problem 
 -------
 
 **FeatureEvents** have long been something missed in the GeoTools library; the uDig project has
@@ -67,7 +67,7 @@ Distractions, Observations and Complaints:
 -   GR: DataStore.getFeatureWriter(...) is quite missplaced, if should ever have to exist, it should
     be part of the FeatureStore interface
 
-Solution {#CleanupFeatureEvents-Solution}
+Solution 
 --------
 
 -   For the listener (ie uDig or a cache implementation) the FeatureEvent will capture a Filter and
@@ -102,7 +102,7 @@ Solution {#CleanupFeatureEvents-Solution}
 -   For the data store implementor we will ask for a single event for each add / remove /
     modifyFeatures FeatureStore call (most do this already).
 
-Status {#CleanupFeatureEvents-Status}
+Status 
 ------
 
 
@@ -141,7 +141,7 @@ supported</span>
 
 
 
-Tasks {#CleanupFeatureEvents-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -180,10 +180,10 @@ volunteer needed
 6.  :warning: Provide an example of using a listening with
     FeatureEvents in the user guide
 
-API Changes {#CleanupFeatureEvents-APIChanges}
+API Changes 
 -----------
 
-#### BEFORE {#CleanupFeatureEvents-BEFORE}
+#### BEFORE 
 
 *describe subject is being changed*
 
@@ -200,7 +200,7 @@ class FeatureEvent {
 
 
 
-#### AFTER {#CleanupFeatureEvents-AFTER}
+#### AFTER 
 
 Deprecate code that is orphaned (maybe done in GeoTools 2.4?):
 
@@ -412,7 +412,7 @@ public class FeatureIdImpl implements FeatureId {
 
 
 
-Documentation Changes {#CleanupFeatureEvents-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 There has been little documentation thus far around the behaviour of events during editing; so in

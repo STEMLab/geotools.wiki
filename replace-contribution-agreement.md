@@ -38,7 +38,7 @@ Children:
 
 
 
-Description {#ReplaceContributionAgreement-Description}
+Description 
 ===========
 
 In the last year we have had a bit of confusion around our [contribution
@@ -65,7 +65,7 @@ We have an example of similar approach here:\
 One key advantage of this approach is the use of an <info@osgeo.org> email address providing an
 avenue for electronic contribution agreement submissions, rather than only snail mail.
 
-Individual Contributor Agreement {#ReplaceContributionAgreement-IndividualContributorAgreement}
+Individual Contributor Agreement 
 --------------------------------
 
 The following is proposed:
@@ -220,7 +220,7 @@ The following is proposed:
 
 If anything has been missed above please edit this wiki page.
 
-Corporate Contributor Agreement {#ReplaceContributionAgreement-CorporateContributorAgreement}
+Corporate Contributor Agreement 
 -------------------------------
 
 The following is proposed:
@@ -381,7 +381,7 @@ The following is proposed:
 
 If anything has been missed above please edit this wiki page.
 
-License Page {#ReplaceContributionAgreement-LicensePage}
+License Page 
 ------------
 
 The following proposed text for osgeo.org/licenses
@@ -450,7 +450,7 @@ to the Open Source Geospatial Foundation:*
 
  
 
-Discussion {#ReplaceContributionAgreement-Discussion}
+Discussion 
 ==========
 
 Ben Caradoc-Davies:
@@ -465,7 +465,7 @@ Ben Caradoc-Davies:
 > organisation, which then in turn assigns rights to OSGeo. I am not sure how this situation is
 > accommodated by this agreement.
 
-Status {#ReplaceContributionAgreement-Status}
+Status 
 ======
 
 PMC support:
@@ -484,7 +484,7 @@ Community support:
 -   Frank Warmerdam passed on the suggestion that "might want to start over using a stock agreement
     such as Apache's"
 
-Tasks {#ReplaceContributionAgreement-Tasks}
+Tasks 
 =====
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -543,7 +543,7 @@ volunteer needed
 6.  Contact current contributing organisations to sign the new paper work\
     -   Print, sign, scan (or photo), email to <info@osgeo.org>
 
-Documentation Changes {#ReplaceContributionAgreement-DocumentationChanges}
+Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*

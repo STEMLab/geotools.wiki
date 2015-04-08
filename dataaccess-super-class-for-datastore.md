@@ -19,7 +19,7 @@ Tagline:
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Description {#DataAccesssuperclassforDataStore-Description}
+Description 
 -----------
 
 This proposal:
@@ -36,7 +36,7 @@ Additional information:
 -   [Data Access Design Goals](Data-Access-Design-Goals)
 -   [Dry Run at DataAccess Story](Dry-Run-at-DataAccess-Story)
 
-#### Status {#DataAccesssuperclassforDataStore-Status}
+#### Status 
 
 Voting took place at [today's IRC
 meeting](http://docs.codehaus.org/display/GEOTOOLS/2008/02/11/IRC+LOGS+February+11th) over the
@@ -51,7 +51,7 @@ for a summary.
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks {#DataAccesssuperclassforDataStore-Tasks}
+Tasks 
 -----
 
 
@@ -84,14 +84,14 @@ volunteer needed
     tools)
 5.  :white_check_mark: Update the user guide
 
-API Changes {#DataAccesssuperclassforDataStore-APIChanges}
+API Changes 
 ===========
 
 The API changes needed are minimal and respect the current interfaces and behaviour. The general
 strategy is to pull up the common methods from DataStore to a superclass and parametrize as per the
 Feature and FeatureType flavor they use.
 
-BEFORE {#DataAccesssuperclassforDataStore-BEFORE}
+BEFORE 
 ------
 
 
@@ -108,7 +108,7 @@ interface DataStore{
 
 
 
-AFTER {#DataAccesssuperclassforDataStore-AFTER}
+AFTER 
 -----
 
 
@@ -136,7 +136,7 @@ interface DataStore extends DataAccess<SimpleFeatureType, SimpleFeature>{
 
 
 
-BEFORE {#DataAccesssuperclassforDataStore-BEFORE.1}
+BEFORE 
 ------
 
 
@@ -152,7 +152,7 @@ public interface FeatureSource {
 
 
 
-AFTER {#DataAccesssuperclassforDataStore-AFTER.1}
+AFTER 
 -----
 
 
@@ -168,7 +168,7 @@ public interface FeatureSource<T extends FeatureType, F extends Feature> {
 
 
 
-Documentation Changes {#DataAccesssuperclassforDataStore-DocumentationChanges}
+Documentation Changes 
 =====================
 
 -   Developers Guide will need a section on adding a DataAccess api that has the right feel
@@ -182,7 +182,7 @@ Documentation Changes {#DataAccesssuperclassforDataStore-DocumentationChanges}
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

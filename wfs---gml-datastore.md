@@ -28,7 +28,7 @@ writers, or the GMLDataStore and the WFSDataStore.
 GMLDataStore for Milestone 1 / Geotools 2.0 rc1\
  WFSDataStore for Milestone 2 / Geotools 2.1 branch
 
-### GML Parser {#WFSGMLDataStore-GMLParser}
+### GML Parser 
 
 For the use of GML Datastore and WFS Datastore our parser is required to handle the following:
 
@@ -47,7 +47,7 @@ Other non-functional development goals for this module include:
 -   Scaleable
 -   Streamable
 
-### Parser Class Diagram {#WFSGMLDataStore-ParserClassDiagram}
+### Parser Class Diagram 
 
 At this time we envision the GMLParser module to resemble the class structure depicted in the
 following Figure.
@@ -95,7 +95,7 @@ GMLDataStore functional requirements:
 -   Reads/Writes from a URL
 -   Parses/Writes results made available via GMLFeatureReader/GMLFeatureWriter
 
-### GMLDataStore Class Diagram {#WFSGMLDataStore-GMLDataStoreClassDiagram}
+### GMLDataStore Class Diagram 
 
 At this time we envision the GMLDataStore module to resemble the class structure depicted in the
 following Figure.

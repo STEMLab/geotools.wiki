@@ -18,7 +18,7 @@ what filters are available?
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Motivation {#UseofFilterCapabilities-Motivation}
+Motivation 
 ----------
 
 Some parts of migrating to opengis Filter are done; this is one aspect of the move that has not yet
@@ -54,7 +54,7 @@ For reference:
 +----------------------------------------------------+----------------------------------------------------+
 
 
-Description {#UseofFilterCapabilities-Description}
+Description 
 -----------
 
 The proposal is to have a **Capabilities** wrapper / builder around a opengis **FilterCapabilities**
@@ -91,7 +91,7 @@ capabilities2.addAll( Capabilities.LOGICAL ); // Capabilities.LOGICAL is a Filte
 
 
 
-#### OUT OF SCOPE {#UseofFilterCapabilities-OUTOFSCOPE}
+#### OUT OF SCOPE 
 
 Above we are defining some methods and classes constants to match the old <span
 style="text-decoration: line-through;">FilterCapabilities</span> class, we could go even further
@@ -105,7 +105,7 @@ capabilities2.addType( Capabilities.LIKE );    // Capabiities.LIKE is now Proper
 
 
 
-#### Status {#UseofFilterCapabilities-Status}
+#### Status 
 
 This proposal has been accepted as the voting period has now ended.
 
@@ -117,7 +117,7 @@ This proposal has been accepted as the voting period has now ended.
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#UseofFilterCapabilities-Tasks}
+Tasks 
 -----
 
 
@@ -160,7 +160,7 @@ volunteer needed
 10. Suffer a performance review from Andrea - and probably introduce HashMaps rather than HashSets
     to make lookup faster
 
-API Changes {#UseofFilterCapabilities-APIChanges}
+API Changes 
 -----------
 
 Create a Capabilities wrapper around FilterCapabilities capturing the mapping from Filter interfaces
@@ -195,7 +195,7 @@ public class Capabilities {
 
 
 
-#### Add NAME constants to non abstract GeoAPI Filer interfaces {#UseofFilterCapabilities-AddNAMEconstantstononabstractGeoAPIFilerinterfaces}
+#### Add NAME constants to non abstract GeoAPI Filer interfaces 
 
 BEFORE:
 
@@ -231,7 +231,7 @@ public interface PropertyIsNull extends Filter {
 -   "NullCheck" is from filterCapabilities.xsd from which we get our Operators (describing what
     filters are allowed).
 
-#### Ask Operator to be a data object {#UseofFilterCapabilities-AskOperatortobeadataobject}
+#### Ask Operator to be a data object 
 
 The interface **Operator** is part of the filterCapabilities.xsd based data structures.
 
@@ -261,7 +261,7 @@ public interface Operator {
 
 
 
-#### Make FilterCapabilitiesImpl mutable {#UseofFilterCapabilities-MakeFilterCapabilitiesImplmutable}
+#### Make FilterCapabilitiesImpl mutable 
 
 Change the FilterCapabilitiesImpl classes to be mutable, with both a copy constructor and an addAll
 method for use when combining several FilterCapabilities data structures into one.
@@ -312,7 +312,7 @@ public class FilterCapabilitiesImpl implements FilterCapabilities {
 
 
 
-#### Add Optional getArgumentNames() to FunctionName: {#UseofFilterCapabilities-AddOptionalgetArgumentNames()toFunctionName:}
+#### Add Optional getArgumentNames() to FunctionName: 
 
 This is an UNRELATED CHANGE THAT WAS FUN (and will let me write a query builder).\
  BEFORE:
@@ -340,7 +340,7 @@ public interface FunctionName extends Operator {
 
 
 
-#### Access Functions data structure from FuntionFinder {#UseofFilterCapabilities-AccessFunctionsdatastructurefromFuntionFinder}
+#### Access Functions data structure from FuntionFinder 
 
 The interface **Functions** is part of the filterCapabilities.xsd based data structures.
 
@@ -371,7 +371,7 @@ class FunctionFinder {
 
 
 
-Documentation Changes {#UseofFilterCapabilities-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 -   Create a Page for FilterCapabilities
@@ -380,7 +380,7 @@ Documentation Changes {#UseofFilterCapabilities-DocumentationChanges}
 
 
 
-Attachments: {#attachments .pageSectionTitle}
+Attachments: 
 ------------
 
 

@@ -37,7 +37,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#Vectorgrids-Description}
+Description 
 ===========
 
 The unsupported gt-grid module contains classes to create vector grids (aka lattices) as described
@@ -47,7 +47,7 @@ for some time in GeoServer and elsewhere.
 
 It is proposed to promote the module to extension and for the module maintainer to be mbedward.
 
-Status {#Vectorgrids-Status}
+Status 
 ======
 
 Voting has started:
@@ -60,19 +60,19 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks {#Vectorgrids-Tasks}
+Tasks 
 -----
 
 Move gt-grid module to extension.
 
-API Changes {#Vectorgrids-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#Vectorgrids-BEFORE}
+### BEFORE 
 
-### AFTER {#Vectorgrids-AFTER}
+### AFTER 
 
-Documentation Changes {#Vectorgrids-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 None. [A page](http://docs.geotools.org/latest/userguide/extension/grid.html) describing the module

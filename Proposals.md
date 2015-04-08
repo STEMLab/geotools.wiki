@@ -37,12 +37,12 @@ Completed
 
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 
-## [13.x](13.x) (Master) {#Proposals-(Master)}
+## [13.x](13.x) (Master) 
 
 -   [Color blending and compositing](Color-blending-and-compositing) — <span
     class="smalltext">Compositing and blending</span>
 
-## [12.x](12.x) (Stable) {#Proposals-(Stable)}
+## [12.x](12.x) (Stable) 
 
 -   [Add partial support for geometries with circular
     segments](Add-partial-support-for-geometries-with-circular-segments) — <span
@@ -52,9 +52,9 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Upgrade master to Java 7](Upgrade-master-to-Java-7) — <span
     class="smalltext">upgrade master to java 7</span>
 
-## [11.x](11.x) (Maintenance) {#Proposals-(Maintenance)}
+## [11.x](11.x) (Maintenance) 
 
-## [10.x](10.x) {#Proposals-10.x10.x}
+## [10.x](10.x) 
 
 -   [Efficient support for multiple coverages in
     GridCoverageReader](Efficient-support-for-multiple-coverages-in-GridCoverageReader)
@@ -65,7 +65,7 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Structured grid coverage readers](Structured-grid-coverage-readers) — <span
     class="smalltext">Structured grid coverages, multidimensional rasters</span>
 
-## [9.x](9.x)  {#Proposals-}
+## [9.x](9.x)  
 
 -   [FeatureCollection cleanup](FeatureCollection-cleanup) — <span
     class="smalltext">remove methods that assume in-memory model</span>
@@ -84,7 +84,7 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Timed Release](Timed-Release) — <span class="smalltext">is it time?</span>
 -   [Vector grids](Vector-grids)
 
-## [8.x](8.x) {#Proposals-8.x8.x}
+## [8.x](8.x) 
 
 -   [Allow build with Maven 2 or Maven 3](Allow-build-with-Maven-2-or-Maven-3)
 -   [Clean up FeatureEvents](Clean-up-FeatureEvents) — <span class="smalltext">What
@@ -120,7 +120,7 @@ Proposals that have been approved and completed are listed under the release in 
     ready</span>
 -   [Upgrade to 8.0](Upgrade-to-8.0)
 
-## [2.7.x](2.7.x) {#Proposals-2.7.x2.7.x}
+## [2.7.x](2.7.x) 
 
 -   [Upgrade to 2.7](Upgrade-to-2.7)
 -   [Clean up Generics from DataStore](Clean-up-Generics-from-DataStore) — <span
@@ -141,7 +141,7 @@ Proposals that have been approved and completed are listed under the release in 
     class="smalltext">Because transforming datasets is more powerful than transforming just
     geometries</span>
 
-## [2.6.x](2.6.x) {#Proposals-2.6.x2.6.x}
+## [2.6.x](2.6.x) 
 
 -   [Next Generation JDBC DataStore](Next-Generation-JDBC-DataStore) — <span
     class="smalltext">Next generation architecture for JDBC datastores.</span>
@@ -168,7 +168,7 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Extend DataStoreFactorySpi.Param](Extend-DataStoreFactorySpi.Param) — <span
     class="smalltext">DataStore parameter isPassword? isUser?</span>
 
-## [2.5.x](2.5.x) {#Proposals-2.5.x2.5.x}
+## [2.5.x](2.5.x) 
 
 -   [FeatureCollection for Java 5](FeatureCollection-for-Java-5)
 -   [Graduate from OSGeo](Graduate-from-OSGeo) — <span class="smalltext">The last step
@@ -196,7 +196,7 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Dynamic SLD Graphic objects](Dynamic-SLD-Graphic-objects) — <span
     class="smalltext">Programmatically extending SLD Graphic capabilities</span>
 
-## [2.4.x](2.4.x) {#Proposals-2.4.x2.4.x}
+## [2.4.x](2.4.x) 
 
 -   [Add a dispose method to DataStore API](Add-a-dispose-method-to-DataStore-API)
 -   [Add hints support to Query object](Add-hints-support-to-Query-object) — <span
@@ -227,14 +227,14 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Upgrade to 2.4](Upgrade-to-2.4)
 -   [XML-XSD To Supported](XML-XSD-To-Supported)
 
-## [2.3.x](2.3.x) {#Proposals-2.3.x2.3.x}
+## [2.3.x](2.3.x) 
 
 -   [Feature Model Discussion](Feature-Model-Discussion)
 -   [Feature Model Proposal](Feature-Model-Proposal)
 -   [SEEGrid project scope](SEEGrid-project-scope)
 -   [Upgrade to 2.3](Upgrade-to-2.3)
 
-## [2.2.x](2.2.x) {#Proposals-2.2.x2.2.x}
+## [2.2.x](2.2.x) 
 
 -   [CatalogAPI](CatalogAPI) — <span class="smalltext">manage your datastores</span>
 -   [Color Brewer](Color-Brewer) — <span class="smalltext">ideas from

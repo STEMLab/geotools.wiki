@@ -14,7 +14,7 @@ We propose to reach consensus on the following points:
 Note that this reaches beyond the PMC so the proposal is **not** for a vote of the PMC but for a
 consensus of all interested contributors.
 
-Motivation: {#ProposaltoassignourcopyrighttoOSGeo-Motivation:}
+Motivation: 
 -----------
 
 We need a single organization to hold the copyright for the bulk of the Geotools work. Such a
@@ -28,12 +28,12 @@ copyright assignment would simultanously server several functions.
 -   The assignment would also simplify the copyright situation for all code licensees. The code
     files, for example, could have a considerably reduced list of copyright holders.
 
-Process: {#ProposaltoassignourcopyrighttoOSGeo-Process:}
+Process: 
 --------
 
 This proposal will be raised during the weekly IRC meeting of Monday, January 21, 2008.
 
-Result: {#ProposaltoassignourcopyrighttoOSGeo-Result:}
+Result: 
 -------
 
 During the [weekly IRC meeting 21 Jan.

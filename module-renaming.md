@@ -18,12 +18,12 @@ Attachment:
 none
 
 
-Proposal Complete. {#Modulerenaming-ProposalComplete.}
+Proposal Complete. 
 ==================
 
 The modules have now been renamed. Jars often start with 'gt-' as in 'gt-main'.
 
-Description {#Modulerenaming-Description}
+Description 
 -----------
 
 Maven behaves better when we stick to its default behavior. Among other it expects module names to
@@ -77,13 +77,13 @@ building GeoTools) can get this flat directory providing they put the following 
 
 
 
-Original proposal {#Modulerenaming-Originalproposal}
+Original proposal 
 -----------------
 
 -   Remove the `gt2-` prefix from all module names.
 -   Declare a prefix in `<finalName>` elements instead.
 
-### Pros {#Modulerenaming-Pros}
+### Pros 
 
 -   The most straightforward module and directory names we can get.
 -   No redundancy between `<artifactId>` and `<groupId>` (the need to prefix `<artifactId>` despite
@@ -91,13 +91,13 @@ Original proposal {#Modulerenaming-Originalproposal}
 -   Gives us an opportunity to distinguish between library, plugin, *etc*. through different prefix
     (e.g. `gt-lib-`**, `gt-plg-`**, *etc*.).
 
-### Cons {#Modulerenaming-Cons}
+### Cons 
 
 -   By default, JARs downloaded from Maven by users do not include the prefix, thus leading to
     potential JAR filename conflicts. The `jar-collector` mentioned above solve those conflicts, but
     not every users will accept this non-standard plugins.
 
-Alternative proposal {#Modulerenaming-Alternativeproposal}
+Alternative proposal 
 --------------------
 
 -   Reinsert the `gt-` prefix (without the `2` character), but **only** for leaves (not for parent
@@ -107,7 +107,7 @@ Alternative proposal {#Modulerenaming-Alternativeproposal}
 
 Because only leaves produce JAR, it doesn't matter if the parents are not prefixed.
 
-### Pros: {#Modulerenaming-Pros:}
+### Pros: 
 
 -   Remove the need for an explicit `<finalName>` declaration, so we get a total matching between
     our naming scheme and Maven defaults.
@@ -115,7 +115,7 @@ Because only leaves produce JAR, it doesn't matter if the parents are not prefix
     modules, since only the former are prefixed by `gt-`.
 -   May be the less trouble-prone approach for a quiet future.
 
-### Cons: {#Modulerenaming-Cons:}
+### Cons: 
 
 -   Would force us to rename about 80 directories in GeoTools code base.
 -   Users will need to remount the GeoTools project in their IDE.

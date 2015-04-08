@@ -34,7 +34,7 @@ Children:
 
 
 
-Description {#Java7try-with-resourcecompatibility-Description}
+Description 
 ===========
 
 <span style="color: rgb(0,0,0);">Reading the Java 7 planned try-with-resource syntax I am convinced
@@ -47,7 +47,7 @@ Reading:<span style="color: rgb(0,0,0);"> </span>
 -   [Eclipse Juno try-with-resources
     statement](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2FwhatsNew%2FJava7news%2Fwhats-new-java-7.html)
 
-Status {#Java7try-with-resourcecompatibility-Status}
+Status 
 ======
 
 This proposal is shaping up, ask question on the email list or vote below:
@@ -60,7 +60,7 @@ This proposal is shaping up, ask question on the email list or vote below:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks {#Java7try-with-resourcecompatibility-Tasks}
+Tasks 
 =====
 
 
@@ -108,10 +108,10 @@ volunteer needed
     -   [:white_check_mark: Query
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/filter/query.html)
 
-API Changes {#Java7try-with-resourcecompatibility-APIChanges}
+API Changes 
 ===========
 
-FeatureIterator {#Java7try-with-resourcecompatibility-FeatureIterator}
+FeatureIterator 
 ---------------
 
 BEFORE:
@@ -143,7 +143,7 @@ public interface FeatureIterator<F extends Feature> extends Closable {
 
 
 
-FeatureReader {#Java7try-with-resourcecompatibility-FeatureReader style="margin-left: 0.0px;"}
+FeatureReader 
 -------------
 
 BEFORE:
@@ -177,7 +177,7 @@ public interface FeatureReader<T extends FeatureType, F extends Feature> extends
 
 
 
-FeatureWriter {#Java7try-with-resourcecompatibility-FeatureWriter style="margin-left: 0.0px;"}
+FeatureWriter 
 -------------
 
 BEFORE:

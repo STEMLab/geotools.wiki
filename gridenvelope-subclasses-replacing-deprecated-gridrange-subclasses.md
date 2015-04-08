@@ -38,7 +38,7 @@ This page represents the **current** plan; for discussion please check the track
 
 
 
-Description {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Description}
+Description 
 ===========
 
 During summer 2008 some changes happened inside the coverage module of GeoTools, specifically
@@ -66,7 +66,7 @@ different behavior worries me a bit, therefore I'd like to clean u the deprecate
 them with the newest ones and writing some doc for the new behavior (see [upgrade to
 2.6](http://docs.codehaus.org/display/GEOTOOLS/Upgrade+to+2.6).
 
-Status {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Status}
+Status 
 ======
 
 This proposal is ready the work has been done.
@@ -81,7 +81,7 @@ Voting has not started yet:
 -   [Simone Giannecchini](https://github.com/simboss)
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 
-Tasks {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Tasks}
+Tasks 
 -----
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
@@ -117,10 +117,10 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-APIChanges}
+API Changes 
 -----------
 
-### BEFORE {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-BEFORE}
+### BEFORE 
 
 1.  *Use getSpan where getLength was used*
 2.  *Be EXTREMELY careful with the convetions for the inclusion/exclusion of the maximum
@@ -149,7 +149,7 @@ final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 
 
 
-### AFTER {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-AFTER}
+### AFTER 
 
 \
 
@@ -179,7 +179,7 @@ final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 \
 \
 
-Documentation Changes {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-DocumentationChanges}
+Documentation Changes 
 ---------------------
 
 *list the pages effected by this proposal*
