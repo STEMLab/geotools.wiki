@@ -16,11 +16,12 @@ This page docuemnts the design discussion used to resolve several of the feature
 For the following Q&A session please consider JG, GR & CH entirly fictional creations of the authors
 imagination:
 
-For real chats:\
- [Feature Model IRC Chat 1](http://old.geotools.org/Feature-Model-IRC-Chat-1_30786.html)\
- [Feature Model IRC Chat 2](http://old.geotools.org/Feature-Model-IRC-Chat-2_30785.html)\
- [Feature Model IRC Chat 3](http://old.geotools.org/Feature-Model-IRC-Chat-3_31254.html)\
- [Feature Model IRC Chat 4](http://old.geotools.org/Feature-Model-IRC-Chat-4_31410.html) - Geometry / Assoication / Super
+For real chats:
+
+* [Feature Model IRC Chat 1](http://old.geotools.org/Feature-Model-IRC-Chat-1_30786.html)\
+* [Feature Model IRC Chat 2](http://old.geotools.org/Feature-Model-IRC-Chat-2_30785.html)\
+* [Feature Model IRC Chat 3](http://old.geotools.org/Feature-Model-IRC-Chat-3_31254.html)\
+* [Feature Model IRC Chat 4](http://old.geotools.org/Feature-Model-IRC-Chat-4_31410.html) - Geometry / Assoication / Super
 
 Remaining Issues: (see [Feature Model Design
 Discussion](http://old.geotools.org/Feature-Model-Design-Discussion_30062.html) for
@@ -274,7 +275,7 @@ need goes beyond that requested by most data sources.
 
 
 Subject    | Java                      | GeoTools 2.1              | Proposal                  
-----------+|---------------------------|---------------------------| ---------------------------
+----------:|---------------------------|---------------------------| ---------------------------
 Content    | Object                    | Object, Feature, FeatureCollection | Object, Complex, Feature, FeatureCollection
 Schema     | Field                     | AttributeType             | Schema                    
 Type       | Class                     | FeatureType               | Type, ComplexType, FeatureType, FeatureCollectionType
@@ -284,11 +285,11 @@ You can see that the intended separation is maintained by both GeoTools and this
 At first draft we had the following from:
 
 
-Subject    | Jody                                       | Gabriel                   | Revision
-----------+|--------------------------------------------|---------------------------|---------------------------
-| Content  | Object, Complex, Feature,FeatureCollection | Attribtue, Feature        | Object, Feature, FeatureCollection
-| Schema   | Schema, ...               | Schema, ...               | AttributeType, FeatureAttributeType
-| Type:    | Type, ComplexType, FeatureType, FeatureCollectionType | AttributeType, FeatureType  | FeatureType               |
+ Subject   | Jody                                       | Gabriel                   | Revision
+----------:|--------------------------------------------|---------------------------|---------------------------
+ Content  | Object, Complex, Feature,FeatureCollection | Attribtue, Feature        | Object, Feature, FeatureCollection
+ Schema   | Schema, ...               | Schema, ...               | AttributeType, FeatureAttributeType
+ Type:    | Type, ComplexType, FeatureType, FeatureCollectionType | AttributeType, FeatureType  | FeatureType               |
 
 The two drafts mostly differ in:
 
