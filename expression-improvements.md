@@ -95,7 +95,7 @@ Integer and String) my money is on the lazy approach.
 
 ### Alternative 0: Current Implementation 
 
-![(minus)](images/icons/emoticons/forbidden.png) Not acceptable\
+:heavy_minus_sign: Not acceptable\
  The current implementation(s):\
  AbstractExpression - number() and friends
 
@@ -105,7 +105,7 @@ Integer and String) my money is on the lazy approach.
 
 ### Alternative 1: Use Apache Commons ConvertUtils 
 
-![(minus)](images/icons/emoticons/forbidden.png) Not implemented
+:heavy_minus_sign: Not implemented
 
 With this approach, we simply register instances of Converter and things will be happy.
 
@@ -119,7 +119,7 @@ We have reports of the implementation being based on singletons and generall not
 
 ### Alternative 2: Roll our own Interface 
 
-![(plus)](images/icons/emoticons/add.png) Implemented
+:heavy_plus_sign: Implemented
 
 This approach also has the benefit of being able to wrap around ConvertUtils, or any other library
 that performs literal parsing, for instance *java.beans.PropertyEditor*. The interface might look
@@ -230,7 +230,7 @@ FeatureCollection:
 Property Evaulation Options 
 ---------------------------
 
-![(plus)](images/icons/emoticons/add.png) This option was implemented
+:heavy_plus_sign: This option was implemented
 
 Here are the links to JXPath:
 
@@ -328,7 +328,7 @@ Here are a couple options for providing "context" to our existing filter evaulat
 
 ### Context Push / Class Context Alternative (GeoAPI Change) 
 
-![(plus)](images/icons/emoticons/add.png) This option was implemented
+:heavy_plus_sign: This option was implemented
 
 Add an additional method to Expression which takes a Class parameter:
 
@@ -350,7 +350,7 @@ This requires each and every expression (including all functions) to be able to 
 
 ### Context Pull / Value Object Alternative (GeoAPI Change) 
 
-![(minus)](images/icons/emoticons/forbidden.png) This option not implemented
+:heavy_minus_sign: This option not implemented
 
 We can have the evaulate method return a Value Object (basically a value wrapper) rather then an
 explicit value:
@@ -386,7 +386,7 @@ expecting a real value out of evaualte( Object ), breaking out another method is
 
 ### Context Pull / Lazy Value Alternative (Geotools Change) 
 
-![(minus)](images/icons/emoticons/forbidden.png) This option incomplete
+:heavy_minus_sign: This option incomplete
 
 To pull this off, expressions will now behave lazily, holding onto just a String, which can be a
 simple value, or something more complicated like an xml fragement.

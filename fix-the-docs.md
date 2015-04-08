@@ -263,9 +263,9 @@ Snippets are fine later in the process but are not good intros because\
 I think we should expect to have a working human readable example+test\
  for each of the datastores.
 
-![(plus)](images/icons/emoticons/add.png) Cover the entire library\
- ![(plus)](images/icons/emoticons/add.png) Have code examples (that run) rather then snippets\
- ![(minus)](images/icons/emoticons/forbidden.png) I am scared of code example for each datastore, I
+:heavy_plus_sign: Cover the entire library\
+ :heavy_plus_sign: Have code examples (that run) rather then snippets\
+ :heavy_minus_sign: I am scared of code example for each datastore, I
 would rather have developers use the API
 
 #### Setup 
@@ -284,8 +284,8 @@ As a corrollary, I would like our examples to end with 'further code\
  reading' pointing to sections of the code that do similar things. This\
  would help introduce people to the geotools packages as well.
 
-![(plus)](images/icons/emoticons/add.png) Getting Started: Starting a Maven 2 Project\
- ![(plus)](images/icons/emoticons/add.png) Getting Started: Starting a Eclipse Project (using a
+:heavy_plus_sign: Getting Started: Starting a Maven 2 Project\
+ :heavy_plus_sign: Getting Started: Starting a Eclipse Project (using a
 binary and source download)
 
 ### Topics 
@@ -309,18 +309,18 @@ This would result in a simple projection converter:\
 
 again working as an example.
 
-![(minus)](images/icons/emoticons/forbidden.png) We will not have introduced Shapefiles yet, so the
+:heavy_minus_sign: We will not have introduced Shapefiles yet, so the
 converter is not going to work as an example
 
 #### Features (actually everything up to Data) 
 
 We still got to work through this one, Jody wanted this:\
- ![(plus)](images/icons/emoticons/add.png) Introduce FeatureType (aka the Feature Model)\
- ![(plus)](images/icons/emoticons/add.png) Introduce Feature (aka the Data model)\
- ![(plus)](images/icons/emoticons/add.png) Introduce Expression (data acess)\
- ![(plus)](images/icons/emoticons/add.png) Introduce Filter (query language)\
- ![(plus)](images/icons/emoticons/add.png) Introduce Data Reading\
- ![(plus)](images/icons/emoticons/add.png) Introduce Data Writing
+ :heavy_plus_sign: Introduce FeatureType (aka the Feature Model)\
+ :heavy_plus_sign: Introduce Feature (aka the Data model)\
+ :heavy_plus_sign: Introduce Expression (data acess)\
+ :heavy_plus_sign: Introduce Filter (query language)\
+ :heavy_plus_sign: Introduce Data Reading\
+ :heavy_plus_sign: Introduce Data Writing
 
 And Adrian wants to go the other way:
 
@@ -344,7 +344,7 @@ Each of these would be a seperate application, we had thought of a simple\
 
 -   geoFileConvert --input simple.shp --output simple.gml
 
-![(plus)](images/icons/emoticons/add.png) on complete examples programs, if possible I would like to
+:heavy_plus_sign: on complete examples programs, if possible I would like to
 use the simple.properties\
  to allow the examples to remain independent of shapefile for as long as possible.
 
@@ -355,7 +355,7 @@ This should obviously wait until they have refactored the renderer. If\
  painful the current situation is to new users. (let's delete the others)\
  and leave links on the wiki to revisions where they can be found.
 
-![(plus)](images/icons/emoticons/add.png) Removing the others (they are already "gone" due to legacy
+:heavy_plus_sign: Removing the others (they are already "gone" due to legacy
 dependency)
 
 Similarly, I would like a
@@ -363,7 +363,7 @@ Similarly, I would like a
 -   naiveBrokenViewShp simple.shp\
      which would have as a GUI, only a MapPane and an AWT "dismiss" button.
 
-![(plus)](images/icons/emoticons/add.png) Greate we can use this to make earlier examples visible,\
+:heavy_plus_sign: Greate we can use this to make earlier examples visible,\
  and then explain how it was done here.
 
 #### Advanced Topics 
@@ -372,7 +372,7 @@ These can be more freeform, more compact (snippets) more vague. By the\
  time a user gets to these, she has a solid background in navigating and\
  using the library so we can be more terse.
 
-![(minus)](images/icons/emoticons/forbidden.png) Lets just not do this, remember the 80% focus
+:heavy_minus_sign: Lets just not do this, remember the 80% focus
 
 
 

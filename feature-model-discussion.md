@@ -1,5 +1,4 @@
-
-This discussion has resulted in a [Feature Model Proposal](Feature-Model-Proposal)
+This discussion has resulted in a [[feature-model-proposal]]
 resulting in the following work:
 
 -   [Feature Model](http://docs.codehaus.org/display/GEO/Feature+Model) (API including nice
@@ -9,8 +8,8 @@ resulting in the following work:
 
 This discussion is the subject of development in [2.3.x](2.3.x).
 
-Discussion 
-----------
+Feature Model Discussion 
+------------------------
 
 This page docuemnts the design discussion used to resolve several of the feature model proposals.
 
@@ -18,14 +17,13 @@ For the following Q&A session please consider JG, GR & CH entirly fictional crea
 imagination:
 
 For real chats:\
- [Feature Model IRC Chat 1](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+IRC+Chat+1)\
- [Feature Model IRC Chat 2](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+IRC+Chat+2)\
- [Feature Model IRC Chat 3](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+IRC+Chat+3)\
- [Feature Model IRC Chat 4](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+IRC+Chat+4) -
-Geometry / Assoication / Super
+ [Feature Model IRC Chat 1](http://old.geotools.org/Feature-Model-IRC-Chat-1_30786.html)\
+ [Feature Model IRC Chat 2](http://old.geotools.org/Feature-Model-IRC-Chat-2_30785.html)\
+ [Feature Model IRC Chat 3](http://old.geotools.org/Feature-Model-IRC-Chat-3_31254.html)\
+ [Feature Model IRC Chat 4](http://old.geotools.org/Feature-Model-IRC-Chat-4_31410.html) - Geometry / Assoication / Super
 
 Remaining Issues: (see [Feature Model Design
-Discussion](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+Design+Discussion) for
+Discussion](http://old.geotools.org/Feature-Model-Design-Discussion_30062.html) for
 explaination of options considered)
 
 -   Facets, as Filter or Expression or something else?
@@ -33,24 +31,25 @@ explaination of options considered)
 
 ### Geometry 
 
-Q: We have a question - is Geometry Complex?\
- A: No.
+Q: We have a question - is Geometry Complex?
 
-Goemetry started out life as complex, allowing us to xpath into its CRS and Bounds, note it would
+> A: No.
+
+Geometry started out life as complex, allowing us to xpath into its CRS and Bounds, note it would
 stil be bound to a Geometry class.\
  We have decided to go with Simple for now, as a consequence we have moved getID to Attribtue (as
 Geometry have IDs)
 
 ### Assoication (and Referencing) 
 
-Q: is assoication directly relizable as Complex? Or does it need to be treated special?\
- A: Yes, association is not special
+Q: is assoication directly relizable as Complex? Or does it need to be treated special?
+
+> A: Yes, association is not special
 
 We know that when we do support referencing we will need a system to lookup IDs, the benifit being
-that we can have a Proxy that just stores the ID.\
- On the surface it appears that an AssoicationType would be nice:
+that we can have a Proxy that just stores the ID.
 
-
+On the surface it appears that an AssoicationType would be nice:
 
 ```java
 interface Assoication extends Complex {
@@ -142,24 +141,27 @@ Type.isIdentified().
 
 ### ID 
 
-Q: Does complex need to support ID?\
- A: Yes
+Q: Does complex need to support ID?
+
+> A: Yes
 
 Gabriel has discovered some recommended practices for GML, and knowledge of XML parses indicate,
 that ID is a concept valuable for more then just Features. Specifically in GML Geometry is known to
 have a gml:id, and it is used to allow two features to share a single Geometry.
 
-Q: Should it actually move to Attribute?\
- A: Yes :warning: - Moved to Attribute in order to allow
-GeometryAttribute to be represented as non Complex.
+Q: Should it actually move to Attribute?
+
+>  A: Yes :warning: - Moved to Attribute in order to allow GeometryAttribute to be represented as non Complex.
 
 ### Super 
 
-Q: Multiple?\
- A: No.
+Q: Multiple?
 
-Q: FeatureType ComplexType or Type?\
- A: Type - used to represent Atomic Types
+> A: No.
+
+Q: FeatureType ComplexType or Type?
+
+> A: Type - used to represent Atomic Types
 
 #### Atomic Types 
 
@@ -168,15 +170,18 @@ length can be reused. What is the best way to acomplish this?
 
 Q: Explicitly model XMLSchema atomic types as an Enum of Stratagy objects and and allow SimpleSchema
 to delegate to them?\
- A: This can be considered as Gabriel starts to represent GML.
+
+> A: This can be considered as Gabriel starts to represent GML.
 
 Q: Move FeatureType.getSuper() to Type.getSuper()\
- A: ![(plus)](images/icons/emoticons/add.png) We have now done this
+
+> A: :heavy_plus_sign: We have now done this
 
 #### Understanding Schema - Override vs Extention / Restriction 
 
 Q: Do we have to support the XMLSchema concept of Extention and Restriction?\
- A: No, we can provide a way to use plain old "Override" with a set of guidelines
+
+> A: No, we can provide a way to use plain old "Override" with a set of guidelines
 
 In general we have a problem with our split of Type and Schema and restrictions, are restrictions
 part of the Schema or part of the Type? The only thing they can do is cause validation errors - so
@@ -219,8 +224,9 @@ and extention support.
 
 ### Restrictions 
 
-Q: Facets or Filters\
- A: Filter - one silly expression language is enough
+Q: Facets or Filters
+
+> A: Filter - one silly expression language is enough
 
 Facets are an interesting problem, GeoTools has taken to defining facets using the Filter
 specification. A great move at the object level (Filter is defined as a boolean function: boolean
@@ -257,509 +263,160 @@ Survey\#Restrictionsupport](FeatureType-Survey#FeatureTypeSurvey-Restrictionsupp
 
 ### Schema - or how the heck does Choice work? 
 
-Q: How do we represent Schema?\
- A: Separation of concerns between Data, Type and Ordering
+Q: How do we represent Schema?
+
+> A: Separation of concerns between Data, Type and Ordering
 
 So far it appears clear that **three** peices of information are needed (Content, Reference, and
 Type) to capture validation (or construction) at the level of GML. It is also fairly clear that this
 need goes beyond that requested by most data sources.
 
 
-+---------------------------+---------------------------+---------------------------+---------------------------+
-|                           | Java                      | GeoTools 2.1              | Proposal                  |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Content:                  | Object                    | Object, Feature,          | Object, Complex, Feature, |
-|                           |                           | FeatureCollection         | FeatureCollection         |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Schema:                   | Field                     | AttributeType             | Schema                    |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Type:                     | Class                     | FeatureType               | Type, ComplexType,        |
-|                           |                           |                           | FeatureType,              |
-|                           |                           |                           | FeatureCollectionType     |
-+---------------------------+---------------------------+---------------------------+---------------------------+
+
+Subject    | Java                      | GeoTools 2.1              | Proposal                  
+----------+|---------------------------|---------------------------| ---------------------------
+Content    | Object                    | Object, Feature, FeatureCollection | Object, Complex, Feature, FeatureCollection
+Schema     | Field                     | AttributeType             | Schema                    
+Type       | Class                     | FeatureType               | Type, ComplexType, FeatureType, FeatureCollectionType
+
+You can see that the intended separation is maintained by both GeoTools and this Proposal. It should be noted that XPath works off the Type system, validation works of the Reference system.
+
+At first draft we had the following from:
 
 
-You can see that the intended separation is maintained by both GeoTools and this Proposal.\
- It should be noted that XPath works off the Type system, validation works of the Reference system.
-
-At first draft we had:
-
-
-+---------------------------+---------------------------+---------------------------+---------------------------+
-|                           | [Jody](Feature-Model-Disc | [Gabriel](Feature-Model-D | [Revision](Feature-Model- |
-|                           | ussion)        | iscussion)     | Discussion)    |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Content:                  | Object, Complex, Feature, | Attribtue, Feature        | Object, Feature,          |
-|                           | FeatureCollection         |                           | FeatureCollection         |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Schema:                   | Schema, ...               | Schema, ...               | AttributeType,            |
-|                           |                           |                           | FeatureAttributeType      |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-| Type:                     | Type, ComplexType,        | AttributeType,            | FeatureType               |
-|                           | FeatureType,              | FeatureType               |                           |
-|                           | FeatureCollectionType     |                           |                           |
-+---------------------------+---------------------------+---------------------------+---------------------------+
-
+Subject    | Jody                                       | Gabriel                   | Revision
+----------+|--------------------------------------------|---------------------------|---------------------------
+| Content  | Object, Complex, Feature,FeatureCollection | Attribtue, Feature        | Object, Feature, FeatureCollection
+| Schema   | Schema, ...               | Schema, ...               | AttributeType, FeatureAttributeType
+| Type:    | Type, ComplexType, FeatureType, FeatureCollectionType | AttributeType, FeatureType  | FeatureType               |
 
 The two drafts mostly differ in:
 
--   the direction of associations (strangely enough aligned with the authors primary concerns of
-    Validation/Schema and XPath/Containment)
+-   the direction of associations (strangely enough aligned with the authors primary concerns of Validation/Schema and XPath/Containment)
 -   treatment of Atomic and Collection Types
 
 These how now been merged.
 
-First Draft <span id="FeatureModelDiscussion-gabriel" class="confluence-anchor-link"></span> 
---------------------------------------------------------------------------------------------
+## First Draft
 
-
-Diagram
+[[attachments/feature-model-discussion/ProposedAttributeTypeAPI.png]]
 
 Differences
 
-![](attachments/30783/1231.png)
-
-Attribtue referes to Schema\
- Schema refers to FeatureType\
- NodeSchema refers to AttributeType\
- Schema stands between AttributeType and FeatureType
-
+> Attribtue referes to Schema
+> Schema refers to FeatureType
+> NodeSchema refers to AttributeType
+> Schema stands between AttributeType and FeatureType
 
 This is a different take on the same problem.
 
-### Q&A 
+Q: Assoication from Attribute to Node Schema?
 
-Q: Assoication from Attribute to Node Schema?\
- JG: Should point to Schema (so we can have complex Attribtues)
+> JG: Should point to Schema (so we can have complex Attribtues)
 
 Q: Association from Attribute to Schema and Feature to ComplexSchema\
- JG:: This is reversed from the proposal
 
-Q: NodeSchema extends Schema?\
- JG: Does getRestriction(): List\<Filter\> present a problem?\
- JG: Does getFeatureType(): FeatureType present a problem?
-
-Q: Where are the names name?\
- GR: AttributeType.getName(): GenericName\
- JG: That works for attributes, where is name for Complex content?\
- GR: FeatureType.getNamespace(): URI and FeatureType.getTypeName()\
- JG: Oh right then ... that makes schema strongly typed with objects, and all the soft squish stuff
-is separated out, nice.
-
-Q: But what about AtomicTypes?\
- GR: They are their see right under SimpleAttributeType?\
- JG: But how are you going to reuse xs:string? Do you need SimpleAttributeType.getSuper():
-AtomicAttributeType?\
- JG: You can even move it up a level and have AttribtueType.getSuper(): AttributeType, so everyone
-has the same modeling power that you have available when you defined the AtomicAttribtueTypes from
-XMLSchema. XMLSchema is all very well and standard, but there are other standards (like GML) that
-would like to have the same power of reuse (for things like gml:srs ).
-
-Q: Where is the Super? FeatureType\
- JG: I don't see it ... were you thinking of having it on FeatureType? Or could it be done on
-Schema?
-
-Q: Where is ComplexType (or Complex for that matter)?\
- GR: It is not needed ...\
- JG: I don't get it.
-
-Revision of GeoTools 2.1 API <span id="FeatureModelDiscussion-revision" class="confluence-anchor-link"></span> 
---------------------------------------------------------------------------------------------------------------
-
-:warning: This approach was rejected, as was the revison of
-GeoAPI in favour of a shared model. It is only included for comparison.
-
-Revision of GeoTools would require the following minumum changes:\
- ![(plus)](images/icons/emoticons/add.png) added\
- ![(minus)](images/icons/emoticons/forbidden.png) removed\
- :warning: changed\
- :information_source: explained
-
-
- 
-
- 
-
-Feature
-
-Description
-
- 
-
-String
-
-getID()
-
-Feature ID unique across instances
-
- 
-
-Envelope
-
-getBounds()
-
-may be null
-
- 
-
-FeatureType
-
-getFeatureType()
-
- 
-
- 
-
-FeatureCollection
-
-getParent()
-
-OSG Reference Model has this relationship reversed \*
-
- 
-
-int
-
-getNumberOfAttributes()
-
- 
-
- 
-
-Object[]
-
-getAttributes( Object array[] )
-
-Copy as many attribute values as fit into array (and return it)
-
-![(plus)](images/icons/emoticons/add.png)
-
-Object[]
-
-getAttributes()
-
-Array of values of length getNumberOfAttribtues()
-
-![(plus)](images/icons/emoticons/add.png)
-
-AttributeType[]
-
-getAttributeTypes()
-
-Array of attributeTypes of length getNumberOfAttribtues()
-
- 
-
-Object
-
-getAttribute( int index )
-
- 
-
- 
-
-AttributeType
-
-getAttributeType( int index )
-
- 
-
-![(plus)](images/icons/emoticons/add.png)
-
-Object
-
-getAttribute( AttribtueType )
-
- 
-
-:warning:
-
-Object
-
-getAttribute( String name )
-
-Geotools 2.1 said xpath, but implemented name \*\*
-
- 
-
- 
-
-BoundedFeature
-
-Bounds are manditory
-
-:information_source:
-
-Envelope
-
-getBounds()
-
-required to be non null
-
-:information_source:
-
-FeatureType
-
-getFeatureType()
-
-required to have FeatureType.BOUNDED as a super type
-
- 
-
- 
-
-"FlatFeature"
-
- 
-
- 
-
- 
-
-(DefaultFeatureType)
-
-attribute multiplicity not supported
-
-:information_source:
-
-int
-
-getNumberOfAttributes()
-
-return getFeatureType().getAttributeCount()
-
-:information_source:
-
-AttributeType[]
-
-getAttributeTypes();
-
-return getFeatureType().getAttributes()
-
-:information_source:
-
-Object[]
-
-getAttributes()
-
-Values in order described by getAttributeTypes()
-
-:information_source:
-
-Object
-
-getAttribute( AttribtueType )
-
-We can be sure of one value or null
-
-:information_source:
-
-Object
-
-getAttribute( String name )
-
-We can be sure of one value or null
-
- 
-
- 
-
-"ComplexFeature"
-
- 
-
- 
-
- 
-
-(FeatureImpl)
-
-Supports multiplicty and complex attributes
-
-:information_source:
-
-int
-
-getNumberOfAttributes()
-
-number of attribtues for **this** feature
-
-:information_source:
-
-AttributeType[]
-
-getAttributeTypes()
-
-matches actual content, in order provided
-
-:information_source:
-
-Object[]
-
-getAttributes()
-
-values in order described by getAttributeTypes()
-
-:information_source:
-
-Object
-
-getAttribute( AttributeType )
-
-single instance or List based on multiplicity
-
-:information_source:
-
-Object
-
-getAttribute( String name )
-
-single instance or List based on multiplicity
-
- 
-
- 
-
-FeatureCollection
-
-has child features
-
- 
-
- 
-
-(FeatureCollectionImpl)
-
-extends Collection, BoundedFeature
-
-:information_source:
-
-FeatureType
-
-getFeatureType()
-
-required to have FeatureType.COLLECTION (and BOUNDED) as a super type
-
-:information_source:
-
-Envelope
-
-getBounds()
-
-non null (because we are a BoundedFeature)
-
- 
-
-FeatureIterator
-
-features()
-
-Sames as Iterator\<Feature\> if we had Java 5
-
-:warning:
-
-void
-
-addListener( CollectionListener )
-
-not hooked up for most implementations
-
-:warning:
-
-void
-
-removeListener( CollectionListener )
-
-not hooked up for most implementations
-
-:information_source:
-
-int
-
-size()
-
-Note this is at worst O(N) as per Collection.size() spec
-
- 
-
- 
-
-Collection.\*
-
-Implement as per Collection specification
-
- 
-
- 
-
-FealtureList
-
-has ordered features
-
- 
-
- 
-
-*proposed*
-
-Support random access for Shapefile and Postgis, Think Filter 1.1 "SortBy"
-
-:information_source:
-
-int
-
-size()
-
-To be useful this will be O(1)
-
- 
-
-Object
-
-get( int index )
-
-aquire Feature based index in internal order, RandomAccess!
-
- 
-
-RandomAccess
-
-features()
-
-A FeatureIterator that is also a ListIterator
-
- 
-
- 
-
-List.\*
-
-Implement as per List specification
-
-
-\* [OGC Reference Model](http://portal.opengeospatial.org/files/?artifact_id=3836) - Page 11 "Parent
-Features contain References to their children."\
- \*\* Note on xpath - I am still hopeful we can make xpath external to the data model (it is a query
-model after all).
+> JG:: This is reversed from the proposal
+
+Q: NodeSchema extends Schema?
+
+> JG: Does getRestriction(): List\<Filter\> present a problem?\
+> JG: Does getFeatureType(): FeatureType present a problem?
+
+Q: Where are the names name?
+
+> GR: AttributeType.getName(): GenericName
+> JG: That works for attributes, where is name for Complex content?
+> GR: FeatureType.getNamespace(): URI and FeatureType.getTypeName()
+> JG: Oh right then ... that makes schema strongly typed with objects, and all the soft squish stuff is separated out, nice.
+
+Q: But what about AtomicTypes?
+
+> GR: They are their see right under SimpleAttributeType?
+> JG: But how are you going to reuse xs:string? Do you need SimpleAttributeType.getSuper() AtomicAttributeType?
+> JG: You can even move it up a level and have AttribtueType.getSuper(): AttributeType, so everyone has the same modeling power that you have available when you defined the AtomicAttribtueTypes from XMLSchema. XMLSchema is all very well and standard, but there are other standards (like GML) that would like to have the same power of reuse (for things like gml:srs ).
+
+Q: Where is the Super? FeatureType
+
+> JG: I don't see it ... were you thinking of having it on FeatureType? Or could it be done on Schema?
+
+Q: Where is ComplexType (or Complex for that matter)?
+
+> GR: It is not needed ...\
+> JG: I don't get it.
+
+## Revision of GeoTools 2.1 API 
+
+:warning: This approach was rejected, as was the revison of GeoAPI in favour of a shared model. It is only included for comparison.
+
+Revision of GeoTools would require the following minumum changes:
+
+> :heavy_plus_sign: added
+> :heavy_minus_sign: removed
+> :warning: changed
+> :information_source: explained
+
+
+Change            | Subject           | Feature                         | simple feature
+------------------|-------------------|---------------------------------|---------------
+                  | String            | getID()                         | Feature ID unique across instances
+                  | Envelope          | getBounds()                     | may be null
+                  | FeatureType       | getFeatureType()                |
+                  | FeatureCollection | getParent()                     | OSG Reference Model has this relationship reversed
+                  | int               | getNumberOfAttributes()         | 
+                  | Object[]          | getAttributes( Object array[] ) | Copy as many attribute values as fit into array (and return it)
+:heavy_plus_sign: | Object[]          | getAttributes()                 | Array of values of length getNumberOfAttribtues()
+:heavy_plus_sign: | AttributeType[]   | getAttributeTypes()             | Array of attributeTypes of length getNumberOfAttribtues()
+                  | Object            | getAttribute( int index )       |
+                  | AttributeType     | getAttributeType( int index )   |
+:heavy_plus_sign: | Object            | getAttribute( AttribtueType )   |
+:warning:         | Object            | getAttribute( String name )     | Geotools 2.1 said xpath, but implemented name \*\*
+
+Change               | Subject           | BoundedFeature                  | bounds are manditor
+---------------------|-------------------|---------------------------------|-----------------------
+:information_source: | Envelope          | getBounds()                     | required to be non null
+:information_source: | FeatureType       | getFeatureType()                | required to have FeatureType.BOUNDED as a super type
+
+Change               | Subject           | FlatFeature                     | DefaultFeatureType - attribute multiplicity not supported
+---------------------|-------------------|---------------------------------|-----------------------
+:information_source: | int               | getNumberOfAttributes()         | return getFeatureType().getAttributeCount()
+:information_source: | AttributeType[]   | getAttributeTypes();            | return getFeatureType().getAttributes()
+:information_source: | Object[]          | getAttributes()                 | Values in order described by getAttributeTypes()
+:information_source: | Object            | getAttribute( AttribtueType )   | We can be sure of one value or null
+:information_source: | Object            | getAttribute( String name )     | We can be sure of one value or null
+
+Change               | Subject           | ComplexFeature                  | FeatureImpl - Supports multiplicty and complex attributes
+---------------------|-------------------|---------------------------------|-----------------------
+:information_source: | int               | getNumberOfAttributes()         | number of attribtues for **this** feature
+:information_source: | AttributeType[]   | getAttributeTypes()             | matches actual content, in order provided
+:information_source: | Object[]          | getAttributes()                 | values in order described by getAttributeTypes()
+:information_source: | Object            | getAttribute( AttributeType )   | single instance or List based on multiplicity
+:information_source: | Object            | getAttribute( String name )     | single instance or List based on multiplicity
+
+Change               | Subject           | FeatureCollection               | Has child features. FeatureCollectionImpl extends Collection, BoundedFeature
+---------------------|-------------------|---------------------------------|-----------------------
+:information_source: | FeatureType       | getFeatureType()                | required to have FeatureType.COLLECTION (and BOUNDED) as a super type
+:information_source: | Envelope          | getBounds()                     | non null (because we are a BoundedFeature)
+                     | FeatureIterator   | features()                      | Sames as Iterator\<Feature\> if we had Java 5
+:warning:            | void              | addListener( CollectionListener ) | not hooked up for most implementations
+:warning:            | void              | removeListener( CollectionListener ) | not hooked up for most implementations
+:information_source: | int               | size()                          | Note this is at worst O(N) as per Collection.size() spec
+                     |                   | Collection.\*                   | Implement as per Collection specification
+
+Change               | Subject           | FeatureList                     | has ordered features. Proposed - Support random access for Shapefile and Postgis, Think Filter 1.1 "SortBy"
+---------------------|-------------------|---------------------------------|-----------------------
+:information_source: | int               | size()                          | To be useful this will be O(1)
+                     | Feature           | get( int index )                | aquire Feature based index in internal order, RandomAccess!
+                     | RandomAccess      | features()                      | A FeatureIterator that is also a ListIterator
+                     |                   | List.\*                         | Implement as per List specification
+
+
+* [OGC Reference Model](http://portal.opengeospatial.org/files/?artifact_id=3836) - Page 11 "Parent Features contain References to their children."\
+  
+  * Note on xpath - I am still hopeful we can make xpath external to the data model (it is a query model after all).
 
 Note on multiplicity & getAttribute w/ name or attributeType:
 
--   a single instance when attribute type minOccus=1 and maxOccurs=1
--   nill or single instance when attributeType minOccurs=0 and maxOccurs=1
--   List when minOccurs=0 and maxOccurs=unbounded
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [ProposedAttributeTypeAPI.png](attachments/30783/1231.png)
-(image/png)\
-
-
-
-
-
+- a single instance when attribute type minOccus=1 and maxOccurs=1
+- nill or single instance when attributeType minOccurs=0 and maxOccurs=1
+- List when minOccurs=0 and maxOccurs=unbounded

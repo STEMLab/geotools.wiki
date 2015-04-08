@@ -195,9 +195,9 @@ Options:
 
 Name
 
-![(plus)](images/icons/emoticons/add.png)
+:heavy_plus_sign:
 
-![(minus)](images/icons/emoticons/forbidden.png)
+:heavy_minus_sign:
 
 TXT
 
