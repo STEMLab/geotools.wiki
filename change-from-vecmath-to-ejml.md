@@ -70,6 +70,7 @@ GeneralMatrix
 
 BEFORE:
 
+```java
     public class GeneralMatrix extends GMatrix implements XMatrix {
         public GeneralMatrix(final int size) {
             super(size, size);
@@ -79,9 +80,11 @@ BEFORE:
         }
         // public void invert() provided by superclass
     }
+```
 
 AFTER:
 
+```java
     public class GeneralMatrix implements XMatrix {
         DenseMatrix64F mat;
         public GeneralMatrix(final int size) {
@@ -98,6 +101,7 @@ AFTER:
        }
        ...
     }
+```
 
 Documentation Changes
 ---------------------
