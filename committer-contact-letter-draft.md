@@ -46,7 +46,7 @@ Thanks for your support of GeoTools,\
 
 Attachement:
 
--   [GeotoolsAssignmentToOSGeo.pd](attachments/committer-contact-letter/GeotoolsAssignmentToOSGeo.pd)
+-   [GeotoolsAssignmentToOSGeo.pdd](attachments/committer-contact-letter/GeotoolsAssignmentToOSGeo.pdf)
 
 
 
