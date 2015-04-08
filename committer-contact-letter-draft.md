@@ -46,11 +46,9 @@ document to the foundation at the address on the fist page.
 Thanks for your support of GeoTools,\
  Jody Garnett, GeoTools PMC
 
-
-
 Attachement:
 
--   [GeotoolsAssignmentToOSGeo.pdf](http://docs.codehaus.org/download/attachments/9765352/GeotoolsAssignmentToOSGeo.pdf?version=1)
+-   [[attachments/committer-contact-letter/GeotoolsAssignmentToOSGeo.pd]]
 
 
 

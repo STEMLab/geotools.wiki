@@ -1,0 +1,626 @@
+{\rtf1\ansi\deff1\adeflang1025
+{\fonttbl{\f0\froman\fprq2\fcharset0 DejaVu Sans;}{\f1\fnil\fprq0\fcharset0 Liberation Mono;}{\f2\fnil\fprq0\fcharset0 Times New Roman;}{\f3\fswiss\fprq2\fcharset0 DejaVu Sans;}{\f4\froman\fprq0\fcharset0 Times New Roman;}{\f5\fswiss\fprq0\fcharset0 Arial;}{\f6\fnil\fprq0\fcharset0 Liberation Mono;}{\f7\fmodern\fprq1\fcharset0 Courier New;}{\f8\fnil\fprq0\fcharset128 StarSymbol{\*\falt Arial Unicode MS};}}
+{\colortbl;\red0\green0\blue0;\red0\green0\blue128;\red128\green0\blue0;\red153\green51\blue102;\red0\green111\blue0;\red0\green0\blue255;\red0\green128\blue0;\red76\green25\blue0;\red40\green0\blue153;\red128\green128\blue128;}
+{\stylesheet{\s1\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033\snext1 Normal;}
+{\s2\sb240\sa120\keepn\rtlch\af3\afs28\lang255\ltrch\dbch\af3\langfe255\hich\f5\fs28\lang1033\loch\f5\fs28\lang1033\sbasedon1\snext3 Heading;}
+{\s3\sa120\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033\sbasedon1\snext3 Body Text;}
+{\s4\sa120\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033\sbasedon3\snext4 List;}
+{\s5\sb120\sa120\rtlch\af4\afs24\lang255\ai\ltrch\dbch\af4\langfe255\hich\f2\fs24\lang1033\i\loch\f2\fs24\lang1033\i\sbasedon1\snext5 caption;}
+{\s6\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033\sbasedon1\snext6 Index;}
+{\s7\sb120\sa120\rtlch\af4\afs24\lang255\ai\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\i\loch\f4\fs24\lang1033\i\sbasedon1\snext7 caption;}
+{\s8\li720\ri0\lin720\rin0\fi-431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 toc 1;}
+{\s9\li1440\ri0\lin1440\rin0\fi-431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 toc 2;}
+{\s10\li2160\ri0\lin2160\rin0\fi-431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 toc 3;}
+{\s11\li2880\ri0\lin2880\rin0\fi-431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 toc 4;}
+{\s12\tx431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon13\snext1 Numbered Heading 1;}
+{\s13\sb440\sa60\rtlch\af5\afs34\lang255\ab\ltrch\dbch\af5\langfe255\hich\f5\fs34\lang1033\b\loch\f5\fs34\lang1033\b\sbasedon1\snext1 heading 1;}
+{\s14\tx431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon15\snext1 Numbered Heading 2;}
+{\s15\sb440\sa60\rtlch\af5\afs28\lang255\ab\ltrch\dbch\af5\langfe255\hich\f5\fs28\lang1033\b\loch\f5\fs28\lang1033\b\sbasedon1\snext1 heading 2;}
+{\s16\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Square List;}
+{\s17\li720\ri0\lin720\rin0\fi-431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 Lower Roman List;}
+{\s18\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Diamond List;}
+{\s19\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Numbered List;}
+{\s20\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Triangle List;}
+{\s21\tx431\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon22\snext1 Numbered Heading 3;}
+{\s22\sb440\sa60\rtlch\af5\afs24\lang255\ab\ltrch\dbch\af5\langfe255\hich\f5\fs24\lang1033\b\loch\f5\fs24\lang1033\b\sbasedon1\snext1 heading 3;}
+{\s23\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Dashed List;}
+{\s24\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\sbasedon19\snext1 Upper Roman List;}
+{\s25\sb440\sa60\rtlch\af5\afs24\lang255\ab\ltrch\dbch\af5\langfe255\hich\f5\fs24\lang1033\b\loch\f5\fs24\lang1033\b\sbasedon1\snext1 heading 4;}
+{\s26\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Heart List;}
+{\s27\sb240\sa120\qc\rtlch\af5\afs32\lang255\ab\ltrch\dbch\af5\langfe255\hich\f5\fs32\lang1033\b\loch\f5\fs32\lang1033\b\sbasedon1\snext1 Contents Header;}
+{\s28\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\sbasedon19\snext1 Upper Case List;}
+{\s29\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Bullet List;}
+{\s30\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Hand List;}
+{\s31\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Tick List;}
+{\s32\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\sbasedon19\snext1 Lower Case List;}
+{\s33\li1440\ri1440\lin1440\rin1440\fi0\sa120\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon1\snext1 Block Text;}
+{\s34\tx1584\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\sbasedon12\snext1 Section Heading;}
+{\s35\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Implies List;}
+{\s36\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Box List;}
+{\s37\li720\ri0\lin720\rin0\fi-431\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\snext1 Star List;}
+{\s38\rtlch\af7\afs24\lang255\ltrch\dbch\af7\langfe255\hich\f7\fs24\lang1033\loch\f7\fs24\lang1033\sbasedon1\snext1 Plain Text;}
+{\s39\tx1584\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033\sbasedon12\snext1 Chapter Heading;}
+{\*\cs41\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 1;}
+{\*\cs42\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 2;}
+{\*\cs43\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 3;}
+{\*\cs44\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 4;}
+{\*\cs45\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 5;}
+{\*\cs46\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 6;}
+{\*\cs47\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 7;}
+{\*\cs48\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 8;}
+{\*\cs49\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 9;}
+{\*\cs50\cf0\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 RTF_Num 2 10;}
+{\*\cs51\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033 Endnote Symbol;}
+{\*\cs52\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033\sbasedon53 Endnote Text;}
+{\*\cs53\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033 Normal;}
+{\*\cs54\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 Reference;}
+{\*\cs55\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 WW-Reference;}
+{\*\cs56\rtlch\af1\afs20\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs20\lang1033\loch\f1\fs20\lang1033\sbasedon53 Footnote Text;}
+{\*\cs57\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 WW-Reference1;}
+{\*\cs58\rtlch\af8\afs18\lang255\ltrch\dbch\af8\langfe255\hich\f8\fs18\lang1033\loch\f8\fs18\lang1033 Bullet Symbols;}
+{\*\cs59\cf2\ul\ulc0\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033 Internet link;}
+{\*\cs60\cf3\ul\ulc0\rtlch\afs24\lang255\ltrch\dbch\langfe255\hich\fs24\lang1033\loch\fs24\lang1033 Visited Internet Link;}
+{\*\cs61\cf0\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033 Endnote Symbol;}
+{\*\cs62\cf2\ul\ulc0\rtlch\af1\afs24\lang255\ltrch\dbch\af1\langfe255\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033 Internet link;}
+}{\*\listtable{\list\listtemplateid1
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9679 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li720}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9675 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li1080}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9632 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li1440}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9679 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li1800}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9675 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li2160}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9632 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li2520}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9679 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li2880}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9675 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li3240}
+{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9632 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li3600}
+{\*\soutlvl{\listlevel\levelnfc23\leveljc0\levelstartat1\levelfollow0{\leveltext \'01\u9679 ?;}{\levelnumbers;}\f8\fs18\f8\fs18\f8\fs18\f8\fi-360\li3960}}{\listname RTF_Num 2;}\listid1}
+}{\listoverridetable{\listoverride\listid1\listoverridecount0\ls0}}
+
+{\info{\creatim\yr2007\mo9\dy5\hr15\min30}{\revtim\yr1601\mo1\dy1\hr0\min0}{\printim\yr1601\mo1\dy1\hr0\min0}{\comment StarWriter}{\vern6800}}\deftab720
+{\*\pgdsctbl
+{\pgdsc0\pgdscuse195\pgwsxn12240\pghsxn15840\marglsxn720\margrsxn1440\margtsxn1440\margbsxn1440\pgdscnxt0 Standard;}
+{\pgdsc1\pgdscuse195\pgwsxn12240\pghsxn15840\marglsxn1134\margrsxn1134\margtsxn1134\margbsxn1134\pgdscnxt1 Endnote;}}
+{\*\pgdscno0}\paperh15840\paperw12240\margl720\margr1440\margt1440\margb1440\sectd\sbknone\pgwsxn12240\pghsxn15840\marglsxn720\margrsxn1440\margtsxn1440\margbsxn1440\ftnbj\ftnstart1\ftnrstcont\ftnnar\aenddoc\aftnrstcont\aftnstart1\aftnnar
+\pard\plain \ltrpar\s1\ql\rtlch\af4\afs20\lang255\ltrch\dbch\af4\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf4\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 This document is a draft of the Assignment agreement the Geotools project hopes to use to grant OSGeo rights over the code.}
+\par \pard\plain \ltrpar\s1\cf4\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf4\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Bordeaux is global comment. Comments are in color, use regular flow text and are indented 1/2 an inch.}
+\par \pard\plain \ltrpar\s1\cf5\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf5\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Green is comment on what text intends to do.}
+\par \pard\plain \ltrpar\s1\cf5\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf4\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Black portions of the text are the only parts which will remain. Note they may have hard line breaks because they will be part of a regular unix text file and therefore will have hard line breaks and will be aligned with spaces using a monospace font (here
+ Liberation Mono, 10pt).}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Blue is comment on why the text was framed as it was and includes external text available as reference.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch             }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Copyright Assignment and Licensing Agreement}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch             }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                 }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 between}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the Open Source Geospatial Foundation}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                 }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 and }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the Contributor }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 [ ] Individual --or-- [ ] Collective }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 _______________________________ (Name)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 _____________________________ (IRC name for Individuals)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 _____________________________ (Officer for Collectives)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 _______________________________ (E-mail address)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 _______________________________ (Address 1)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 _______________________________ (Address 2)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 _______________________________ (Address 3)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                 }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                 }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                 }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 over all work submitted to}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the Geotools Project}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                 }
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 [ First page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 In order to build, improve, document, and share a body of software for }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 geospatial data manipulation and analysis which can be freely used, entirely }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 modified, and openly re-distributed, the Foundation and the Contributor named }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 above hereby enter into this agreement.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Contributors to the Geotools Project can formalize the legal status of their}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Submissions by signing a paper printout of this agreement and then sending }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0{\ltrch\hich\fs20\loch\fs20 that paper copy to the Open Source Geospatial }}{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Foundation. }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [Address? ] Attn: Contributor Agreements}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Open Source Geospatial Foundation}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \tab \tab \tab ???}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 An officer of the Foundation will counter-sign the agreement and place a }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 scan of the completed document into the Geotools code repository. }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Contributors to the Geotools Project, by signing this document, you change }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 your relationship to the servers hosting the Geotools Project: everything }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 you send will be considered a contribution and you will become formally }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 responsible for the material you submit to the project. After you sign, any }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 exchange you have with the servers used by the Geotools project will by }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 default be considered a \'93Submission\'94 to the project; your changes to }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 the contents of the servers will therefore be subject to this agreement. You}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 will be required to know the origin of any material you contribute to the }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 project. You will be required to ensure that all that material you contribute }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 can legally be held, used, modified and distributed by the Open Source }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Geospatial Foundation under the terms of this agreement. You will be required }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 to document the code files you contribute or modify to list the original }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 authors of your changes, to list the original and current copyright holders }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 of that material, and to list the licenses, if any, to which the Open Source }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Geospatial Foundation must comply in order to use, modify and distribute that }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 material. These requirements mean that in order to sign this agreement you }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 must know your legal status and how that status alters the requirements for }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 your contributions to the project.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Officer of the Open Source Geospatial Foundation, by signing this document, }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 you take on, on behalf of that Foundation, the responsibility to distribute }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 the work of the signing Contributor only under the terms of a license }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 approved as Open Source according to the Open Source Initiative.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 [ Second page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The following definitions are used in this document:}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The "Foundation" is the Open Source Geospatial Foundation a not-for-profit }
+\par \pard\plain \ltrpar\s1\ql\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\rtlch\ltrch\hich\fs20\loch\fs20 corporation organized under the laws of the State of Delaware, USA. The foundation maintains a page on the World Wide Web of HTML pages at the }}{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\field{\*\fldinst HYPERLINK "http://www.osgeo.org/" }{\fldrslt \*\cs62\cf2\ul\ulc0\rtlch\ltrch\dbch\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033{\cf2\ul\ulc0\rtlch http://www.osgeo.org}}}{\rtlch\ltrch\hich\fs20\loch\fs20 / URL address.}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The "Contributor" is the individual or collective named in the first page of }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 this agreement. If the Contributor is not an individual person, unless }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 expressly indicated above, the \'93Contributor\'94 includes all other entities that }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 control, are controlled by, or are under common control with that entity. For }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the purposes of this definition, \'93control\'94 means (i)\~the power, direct or }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 indirect, to cause the direction or management of such entity, whether by }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 contract or otherwise, or (ii)\~ownership of fifty percent (50%) or more of the }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 outstanding shares, or (iii)\~beneficial ownership of such entity .}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf2 \{Apache; Meeker\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\rtlch\ltrch\hich\fs20\loch\fs20 The "Project" is the collaborative effort know as Geotools, currently described at the }}{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\field{\*\fldinst HYPERLINK "http://www.geotools.org/" }{\fldrslt \*\cs62\cf2\ul\ulc0\rtlch\ltrch\dbch\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033{\cf2\ul\ulc0\rtlch http://www.geotools.org/}}}{\rtlch\ltrch\hich\fs20\loch\fs20  URL address, to build a freely usable, entirely modifiable, and openly distributable Java language library for the management and analysis of da
+ta with a particular focus on handling spatial, georeferenced data, as needed by Geographic Information Systems and for Geographic Information Science. The project includes a web site, a code repository, an openly editable web wiki, a task or bug tracking 
+system, several mailing lists, and a server for file distribution, even though these machines are run currently by separate organizations.}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 A "Submission" means any work of authorship which is sent by the contributor to }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the servers of the Geotools Project. A "work of authorship" means any file or }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 file fragment including all software such as code and scripts, all }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 documentation such as text and image instructions, descriptions, explanations, }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 or comments, all data such as tabular data, raster imagery or vector geometry }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 files, and any other material which can be incorporated into the work of the }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Geotools Project. "Sent by the contributor" means the electronic exchange of }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 a "work of authorship" due to the active control of the contributor from any }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 machine to any server of the Geotools Project. A "server of the Geotools }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Project" means the part of any computer or network which is dedicated to the }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 use of the Geotools Project including file servers (web or ftp), collaborative }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 editing wiki servers, code repository servers, mailing list servers, or task }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 tracking system servers.}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 \{?Use Apache language instead?\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\ltrch\hich\fs20\loch\fs20 The "Open Source Initiative" is a California public benefit corporation founded in 1998 which is actively involved in Open Source community-building and education. The foundation maintains a page on the World Wide Web of HTML pages at the URL address }}{\rtlch \ltrch\loch\f4\fs24\lang1033\i0\b0{\field{\*\fldinst HYPERLINK "http://www.opensource.org/" }{\fldrslt \*\cs62\cf2\ul\ulc0\rtlch\ltrch\dbch\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033{\cf2\ul\ulc0 http:
+//www.opensource.org/}}}{\ltrch\hich\fs20\loch\fs20  URL address. The foundation maintains a list of software licenses which conforms with the open source definition. The list can currently be found at the URL }{\field{\*\fldinst HYPERLINK "http://www.opensource.org/licenses" }{\fldrslt \*\cs62\cf2\ul\ulc0\rtlch\ltrch\dbch\hich\f1\fs24\lang1033\loch\f1\fs24\lang1033{\cf2\ul\ulc0 http://www.opensource.org/licenses}}}{\ltrch\hich\fs20\loch\fs20  URL address.}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [ Third page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor Section:}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 -------------------}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Assertion of understanding}
+\par \pard\plain \ltrpar\s1\cf5\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 This paragraph should commit the contributor to state they correctly understand the legal status of any work they produce: }
+\par \pard\plain {\listtext\pard\plain \li1440\ri0\lin1440\rin0\fi-360\cf5\fs20\i\fs20\i\f8\fs18\f8\fs18\f8\fs18 \u9679\'3f\tab}\ilvl0 \ltrpar\s1\cf5\ls0\li1440\ri0\lin1440\rin0\fi-360\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 who holds the original copyright to that material (author, corp, Crown?)}
+\par \pard\plain {\listtext\pard\plain \li1440\ri0\lin1440\rin0\fi-360\cf5\fs20\i\fs20\i\f8\fs18\f8\fs18\f8\fs18 \u9679\'3f\tab}\ilvl0 \ltrpar\s1\cf5\ls0\li1440\ri0\lin1440\rin0\fi-360\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 if they are able to transfer that copyright to OSGeo (e.g. German contributors can't?) }
+\par \pard\plain {\listtext\pard\plain \li1440\ri0\lin1440\rin0\fi-360\cf5\fs20\i\fs20\i\f8\fs18\f8\fs18\f8\fs18 \u9679\'3f\tab}\ilvl0 \ltrpar\s1\cf5\ls0\li1440\ri0\lin1440\rin0\fi-360\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 if not, under what terms the material could be licensed by OSGeo (ours, BSD license, public domain?)}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor acknowledges fully understanding the legal status under which the Contributor enters into this agreement. This includes the Contributor understanding who holds the original copyright to any work of authorship created by the  Contributor and
+ also includes understanding what rights the Contributor is allowed to assign and transfer or to license to others.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\i\loch\i Is this paragraph actually needed since ignorance of the law is no excuse? }
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Some alternatives to \'93acknowledge\'94}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 ...represent...}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Apache\}}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 ...represent and warrant...}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 ...agree...}
+\par \pard\plain \ltrpar\s1\cf6\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OSGeo (c) assignment\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Assertion of legal right to assign and transfer or to license rights.}
+\par \pard\plain \ltrpar\s1\cf5\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 This paragraph makes the Contributor assert they have the right to sign this agreement.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor represents that the Contributor is legally entitled to grant the rights assigned or licensed by this agreement. If the Contributor has an employer who has rights to works of authorship that the Contributor creates, the Contributor represent
+s that the Contributor has received permission to make any Submission on behalf of that employer, or that the employer has waived such rights for the Submissions. The Contributor also represents that the Contribut{\cf1 or is not under any }}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 legal obligation to anyone, whether by having entered into an agreement or otherwise, in any way that conflicts with the terms of this Agreement (as would be the case if the Contributor had signed an agreement requiring the Contributor to assign all rights
+ over any work of authorship to an employer or to a customer).}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 This paragraph copied, slightly altered, from the Meeker text: adding \'93is not under any legal obligation to anyone\'94 which should be easier to translate and  dropping the nefarious \'93intellectual property\'94.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor represents that Contributor is legally entitled to grant the }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 above rights.  If Contributor\'92s employer has rights to intellectual }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 property that Contributor creates, Contributor represents that }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor has received permission to make the Contributions on behalf }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 of that employer, or that Contributor\'92s employer has waived such rights }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 for the Contributions.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Meeker\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Contributor also represents that Contributor is not legally obligated, }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 whether by entering into an agreement or otherwise, in any way that }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 conflicts with the terms of this Agreement (such as if Contributor has }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 signed an agreement requiring Contributor to assign the intellectual }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 property rights in the Contributions to an employer or customer)}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Meeker\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Assertion of due diligence over Submission provenance}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\cf7 This paragraph should commit the contributor to }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 (1) know the origin of all material they submit to the project, }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 (2) know they are legally allowed to submit the material}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 (3) believe that material is unencumbered by patent or trademark }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 ?+other? rights and }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 (4) correctly document the origin, copyright and license over the }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 material.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor commits to use all due diligence to ensure that all Submissions contain only material whose origins are known, only material that can legally be transferred to the Project for use, modification, and redistribution by the Foundation, only ma
+terial which has no encumbrances of patent, trademark, or trade secret rights, and only material whose legal status is correctly documented in the Submission itself.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor warrants being aware of the origins of any material incorporated into any Submission. This includes knowing what portions of the Submission were newly authored by the Contributor or by other authors known to the Contributor and what portion
+s of the Submission are used by license from any external project.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor warrants that all material included in any Submission can legally be transferred to the Project for use, modification, or redistribution by the Foundation.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor asserts that, to the knowledge of the Contributor, none of the work in any Submission contains any material covered by patent, trademark, trade secret or any other use restriction. }
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor affirms that all material in the Submission has been fully documented to record the original authors or origins of the work, the original copyright holders, the current copyright holders and the licenses, if any, by which the work can be us
+ed, modified, and distributed by the Foundation. The Contributor affirms this documentation will follow the standard format used by the Project.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\i\loch\i The \'93unencumbered\'94 paragraph taken from tOPP.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 The contributor warrants that all work submitted to the project contains }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 only}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 (1) work for which the copyright is granted to the Open Source Geospatial }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Foundation or }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 (2) work whose license is clearly documented in the submission and whose }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 license terms permit the Open Source Geospatial Foundation to grant }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 anyone a license over the submission compatible with the terms of the }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 license used by the Geotools project at the time of submission.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 * The contributor asserts that, to the knowledge of the contributor, none of }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the submitted work contains any material covered by patent, trademark, or }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 other restrictions (TODO: find language in precursor docs).}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Grant of (c) or license}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\cf5 This part states that the Contributor will transfer any copyright they }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 hold to the Foundation or, where copyright cannot be transfered for }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 any reason, will license }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 or is held by others, the copyright holder is named, the license used }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 documented, and that the license is compatible with the four freedoms }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 required by the Project.}
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\cf5\ql {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\i\loch\fs20\i --copyright grant ---or if not --- license/doc }
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 --right to file for (c) \{OOo\}}
+\par \pard\plain \ltrpar\s1\cf5\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 --right to sue in intere{\cf7 st \{tOPP\}}}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 --Deal with any limitations on rights}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i --Deal with future being illegal}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i --Deal with standing to sue}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor hereby assigns and transfers to the Foundation, to the extent permissible by law, all of the rights, title, and interest held by the Contributor, including all rights granted under copyright law, worldwide and in perpetuity for all material
+ included in any Submission, past or future, over which the Contributor would hold copyright absent this agreement. The Contributor specifically permits the Foundation to use this assignment agreement for the purpose of registering in the name of the Found
+ation the copyright over any of this material.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 To the extent that the Contributor is deemed unable to transfer any of these rights over this material to the Foundation, the author hereby grants to the Foundation a non-exclusive, perpetual, irrevocable, worldwide, royalty-free, license to use, copy, pre
+pare derivative works of, publicly display or perform, distribute or license under any terms for any purpose the material.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 To the extent that the assignment and transfer of any right or the licensing of any right is deemed null or void, the Contributor nonetheless assigns and transfers or licenses to the Foundation all other rights stipulated in this agreement.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\cf1\ql {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 To the extent the Contributor is deemed unable to transfer any rights over future Submissions, this agreement will still hold for all past Submissions.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor permits the Foundation to use this agreement and any of the transferred rights in any legal setting to represent the rights and interest of the Foundation related to the Submissions made by the Contributor.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033{\rtlch \ltrch\loch\cf4     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\i\loch\i Is this being overly defensive? I have seen this kind of language \'93if some of }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 these rights don't hold, the others still do\'94 often which is why it is added }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 here. Should we deal with any geographic/temporal limitations as well as simply }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 being invalid? The temporal language is for France.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\cf4 Note the temporal language also implies we need a document for yearly}
+\par \pard\plain \ltrpar\s1\cf4\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i 'updates'. What would such a document look like?}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Is \'93grants\'94 better than \'93assigns and transfers\'94? }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 We specifically want to avoid any language which suggests the Contributor is }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 entering {\cf6 into a licensing agreement with other parties, such as in Apache's }}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i language \'93...and to recipients of software distributed by the Foundation...\'94 I }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i have therefore changed 'sublicense' to 're-license' ---perhaps that's a bad }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0\ltrch\hich\fs20\i\loch\fs20\i idea?}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 my entire right, title, and interest (including all rights under copyright) }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 in the program GeoServer (\'93Program\'94), including original code, accompanying }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 documentation and supporting files, changes and enhancements to the Program }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 code and accompanying files, and all future modifications of the Program }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 code and accompanying files, subject to the conditions below.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 all worldwide common law and statutory rights in or associated with the }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 copyrights and all other right, title and interest}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OSGeo Copyright assignment\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Subject to the terms and conditions of}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 this Agreement, You hereby grant to the Foundation and to}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 recipients of software distributed by the Foundation a perpetual,}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 worldwide, non-exclusive, no-charge, royalty-free, irrevocable}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 copyright license to reproduce, prepare derivative works of,}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 publicly display, publicly perform, sublicense, and distribute Your}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributions and such derivative works.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Apache\} / {\cf6 \{OSGeo License\}}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 a non-exclusive, irrevocable, worldwide, royalty-free, sublicenseable, }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 transferable license to use, copy, prepare derivative works of, }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 distribute and publicly perform and display the Contributions}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Meeker draft\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 all worldwide common law and statutory rights associated with the }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 copyrights, copyright application, copyright registration and moral }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 rights in the Contribution to the extent allowable under applicable}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 local laws and copyright conventions. }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OOo\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Contributor agrees that this assignment may be submitted by Sun to }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 register a copyright in the Contribution. Contributor retains the right }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 to use the Contribution for Contributor's own purposes. }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OOo\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b No patent rights or Waive/grant them}
+\par \pard\plain \ltrpar\s1\cf8\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Note this paragraph was voted out by the OSGeo board but keeps returning.}
+\par \pard\plain \ltrpar\s1\cf8\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Note the approach of tOPP is to waive the rights, meeker's is to grant.}
+\par \pard\plain \ltrpar\s1\cf8\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i 
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 This paragraph should commit the contributor to waive any 'right, title or}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ai\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 interest' which would limit the four freedoms required of free software.}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor hereby represents and warrants to OSGEO that Contributor has {\cf1 not filed any patent applications relating to the Contributions, and that Contributor will not at any time do so.}}
+\par \pard\plain \ltrpar\s1\cf6\sl240\slmult1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 I hereby agree that if I have or acquire hereafter any patent, copyright }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 or other interest or right that is infringed or violated by the Program }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 or use of the Program, such dominating interest or right will not be}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 used to undermine the effect of this assignment, i.e. TOPP and the general }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 public are or will be licensed to use, in the Program and its derivative }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 works, without royalty or limitation, the subject matter of the dominating }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 interest or right. This license provision will be binding on my heirs, }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 assignees, or other successors to the dominating interest or right, as }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 well as on me.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor hereby represents and warrants to OSGEO that Contributor has }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 not filed any patent applications relating to the Contributions, and that }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch    }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contributor will not at any time do so.}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Meeker draft\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch  }
+\par \pard\plain \ltrpar\s1\cf6\ql {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 * The contributor warrants that they will not assert patent rights over any }
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 submission. \{tOPP\}}
+\par \pard\plain \ltrpar\s1\cf6\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [ n th page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Foundation Section:}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 ------------------}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Contributor granted an open license to submission}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This paragraph should return to the author of any material for which (c) is }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033{\rtlch \ltrch\loch\cf7   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0{\cf7\ltrch\hich\fs20\loch\fs20 granted to OSGeo an open license over that material.}}{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0   }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Foundation hereby grants the Contributor, over any material whose copyright the Contributor assigns and transfers to the Foundation, a {\cf1 non-exclusive, perpetual, irrevocable, worldwide, royalty-free, license to use, copy, prepare derivative works of, pu
+blicly display or perform, distribute or license under any terms for any purpose the material.}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf9\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\i\loch\fs20\lang1033\i {\rtlch \ltrch\loch\f1\fs20\lang1033\i\b0 Following the language used above for the license granted by Contributor to OSGeo.}
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 TOPP hereby grants me a royalty-free non-exclusive license to use or }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 sub-license the Work assigned hereunder (i.e., if I am assigning changes }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 and enhancements to the Program to TOPP, the license granted by TOPP to }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 me is only for those changes and enhancements to the Program I assigned, }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 it is not for the Program which I changed or enhanced itself) for any }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 purpose. TOPP's rights shall otherwise continue unchanged.}
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Distributed material will be licensed as open source.}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This paragraph should dictate that any submitted material which may be }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 incorporated into Geotools will, when offered for distribution, be offered }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 in concordance with the OSGeo charter under an open license. OSGeo commits that }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 any changes in license be undertaken in 'consultation' with the leaders of the }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 project.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Foundation agrees that all material in all Submissions of the Contributor to the Project will be distributed only according to the terms{\cf1  of the Foundation charter. The material in all Submissions which is included in Project software will be distribute
+d only under a license approved as \'93Open Source\'94 by the Open Source Initiative or any substantially similar license which grants to all parties the unrestricted right to use and modify the software along the with the right redistribute the software in its 
+original or modified form while granting the recipients the same freedoms. Documentation or other ancillary material may be distributed under license with suitable terms for the material such as the GNU Free Documentation License for documentation and the 
+Berkeley Software Distribution license for example code.}}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Foundation may change the license terms under which it offers the products of the Project, but shall undertake any relicensing decisions consistent with its charter and in suitable consultation with the group governing the Project.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }
+\par \pard\plain \ltrpar\s1\cf9\ql {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 OSGeo will make the Contributions available under a license certified by }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the Open Source Initiative and may also make the Contributions available }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 under other license terms.}
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OSGeo (c)\}}
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Use of Contributions.  OSGEO will make the Contributions available only as }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 part of the Geotools Project, and (a) for software portions of the }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contribution, only under a license granting to all parties the right to }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 use, modify, and redistribute the Geotools Project that is approved by the }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Open Source Initiative (or any substantially similar license) (including }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 without limitation the license currently used for this purpose, the \'93GNU }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Lesser General Public License\'94 version [____]); (b) for documentation }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 portions of the Contribution, any license terms suitable for use with }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 open source documentation, such as the GNU Free Documentation License; }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 and (c) for other materials, any suitable open source or similar agreement, }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 such as the Berkeley Software Distribution license.  OSGEO may change the }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 license terms under which it offers the Geotools Project,  but shall }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 undertake any relicensing decisions consistent with its charter and in }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 suitable consultation with the Geotools Project Management Committee (or }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 any successor governing group).}
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 No Required Use.  Contributor understands that the decision to include the }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Contribution in the Geotools Project is entirely that of OSGEO, and this }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Agreement does not guarantee that the Contributions will be included }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 therein. }
+\par \pard\plain \ltrpar\s1\cf9\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{Meeker\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [ n th page of x. ]}
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Agreement Section:}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 ------------------}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf7 I am not at all sure any of these are needed. }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Submission "as is"}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf7 This paragraph limits the exchange to 'materials' only specifically }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 eliminating any notion of support or warranty for fitness for any purpose.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Foundation acknowledges that, except as explicitly described in this Agreement, the Contribution is provided on an \'93AS IS\'94 BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT   LIMITATION, ANY WARRANTIES O
+R CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.}
+\par \pard\plain \ltrpar\s1\cf1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 Except as set forth herein, the Contributions are provided \'93AS-IS\'94 }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 and without any express or implied warranties of any kind, including }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 any implied warranties of merchantability, fitness for a particular }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 purpose, and noninfringement.}
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OSGeo (c){\cf2 \}}}
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf2\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 OSGEO acknowledges that, except as explicitly described in this Agreement, the Contribution is provided on an \'93AS IS\'94 BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT   LIMITATION, ANY WARRANTIES OR CONDITI
+ONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.}
+\par \pard\plain \ltrpar\s1\cf2\li720\ri0\lin720\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{Meeker draft\}  }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }
+\par \pard\plain \ltrpar\s1\li705\ri0\lin705\rin0\fi0\ql{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf2 THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED \'0dWARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF \'0dMERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO \'0dEVENT SHALL THE AUTHOR BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, \'0dSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, \'0dPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; \'0dOR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, \'0dWHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR \'0dOTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF \'0dADVISED OF THE POSSIBILITY OF SUCH DAMAGE. }
+\par \pard\plain \ltrpar\s1\cf2\li705\ri0\lin705\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{BSD License\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Entirety of agreement}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf7 Is this needed? This paragraph should limit the agreement between the parties to }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 specifically what is contained in this contract.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This{\cf1  agreement constitutes the entire agreement between\'0d the Contributor and the Foundation with respect to the subject matter herein, and supersedes any prior or\'0dcontemporaneous agreements, written or oral. This Copyright Assignment may be modified only\'0d 
+by a written agreement signed by both the Contributor and the Foundation.}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This Copyright Assignment constitutes the entire agreement between\'0d you and OSGeo with respect to the subject matter herein, and supersedes any prior or\'0dcontemporaneous agreements, written or oral. This Copyright Assignment may be modified only\'0d by a writt
+en agreement signed by both you and OSGeo. }
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{OSGeo (c) \}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Indemnification}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf7 This paragraph eliminates any responsibility from either side for $ liability }
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 for failure to uphold their end of the bargain except in the case of a}
+\par \pard\plain \ltrpar\s1\cf7\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 contributor willfully committing encumbered code.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 The Contributor and the Foundation hereby mutually indemnify and hold each other harmless for any non-willful breach of this agreement.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf2 hereby indemnify and hold harmless TOPP, its officers, employees, and }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 agents against any and all claims, actions or damages (including }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 reasonable attorney's fees) asserted by or paid to any party on account }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 of a breach or alleged breach of the foregoing warranty. }
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 (was represent and warrant sole (c) holder and have right to contribute)}
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{tOPP\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b On dissolution of the Foundation...}
+\par \pard\plain \ltrpar\s1\cf7\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This paragraph dictates what happens if the Foundation goes belly up. I am not really sure what we can do here, revert (c) to the original authors while maintaining all licenses? }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Jurisdiction for redress}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0{\cf7 Do we need a paragraph to establish jurisdiction or will jurisdiction fall}}{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0  }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf7 wherever the suit is brought? The Meeker draft was without.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This Copyright Assignment shall be\'0d governed by and enforced in accordance with the laws of the State of California, without giving\'0d effect to any conflicts of law principles.\'0d}
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{OSGeo (c) \}}
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Place of jurisdiction for all legal conflicts arising out of or in connection with this Agree{\cf2 ment is Munich, Germany.\'0d}}
+\par \pard\plain \ltrpar\s1\cf2\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch   }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 \{FLA\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Supersedes past agreements}
+\par \pard\plain \ltrpar\s1\cf7\li735\ri0\lin735\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 This paragraph could state the agreement supersedes all prior agreements but for us it is not needed yet.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch       }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0\cf2 This ... supersedes and replaces all prior copyright assignments...}
+\par \pard\plain \ltrpar\s1\cf2\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch         }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 \{OOo\}}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [ n th page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \page\pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT]  [DRAFT] }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ab\ltrch\dbch\langfe255\hich\fs20\lang1033\b\loch\fs20\lang1033\b {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b Signatures}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch        }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Of the Contributor: ________________________}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Date: ________________________}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Place: ________________________}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Of the Foundation Officer:{\rtlch\ltrch\hich\fs20\loch\fs20  ________________________}}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033{\rtlch\ltrch\hich\loch{\rtlch \ltrch\loch              }}{{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Officer Name: ________________________}}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Date: ________________________}
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\li1425\ri0\lin1425\rin0\fi0\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                     }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 Place: ________________________}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                             }
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql 
+\par \pard\plain \ltrpar\s1\ql {\rtlch \ltrch\loch                                }{\rtlch \ltrch\loch\f1\fs24\lang1033\i0\b0\ltrch\hich\fs20\loch\fs20 The copyright over this document is held by}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 the Open Source Geospatial Foundation; the }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 document contents can be re-used by anyone }
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                      }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 for any purpose.}
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 
+\par \pard\plain \ltrpar\s1\ql\rtlch\afs20\lang255\ltrch\dbch\langfe255\hich\fs20\lang1033\loch\fs20\lang1033 {\rtlch \ltrch\loch                                                           }{\rtlch \ltrch\loch\f1\fs20\lang1033\i0\b0 [ Last page of x. ]}
+\par \pard\plain \ltrpar\s1\ql\rtlch\af4\afs24\lang255\ltrch\dbch\af4\langfe255\hich\f4\fs24\lang1033\loch\f4\fs24\lang1033 
+\par }
