@@ -1,4 +1,3 @@
-
 So you want something to manage your datastores (rather then use singletons), and do cross datastore
 opperations.
 
@@ -13,14 +12,14 @@ Future Work:
 
 Of couse only the first one is needed to get things going.
 
-Status {#CatalogAPI-Status}
+Status 
 ------
 
 The backport is currently finished. There is a [Catalog
 Tutorial](/pages/createpage.action?spaceKey=GEOTOOLS&title=Catalog+Tutorial&linkCreation=true&fromPageId=30367)
 for an in depth description of the API and a tutorial.
 
-Background {#CatalogAPI-Background}
+Background 
 ----------
 
 UDIG Catalog has a long history:
@@ -37,14 +36,12 @@ UDIG Catalog has a long history:
     was created and used to supplement GridCoverageExchange, the standards were not ready yet and
     org.opengis.catalog was withdrawn
 
-Catalog API {#CatalogAPI-CatalogAPI}
+Catalog API 
 -----------
 
 A working Java 5 API that is a joy to use (written by David Zwiers):
 
--   <http://udig.refractions.net/docs/api-udig/net/refractions/udig/catalog/package-summary.html>
-
-![](http://udig.refractions.net/confluence/download/attachments/3459/resolve.gif)
+- <http://udig.refractions.net/docs/api-udig/net/refractions/udig/catalog/package-summary.html>
 
 This currently supports DataStores, WFS and WMS and GridCoverages in a unified manner. The API can
 easily be extended to reveal and query internal structure (WMS can display nested layers, a grid
@@ -55,19 +52,19 @@ Docs:\
  -[Tracking Changes (Developers
 Guide)](http://udig.refractions.net/confluence/display/DEV/3+Tracking+Changes)
 
-Fixes {#CatalogAPI-Fixes}
+Fixes 
 -----
 
-### Resolution Manager {#CatalogAPI-ResolutionManager}
+### Resolution Manager 
 
 We need to include an extention mechanism - see the following picture:\
- ![](attachments/30367/1621.png)
+ [[attachments/catalogapi/resolve.png]]
 
 Basically we cannot assume as library designers what manager of class/interface client code wants to
 interact with the resource through. As an example a raster may be accessed through GeoTools
 GridCoverage or via JOSSIM. A less exterme example is Shapefile and IndexedShapefile.
 
-### Nested WMS Layers {#CatalogAPI-NestedWMSLayers}
+### Nested WMS Layers 
 
 The WMS Layer is a GeoResource, that is allowed other layers as children, while already accounted
 for in the API - the implementation on udig trunk does not make use of this.
@@ -80,10 +77,10 @@ GeoResources, they are used to group data but are not data in themselves.
 There has been one uDig request for "abstract" WMS Layers, I think they also represent the "folder"
 idea.
 
-Bonus {#CatalogAPI-Bonus}
+Bonus 
 -----
 
-### On Metadata {#CatalogAPI-OnMetadata}
+### On Metadata 
 
 An idea on how to do metadata:
 
@@ -97,7 +94,7 @@ are both based on a minimal take on dublin core. Above link explains how we can 
 Metadata standards as required, and more importantly flow an open ended set of metadata through our
 object based system. The technique supports XML or Object based systems, and is way cool.
 
-### On Filter {#CatalogAPI-OnFilter}
+### On Filter 
 
 An idea of how to move "Filter" forward ...\
  -\<<http://weblogs.java.net/blog/jive/archive/2005/07/xml_standards_a.html>\>
@@ -110,10 +107,10 @@ Status:
 
 -   <http://svn.geotools.org/geotools/trunk/spike/gtapi/>
 
-Issues {#CatalogAPI-Issues}
+Issues 
 ------
 
-### IProgressMonitor vs. ProgressListener {#CatalogAPI-IProgressMonitorvs.ProgressListener}
+### IProgressMonitor vs. ProgressListener 
 
 The uDig Catalog API uses Eclipse's IProgressMonitor to signal progress of lengthy operations to
 interested classes or to the user. This very same task is done by org.geotools.util.ProgressListener
@@ -158,7 +155,7 @@ progress difference since the last call and send this to IProgressMonitor.\
 2.  IProgressMonitor supports the notion of subtasks, but this can be simulated.
 3.  ProgessListener supports no possibility to explicitely cancel the task.
 
-### What interfaces/classes to backport to GeoTools {#CatalogAPI-Whatinterfaces/classestobackporttoGeoTools}
+### What interfaces/classes to backport to GeoTools 
 
 Following interfaces seem mandatory:
 
@@ -185,7 +182,7 @@ Further suggestions to backport:
     >  reporting on status changes as services are connected, disconnected,\
     >  fixed etc ...
 
-### Info Objects and Images {#CatalogAPI-InfoObjectsandImages}
+### Info Objects and Images 
 
 What format should images returned by info objects. The following is the uDig implementation:
 
@@ -202,16 +199,16 @@ public class IServiceInfo {
 
 Possible Solutions:
 
-#### Return a swing image and have udig adapt it to SWT. {#CatalogAPI-ReturnaswingimageandhaveudigadaptittoSWT.}
+#### Return a swing image and have udig adapt it to SWT. 
 
 Pain for the uDig developers. Doesn't really fit in with the idea of Lazy Loading.
 
-#### Return a swing Icon interface and adapt it to SWT. {#CatalogAPI-ReturnaswingIconinterfaceandadaptittoSWT.}
+#### Return a swing Icon interface and adapt it to SWT. 
 
 Sounds similar, but Icon does not say anything about whether the implementation has the image ready
 or uses lazy loading. Both is possible.\
  I have an adapter class for this which supports lazy loading. It it attached:
-[SwingImageDescriptor.java](http://docs.codehaus.org/download/attachments/30367/SwingImageDescriptor.java)\
+[[attachments/30367/SwingImageDescriptor.java]]
  The idea is: API returns Icon interface, Icon gets wrapped in SWT image descriptor. Only when SWT
 image is to be created will the adapter ask the icon to paint itself. Then the icon implementation
 fetches the data and paints.\
@@ -219,7 +216,7 @@ fetches the data and paints.\
 
 That's what I suggest ~Matthias\\ Basler~
 
-#### Remove the capability to get an icon from the interface. {#CatalogAPI-Removethecapabilitytogetaniconfromtheinterface.}
+#### Remove the capability to get an icon from the interface. 
 
 Pain for client code. Images must be obtained through a seperate api or just by hacking.
 
@@ -227,7 +224,7 @@ Not an option. This case occurs several times in GeoTools/GeoWidgets (f.e. in ma
 it is impossible to remove any icons from GeoTools just because Eclipse can't use them without
 adapter.
 
-#### Have info objects implement an IAdaptable pattern that does block. {#CatalogAPI-HaveinfoobjectsimplementanIAdaptablepatternthatdoesblock.}
+#### Have info objects implement an IAdaptable pattern that does block. 
 
 Client code can do things like:
 
@@ -263,37 +260,20 @@ Swing).
 If it is only that ... that's what inheritance is good for.\
  I fear however that it tends towards a non-intuitive API. ~Matthias~
 
-#### Consequently avoid both Swing and SWT and use own interfaces + adapters {#CatalogAPI-ConsequentlyavoidbothSwingandSWTanduseowninterfaces+adapters}
+#### Consequently avoid both Swing and SWT and use own interfaces + adapters 
 
 Makes only sense if done consequently, because then it does not force the Swing user to have the SWT
 library, nor does it force the SWT user to have Sun Java installed.\
  Pain is, that this means reinventing the wheel (We'd have to write our own Icon and ImageDescriptor
 classes and others.) Moreover the API would become strange to the normal user.
 
-![(question)](images/icons/emoticons/help_16.png) Question: How does GeoWidgets handle this one?\
- ![(info)](images/icons/emoticons/information.png) Original intention for GeoWidgets was to use AWT
+:negative_squared_cross_mark: Question: How does GeoWidgets handle this one?\
+ :information_source: Original intention for GeoWidgets was to use AWT
 only (i.e. nothing Sun specific) and adapt to SWT, but probably there's no point to circumvent
 Swing: A) Most people have it anyway and B) It is widely used in GeoTools, isn't it? So I used the
 javax.swing.Icon interface and adapted SWT.\
- ![(info)](images/icons/emoticons/information.png) Works for me, that is what the catalog
+ :information_source: Works for me, that is what the catalog
 implemtnation will use. I beleive uDig already has an implementation of ImageDescriptor which
 implements javax.swing.Icon.
 
 Further comments appreciated.
-
-
-
-
-Attachments: {#attachments .pageSectionTitle}
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [SwingImageDescriptor.java](attachments/30367/1335.java)
-(application/octet-stream)\
- ![](images/icons/bullet_blue.gif) [resolve.png](attachments/30367/1621.png) (image/png)\
-
-
-
-
-
