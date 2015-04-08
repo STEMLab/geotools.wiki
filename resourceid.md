@@ -96,7 +96,7 @@ setVersion:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Query {
     ...
     /**
@@ -141,7 +141,7 @@ Checking if version is suppported:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 if( queryCapabilities.isVersionSupported() ){
     ...
 }
@@ -153,7 +153,7 @@ Direct use of **ResourceId** during a Filter **Id** query:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Set<FeatureId> selectedIds = new HashSet<FeatureId>();
 
     // defaults to latest record for CITY.123
@@ -185,7 +185,7 @@ Finding the complete history for a record:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Filter filter = ff.id( ff.resourceId("CITY.123",VersionAction.ALL) );
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
@@ -196,7 +196,7 @@ Grabbing the history for an area::
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Filter filter = ff.bbox( ff.property("the_geom"), ff.literal( envelope ) );
    Query query = new Query( "CITY", filter );
    query.setVersion("ALL");
@@ -216,7 +216,7 @@ record.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Filter filter = ff.id( ff.featureId("city.123") );
    Query query = new Query( "CITY", filter );
    query.setVersion("ALL");
@@ -252,7 +252,7 @@ This same technique can be used to determine history for a dataset:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Query query = new Query( "CITY");
    query.setVersion("ALL");
    query.setPropertyNames(Query.NO_NAMES); // only return fids   
@@ -285,7 +285,7 @@ The following is added to FilterFactory:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FilterFactory {
     ..
     // Identity
@@ -314,11 +314,11 @@ This proposal is under discussion; with work slated for Oct 24th.
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
@@ -333,45 +333,45 @@ Tasks {#ResourceId-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Review options with community
-    -   ![(tick)](images/icons/emoticons/check.png) ResourceId option
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureId option
-    -   ![(tick)](images/icons/emoticons/check.png) compromise and combine
+1.  :white_check_mark: Review options with community
+    -   :white_check_mark: ResourceId option
+    -   :white_check_mark: FeatureId option
+    -   :white_check_mark: compromise and combine
 
-2.  ![(tick)](images/icons/emoticons/check.png) ResourceID implementation
-    -   ![(tick)](images/icons/emoticons/check.png) Interface and Factory Change
-    -   ![(tick)](images/icons/emoticons/check.png) Initial implementation
-    -   ![(tick)](images/icons/emoticons/check.png) Hook up to FES2 bindings for parser / encoder
-    -   ![(tick)](images/icons/emoticons/check.png) Review Patch (thanks mleslie)
+2.  :white_check_mark: ResourceID implementation
+    -   :white_check_mark: Interface and Factory Change
+    -   :white_check_mark: Initial implementation
+    -   :white_check_mark: Hook up to FES2 bindings for parser / encoder
+    -   :white_check_mark: Review Patch (thanks mleslie)
 
-3.  ![(tick)](images/icons/emoticons/check.png) Evaluation impact on downstream code
-4.  ![(tick)](images/icons/emoticons/check.png) <http://jira.codehaus.org/browse/GEOT-3921>
-    -   ![(tick)](images/icons/emoticons/check.png) Review impact on GeoServer WFS2 work
-    -   ![(tick)](images/icons/emoticons/check.png) Review impact on GeoGit project
+3.  :white_check_mark: Evaluation impact on downstream code
+4.  :white_check_mark: <http://jira.codehaus.org/browse/GEOT-3921>
+    -   :white_check_mark: Review impact on GeoServer WFS2 work
+    -   :white_check_mark: Review impact on GeoGit project
 
-5.  ![(tick)](images/icons/emoticons/check.png) Documentation update
-    -   ![(tick)](images/icons/emoticons/check.png) Update the user guide
+5.  :white_check_mark: Documentation update
+    -   :white_check_mark: Update the user guide
 
 Nice to have:
 
-1.  ![(warning)](images/icons/emoticons/warning.png) Update PropertyDataStore reference
+1.  :warning: Update PropertyDataStore reference
     implementation
     -   <https://jira.codehaus.org/browse/GEOT-3939>
     -   Update QueryCapabilities
@@ -441,7 +441,7 @@ ResourceId definition:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @XmlElement("FeatureId")
 public interface ResourceId extends FeatureId {
     public static final char VERSION_SEPARATOR = '@';
@@ -474,7 +474,7 @@ From ResourceIdTypeBinding parse:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ResourceId resourceId = factory.resourceId(fid, featureVersion, previousRid, version, startTime, endTime);
 ```
 
@@ -514,7 +514,7 @@ Pros: Does not break client code, Easier to use\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureId extends Identifier {
     String getID();
     boolean matches(Object feature);
@@ -538,7 +538,7 @@ Code example based on ResourceIdTypeBinding parse:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Set<FeatureId> selectedIds = new HashSet<FeatureId>();
 
     // defaults to latest record for CITY.123
@@ -570,7 +570,7 @@ Finding the complete history for a record:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
     selectedIds.add( ff.resourceId("CITY.123",VersionAction.ALL) );
     Filter filter = ff.id( selectedIds );
@@ -584,7 +584,7 @@ Grabbing the history for an area::
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Filter filter = ff.bbox( ff.property("the_geom"), ff.literal( envelope ) );
    Query query = new Query( "CITY", filter );
    query.setVersion("ALL");
@@ -604,7 +604,7 @@ record.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Filter filter = ff.id( ff.featureId("city.123") );
    Query query = new Query( "CITY", filter );
    query.setVersion("ALL");
@@ -640,7 +640,7 @@ This same technique can be used to determine history for a dataset:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    Query query = new Query( "CITY");
    query.setVersion("ALL");
    query.setPropertyNames(Query.NO_NAMES); // only return fids   
@@ -679,7 +679,7 @@ concerns for greater clarity.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureId extends Identifier {
    String getID();
    String getVersion();
@@ -711,7 +711,7 @@ Code example based on ResourceIdTypeBinding parse:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
 
     // defaults to latest record for CITY.123
@@ -743,7 +743,7 @@ Finding the complete history for a record:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
     selectedIds.add( ff.resourceId("CITY.123",VersionAction.ALL) );
     Filter filter = ff.id( selectedIds );
@@ -757,7 +757,7 @@ Grabbing the history for an area::
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     // not supported by this proposal
 ```
 

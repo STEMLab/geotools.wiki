@@ -84,12 +84,12 @@ Voting has not started yet:
 
 -   +1 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   +1 [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   +0 [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   +0 [Christian Mueller](https://github.com/mcrmcr)
 -   +1 [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   +0 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   +1 [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   +1 [Jody Garnett](https://github.com/jodygarnett) +1
 -   +1 [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
--   +0 [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   +0 [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#MapContextRefactor-Tasks}
 -----
@@ -99,62 +99,62 @@ Tasks {#MapContextRefactor-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 Initial refactoring:
 
-1.  ![(tick)](images/icons/emoticons/check.png) Layer abstract class
-2.  ![(tick)](images/icons/emoticons/check.png) Split apart DefaultMapLayer into specific
+1.  :white_check_mark: Layer abstract class
+2.  :white_check_mark: Split apart DefaultMapLayer into specific
     implementations
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureLayer
-    -   ![(tick)](images/icons/emoticons/check.png) GridCoverageLayer
-    -   ![(tick)](images/icons/emoticons/check.png) WMSLayer
-    -   ![(tick)](images/icons/emoticons/check.png) GridReaderLayer
+    -   :white_check_mark: FeatureLayer
+    -   :white_check_mark: GridCoverageLayer
+    -   :white_check_mark: WMSLayer
+    -   :white_check_mark: GridReaderLayer
 
-3.  ![(tick)](images/icons/emoticons/check.png) Introduce DirectLayer subclass
-    -   ![(tick)](images/icons/emoticons/check.png) MessageDirectLayer - example implementation
+3.  :white_check_mark: Introduce DirectLayer subclass
+    -   :white_check_mark: MessageDirectLayer - example implementation
 
-4.  ![(tick)](images/icons/emoticons/check.png) Refractor DefaultMapLayer to use a delegate Layer
-    -   ![(tick)](images/icons/emoticons/check.png) implement methods making use of internal Layer
-    -   ![(tick)](images/icons/emoticons/check.png) implement equals and hashcode against internal
+4.  :white_check_mark: Refractor DefaultMapLayer to use a delegate Layer
+    -   :white_check_mark: implement methods making use of internal Layer
+    -   :white_check_mark: implement equals and hashcode against internal
         Layer; making it a pure wrapper
 
-5.  ![(tick)](images/icons/emoticons/check.png) Refractor DefaultMapContext
-    -   ![(tick)](images/icons/emoticons/check.png) Refractor renderer methods into MapContent and
+5.  :white_check_mark: Refractor DefaultMapContext
+    -   :white_check_mark: Refractor renderer methods into MapContent and
         MapViewport
-    -   ![(tick)](images/icons/emoticons/check.png) Remove Collection\<Object\> support
-    -   ![(tick)](images/icons/emoticons/check.png) Change MapContext into a class extending
+    -   :white_check_mark: Remove Collection\<Object\> support
+    -   :white_check_mark: Change MapContext into a class extending
         MapContent
 
--   ![(tick)](images/icons/emoticons/check.png) <http://jira.codehaus.org/browse/GEOT-3136>
+-   :white_check_mark: <http://jira.codehaus.org/browse/GEOT-3136>
 
 Related activities:
 
--   ![(warning)](images/icons/emoticons/warning.png) Update internals of GTRenderer implementations
+-   :warning: Update internals of GTRenderer implementations
     to take advantage of new classes
-    -   ![(tick)](images/icons/emoticons/check.png) Waiting on screen map patch
-    -   ![(tick)](images/icons/emoticons/check.png) <https://jira.codehaus.org/browse/GEOT-3150>
+    -   :white_check_mark: Waiting on screen map patch
+    -   :white_check_mark: <https://jira.codehaus.org/browse/GEOT-3150>
         (duplicated)
     -   <http://jira.codehaus.org/browse/GEOT-3565> (patch from mbedward)
     -   Change GTRender interface to expect MapContent (and MapViewport?)
     -   Update implementation to use layers() list; it is a CopyOnWriteArray so it is safe
     -   Delegate to DirectLayer implementation
--   ![(warning)](images/icons/emoticons/warning.png) Update gt-swing code to take advantage of new
+-   :warning: Update gt-swing code to take advantage of new
     classes
 
 Documentation Changes {#MapContextRefactor-DocumentationChanges}
@@ -175,7 +175,7 @@ Here is where we are at today:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface MapLayer {
   getFeatureSource()
   getSource()
@@ -201,7 +201,7 @@ There is **one** implementation with an impressive array of constructors:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class DefaultMapLayer implements MapLayer {
    DefaultMapLayer(FeatureSource, Style, String)
    DefaultMapLayer(CollectionSource, Style, String)
@@ -275,7 +275,7 @@ Note the class MapLayer gained the following method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 public interface MapLayer(){
   ..
@@ -327,7 +327,7 @@ Discussion and Ideas {#MapContextRefactor-DiscussionandIdeas}
 
 Andrea had a number of ideas, but I could not keep track of them all:
 
--   ![(tick)](images/icons/emoticons/check.png) remove Collection\<Object\> as it is a pain to
+-   :white_check_mark: remove Collection\<Object\> as it is a pain to
     support and not used
 -   map context taking a referenced envelope is a pain for users (as it is hard to make referenced
     envelope of the correct aspect ratio)

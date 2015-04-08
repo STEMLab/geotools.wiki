@@ -43,7 +43,7 @@ To support advertisement QueryCapabilities gets a new method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class QueryCapabilities {
 
     /**
@@ -68,7 +68,7 @@ specified in the Feature user map (see example below):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 pubilc class Hints {
  ...
 
@@ -103,12 +103,12 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1 (current OSGeo representative)
+-   [Jody Garnett](https://github.com/jodygarnett) +1 (current OSGeo representative)
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Usage example {#AllowinsertstouseexistingfeatureID-Usageexample}
 -------------
@@ -120,7 +120,7 @@ used during insertion.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public void testAddFeaturesUseExisting() throws IOException {
     // check we advertise the ability to reuse feature ids
     assertTrue(featureStore.getQueryCapabilities().isUseExisingFIDSupported());

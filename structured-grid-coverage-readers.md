@@ -146,11 +146,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
  
 
@@ -167,27 +167,27 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
--   ![(tick)](images/icons/emoticons/check.png) Allow granule based readers to expose inner
+-   :white_check_mark: Allow granule based readers to expose inner
     structure
--   ![(tick)](images/icons/emoticons/check.png) StructuredGridCoverageReader for ImageMosaic
--   ![(tick)](images/icons/emoticons/check.png) StructuredGridCoverageReader for NetCDF
+-   :white_check_mark: StructuredGridCoverageReader for ImageMosaic
+-   :white_check_mark: StructuredGridCoverageReader for NetCDF
 -   Documentation update\
     -   <http://docs.geotools.org/latest/userguide/library/coverage/grid.html> (add StructuredGridCoverageReader
         example)
@@ -206,7 +206,7 @@ StructuredCoverageGridReader {#Structuredgridcoveragereaders-StructuredCoverageG
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     /**
      * Returns the granule source for the specified coverage (might be null, if there is only one supported coverage)
@@ -332,7 +332,7 @@ GranuleSource {#Structuredgridcoveragereaders-GranuleSource}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface GranuleSource {
     /**
      * Retrieves granules, in the form of a {@code SimpleFeatureCollection}, based on a {@code Query}.
@@ -384,7 +384,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface GranuleStore extends GranuleSource {
     /**
      * Add all the granules from the specified collection to this {@link GranuleStore}.

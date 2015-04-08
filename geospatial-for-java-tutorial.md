@@ -12,8 +12,8 @@ this is a checklist of the tutorial content and progress made.
 -   [Style](#GeoSpatialforJavaTutorial-Style)
 
 
-![(tick)](images/icons/emoticons/check.png) done ![(question)](images/icons/emoticons/help_16.png)
-needs testing ![(error)](images/icons/emoticons/error.png) stuck
+:white_check_mark: done :negative_squared_cross_mark:
+needs testing :no_entry: stuck
 
 To help out please email [Michael Bedward](http://docs.codehaus.org/display/~mbedward) or [Jody
 Garnett](http://docs.codehaus.org/display/~jive) and we can send you a draft of one of the tutorials
@@ -36,77 +36,77 @@ Review
 
 [\#NetBeans Quickstart](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#Eclipse Quickstart](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#CSV2SHP](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#GeometryCRS](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#Filter](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#ImageLab](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [\#Style](GeoSpatial-for-Java-Tutorial)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 
-![(tick)](images/icons/emoticons/check.png) okay ![(warning)](images/icons/emoticons/warning.png)
-work in progress ![(error)](images/icons/emoticons/error.png) work stopped
+:white_check_mark: okay :warning:
+work in progress :no_entry: work stopped
 
 Quickstart {#GeoSpatialforJavaTutorial-Quickstart}
 ==========

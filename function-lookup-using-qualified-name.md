@@ -58,11 +58,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#FunctionlookupusingqualifiedName-Tasks}
 =====
@@ -75,29 +75,29 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Add **Name** to the FunctionFactory interface as
+1.  :white_check_mark: Add **Name** to the FunctionFactory interface as
     shown in BEFORE / AFTER ([GEOT-3871](http://jira.codehaus.org/browse/GEOT-3871))
 2.  Update the docs to show an example of looking up a function using a **Name**
 3.  Update the **Update** instructions showing people an example of how to update their
     **FunctionFactory**
-4.  ![(warning)](images/icons/emoticons/warning.png) update CQL parser to respect qualified name
+4.  :warning: update CQL parser to respect qualified name
     (example "se:interpolate" )
 
 API Changes {#FunctionlookupusingqualifiedName-APIChanges}
@@ -110,7 +110,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FunctionFactory {
     List<FunctionName> getFunctionNames();
     Function function(String name, List<Expression> args, Literal fallback );
@@ -128,7 +128,7 @@ A quick code example:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Expression expr = ff.function("buffer",ff.property("geom"), ff.literal(0.3));
 Expression expr2 = CQL.expression("buffer( geom, 0.3 )");
 ```
@@ -139,7 +139,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FunctionFactory {
     List<FunctionName> getFunctionNames();
     Function function(String name, List<Expression> args, Literal fallback );
@@ -160,7 +160,7 @@ A quick code example:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // qualify buffer to use the Process implementation of buffer
 Expression expr = ff.function( new NameImpl("jts","buffer"), ff.property("geom"), ff.literal(0.3), ff.literal(32), ff.literal("round") );
 

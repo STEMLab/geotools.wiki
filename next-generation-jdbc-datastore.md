@@ -71,10 +71,10 @@ for retirement in 2.7.x or 2.8.x):
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Christian Mueller](https://github.com/mcrmcr)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
 
 Supported Checklist {#NextGenerationJDBCDataStore-SupportedChecklist}
@@ -84,20 +84,20 @@ Supported Checklist {#NextGenerationJDBCDataStore-SupportedChecklist}
 
 Using the 5 start module rating system:
 
-![(star)](images/icons/emoticons/star_yellow.png) IP Check - Good to go. No missing headers.
-![(tick)](images/icons/emoticons/check.png)
+:yellow_heart: IP Check - Good to go. No missing headers.
+:white_check_mark:
 
-![(star)](images/icons/emoticons/star_yellow.png) Releasable - No blocking issues in JIRA.
-![(tick)](images/icons/emoticons/check.png)
+:yellow_heart: Releasable - No blocking issues in JIRA.
+:white_check_mark:
 
-![(star)](images/icons/emoticons/star_yellow.png) Used - GeoServer trunk has moved to using jdbc=ng
-modules ![(tick)](images/icons/emoticons/check.png)
+:yellow_heart: Used - GeoServer trunk has moved to using jdbc=ng
+modules :white_check_mark:
 
-![(star)](images/icons/emoticons/star_yellow.png) Optimized - On par with old modules.
-![(tick)](images/icons/emoticons/check.png)
+:yellow_heart: Optimized - On par with old modules.
+:white_check_mark:
 
-![(star)](images/icons/emoticons/star_yellow.png) Supported - Well maintained, still lacks some user
-docs. ![(error)](images/icons/emoticons/error.png)
+:yellow_heart: Supported - Well maintained, still lacks some user
+docs. :no_entry:
 
 Rating = 4/5
 
@@ -116,27 +116,27 @@ Tasks {#NextGenerationJDBCDataStore-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER ![(tick)](images/icons/emoticons/check.png)
+1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Module restructuring
 3.  Update wiki (both module matrix and upgrade to to 2.5 pages)
-4.  Update the user guide ![(tick)](images/icons/emoticons/check.png)
+4.  Update the user guide :white_check_mark:
 5.  Update or provided sample code in demo
 6.  review user documentation
 
@@ -150,7 +150,7 @@ developers, not for users. The regular datastore api remains uncahnged.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class OracleDataStore extends JDBCDataStore {
 
    ...
@@ -168,7 +168,7 @@ public class OracleDataStore extends JDBCDataStore {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public final class JDBCDataStore {
 
   //dialect
@@ -202,7 +202,7 @@ and plugin:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 library/
  jdbc/
 
@@ -225,7 +225,7 @@ The following module structure is proposed:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 library/
   jdbc/ (merged with what was unsupported/jdbc-ng/jdbc-core)
 

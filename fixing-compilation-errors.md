@@ -12,7 +12,7 @@ In codes like below:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FactoryRegistry registry = new FactoryCreator(Arrays.asList(new Class[] {
     MyFactorySpi.class
 }));

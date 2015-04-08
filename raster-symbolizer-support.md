@@ -6,7 +6,7 @@ Improve GeoTools support for the SLD Raster Symbolizer.
 
 Contact:
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss), [Alessio
+[Simone Giannecchini](https://github.com/simboss), [Alessio
 Fabiani](http://docs.codehaus.org/display/~afabiani)
 
 Tracker:
@@ -134,7 +134,7 @@ through parsing of an SLD file.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // ////////////////////////////////////////////////////////////////////
 //
 // Test #1: \[SLD\]
@@ -163,7 +163,7 @@ StyleBuilder can also be used to manually build the Raster Symboliser element, s
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // ////////////////////////////////////////////////////////////////////
 //
 // Test #1: \[StyleBuilder\]
@@ -218,7 +218,7 @@ The SLD used:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <StyledLayerDescriptor xmlns="http://www.opengis.net/sld"
     xmlns:ogc="http://www.opengis.net/ogc"
@@ -291,7 +291,7 @@ A snippet of the original file:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 NCOLS 278
 NROWS 144
 XLLCENTER 8.118000030517578
@@ -309,7 +309,7 @@ Portrayal using an SLD with no Color Map, Gray Channel selection and Histogram C
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <StyledLayerDescriptor xmlns=http://www.opengis.net/sld
   xmlns:ogc="http://www.opengis.net/ogc"
@@ -355,7 +355,7 @@ Portrayal using an& SLD with Color Map and Gray Channel selection
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <StyledLayerDescriptor
   xmlns="http://www.opengis.net/sld"
@@ -429,9 +429,9 @@ Voting has not started yet:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 <!-- -->
 
@@ -445,27 +445,27 @@ Tasks {#RasterSymbolizersupport-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 1.  Do a quick check to make sure the classes mentioned in the proposal\
      are non public 
-2.  ![(tick)](images/icons/emoticons/check.png)  Implement the Raster Symbolizer support
-3.  ![(question)](images/icons/emoticons/help_16.png) Porting of the RS stuff on GeoTools 2.4.x
+2.  :white_check_mark:  Implement the Raster Symbolizer support
+3.  :negative_squared_cross_mark: Porting of the RS stuff on GeoTools 2.4.x
 4.  Porting of the RS stuff on GeoTools trunk
 5.  Copy the examples on this page over ot the user guide
 

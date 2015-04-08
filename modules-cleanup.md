@@ -53,7 +53,7 @@ none
 
 aa: remove\
  sg: remove\
- ![(error)](images/icons/emoticons/error.png) jg: done
+ :no_entry: jg: done
 
 build/maven/build-configs
 

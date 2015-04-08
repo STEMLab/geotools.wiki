@@ -65,7 +65,7 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Literal>1234</Literal> <!-- used as a string -->
 <Literal>1234</Literal> <!-- used as an integer -->
 <Literal>1234.56</Literal> <!-- used as an integer 1235-->
@@ -127,7 +127,7 @@ something like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface ConverterFactory {
    Converter createConverter( Object source, Class target, Hints hints;
 }
@@ -143,7 +143,7 @@ Creating an implementation based on ConvertUtils:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class CommonsConverterFactory implements ConverterFactory {
   Converter createConverter( Object source, Class target, Hints hints ) {
      return new CommonsConverter( CommonsUtils.lookup( target ) );
@@ -157,7 +157,7 @@ And one based on PropertyEditorManager:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class CommonsConverter implements Converter {
   Converter createConverter( Object source, Class target, Hints hints ) {
      return new PropertyEditorConverter( PropertyEditorManager.findEditor( type ) );
@@ -168,9 +168,9 @@ class CommonsConverter implements Converter {
 
 
 Questions:\
- ![(question)](images/icons/emoticons/help_16.png) When dealing with a Date object and more then one
+ :negative_squared_cross_mark: When dealing with a Date object and more then one
 Converter is avilable how can one choose between them?\
- ![(info)](images/icons/emoticons/information.png) If using the extension point, the first you get.
+ :information_source: If using the extension point, the first you get.
 The only way to counter act this is for the client to create a factory directly, or supply some kind
 of hint, liks for instance a date format.
 
@@ -195,7 +195,7 @@ Easy:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Property>name</Property> <!-- access named attribute -->
 <Property>@gml.id</Property> <!-- access to feature id -->
 <Property>foo[2]</Property> <!-- index into an array -->
@@ -208,7 +208,7 @@ Hard:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Property>foo[bar]</Property> <!-- index into an array dynamically -->
 <sld:Label>
    Speed: <Property>SPEED<Property> <Property>UNIT</Property>
@@ -221,7 +221,7 @@ FeatureCollection:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Property>*/SPEED</Property> <!-- SPEED for all contents -->
 ```
 
@@ -241,7 +241,7 @@ And we will need something like the following to hook it up:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface PropertyAccessor {
     /**
      * Retrived indicated content from obj.
@@ -261,7 +261,7 @@ And of course a Factory...
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface PropertyAccessorFactory {
     boolean canHandle( Class type, String xpath ); // note: Filter.class is a type
     PropertyHandler create( Map hints );
@@ -296,7 +296,7 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests.1}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <function name=sin> <!-- sin( double ): double -->
    <div>
      <literal>PI</literal> <!-- constant -->
@@ -309,7 +309,7 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests.1}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <PropertyEqualTo>
    <PropertyName>integerProperty</PropertyName>  <!-- integer property -->
    <Add>       <!-- addition needs to evaluate as integer -->
@@ -334,7 +334,7 @@ Add an additional method to Expression which takes a Class parameter:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Expression {
   Object evaluate( Object object );
   Object evaluate( Object object, Class context );
@@ -357,7 +357,7 @@ explicit value:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Expression {
   Object evaluate( Object object ); // "natural value"
   Value eval( Object object );
@@ -370,7 +370,7 @@ We can then use Value to "unpack" the value into the type required for the conte
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface ExpressionValue {
   Object value( Class context);
   void setValue( Object );
@@ -409,7 +409,7 @@ Let's start by isolating the type morphing into a single utility class for imple
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ExpressionValue {
     ExpressionValue( Object value );
     ExpressionValue( double value );
@@ -431,7 +431,7 @@ Putting together the proposed API with ExpressionValue we have:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Sin implements Function {
   ...
   ...
@@ -462,7 +462,7 @@ Here is what changing Expression to use ExpressionValue would look like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Eval extends Expression {
     ExpressionValue eval( Object value );
 }
@@ -474,7 +474,7 @@ Putting this together we have:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Sin implements Function, Eval {
   ...
   ...
@@ -524,7 +524,7 @@ Acceptance Tests {#ExpressionImprovements-AcceptanceTests.2}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 ..list of filter functions...
 ```
 
@@ -548,13 +548,13 @@ the existing Spatial Filter Implementations work out of the box with no further 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // no new code example needed - covered by our current needs
 ```
 
 
 
-![(warning)](images/icons/emoticons/warning.png) Please note reprojection is not covered as part of
+:warning: Please note reprojection is not covered as part of
 this conversion "pull"; although it could be considered part of the process (our pull method simply
 takes a class but that can be changed).
 
@@ -565,7 +565,7 @@ expression would be a good thing.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface SpatialStratagy {
   Class forGeometryType(); // return XXXX.class
   boolean contains( Object a, Object b); // both a and b have been pulled into XXXX.class
@@ -580,7 +580,7 @@ Example SpatialStratagy implementation:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface JTSSpatialStratagy {
   Class forGeometryType(){ return Geometry.class; )
   boolean contains( Object a, Object b){
@@ -604,7 +604,7 @@ without data loss.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ContainsUmberImpl implements Contains {
     ...
     public void evaualte( Obj obj, Class type){

@@ -69,7 +69,7 @@ and simplicity of CQL to circumvent this limitation.\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 protocol://path
 ```
 
@@ -107,7 +107,7 @@ An SLD example {#DynamicSLDGraphicobjects-AnSLDexample}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <PointSymbolizer version="1.1.0"
                  xsi:schemaLocation="http://www.opengis.net/se/1.1.0/Symbolizer.xsd"
@@ -165,7 +165,7 @@ Here are the interfaces for Mark and ExternalSymbolizer factories:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * Symbol handler for a Mark.
  */
@@ -227,7 +227,7 @@ in it:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <PointSymbolizer version="1.1.0"
                  xsi:schemaLocation="http://www.opengis.net/se/1.1.0/Symbolizer.xsd"
@@ -295,7 +295,7 @@ the Expression has been build by code directly (and thus does not need expansion
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     /**
      * Evaluates as CQL expressions embedded in the url as
      * <code>$\{cqlExpression\}</code> using the provided Feature to feed them
@@ -321,9 +321,9 @@ Voting has completed:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1 (from email)
+-   [Jody Garnett](https://github.com/jodygarnett) +1 (from email)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) (pending - see email)
+-   [Simone Giannecchini](https://github.com/simboss) (pending - see email)
 
 Tasks {#DynamicSLDGraphicobjects-Tasks}
 =====
@@ -336,33 +336,33 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Implement the proposed factory interfaces and
+1.  :white_check_mark: Implement the proposed factory interfaces and
     develop a helper class to look for the right factory given a URL (and format) (aaime)
-2.  ![(tick)](images/icons/emoticons/check.png) Implement ImageIOExternalGraphicFactory,
+2.  :white_check_mark: Implement ImageIOExternalGraphicFactory,
     SVGExternalGraphicFactory and WellKnownNameMarkFactory (aaime)
-3.  ![(tick)](images/icons/emoticons/check.png) Change SLDStyleFactory to use the new factory
+3.  :white_check_mark: Change SLDStyleFactory to use the new factory
     interfaces and make sure everything still works as before (aaime)
-4.  ![(tick)](images/icons/emoticons/check.png) Add TTFMarkFactory (aaime)
+4.  :white_check_mark: Add TTFMarkFactory (aaime)
 5.  Add a demo Mil2525ExternalGraphicFactory as a demo of the new ExternalGraphicFactory (in the
     demo section, since this would not be complete?) (theunsgis)
-6.  Update the user docs ![(question)](images/icons/emoticons/help_16.png)
+6.  Update the user docs :negative_squared_cross_mark:
 7.  Implement other factories as time permits (out of the scope of this proposal)
 8.  write change proposal for OGC SLD Specification to pass changes to standard
 

@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -54,11 +54,11 @@ This proposal is shaping up, ask question on the email list or vote below:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#Java7try-with-resourcecompatibility-Tasks}
 =====
@@ -68,44 +68,44 @@ Tasks {#Java7try-with-resourcecompatibility-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Coordinate API Change (above patches should be
+1.  :white_check_mark: Coordinate API Change (above patches should be
     tested / applied together)
 2.  Implement Closable\
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureIterator
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureReader
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureWriter
+    -   :white_check_mark: FeatureIterator
+    -   :white_check_mark: FeatureReader
+    -   :white_check_mark: FeatureWriter
 
-3.  ![(tick)](images/icons/emoticons/check.png) A lot of this work got rolled into the
+3.  :white_check_mark: A lot of this work got rolled into the
     FeatureCollection clean up
 4.  Warn / Patch downstream applications (Combined with FeatureCollection cleanup)\
-    1.  ![(tick)](images/icons/emoticons/check.png) Patch for GeoServer
-    2.  ![(warning)](images/icons/emoticons/warning.png) Patch for uDig (patch ready held up waiting
+    1.  :white_check_mark: Patch for GeoServer
+    2.  :warning: Patch for uDig (patch ready held up waiting
         for 1.3.3 release)
 
 5.  Check the code examples in user guide\
-    -   [![(tick)](images/icons/emoticons/check.png) Feature
+    -   [:white_check_mark: Feature
         Collection](http://docs.geotools.org/latest/userguide/library/main/collection.html) try-with-resource
         code example
-    -   [![(tick)](images/icons/emoticons/check.png) Geometry CRS
+    -   [:white_check_mark: Geometry CRS
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/geometry/geometrycrs.html)
-    -   [![(tick)](images/icons/emoticons/check.png) Query
+    -   [:white_check_mark: Query
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/filter/query.html)
 
 API Changes {#Java7try-with-resourcecompatibility-APIChanges}
@@ -118,7 +118,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureIterator<F extends Feature> {
     public boolean hasNext();
     public F next() throws java.util.NoSuchElementException;
@@ -132,7 +132,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import java.lang.Closable;
 public interface FeatureIterator<F extends Feature> extends Closable {
     public boolean hasNext();
@@ -150,7 +150,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureReader<T extends FeatureType, F extends Feature> {
     T getFeatureType();
     F next() throws IOException, IllegalArgumentException, NoSuchElementException;
@@ -165,7 +165,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import java.lang.Closable;
 public interface FeatureReader<T extends FeatureType, F extends Feature> extends Closable {
     T getFeatureType();
@@ -184,7 +184,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureWriter<T extends FeatureType, F extends Feature> {
     T getFeatureType();
     F next() throws IOException;
@@ -201,7 +201,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import java.lang.Closable;
 public interface FeatureWriter<T extends FeatureType, F extends Feature> extends Closable {
     T getFeatureType();

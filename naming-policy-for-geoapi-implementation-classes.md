@@ -94,9 +94,9 @@ Voting is open:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
 

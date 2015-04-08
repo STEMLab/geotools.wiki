@@ -55,15 +55,15 @@ Alternative 2
 
 +1
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 +1
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
  
 
@@ -75,7 +75,7 @@ Alternative 2
 
  
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
  
 
@@ -107,7 +107,7 @@ The following is an example of a GetGmlObject request in which an individual fea
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <wfs:GetGmlObject xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" 
     version="1.1.0" service="WFS">
     <ogc:GmlObjectId>PrimtiveGeoFeature.1</ogc:GmlObjectId>
@@ -120,7 +120,7 @@ The response to this request is the feature encoded in gml:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <sf:PrimitiveGeoFeature xmlns:sf="http://cite.opengeossptial.org/gmlsf" xmlns:gml="http://www.opengis.net/gml" gml:id="PrimitiveGeoFeature.1">
   <gml:name>name-01</gml:name>
   <gml:description>description-01</description>
@@ -141,7 +141,7 @@ example in which an individual point with the id "point.1" is being requested:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <wfs:GetGmlObject xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" 
     version="1.1.0" service="WFS">
     <ogc:GmlObjectId>point.1</ogc:GmlObjectId>
@@ -154,7 +154,7 @@ The response is the point encoded in gml:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <gml:Point xmlns:gml="http://www.opengis.net/gml" gml:id="point.1">
   <gml:pos>12 34</gml:pos>
 </gml:Point>
@@ -177,7 +177,7 @@ additional interface called `GmlObjectStore` is added:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * Interface providing lookup operations for gml objects.
  * <p>
@@ -218,7 +218,7 @@ As an example consider the implementation of the GetGmlObject operation in GEoSe
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class GetGmlObject {
 
   ...
@@ -254,7 +254,7 @@ system. A hint called "GML\_OBJECT\_ID" is added:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Hints {
 
   ...
@@ -277,7 +277,7 @@ implementation of the GetGmlObject operation in GeoServer:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class GetGmlObject {
 
   ...
@@ -308,7 +308,7 @@ answer is simple. Just return a single feature:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   //execute the query
   FeatureReader reader = dataStore.getFeatureReader( query, Transaction.AUTO_COMMIT );
   try {
@@ -332,7 +332,7 @@ api limits us to returning features. So for this case we must wrap the geometry 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   //execute the query
   FeatureReader reader = dataStore.getFeatureReader( query, Transaction.AUTO_COMMIT );
   try {
@@ -360,7 +360,7 @@ to this is to use "user data" for the data store to report back the type of the 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   //execute the query
   FeatureReader reader = dataStore.getFeatureReader( query, Transaction.AUTO_COMMIT );
   try {

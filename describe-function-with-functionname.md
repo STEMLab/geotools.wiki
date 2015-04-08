@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -63,12 +63,12 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#DescribeFunctionwithFunctionName-Tasks}
 -----
@@ -78,35 +78,35 @@ Tasks {#DescribeFunctionwithFunctionName-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Add Filter.getFunctionName()
-2.  ![(tick)](images/icons/emoticons/check.png) Update the base classes (so existing implementations
+1.  :white_check_mark: Add Filter.getFunctionName()
+2.  :white_check_mark: Update the base classes (so existing implementations
     will work)
-3.  ![(tick)](images/icons/emoticons/check.png) Update the unique implementations (making use of
+3.  :white_check_mark: Update the unique implementations (making use of
     static NAME field where provided)
-4.  ![(tick)](images/icons/emoticons/check.png) Remove deprecated
+4.  :white_check_mark: Remove deprecated
     CommonFactoryFinder.getFunctionExpression() as it has not been used or useful for ages
-5.  ![(tick)](images/icons/emoticons/check.png) Update DefaultFunctionFactory to use Name
+5.  :white_check_mark: Update DefaultFunctionFactory to use Name
     information (yay!)
-6.  ![(tick)](images/icons/emoticons/check.png) Addition of FilterFactory.functionName(String name,
+6.  :white_check_mark: Addition of FilterFactory.functionName(String name,
     int nargs, List\<String\> argNames) (preexisting mistake)
-7.  ![(tick)](images/icons/emoticons/check.png) No sample code is effected by this change
+7.  :white_check_mark: No sample code is effected by this change
 8.  Update the user guide diagram and text for Function
 
 Function API Change {#DescribeFunctionwithFunctionName-FunctionAPIChange}
@@ -116,7 +116,7 @@ BEFORE
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface Function extends Expression {
     String getName();
     List<Expression> getParameters();
@@ -139,7 +139,7 @@ AFTER
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface Function extends Expression {
     String getName();
     FunctionName getFunctionName();

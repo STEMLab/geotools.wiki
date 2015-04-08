@@ -132,11 +132,11 @@ This proposal is in up for review:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime):
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at):
+-   [Christian Mueller](https://github.com/mcrmcr):
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton):
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive):
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss):
+-   [Jody Garnett](https://github.com/jodygarnett): +1
+-   [Simone Giannecchini](https://github.com/simboss):
 
 Contributor support:
 
@@ -167,7 +167,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    GeoTools - The Open Source Java GIS Toolkit
  *    http://geotools.org
@@ -195,7 +195,7 @@ AFTER (using wording of current apache license):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *  (C) 2013-2015, Apache Foundation
  *  (C) 2001-2012, Open Source Geospatial Foundation (OSGeo)

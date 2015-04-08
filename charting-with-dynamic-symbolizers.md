@@ -13,7 +13,7 @@ attribute as chart data series elements.\
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <ExternalGraphic>
   <OnlineResource xlink:type="simple" xlink:href="http://chart.apis.google.com/chart?cht=p&chd=t:${100 * FEMALE / PERSONS},${100 * MALE /   PERSONS}&chs=100x100&chf=bg,s,FFFFFF00"/>
 <Format>image/png</Format>
@@ -54,7 +54,7 @@ The general idea is quite close to the Google charts usage in dynamic symbolizer
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 http://localhost:8080/deegree/chart?chart=Pie3D&title=&legend=false&width=250&amp;height=220&format=image/png&GDD=$GDD$&HDD=$HDD$&CDD=$CDD$"
 ```
 

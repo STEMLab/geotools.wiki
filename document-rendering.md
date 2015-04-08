@@ -2,9 +2,9 @@
 The rendering system is not currently documented in the User Guide. I have gotten stuck based on the
 amount of functionality overloading of the MapLayer class. I would like to see ...
 
-1.  ![(tick)](images/icons/emoticons/check.png) Break MapLayer into parts (WMSMapLayer,
+1.  :white_check_mark: Break MapLayer into parts (WMSMapLayer,
     FeatureMapLayer, RasterMapLayer) each with their own constructor
-2.  ![(tick)](images/icons/emoticons/check.png) Document the above with code examples
+2.  :white_check_mark: Document the above with code examples
 3.  The documentation does not explain the extent of creativity available with the SLD
     specification - as such the documentation should provide:\
     -   Java Code

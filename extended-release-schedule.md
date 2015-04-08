@@ -101,11 +101,11 @@ Status {#ExtendedReleaseSchedule-Status}
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#ExtendedReleaseSchedule-Tasks}
 =====

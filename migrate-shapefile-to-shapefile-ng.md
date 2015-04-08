@@ -88,11 +88,11 @@ Current voting status:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#Migrateshapefiletoshapefile-ng-Tasks}
 =====
@@ -105,31 +105,31 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Rename gt-shapefile plugin as shapefile-old in
+1.  :white_check_mark: Rename gt-shapefile plugin as shapefile-old in
     unsupported land
-2.  ![(tick)](images/icons/emoticons/check.png) Move shapefile-ng to plugins/shapefile
-3.  ![(tick)](images/icons/emoticons/check.png) Transition any direct use of ShapefileDataStore to
+2.  :white_check_mark: Move shapefile-ng to plugins/shapefile
+3.  :white_check_mark: Transition any direct use of ShapefileDataStore to
     use of factory (done)
 4.  Fix up the user guide upgrade instructions using BEFORE / AFTER examples as shown below\
     -   <http://docs.geotools.org/latest/userguide/tutorial/feature/csv2shp.html>
-    -   [![(tick)](images/icons/emoticons/check.png) http://docs.geotools.org/latest/userguide/library/data/datastore.html](http://docs.geotools.org/latest/userguide/library/data/datastore.html)
+    -   [:white_check_mark: http://docs.geotools.org/latest/userguide/library/data/datastore.html](http://docs.geotools.org/latest/userguide/library/data/datastore.html)
     -   <http://docs.geotools.org/latest/userguide/welcome/upgrade.html>
 
 5.  Initial pull request <https://github.com/geotools/geotools/pull/176>
@@ -144,7 +144,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ShapefileDataStore store = new ShapefileDataStore(url, new URI("theNamespace"), /*memoryMapped*/ true);
 
 store.setStringCharset(...);
@@ -157,7 +157,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ShapefileDataStore store = new ShapefileDataStore(url);
 store.setNamespace(new URI("theNamespace"));
 store.setMemoryMapped(true);

@@ -80,17 +80,17 @@ Voting was:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): +1
+-   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#OnlineTestCasesupportforfailureonfailedconnection-Tasks}
 -----
 
--   ![(tick)](images/icons/emoticons/check.png) Update implementation (patch attached to Jira issue
+-   :white_check_mark: Update implementation (patch attached to Jira issue
     above).
--   ![(tick)](images/icons/emoticons/check.png) Commit changes to subversion.
--   ![(tick)](images/icons/emoticons/check.png) Update documentation.
+-   :white_check_mark: Commit changes to subversion.
+-   :white_check_mark: Update documentation.
 
 Implementation Changes {#OnlineTestCasesupportforfailureonfailedconnection-ImplementationChanges}
 ----------------------
@@ -100,7 +100,7 @@ example:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 skip.on.failure = false
 ```
 

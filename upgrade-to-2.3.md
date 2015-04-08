@@ -23,7 +23,7 @@ FeatureResults was deprecated for the 2.1 release, and it is passing out\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public example(FeatureSource featureSource) throws IOException ){
     FeatureResults results = featureSource.getFeatures();
     int count = results.getCount();
@@ -47,7 +47,7 @@ public example(FeatureSource featureSource) throws IOException ){
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     FeatureCollection results = featureSource.getFeatures();
     int count = results.size();
     FeatureCollection collection = results;
@@ -84,7 +84,7 @@ for the transition to GeoAPI FeatureCollection.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Iterator reader = results.iterator();
     try {
          while( reader.hasNext() ){
@@ -113,7 +113,7 @@ changed!
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.renderer.lite.GridCoverageRenderer;
 ...
 GridCoverageRenderer renderer = new GridCoverageRenderer(gc, crs);
@@ -127,7 +127,7 @@ renderer.paint(graphics);
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.renderer.lite.gridcoverage2d.GridCoverageRenderer;
 ...
 GridCoverageRenderer renderer = new GridCoverageRenderer( viewportCRS, imageAreaBBox, paintArea );

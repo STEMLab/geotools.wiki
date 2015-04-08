@@ -79,7 +79,7 @@ favourite park. In SQL this would be accomplished with a SQL statement like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 SELECT a.name, a.type FROM POI a, Park b
  WHERE st_contains(b.geom, a.location)
    AND b.name = 'Callaway Park'
@@ -95,7 +95,7 @@ In code the above would look like:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FilterFactory ff = ...;
 
 Query query = new Query("POI");
@@ -118,7 +118,7 @@ does not contain any tourist attractions. The following code implements this que
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Query query = new Query("Park");
 
 //lake join
@@ -150,7 +150,7 @@ For example, in the first query above returned features would have the following
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 POI(location:Point, name:String, type: String, Park: SimpleFeature)
 ```
 
@@ -160,7 +160,7 @@ The second query returns:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Park(geom:Polygon, name:String, l:SimpleFeature, POI:SimpleFeature)
 ```
 
@@ -175,11 +175,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at): +1
+-   [Christian Mueller](https://github.com/mcrmcr): +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett): +1
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#JoinSupport-Tasks}
 =====
@@ -192,19 +192,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -234,7 +234,7 @@ The `Query` class is modified with a list of `Join`.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class Query {
 
   ...
@@ -253,7 +253,7 @@ The `QueryCapabilities` class is modified with a new method `isJoiningSupports()
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class QueryCapabilities {
 
   ...

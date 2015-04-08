@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -118,11 +118,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at): +1
+-   [Christian Mueller](https://github.com/mcrmcr): +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton): +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss):
+-   [Jody Garnett](https://github.com/jodygarnett): +1
+-   [Simone Giannecchini](https://github.com/simboss):
 
 Tasks {#TransitiontoGitHub-Tasks}
 =====
@@ -135,68 +135,68 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 1.  JD: Update the documentation for checkout and build (can use the uDig docs as a good starting
     point for this)\
-    -   [![(tick)](images/icons/emoticons/check.png) Source
+    -   [:white_check_mark: Source
         Code](http://docs.geotools.org/latest/userguide/advanced/build/source.html) Try out the docs
         using the official github fork
-    -   ![(tick)](images/icons/emoticons/check.png) [Using
+    -   :white_check_mark: [Using
         Git](http://docs.geotools.org/latest/userguide/advanced/build/git.html) Do we need the Fork
         me instructions here? With a link to developers guide?
 
-2.  JD: ![(tick)](images/icons/emoticons/check.png) Update the developers guide with a note about
+2.  JD: :white_check_mark: Update the developers guide with a note about
     pull requests; and any other requirements:\
-    -   ![(tick)](images/icons/emoticons/check.png) a quick [Working with
+    -   :white_check_mark: a quick [Working with
         Git](http://docs.geotools.org/latest/developer/procedures/git.html) primer for people with
         sample commands for common tasks
-    -   [![(tick)](images/icons/emoticons/check.png) Working on a stable
+    -   [:white_check_mark: Working on a stable
         branch](http://docs.geotools.org/latest/developer/procedures/stable.html) a list of git does
         and donts, ie don't rebase on a public branch, etc... 
     -   line endings figured out re Bens comment
-    -   [![(error)](images/icons/emoticons/error.png) Comitters](http://docs.geotools.org/latest/developer/roles/commit.html) -
+    -   [:no_entry: Comitters](http://docs.geotools.org/latest/developer/roles/commit.html) -
         update with instructions for commit access
-    -   [![(error)](images/icons/emoticons/error.png) Creating your own
+    -   [:no_entry: Creating your own
         Module](http://docs.geotools.org/latest/developer/procedures/create.html)
-    -   [![(error)](images/icons/emoticons/error.png) Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) (change
+    -   [:no_entry: Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) (change
         to How to take part)
 
-3.  JD: ![(tick)](images/icons/emoticons/check.png) Update the build procedure:\
+3.  JD: :white_check_mark: Update the build procedure:\
     -   Maven: a way to get git revision info from the build...
     -   Hudson: update the scripts to pull from git
 
 4.  JD: Transition the repository - **July 1st Weekend** \
-    -   ![(tick)](images/icons/emoticons/check.png) Contact github about the size of the repository;
+    -   :white_check_mark: Contact github about the size of the repository;
         uDig experience shows this will be fine - but it is good to ask.
     -   Set up a GeoTools organisation (PSC members as group owners), with a group for commiter
-    -   ![(tick)](images/icons/emoticons/check.png) Do westart from the official github
+    -   :white_check_mark: Do westart from the official github
         fork? **YES** (If we need to grab anything else we will do so on request)
-    -   ![(warning)](images/icons/emoticons/warning.png) Make the old repository read
+    -   :warning: Make the old repository read
         only <http://trac.osgeo.org/osgeo/ticket/913>
     -   Turn on github
 
-5.  JD: ![(tick)](images/icons/emoticons/check.png) Transition comitters\
+5.  JD: :white_check_mark: Transition comitters\
     -   Grab the comitter list from OSGeo servers; send out an email asking for github IDs
     -   Create GeoTools PSC and GeoTools Committers Groups (uDig organisation is an example here)
     -   Add github IDs as appropriate
 
-6.  JD: ![(tick)](images/icons/emoticons/check.png) Transition the build machinery\
+6.  JD: :white_check_mark: Transition the build machinery\
     -   hudson configuration
     -   release scripts
 

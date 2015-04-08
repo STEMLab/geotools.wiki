@@ -131,11 +131,11 @@ Voting has started:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime):
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at):
+-   [Christian Mueller](https://github.com/mcrmcr):
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton):
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive):
--   [Jody Garnett](http://docs.codehaus.org/display/~jive):
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss):
+-   [Jody Garnett](https://github.com/jodygarnett):
+-   [Simone Giannecchini](https://github.com/simboss):
 
 Tasks {#ComplexFeatureParsingandBuildingSupport-Tasks}
 =====
@@ -145,35 +145,35 @@ Tasks {#ComplexFeatureParsingandBuildingSupport-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) WFSDataAccessFactory integrated into 'Factory'
+1.  :white_check_mark: WFSDataAccessFactory integrated into 'Factory'
     hierarchy.
-2.  ![(tick)](images/icons/emoticons/check.png) WFSContentDataAccess integrated into 'DataAccess'
+2.  :white_check_mark: WFSContentDataAccess integrated into 'DataAccess'
     hierarcy.
-3.  ![(tick)](images/icons/emoticons/check.png) A new 'GetParser\<...\>' hierarchy created to
+3.  :white_check_mark: A new 'GetParser\<...\>' hierarchy created to
     supplant existing 'GetFeatureParser' hierarchy. XmlComplexFeatureParser integrated into this.
-4.  ![(tick)](images/icons/emoticons/check.png) A new 'FeatureBuilder\<...\>' hierarchy created to
+4.  :white_check_mark: A new 'FeatureBuilder\<...\>' hierarchy created to
     generalise functionality from 'SimpleFeatureBuilder' so that it can be used by a new
     ComplexFeatureBuilder class.
-5.  ![(tick)](images/icons/emoticons/check.png) Create an AttributeBuilder.
-6.  ![(tick)](images/icons/emoticons/check.png) Create a ComplexFeatureBuilder.
-7.  ![(tick)](images/icons/emoticons/check.png) Complete the XmlComplexFeatureParser.
+5.  :white_check_mark: Create an AttributeBuilder.
+6.  :white_check_mark: Create a ComplexFeatureBuilder.
+7.  :white_check_mark: Complete the XmlComplexFeatureParser.
 8.  Update documentation. (in progress)
 
  
@@ -188,7 +188,7 @@ Public API for making WFS request {#ComplexFeatureParsingandBuildingSupport-Publ
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // 1. Configure:
 String getCapabilitiesURL = "http://services.auscope.org/geodesy/wfs?REQUEST=GetCapabilities";
 Map<String, Serializable> connectionParameters = new HashMap<String, Serializable>();
@@ -241,7 +241,7 @@ try {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // 1. Configure:
 String getCapabilitiesURL = "http://nvclwebservices.vm.csiro.au/geoserverBH/wfs?REQUEST=GetCapabilities";
 Map<String, Serializable> connectionParameters = new HashMap<String, Serializable>();

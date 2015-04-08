@@ -33,7 +33,7 @@ The proposal here is to extend the `org.geotools.util.Logging` class with the fo
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class Logging { 
   /**
    * Convinience method that redirects the call to the current log factory
@@ -48,7 +48,7 @@ And provide a global configuration option to change the kind of Logger produced:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class GeoTools {
   /**
    * Sets a logger factory. By default GeoTools starts using the Java logging.
@@ -63,7 +63,7 @@ Where the `LoggerFactory` interface generates the user desired Logger:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface LoggerFactory {
   public Logger getLogger(String name);
 }
@@ -108,9 +108,9 @@ Voting:
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) -1 [Alternative Use Commons
     Logging](Alternative-Use-Commons-Logging)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#AllowredirectiontoalternateloggingAPI-Tasks}
 -----
@@ -120,35 +120,35 @@ Tasks {#AllowredirectiontoalternateloggingAPI-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 GeoTools 2.5 and 2.4:
 
--   ![(tick)](images/icons/emoticons/check.png) [Martin
+-   :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) [Andrea
     Aime](http://docs.codehaus.org/display/~aaime) Create Loggers and Log4jLogger
--   ![(tick)](images/icons/emoticons/check.png) [Martin
+-   :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) [Andrea
     Aime](http://docs.codehaus.org/display/~aaime) | API changed based on BEFORE / AFTER
--   ![(tick)](images/icons/emoticons/check.png) [Martin
+-   :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Deprecate `CommonLogger` and
     Logging methods associated to it!
--   ![(tick)](images/icons/emoticons/check.png) [Martin
+-   :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Update developers guide
 
 API Changes {#AllowredirectiontoalternateloggingAPI-APIChanges}
@@ -163,7 +163,7 @@ redirect logging to Log4J.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // on gt2 startup
 Logging.GEOTOOLS.redirectToCommonsLogging();
 
@@ -179,7 +179,7 @@ private static final Logger LOGGER = Logger.getLogger("org.geotools.rendering");
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 // on gt2 startup
 Logging.setLogFactory(new Log4JLogFactory());
 

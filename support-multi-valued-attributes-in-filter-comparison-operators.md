@@ -89,7 +89,7 @@ The following example illustrates the use of the matchAction attribute. Consider
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <ex:Building gml:id="b123">
   <gml:name>175 Fifth Ave.</gml:name>
   <gml:name>Flatiron</gml:name>
@@ -104,7 +104,7 @@ And consider the following filter expression:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <fes:Filter>
   <fes:PropertyIsEqualTo matchAction="...">
     <fes:ValueReference>gml:name</fes:ValueReference>
@@ -163,7 +163,7 @@ For reference here is a code example showing how things stand:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Filter filter1 = ff.equals( expr1, expr2); // assume default case sensitive match
 Filter filter2 = ff.equals( expr1, expr2, false ); // case insensitive match
 ```
@@ -174,7 +174,7 @@ The idea is to explicitly allow for MatchCase enumeration:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Filter filter3 = ff.equals( expr1, expr2, MatchCase.ANY );
 Filter filter4 = ff.equals( expr1, expr2, true, MatchCase.ONE );
 ```
@@ -190,7 +190,7 @@ Here is an example of how any filter implementation can be made compatible with 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public boolean evaluate(Object feature) {
   final Object object1 = eval(expression1, feature);
   final Object object2 = eval(expression2, feature);
@@ -240,11 +240,11 @@ Proposal accepted, work is proceeding on the 8.x branch:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Tasks}
 -----
@@ -254,35 +254,35 @@ Tasks {#SupportMulti-ValuedAttributesinFilterComparisonOperators-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) NC: Modify filter implementation to work with
+1.  :white_check_mark: NC: Modify filter implementation to work with
     default "ANY" implementation  + add unit tests for new behaviour
-2.  ![(tick)](images/icons/emoticons/check.png) NC: Check for any effects on other modules like
+2.  :white_check_mark: NC: Check for any effects on other modules like
     gt-render
-3.  ![(tick)](images/icons/emoticons/check.png) NC: Update Filter interface to retrieve
+3.  :white_check_mark: NC: Update Filter interface to retrieve
     "matchAction" property (default: MatchAction.ANY)
-4.  ![(tick)](images/icons/emoticons/check.png) NC: Update Filter implementation to deal with
+4.  :white_check_mark: NC: Update Filter implementation to deal with
     MatchAction.ALL and MatchAction.ANY properties for MatchAction.
-5.  ![(tick)](images/icons/emoticons/check.png) NC: Update Filter factories  to create filters with
+5.  :white_check_mark: NC: Update Filter factories  to create filters with
     customised "matchAction" properties
 6.  JD: Update XML parser to parse the 'matchAction' property.
-7.  ![(question)](images/icons/emoticons/help_16.png): Review user documentation for changes
+7.  :negative_squared_cross_mark:: Review user documentation for changes
     -   <http://docs.geotools.org/latest/userguide/library/main/filter.html>
     -   <http://docs.geotools.org/latest/userguide/library/opengis/filter.html>
     -   Update pictures in images/ folder using ObjectAID eclipse plugin
@@ -297,7 +297,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FilterFactory {
 ...
 PropertyIsEqualTo equals(Expression expr1, Expression expr2);
@@ -312,7 +312,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FilterFactory {
 ...
 PropertyIsEqualTo equals(Expression expr1, Expression expr2);
@@ -332,7 +332,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface BinaryComparisonOperator extends Filter {
 ...
 }
@@ -355,7 +355,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface MultiValuedFilter extends Filter {
     enum MatchAction {ANY, ALL, ONE};
 

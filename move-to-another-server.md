@@ -6,7 +6,7 @@ The refractions svn server has been under attack
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -56,15 +56,15 @@ has been compiled with a 2 minuet time out ... leaving us stuck.
 
 We have three options available to us - we can consider the following options:
 
--   ![(error)](images/icons/emoticons/error.png) Ask Refractions to upgrade there server (scrub it
+-   :no_entry: Ask Refractions to upgrade there server (scrub it
     down; build a new kernal with a shorter timeout; etc...). Currently there is not enough sys
     admin time (because everyone is working hard for customers) to make this happen!
--   ![(tick)](images/icons/emoticons/check.png) Move to CodeHaus - this has the advantage of single
+-   :white_check_mark: Move to CodeHaus - this has the advantage of single
     sign on with our wiki; and the ability to make use of their maven repository. The GeoServer
     project is making use of both these facilities so we can ask them if it is in fact a good idea.
     The CodeHaus servers are connected to the maven replication train - which will really resolve
     some of our distribution issues with <http://lists.refractions.net/m2>
--   ![(question)](images/icons/emoticons/help_16.png) Move to OSGeo hardware - this has the
+-   :negative_squared_cross_mark: Move to OSGeo hardware - this has the
     advantage of branding. We would need to run our own svn server - and could consider running our
     own confluence as well.
 
@@ -72,7 +72,7 @@ Comments:
 
 -   [\~jive} I personally feel that OSGeo hardware has nice publicity - but the cost in time of
     running our own hardware is not worth it.
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) This problem is not specific to the
+-   [Jody Garnett](https://github.com/jodygarnett) This problem is not specific to the
     GeoTools project, I will bring these options up in the uDig meeting on Thursday as well.
 
 Volunteers Needed! {#MovetoanotherServer-VolunteersNeeded!}
@@ -112,7 +112,7 @@ Codehaus
 
 -0
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 +1
 
@@ -124,7 +124,7 @@ Codehaus
 
 +0
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
 +1
 
@@ -145,19 +145,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -194,7 +194,7 @@ pom.xml
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <profile>
       <id>site.rr</id>
       <distributionManagement>
@@ -231,7 +231,7 @@ Move to osgeo servers:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <distributionManagement>
   <repository>
    <id>codehaus.org</id>

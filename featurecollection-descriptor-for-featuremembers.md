@@ -6,7 +6,7 @@ Ben noticed that our use of Name was inconsistent, we need to fix that up.
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -77,9 +77,9 @@ Voting has not started yet:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#FeatureCollectionDescriptorforFeatureMembers-Tasks}
 -----
@@ -92,19 +92,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -123,7 +123,7 @@ BEFORE
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface DataAccess<T extends FeatureType, F extends Feature>{
     /**
      * Names of the available Resources.
@@ -155,7 +155,7 @@ AFTER
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     /**
      * Names of the available Resources.
      * <p>
@@ -200,7 +200,7 @@ BEFORE
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ```
 
 
@@ -209,7 +209,7 @@ AFTER
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ```
 
 
@@ -220,7 +220,7 @@ BEFORE
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ```
 
 
@@ -229,7 +229,7 @@ AFTER
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** The featureName being published */
 Name getName();
 ```

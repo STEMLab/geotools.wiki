@@ -472,11 +472,11 @@ PMC support:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) 
+-   [Christian Mueller](https://github.com/mcrmcr) 
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
 
@@ -495,47 +495,47 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 1.  Put together the new contribution agreement\
-    -   ![(tick)](images/icons/emoticons/check.png) See individual contributor agreement above
-    -   ![(tick)](images/icons/emoticons/check.png) See corporate contributor agreement above
+    -   :white_check_mark: See individual contributor agreement above
+    -   :white_check_mark: See corporate contributor agreement above
 
 2.  Submit to OSGeo board for discussion and approval\
-    -   ![(tick)](images/icons/emoticons/check.png) Q: Is <secretary@osgeo.org> for email correct?
+    -   :white_check_mark: Q: Is <secretary@osgeo.org> for email correct?
         A: Use <info@osgeo.org> 
-    -   ![(tick)](images/icons/emoticons/check.png) Q: Do we have a fax number for the foundation?
+    -   :white_check_mark: Q: Do we have a fax number for the foundation?
         A: No.
-    -   ![(tick)](images/icons/emoticons/check.png) Q: Do we need to contact pervious contributors?
+    -   :white_check_mark: Q: Do we need to contact pervious contributors?
         A: No previous contributors clearly provided code to the foundation so we are good.
-    -   ![(tick)](images/icons/emoticons/check.png) Q: Do we need to contact current contributors?
+    -   :white_check_mark: Q: Do we need to contact current contributors?
         A: Perhaps, if only so we are all operating on the same terms & conditions.
 
 3.  Add to the developer documentation\
-    -   ![(tick)](images/icons/emoticons/check.png) Create TXT files
-    -   ![(tick)](images/icons/emoticons/check.png)Attach to
+    -   :white_check_mark: Create TXT files
+    -   :white_check_mark:Attach to
         [comitters](http://docs.geotools.org/latest/developer/roles/commit.html) page
 
 4.  Update OSGeo website\
-    -   ![(tick)](images/icons/emoticons/check.png) Create web
+    -   :white_check_mark: Create web
         page <http://www.osgeo.org/content/foundation/legal/licenses.html>\
         -   Added the explicit version numbers of apache licenses we are derived from
-    -   ![(tick)](images/icons/emoticons/check.png) Host the two attachments
+    -   :white_check_mark: Host the two attachments
 
 5.  Contact current individual contributors to sign the new paper work\
     -   Print, sign, scan (or photo), email to <info@osgeo.org>

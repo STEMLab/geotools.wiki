@@ -6,7 +6,7 @@ CQL is limitied to its specification; we need a text format for filter and expre
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive) [Mauricio
+[Jody Garnett](https://github.com/jodygarnett) [Mauricio
 Pazos](http://docs.codehaus.org/display/~mauricio.pazos)
 
 Tracker:
@@ -52,9 +52,9 @@ Voting in progress:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) (+1)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) (+1)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) (+1)
+-   [Jody Garnett](https://github.com/jodygarnett) (+1)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) (+1)
+-   [Simone Giannecchini](https://github.com/simboss) (+1)
 
 Tasks {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Tasks}
 -----
@@ -67,19 +67,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -91,81 +91,81 @@ description
 
 Release
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Define the BNF for TXT based on the CQL origional (see [TXT Language
 Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis))
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Code refactoring in CQLCopiler class to separate the generated parser from filter builder logic
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Create a TXT facade class that is method compatible with CQL
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **ID
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-IdPredicate)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **Comparison
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Comparisons)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **Between
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Between)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **Null
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Null)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **IN
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-INpredicate)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **LIKE Text Pattern
 predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-LIKETextPattern)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Develop **Spatial Predicate
 Functions**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-SpatialPredicatesFunctions)
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Update the user guide to present TXT as a non standard option.
 
 2.6.0
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Replace TXT by ECQL (src and docs).
 
@@ -234,7 +234,7 @@ API Changes {#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-APIChanges}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ECQL {
     Expression toExpression( String );
     Expression toExpression( String, FilterFactory );

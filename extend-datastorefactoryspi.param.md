@@ -62,9 +62,9 @@ Voting status:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Discussion {#ExtendDataStoreFactorySpi.Param-Discussion}
 ----------
@@ -95,7 +95,7 @@ BEFORE {#ExtendDataStoreFactorySpi.Param-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface DataStoreFactorySpi{
     ....
     class Param {
@@ -118,7 +118,7 @@ both data store connection parameters and process parameters.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools;
 ...
 
@@ -153,7 +153,7 @@ backwards compatibility):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.data;
 ...
 public interface DataStoreFactorySpi{
@@ -170,7 +170,7 @@ Example use:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 if( Boolean.TRUE.equals( param.metadata( IS_PASSWORD ) ) }{
     ...encode password before sending it in plain text...
 }
@@ -205,19 +205,19 @@ Tasks {#ExtendDataStoreFactorySpi.Param-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 

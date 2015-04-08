@@ -2,7 +2,7 @@
 There are several alternatives to consider:
 
 -   [\#Use Commons ObjectPool Lifecycle](CRS-Authority-Connection-Use) -
-    ![(star)](images/icons/emoticons/star_yellow.png) Use life cycle methods as notification for
+    :yellow_heart: Use life cycle methods as notification for
     cleaning up the connection
 -   [\#Swap out Connection for Datasource](CRS-Authority-Connection-Use) - not
     recommended

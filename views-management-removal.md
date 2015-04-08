@@ -86,11 +86,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#ViewsManagementremoval-Tasks}
 =====
@@ -103,28 +103,28 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER ![(tick)](images/icons/emoticons/check.png)
-2.  Remove Views Management code from GeoTools project ![(tick)](images/icons/emoticons/check.png)
-3.  Deprecate methods from GeoTools project ![(tick)](images/icons/emoticons/check.png)
-4.  Update the existing methods ![(tick)](images/icons/emoticons/check.png)
-5.  Update Views Management Tests ![(tick)](images/icons/emoticons/check.png)
+1.  API changed based on BEFORE / AFTER :white_check_mark:
+2.  Remove Views Management code from GeoTools project :white_check_mark:
+3.  Deprecate methods from GeoTools project :white_check_mark:
+4.  Update the existing methods :white_check_mark:
+5.  Update Views Management Tests :white_check_mark:
 6.  Remove Views related documentation
 
 API Changes {#ViewsManagementremoval-APIChanges}
@@ -137,7 +137,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private Category(final CharSequence name,
                       final int[]        ARGB,
                       final Number       sample){...}
@@ -184,7 +184,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private Category(final CharSequence name,
                     final int[]        ARGB,
                     final Number       sample,
@@ -282,7 +282,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 @Extension
 MathTransform1D getSampleToGeophysics();
@@ -297,7 +297,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private GridSampleDimension(final CharSequence description, final CategoryList list) {...}
  
 public MathTransform1D getSampleToGeophysics() {...}
@@ -313,7 +313,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private GridSampleDimension(final CharSequence description, final CategoryList list, double scale, double offset) {...}
  
 public GridSampleDimension(String description, Category[] categories, double scale, double offset) {...}
@@ -337,7 +337,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 public abstract class Calculator2D extends GridCoverage2D {...}
 ```
@@ -351,7 +351,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 public enum ViewType {...}
 ```
@@ -365,7 +365,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public GridCoverage2D view(final ViewType type) {...}
 
 public synchronized Set<ViewType> getViewTypes() {...}
@@ -377,7 +377,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 public GridCoverage2D view(final ViewType type) {...}
  
@@ -396,7 +396,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public static boolean hasRenderingCategories(final GridCoverage gridCoverage) {...}
 
 public static boolean hasTransform(final SampleDimension[] sampleDimensions) {...}
@@ -412,7 +412,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Deprecated
 public static boolean hasRenderingCategories(final GridCoverage gridCoverage) {...}
 

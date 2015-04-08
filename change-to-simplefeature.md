@@ -6,7 +6,7 @@ We are tired of working with flat features.
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive), [Justin
+[Jody Garnett](https://github.com/jodygarnett), [Justin
 Deoliveira](http://docs.codehaus.org/display/~jdeolive), [Gabriel
 Roldán](http://docs.codehaus.org/display/~groldan)
 
@@ -80,19 +80,19 @@ Tasks {#ChangetoSimpleFeature-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -102,29 +102,29 @@ volunteer needed
 We want to prevent a repeat of what happened with Filter, this plan breaks early and breaks often -
 and then relaxes things for client code right before we ship.
 
-1.  ![(tick)](images/icons/emoticons/check.png) [Use
+1.  :white_check_mark: [Use
     SimpleFeatureBuilder](/pages/createpage.action?spaceKey=GEOTOOLS&title=Use+SimpleFeatureBuilder&linkCreation=true&fromPageId=79871)
-2.  ![(tick)](images/icons/emoticons/check.png) Make org.geotools.feature.FeatureImpl implement
+2.  :white_check_mark: Make org.geotools.feature.FeatureImpl implement
     SimpleFeature
-3.  ![(tick)](images/icons/emoticons/check.png) Move org.geotools.feature.Feature to legacy and
+3.  :white_check_mark: Move org.geotools.feature.Feature to legacy and
     deprecate
-4.  ![(tick)](images/icons/emoticons/check.png) Add any methods needed to DefaultFeature
-5.  ![(tick)](images/icons/emoticons/check.png) Change imports and API as required in geotools
+4.  :white_check_mark: Add any methods needed to DefaultFeature
+5.  :white_check_mark: Change imports and API as required in geotools
     modules
-6.  ![(tick)](images/icons/emoticons/check.png) Test like mad
-7.  ![(tick)](images/icons/emoticons/check.png) Confirm uDig and GeoServer are happy and can build
-8.  ![(tick)](images/icons/emoticons/check.png) Confirm uDig and GeoServer are just using
+6.  :white_check_mark: Test like mad
+7.  :white_check_mark: Confirm uDig and GeoServer are happy and can build
+8.  :white_check_mark: Confirm uDig and GeoServer are just using
     SimpleFeature
-9.  ![(tick)](images/icons/emoticons/check.png) Update documentation where needed (most of the
+9.  :white_check_mark: Update documentation where needed (most of the
     documentation was created w/ this in mind)
-    -   ![(tick)](images/icons/emoticons/check.png) [Feature Model
+    -   :white_check_mark: [Feature Model
         Guide](http://docs.codehaus.org/display/GEOTDOC/Feature+Model+Guide) Code Example Page used
         during code sprint
 
-10. ![(tick)](images/icons/emoticons/check.png) Release milestone release 2.5-M2)
-11. ![(tick)](images/icons/emoticons/check.png) Revise based on experience (change to
+10. :white_check_mark: Release milestone release 2.5-M2)
+11. :white_check_mark: Revise based on experience (change to
     getDescriptor() and getId() )
-12. ![(tick)](images/icons/emoticons/check.png) Release 2.5-RC0
+12. :white_check_mark: Release 2.5-RC0
 
 API Changes {#ChangetoSimpleFeature-APIChanges}
 -----------
@@ -137,7 +137,7 @@ API Changes {#ChangetoSimpleFeature-APIChanges}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface Feature {
 }
 ```
@@ -152,7 +152,7 @@ public interface Feature {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.opengis.feature.simple.SimpleFeature;
 
 /**

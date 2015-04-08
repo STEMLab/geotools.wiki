@@ -61,11 +61,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) (current OSGeo representative): +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) (current OSGeo representative): +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#DetailedArgumentandReturnInfoforFunctionName-Tasks}
 =====
@@ -78,27 +78,27 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) API changed based on BEFORE / AFTER
-2.  ![(tick)](images/icons/emoticons/check.png) Update default implementation
-3.  ![(tick)](images/icons/emoticons/check.png) Update the user guide
-4.  ![(tick)](images/icons/emoticons/check.png) Update the existing function implementations
+1.  :white_check_mark: API changed based on BEFORE / AFTER
+2.  :white_check_mark: Update default implementation
+3.  :white_check_mark: Update the user guide
+4.  :white_check_mark: Update the existing function implementations
 
 -   [GEOT-3569](https://jira.codehaus.org/browse/GEOT-3569) Add detailed information about Function
     arguments and return type to FunctionName  
@@ -113,7 +113,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interace FunctionName {
 
   int getArgumentCount();
@@ -130,7 +130,7 @@ New interface:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.opengis.parameter;
 
 interface Parameter { 
@@ -155,7 +155,7 @@ Existing Parameter class to extend new interface:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.data;
 class Parameter implements org.opengis.parmameter.Parameter {
   ...
@@ -168,7 +168,7 @@ Modify FunctionName:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interace FunctionName {
 
     /** derived from getArgumets() */
@@ -194,7 +194,7 @@ New method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     FunctionName functionName(String name, List<Parameter<?>> args, Parameter<?> ret);
 ```
 
@@ -230,7 +230,7 @@ candidate string values.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class StringInFunction extends FunctionImpl {
 
     static FunctionName NAME = functionName("strIn", "result:Boolean", "string:String", "matchCase:Boolean", "values:String:1,");
@@ -272,7 +272,7 @@ interpolate) has been defined without regards to the above convention.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public static final FunctionName NAME = functionName("Concatenate", "text:String,2,");
 ```
 
@@ -282,7 +282,7 @@ Interpolate represents a worst case senario where repeating pairs are required a
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     /**
      * Make the instance of FunctionName available in
      * a consistent spot.
@@ -322,7 +322,7 @@ a lot of code you often use Rules for):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
  Interpolate(POP_CNTRY, 0,'#ffffff',1000000,'#cccccc',10000000,'#9999aa',1000000000,'#5555ff',''linear','color')
 ```
 

@@ -77,8 +77,8 @@ Voting has not started yet:
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss)
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
 
 Tasks {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Tasks}
@@ -92,19 +92,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -129,7 +129,7 @@ API Changes {#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-APICh
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.coverage.grid.GeneralGridRange;
 final Rectangle actualDim = new Rectangle(0, 0, hrWidth, hrHeight);
 final GeneralGridRange originalGridRange = new GeneralGridRange(actualDim);
@@ -155,7 +155,7 @@ final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.coverage.grid.GeneralGridEnvelope;
 final Rectangle actualDim = new Rectangle(0, 0, hrWidth, hrHeight);
 final GeneralGridEnvelope originalGridRange=new GeneralGridEnvelope (actualDim,2);

@@ -11,9 +11,9 @@ Here is a timeline for Geotools 2.1 (release follows tag by 1-2 days):
 
 ### 2.1.M4 April 28th released {#RoadMapto2.1-2.1.M4April28threleased}
 
-![(error)](images/icons/emoticons/error.png) VirtualFeatureSource (or Query2) (dblasby)\
- ![(tick)](images/icons/emoticons/check.png) FeatureType revision to provided "facets"\
- ![(tick)](images/icons/emoticons/check.png) FactorFinder revision to allow application control
+:no_entry: VirtualFeatureSource (or Query2) (dblasby)\
+ :white_check_mark: FeatureType revision to provided "facets"\
+ :white_check_mark: FactorFinder revision to allow application control
 
 This release is a matched set with GeoServer1.3.beta-3.
 
@@ -23,23 +23,23 @@ This release is a matched set with GeoServer1.3.beta-4;
 
 ### 2.1.RC1 June 1st {#RoadMapto2.1-2.1.RC1June1st}
 
-![(tick)](images/icons/emoticons/check.png) Branch from trunk (May 28th)\
- ![(tick)](images/icons/emoticons/check.png) FeatureCollection / FeatureResults merge (jody)\
- ![(error)](images/icons/emoticons/error.png) FeatureType issues resolved (cholmes dzwiers
+:white_check_mark: Branch from trunk (May 28th)\
+ :white_check_mark: FeatureCollection / FeatureResults merge (jody)\
+ :no_entry: FeatureType issues resolved (cholmes dzwiers
 jgarnett)\
- ![(error)](images/icons/emoticons/error.png) FactoryFinder Hinting system at the DataStore level
+ :no_entry: FactoryFinder Hinting system at the DataStore level
 (jody martin)
 
 ### 2.1.RC2 June 10th {#RoadMapto2.1-2.1.RC2June10th}
 
-![(question)](images/icons/emoticons/help_16.png) Bug fixes
+:negative_squared_cross_mark: Bug fixes
 
 This release should be matched with a GeoServer 1.3 and a uDig 1.0 release.
 
 ### 2.1.0 June 27th {#RoadMapto2.1-2.1.0June27th}
 
-![(question)](images/icons/emoticons/help_16.png) Deprecations in order\
- ![(question)](images/icons/emoticons/help_16.png) Experimental code removed from branch
+:negative_squared_cross_mark: Deprecations in order\
+ :negative_squared_cross_mark: Experimental code removed from branch
 
 Geotools 2.2 July 1st {#RoadMapto2.1-Geotools2.2July1st}
 ---------------------

@@ -16,7 +16,7 @@ along and finish filling things in...)\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface DataStore {
     // Gets a list of all the names of the types held in this DataStore.
     List<QName> getTypeNames();
@@ -44,7 +44,7 @@ interface DataStore {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Feature {
     FeatureType getFeatureType();
     FeatureCollection getParent(); //Back pointer is v.important. (JRM)
@@ -65,7 +65,7 @@ interface Feature {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureCollection extends Feature, Collection {
     // Accessor methods, from Collection
     // Will always return FeatureIterator, shown below.
@@ -121,7 +121,7 @@ interface FeatureCollection extends Feature, Collection {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureType {
     // Include all the same stuff that's in FeatureType now.
     // Also include the following:
@@ -142,7 +142,7 @@ interface FeatureType {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface QName {
     // Get the namespace for your feature.
     public URI getNamespaceURI();
@@ -161,7 +161,7 @@ As an example, suppose we have some feature xml that looks like this:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xyz:MajorRoads xmlns:xyz="http://www.foo.com/data/majorroads">
   ...
 </xyz:MajorRoads>
@@ -183,7 +183,7 @@ DataStore from returning one if it can easily seek.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureIterator extends Iterator {
     // For clarity, here are the methods from Iterator:
     boolean hasNext();
@@ -201,7 +201,7 @@ interface FeatureIterator extends Iterator {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureListener {
     public void featuresAdded(FeatureEvent e);
     public void featuresRemoved(FeatureEvent e);
@@ -215,7 +215,7 @@ interface FeatureListener {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class FeatureEvent extends java.util.EventObject {
     // IDs of the features that were affected
     private List<String> fids;
@@ -245,7 +245,7 @@ Examples of using the interfaces in common situations.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class Test {
     public static void main(String [] args) {
         DataStore ds = ... ;

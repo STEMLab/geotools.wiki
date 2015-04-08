@@ -61,7 +61,7 @@ Before:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
    ...
    modifyFeature( AttributeDescriptor type, Object value, Filter filter );
@@ -76,7 +76,7 @@ After:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
    ...
    modifyFeature( Name name, Object value, Filter filter );
@@ -111,12 +111,12 @@ Proposal accepted; applied to trunk:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton +1](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#FeatureStoremodifyFeaturebyName-Tasks}
 -----
@@ -126,19 +126,19 @@ Tasks {#FeatureStoremodifyFeaturebyName-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 

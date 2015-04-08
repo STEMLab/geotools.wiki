@@ -98,9 +98,9 @@ on the mailing list to PMC satisfaction before being undertaken. 
 This proposal has been approved by the PMC:\
  +1 [Chris Holmes](http://docs.codehaus.org/display/~cholmes)\
  +1 [Ian Turton](http://docs.codehaus.org/display/~ianturton)\
- +1 [Jody Garnett](http://docs.codehaus.org/display/~jive)\
+ +1 [Jody Garnett](https://github.com/jodygarnett)\
  +1 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)\
- +1 [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+ +1 [Simone Giannecchini](https://github.com/simboss)
 
 Community Support:\
  +1 [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net)
@@ -171,19 +171,19 @@ Tasks / Mandate {#Changehandlingandstabilitykeepingprocedures-Tasks/Mandate}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -197,25 +197,25 @@ Milestone 1
 
 Full Continuous Build
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
 
 Ask for volunteer hardware
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
 
 Set up continuum for simple install
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
 
 Set up continuum to deploy to repository
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
  
 
@@ -227,25 +227,25 @@ Milestone 2
 
 Test Project Procedure
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Update developers guide, and tag procedure changes "pending"
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Create wiki template for new proposals
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Test procedure (and template) on a sample proposal
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
  
 
@@ -263,7 +263,7 @@ Publish Project Procedure
 
 Review modified developers guide and remove "pending" tags
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
  
 

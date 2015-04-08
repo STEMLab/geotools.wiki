@@ -45,7 +45,7 @@ To simplify turn Query into a class and pull up method implementations from Defa
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Query {
   ...
   public String getHandle() {
@@ -72,12 +72,12 @@ We are done and the patch has been applied to 2.7.x!
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#QueryasClass-Tasks}
 -----
@@ -90,19 +90,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 

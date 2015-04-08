@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -232,12 +232,12 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1 (wanted doc changes above)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community feedback:
 
@@ -251,28 +251,28 @@ Tasks {#SkipGeoTools3-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Change to 8-SNAPSHOT
-2.  ![(tick)](images/icons/emoticons/check.png) Update the doc/build.xml so that the docs come out
+1.  :white_check_mark: Change to 8-SNAPSHOT
+2.  :white_check_mark: Update the doc/build.xml so that the docs come out
     referring to 8-SNAPSHOT
-3.  ![(tick)](images/icons/emoticons/check.png) patch skip3.patch created
-4.  ![(tick)](images/icons/emoticons/check.png) Update the release instructions with standard maven
+3.  :white_check_mark: patch skip3.patch created
+4.  :white_check_mark: Update the release instructions with standard maven
     Major / Minor / Patch numbering scheme
 5.  Update Jira roadmap
 6.  Update Wiki support pages for [8.x](8.x) and [8

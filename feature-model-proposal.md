@@ -128,7 +128,7 @@ project](http://docs.codehaus.org/display/GEOTOOLS/ComplexDataStore+project))
 
 [User- friendly Desktop Internet GIS](http://docs.codehaus.org/display/GEOTOOLS/uDig)
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 (can start in Novemeber)
 
@@ -142,8 +142,8 @@ Need proposal for November OGC meeting
 There are a couple other projects that are closely following this work, to see if the end result
 will be benifitial.
 
-![(warning)](images/icons/emoticons/warning.png) This schedule is a Negotiation - I will ask Project
-Leads to Review ![(warning)](images/icons/emoticons/warning.png)
+:warning: This schedule is a Negotiation - I will ask Project
+Leads to Review :warning:
 
 Notes:
 

@@ -36,27 +36,27 @@ what is needed):
 
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): FeatureCollection extends
     Collection\<Feature\> and associated size(), addAll(), removeAll() etc... methods
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): FeatureVisitor
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): The idea of using FeatureCollection
+-   [Jody Garnett](https://github.com/jodygarnett): FeatureVisitor
+-   [Jody Garnett](https://github.com/jodygarnett): The idea of using FeatureCollection
     methods to replace Query. That is subCollection( Filter ), sort( SortBy ) and so on. Although
     please treat this as a last resort!
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): size(), getCount()
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): FeatureList
+-   [Jody Garnett](https://github.com/jodygarnett): size(), getCount()
+-   [Jody Garnett](https://github.com/jodygarnett): FeatureList
 -   [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net): FeatureCollection
     events
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): Use of FeatureCollection as the result
+-   [Jody Garnett](https://github.com/jodygarnett): Use of FeatureCollection as the result
     of feaureSource.getFeatures() (if we really cannot handle the overhead of implementing Feature
     then lets not pretend we are producing a FeatureCollection in the ISO19107 sense)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): Documentation and Users (if need be)
+-   [Jody Garnett](https://github.com/jodygarnett): Documentation and Users (if need be)
 
 #### What we must Keep {#FeatureCollectionCleanupMotivation-WhatwemustKeep}
 
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): FeatureCollection extends Feature, and
+-   [Jody Garnett](https://github.com/jodygarnett): FeatureCollection extends Feature, and
     associated getBounds()
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): Safty - we must not risk leaking
     resources (ie connections and io streams)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): uDig and GeoServer
--   [Jody Garnett](http://docs.codehaus.org/display/~jive): short code examples (we cannot depend on
+-   [Jody Garnett](https://github.com/jodygarnett): uDig and GeoServer
+-   [Jody Garnett](https://github.com/jodygarnett): short code examples (we cannot depend on
     try/catch/finally and boiler plate code)
 
 ### Motivation {#FeatureCollectionCleanupMotivation-Motivation}
@@ -69,7 +69,7 @@ code like the following:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 return collection.iterator().next();
 ```
 
@@ -77,7 +77,7 @@ return collection.iterator().next();
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 for( Feature feature : collection ){
     if( feature.getId() == selected ){
         return feature;
@@ -112,7 +112,7 @@ breaks when presented with data that is out of sync with its indicated FeatureTy
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FeatureCollection featureCollection = featureSource.getFeatures(filter);
 Iterator iterator = null;
 int count;
@@ -157,7 +157,7 @@ avoid introducing mistakes we know about into the GeoAPI interfaces.
 Ideas {#FeatureCollectionCleanupMotivation-Ideas}
 -----
 
-#### Stop supporting Collection\<Feature\> ![(tick)](images/icons/emoticons/check.png) {#FeatureCollectionCleanupMotivation-StopsupportingCollection<Feature>}
+#### Stop supporting Collection\<Feature\> :white_check_mark: {#FeatureCollectionCleanupMotivation-StopsupportingCollection<Feature>}
 
 It really looks like we have to do this, there is too much magic IDE and Java 5 support for
 Collection. The API introduces too much overhead for implementors (hi Justin) and too much risk of
@@ -167,7 +167,7 @@ Either as a helper method on FeatureCollection (as was done on FeatureResults pr
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureCollection extends Feature {
     Collection<Feature> collection(); // in memory collection 
 }
@@ -179,7 +179,7 @@ Or as a DataUtilities method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Collection<Feature> DataUtilities.collection( FeatureCollection features );
 ```
 
@@ -191,13 +191,13 @@ In both cases the goals are the same
     etc...) that may or may not be applicable
 -   to protect against the use of iterator() without the possibility of close()
 
-#### Split FeatureResults from FeatureCollection again ![(error)](images/icons/emoticons/error.png) {#FeatureCollectionCleanupMotivation-SplitFeatureResultsfromFeatureCollectionagain}
+#### Split FeatureResults from FeatureCollection again :no_entry: {#FeatureCollectionCleanupMotivation-SplitFeatureResultsfromFeatureCollectionagain}
 
 We could have FeatureSource.getFeatures( Query ) return a "FeatureResults" class again.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureSource {
     FeatureResults getFeatures();
     FeatureResults getFeatures(Filter
@@ -220,7 +220,7 @@ There is too much similarity between this interface and the responsibilities of 
 should instead work on DataStore.getView( typeName, filter ) and ensure that it meets our needs of a
 data access specific API.
 
-#### Visitor vs Iterator ![(tick)](images/icons/emoticons/check.png) {#FeatureCollectionCleanupMotivation-VisitorvsIterator}
+#### Visitor vs Iterator :white_check_mark: {#FeatureCollectionCleanupMotivation-VisitorvsIterator}
 
 The concept of an Iterator you have to close is not that bad, the trade off between Iterator and
 Visitor is mostly one of style. There are a couple of things to take into account

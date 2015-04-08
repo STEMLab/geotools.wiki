@@ -3,7 +3,7 @@ The relationship between the FactoryUsingOracleSQL and the backpointer **buffere
 as a problem in most of the above alternatives. This section outlines some possible solutions.
 
 -   [\#Isolate Cache into a Separate Object and Inject](CRS-Authority-Cache-Handling) -
-    ![(star)](images/icons/emoticons/star_yellow.png) provides a clear separation of concerns
+    :yellow_heart: provides a clear separation of concerns
 -   [\#Reduce Worker to DAO](CRS-Authority-Cache-Handling) - acceptable, but may involve
     too much email
 -   [\#Minimize Connection Use Time](CRS-Authority-Cache-Handling) - Java EE best

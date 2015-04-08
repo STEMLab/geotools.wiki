@@ -119,7 +119,7 @@ with the result we will create a GeoAPI StyleFactory with the needed methods.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class StyleFactoryImpl extends AbstractStyleFactory implements StyleFactory2,
                                                            /** org.opengis.style.StyleFactory*/ {
     ...
@@ -164,7 +164,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface LineSymbolizer extends Symbolizer {
     Stroke getStroke();
 
@@ -184,7 +184,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface LineSymbolizer extends Symbolizer implements org.opengis.style.LineSymbolizer {
 
     @Override Type narrow org.opengis.style.Stoke to Stroke
@@ -211,7 +211,7 @@ to the collection will issue change events.\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureTypeStyle {
     ...
     Rule[] getRules();
@@ -229,7 +229,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureTypeStyle extends org.opengis.FeatureTypeStyle {
     ...
     /** Same as: rules().toObjectArray( new Rule[0] ) */
@@ -269,7 +269,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureTypeStyle extends org.opengis.FeatureTypeStyle {
    addStyleListener( StyleListener listener );
    removeStyleListener( StyleListener listener );
@@ -304,7 +304,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 NEW METHODS
     /**
      * Returns a collection of Object identifying features object.
@@ -353,7 +353,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 NEW METHOD
     /**
      * Returns a string of containing the measure unit name.
@@ -389,7 +389,7 @@ BEFORE :
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface ColorMap {
     public static final int TYPE_RAMP = 1;
     public static final int TYPE_INTERVALS = 2;
@@ -423,7 +423,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface ColorMap {
     /** This is a live view of the ColorMap in function form*/
     Function getFunction();
@@ -453,9 +453,9 @@ Voting on this proposal:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
 
@@ -472,19 +472,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -492,7 +492,7 @@ volunteer needed
 July 15th deadline:
 
 1.  API change before GeoTools 2.5 goes out; deprecate symbolizer setter methods
-    ![(tick)](images/icons/emoticons/check.png)
+    :white_check_mark:
 2.  Update wiki upgrade to to 2.5 pages; linking to instructions for DuplicatingStyleVisitor
 3.  Start 2.5.x branch
 4.  API changed based on BEFORE / AFTER

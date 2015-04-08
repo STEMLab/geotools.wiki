@@ -40,9 +40,9 @@ Voting has not started yet:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 
 
@@ -66,19 +66,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -97,7 +97,7 @@ This is a change in dependency only, as such it will effect client projects pom.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import java.util.logging.logger;
 ...
 private static final Logger LOGGER = Logger.getLogger("org.geotools.rendering");
@@ -117,7 +117,7 @@ LOGGER.logrb(Level.FINE, "org.geotools.myClass", "myMethod", "myResourceBundle",
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.apache.commons.logging.*;
 ...
 private static final Log LOGGER = LogFactory.getLogger("org.geotools.rendering");

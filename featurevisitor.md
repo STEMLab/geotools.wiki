@@ -30,7 +30,7 @@ features.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 URL url = SampleTest.class.getResource("bc_elections_2000.shp");
 DataStore shapefile = new ShapefileDataStore( url );
 String typeName = shapefile.getTypeNames()[0];
@@ -85,7 +85,7 @@ Normally when you want to hide internal structure you break out the visitor patt
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureVisitor {
    public void visit( Feature feature )
 }
@@ -97,14 +97,14 @@ interface FeatureVisitor {
 
  
 
-![(star)](images/icons/emoticons/star_yellow.png) Yes that really is just the inside of the for
+:yellow_heart: Yes that really is just the inside of the for
 loop}
 
 Sample use:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 aFeatureCollection.accepts( new FeatureVisitor() {
    public void visit( Feature feature ){ System.out.println( feature ); }
 });
@@ -134,7 +134,7 @@ From email:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureCalculate extends FeatureVisitor {
    Object getValue();
 }
@@ -172,7 +172,7 @@ class Count implements FeatureCalculate {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FilterFactory ff = FilterFactory.createFilterFactory();
 Expression attrExpression = ff.createAttributeExpression("cities", aFeatureType);
 FeatureVisitor uniqueVisitor = new UniqueVisitor(attrExpression);
@@ -190,7 +190,7 @@ or alternatively:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Expression attrExpression = ff.createAttributeExpression(null, "featureMember/*/foo");
 FunctionExpression funcSum = ff.createFunctionExpression("Collection_Sum");
 funcSum.setArgs(new Expression[] { attrExpression });
@@ -209,7 +209,7 @@ or even better:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ExpressionBuilder eb = new ExpressionBuilder();
 FunctionExpression expr = (FunctionExpression) eb.parser("Collection_Sum(foo)");
 double sum = ((Number) expr.getValue(aFeatureCollection)).doubleValue();
@@ -226,7 +226,7 @@ and we can do more fun stuff too:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ...
 CalcResult sumResult = (CalcResult) sumCalc.getValue(aFeatureCollection);
 CalcResult countResult = (CalcResult) countCalc.getValue(aFeatureCollection);
@@ -244,7 +244,7 @@ Other stuff that Jody wrote that hasn't been implemented yet:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Sum length = new Sum( "length" );
 Count count = new Count() ;
 aFeatureCollection.accepts( new FeatureVisitor[]{ length,  count } );

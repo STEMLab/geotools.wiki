@@ -1,6 +1,6 @@
 
 1.  Remove assumption of style from
-    -   ![(tick)](images/icons/emoticons/check.png) Style Implementation
+    -   :white_check_mark: Style Implementation
     -   SAX Parser
     -   DOM Parser
     -   XDO Parser

@@ -6,7 +6,7 @@ Styling and Query need a hint to understand xpath namespaces
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -48,7 +48,7 @@ The goal is to enable the following code example that uses xpath namespaces:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     NamespaceSupport namespaceSupport = new NamespaceSupport();
     namespaceSupport.declairPrefix("foo", "urn:cgi:xmlns:CGI:GeoSciML:2.0" );
 
@@ -65,7 +65,7 @@ especially for duplication purposes:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    NamespaceSupport namespaceSupport = propertyName.getNamespaceSupport();
         ...
 ```
@@ -77,7 +77,7 @@ control of properties returned:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     Query query = new Query( typeName );
     query.setFilter( filter );
     query.setProperties( new PropertyName[]{
@@ -100,7 +100,7 @@ order to understand propertyName expressions).
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class FilterFactoryImplNamespaceAware extends FilterFactoryImpl {
     private Hints namespaceHints;
     public FilterFactoryImplNamespaceAware() {
@@ -143,12 +143,12 @@ Voting is open:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0.5
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0.5
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#XPathNamespaceSupport-Tasks}
 -----
@@ -161,30 +161,30 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) NC: Update Query based on BEFORE/AFTER
-2.  ![(tick)](images/icons/emoticons/check.png) Proposal [Refactor
+1.  :white_check_mark: NC: Update Query based on BEFORE/AFTER
+2.  :white_check_mark: Proposal [Refactor
     OpenGIS](Refactor-OpenGIS) to pull geo-api pending into gt-opengis module
-3.  ![(tick)](images/icons/emoticons/check.png) Move CommonFactoryFinder to gt-api
-4.  ![(tick)](images/icons/emoticons/check.png) NC: Update FilterFactory2 based on BEFORE / AFTER
-5.  ![(tick)](images/icons/emoticons/check.png) NC: Migrate app-schema to use FilterFactory2 method
-6.  ![(tick)](images/icons/emoticons/check.png) NC: review user documentation for any needed changes
+3.  :white_check_mark: Move CommonFactoryFinder to gt-api
+4.  :white_check_mark: NC: Update FilterFactory2 based on BEFORE / AFTER
+5.  :white_check_mark: NC: Migrate app-schema to use FilterFactory2 method
+6.  :white_check_mark: NC: review user documentation for any needed changes
 
 API Changes {#XPathNamespaceSupport-APIChanges}
 -----------
@@ -195,7 +195,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FilterFactory2 extends FilterFactory {
    ...
    PropertyName property(Name);
@@ -209,7 +209,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FilterFactory2 extends FilterFactory {
    ...
    PropertyName property(Name name);
@@ -226,7 +226,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class Query {
    String[] properties;
 
@@ -249,7 +249,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class Query {
    ...
    PropertyName[] properties;
@@ -282,7 +282,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface PropertyName extends Expression {
     String getPropertyName();
 }
@@ -294,7 +294,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface PropertyName extends Expression {
     String getPropertyName();
     NamespaceContext getNameSpaceContext();

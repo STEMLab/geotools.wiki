@@ -40,7 +40,7 @@ possible approach is to use the `<finalName>` element in `pom.xml` like below:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <build>
   <finalName>gt-${artifactId}-${version}</finalName>
 </build>
@@ -56,7 +56,7 @@ building GeoTools) can get this flat directory providing they put the following 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <build>
   <plugins>
     <plugin>

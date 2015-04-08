@@ -3,7 +3,7 @@ The issue (<http://jira.codehaus.org/browse/GEOT-1286>) is supposed to be used t
 alternatives - but since it does not let me do pictures here we are.
 
 -   [\#Worker Pool](CRS-Authorty-Alternative-Proposals) -
-    ![(star)](images/icons/emoticons/star_yellow.png) use an object pool to manage workers, and
+    :yellow_heart: use an object pool to manage workers, and
     connection lifecyle, inject cache into workers
 -   [\#Fire and Forget](CRS-Authorty-Alternative-Proposals) - less code, but performance
     may suffer

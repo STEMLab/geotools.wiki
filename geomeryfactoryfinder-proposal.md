@@ -51,9 +51,9 @@ Voting is open:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 
 
@@ -66,7 +66,7 @@ To make GeometryFactory instances available in GeoTools we need a "Factory Finde
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class GeometryFactoryFinder {
    PositionFactory getPositionFactory( CoordinateReferenceSystem, Hints );
    GeometryFactory getGeometryFactory( CoordinateReferenceSystem, Hints );
@@ -82,7 +82,7 @@ builder to simplify the common use case for a factory, in this case we have crea
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class GeometryBuilder {
      public GeometryBuilder( CoordinateReferenceSystem );
      public GeometryBuilder( CoordinateReferenceSystem, Hints );
@@ -109,7 +109,7 @@ threadsafe).
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 GeometryBuilder build = new GeometryBuilder("EPSG:4326");
 
 Position position = build.createPosition( 0.0, 0.0 );

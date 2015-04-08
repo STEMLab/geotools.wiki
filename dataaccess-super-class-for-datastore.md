@@ -14,7 +14,7 @@ Tracker:
 <http://jira.codehaus.org/browse/GEOT-1701>
 Tagline:
 
-![(green star)](images/icons/emoticons/star_green.png) introduce `org.opengis.geoapi.Feature`
+:green_heart: introduce `org.opengis.geoapi.Feature`
 
 
 This page represents the **current** plan; for discussion please check the tracker link above.
@@ -47,9 +47,9 @@ for a summary.
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) 0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#DataAccesssuperclassforDataStore-Tasks}
 -----
@@ -59,30 +59,30 @@ Tasks {#DataAccesssuperclassforDataStore-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Introduce DataAccess level classes
-2.  ![(tick)](images/icons/emoticons/check.png) Allow DataStore level classes to extend; patching up
+1.  :white_check_mark: Introduce DataAccess level classes
+2.  :white_check_mark: Allow DataStore level classes to extend; patching up
     implementations as needed
-3.  ![(tick)](images/icons/emoticons/check.png) Update and test GeoServer
-4.  ![(tick)](images/icons/emoticons/check.png) Update and test uDig (and axios community edit
+3.  :white_check_mark: Update and test GeoServer
+4.  :white_check_mark: Update and test uDig (and axios community edit
     tools)
-5.  ![(tick)](images/icons/emoticons/check.png) Update the user guide
+5.  :white_check_mark: Update the user guide
 
 API Changes {#DataAccesssuperclassforDataStore-APIChanges}
 ===========
@@ -96,7 +96,7 @@ BEFORE {#DataAccesssuperclassforDataStore-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** @since 2.0 */
 interface DataStore{
    void createSchema(SimpleFeatureType featureType);
@@ -113,7 +113,7 @@ AFTER {#DataAccesssuperclassforDataStore-AFTER}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** @since 2.5 */
 interface DataAccess<T extends FeatureType, F extends Feature>{
     List<Name> getNames();
@@ -141,7 +141,7 @@ BEFORE {#DataAccesssuperclassforDataStore-BEFORE.1}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** @since 2.0 */
 public interface FeatureSource {
    FeatureCollection getFeatures(Query query);
@@ -157,7 +157,7 @@ AFTER {#DataAccesssuperclassforDataStore-AFTER.1}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** @since 2.0 */
 public interface FeatureSource<T extends FeatureType, F extends Feature> {
    FeatureCollection<T,F> getFeatures(Query query);

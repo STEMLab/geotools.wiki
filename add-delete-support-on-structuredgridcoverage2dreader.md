@@ -96,13 +96,13 @@ Status {#AdddeletesupportonStructuredGridCoverage2DReader-Status}
 
 Voting has started:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton): +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
+-   [Christian Mueller](https://github.com/mcrmcr)
+-   [Ian Turton](https://github.com/ianturton): +1
+-   [Justin Deoliveira](https://github.com/jdeolive)
+-   [Jody Garnett](https://github.com/jodygarnett)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#AdddeletesupportonStructuredGridCoverage2DReader-Tasks}
 =====
@@ -115,26 +115,26 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER ![(tick)](images/icons/emoticons/check.png)
-2.  Remove deprecated code from GeoTools project ![(tick)](images/icons/emoticons/check.png)
-3.  Implement it on imageMosaic and test it against H2 ![(tick)](images/icons/emoticons/check.png)
+1.  API changed based on BEFORE / AFTER :white_check_mark:
+2.  Remove deprecated code from GeoTools project :white_check_mark:
+3.  Implement it on imageMosaic and test it against H2 :white_check_mark:
 4.  Update the user guide
 
 API Changes {#AdddeletesupportonStructuredGridCoverage2DReader-APIChanges}
@@ -147,7 +147,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     ...
     boolean removeCoverage(String coverageName) throws IOException, UnsupportedOperationException;
@@ -161,7 +161,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     ...
     /**
@@ -192,7 +192,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FileSetManager {
     /** 
      * Add a file to the file set manager 
@@ -220,7 +220,7 @@ Usage Examples {#AdddeletesupportonStructuredGridCoverage2DReader-UsageExamples}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
     final File file = new File("/data/mosaic");
     StructuredGridCoverage2DReader reader = new ImageMosaicReader(file);
             

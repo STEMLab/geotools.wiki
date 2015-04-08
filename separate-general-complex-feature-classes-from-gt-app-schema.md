@@ -82,11 +82,11 @@ This proposal is currently being voted on:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#Separategeneralcomplexfeatureclassesfromgt-app-schema-Tasks}
 =====
@@ -99,28 +99,28 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) NC: move/copy all the classes (specified above) into
+1.  :white_check_mark: NC: move/copy all the classes (specified above) into
     new module 'gt-complex'
-2.  ![(tick)](images/icons/emoticons/check.png) NC: refactor app-schema to use the gt-complex module
+2.  :white_check_mark: NC: refactor app-schema to use the gt-complex module
     and the new featuretyperegistry
-3.  ![(tick)](images/icons/emoticons/check.png) NC: Pull request
+3.  :white_check_mark: NC: Pull request
     for [GEOT-4344](http://jira.codehaus.org/browse/GEOT-4344) \
     -   <https://github.com/geotools/geotools/pull/88> complex model refactoring
 

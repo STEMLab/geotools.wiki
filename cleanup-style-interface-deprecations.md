@@ -6,7 +6,7 @@ A previous withdrawn proposal introduced geoapi symbology encoding 1.1 interface
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tagline:
 
@@ -89,8 +89,8 @@ This proposal has received the following votes:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Community support:
 
@@ -104,30 +104,30 @@ Tasks {#CleanupStyleInterfaceDeprecations-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Restore Setter methods for 2.5.x; and prepair patch
-2.  ![(tick)](images/icons/emoticons/check.png) Apply patch to 2.6.x; and proceed with extending any
+1.  :white_check_mark: Restore Setter methods for 2.5.x; and prepair patch
+2.  :white_check_mark: Apply patch to 2.6.x; and proceed with extending any
     geoapi classes required (this is a formal review of the geoapi interfaces so some changes to the
     interfaces will be requried - some of the visit method for example are inconsistent)
-3.  ![(tick)](images/icons/emoticons/check.png) Go over StyleFactory from geoapi and make sure it is
+3.  :white_check_mark: Go over StyleFactory from geoapi and make sure it is
     complete; it is complete when it can completely copy an existing style using a StyleVisitor
-4.  ![(tick)](images/icons/emoticons/check.png) With 2.6.x cleaned up the documentation examples can
+4.  :white_check_mark: With 2.6.x cleaned up the documentation examples can
     be updated; the documentation examples are stored in demo
 
 Unexpected developments:
@@ -150,7 +150,7 @@ deprecated.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface ContrastEnhancement {
     @Deprecated // to be replaced by ContrastMethod in 2.6
     public void setType(Expression type);
@@ -176,7 +176,7 @@ replacement is not ready (getType in this example).
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement{
     public void setType(Literal type);
     /**
@@ -212,7 +212,7 @@ Any honest mistakes (like getType and setType) remain deprecated.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement{
     /**
      * Contrast method used to enhance this channel.

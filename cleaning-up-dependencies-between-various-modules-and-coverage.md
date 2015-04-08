@@ -7,7 +7,7 @@ unused code floating aroundl
 
 Contact:
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
 Tracker:
 
@@ -115,19 +115,19 @@ Tasks {#Cleaningupdependenciesbetweenvariousmodulesandcoverage-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -141,13 +141,13 @@ Milestone 1
 
 Move to Coverage Module
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
 Identify candidate coverage & test cases
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
  
 
@@ -177,15 +177,15 @@ Milestone 2
 
 Move to Render Module
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
 Identify candidate coverage & test cases
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
-[Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+[Simone Giannecchini](https://github.com/simboss)
 
 consult with module maintainer
 

@@ -52,9 +52,9 @@ Voting results:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#SwitchfromJSR-108toJSR-275forUnits-Tasks}
 =====
@@ -67,19 +67,19 @@ has enough paid or volunteer time lined up to be a success.
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -104,7 +104,7 @@ BEFORE {#SwitchfromJSR-108toJSR-275forUnits-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import javax.units.SI;
 import javax.units.NonSI;
 import javax.units.Unit;
@@ -123,7 +123,7 @@ AFTER {#SwitchfromJSR-108toJSR-275forUnits-AFTER}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import javax.measure.unit.SI;
 import javax.measure.unit.NonSI;
 import javax.measure.unit.Unit;

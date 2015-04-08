@@ -51,7 +51,7 @@ method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    /**
     * Returns the store capabilities
     */
@@ -64,7 +64,7 @@ where DataCapabilities is defined as:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class DataCapabilities {
    // omitted fields
 
@@ -101,12 +101,12 @@ Voting has started:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#DatastoreCapabilitiesAPI-Tasks}
 -----
@@ -119,19 +119,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -153,7 +153,7 @@ This is some bits of code trying to create a schema and then trying to insert so
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    SimpleFeatureType ft = ...;
    DataStore ds = ...;
    try {
@@ -188,7 +188,7 @@ By quering the capabilities it's possible to know in advance what can be done wi
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    DataStore ds = ...;
    DataCapabilities caps = ds.getCapabilities();
    if(!caps.supportsCreateSchema()) {

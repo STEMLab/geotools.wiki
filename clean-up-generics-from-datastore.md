@@ -71,7 +71,7 @@ geotools now looks like this:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 String typeName = newDataStore.getTypeNames()[0];
    FeatureSource<SimpleFeatureType,SimpleFeature> featureSource =
         (<SimpleFeatureType,SimpleFeature>) newDataStore.getFeatureSource(typeName);
@@ -100,7 +100,7 @@ FeatureSource and use type narrowing rather then generics:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface DataAccess {
   ...
   Source getFeatureSource(Name)
@@ -119,7 +119,7 @@ approach still needs to be used.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface DataAccess<T,F> {
   ...
   FeatureSource<T,F> getFeatureSource(Name)
@@ -164,7 +164,7 @@ The approach is the same:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface DataAccess<T,F> {
   ...
   FeatureSource<T,F> getFeatureSource(Name)
@@ -212,12 +212,12 @@ Voting has started:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0 (concerned about schedule)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#CleanupGenericsfromDataStore-Tasks}
 -----
@@ -227,24 +227,24 @@ Tasks {#CleanupGenericsfromDataStore-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Introduce SimpleFeatureSource,
+1.  :white_check_mark: Introduce SimpleFeatureSource,
     SimpleFeatureCollection, SimpleFeatureIterator to trunk
     -   SimpleFeatureStore may wish to have modifyFeature methods that take a String rather then
         AttributeDescriptor or Name

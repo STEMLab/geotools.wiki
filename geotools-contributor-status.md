@@ -1,7 +1,7 @@
 
 The following people have indicated via email if they will
-![(tick)](images/icons/emoticons/check.png) sign, or ![(error)](images/icons/emoticons/error.png)
-cannot sign (or were late), ![(warning)](images/icons/emoticons/warning.png) need more information
+:white_check_mark: sign, or :no_entry:
+cannot sign (or were late), :warning: need more information
 or are waiting for permission:
 
 If two ids are given the second one refers to the osgeo user id.
@@ -9,145 +9,145 @@ If two ids are given the second one refers to the osgeo user id.
 SVN {#GeoToolsContributorStatus-SVN}
 ---
 
-![(error)](images/icons/emoticons/error.png) Arbonaut
+:no_entry: Arbonaut
 
--   ![(error)](images/icons/emoticons/error.png) Vitali Datchkov (vitalus)
+-   :no_entry: Vitali Datchkov (vitalus)
 
-![(tick)](images/icons/emoticons/check.png) Axios: cre of Miguel Angel
+:white_check_mark: Axios: cre of Miguel Angel
 
--   ![(tick)](images/icons/emoticons/check.png) Mauricio Pazo (mauricio.pazo)
+-   :white_check_mark: Mauricio Pazo (mauricio.pazo)
 
-![(tick)](images/icons/emoticons/check.png) CSIRO:
+:white_check_mark: CSIRO:
 
--   ![(tick)](images/icons/emoticons/check.png) Rob Atkinson (robatkinson), work formally done at
+-   :white_check_mark: Rob Atkinson (robatkinson), work formally done at
     Social Change Online was written for the public domain
--   ![(tick)](images/icons/emoticons/check.png) Ben Caradoc Davies (bencaradocdavies)
+-   :white_check_mark: Ben Caradoc Davies (bencaradocdavies)
 
-![(tick)](images/icons/emoticons/check.png) Geomatys
+:white_check_mark: Geomatys
 
--   ![(tick)](images/icons/emoticons/check.png) Martin Desruisseaux (desruisseaux)
--   ![(tick)](images/icons/emoticons/check.png) Adrian Custer (acuster)
--   ![(tick)](images/icons/emoticons/check.png) Cedric Briançon (cedricbr)
--   ![(tick)](images/icons/emoticons/check.png) Johann Sorel (johann.sorel)
+-   :white_check_mark: Martin Desruisseaux (desruisseaux)
+-   :white_check_mark: Adrian Custer (acuster)
+-   :white_check_mark: Cedric Briançon (cedricbr)
+-   :white_check_mark: Johann Sorel (johann.sorel)
 
-![(tick)](images/icons/emoticons/check.png) Geosolutions care of Simone?
+:white_check_mark: Geosolutions care of Simone?
 
--   ![(tick)](images/icons/emoticons/check.png) Simone Giannecchini (simboss)
--   ![(tick)](images/icons/emoticons/check.png) Alessio Fabiani (afabiani)
--   ![(tick)](images/icons/emoticons/check.png) Daniele Romagnoli (danieler)
+-   :white_check_mark: Simone Giannecchini (simboss)
+-   :white_check_mark: Alessio Fabiani (afabiani)
+-   :white_check_mark: Daniele Romagnoli (danieler)
 
-![(error)](images/icons/emoticons/error.png) Google
+:no_entry: Google
 
--   ![(error)](images/icons/emoticons/error.png) James Macgill (jmacgill) - work previously done not
+-   :no_entry: James Macgill (jmacgill) - work previously done not
     covered
--   ![(error)](images/icons/emoticons/error.png) Mark Risney (mrisney) - work previously done at
+-   :no_entry: Mark Risney (mrisney) - work previously done at
     Oracle not covered
 
-![(warning)](images/icons/emoticons/warning.png) IBM - generally contributes to open source but
+:warning: IBM - generally contributes to open source but
 retrains copywrite
 
--   ![(warning)](images/icons/emoticons/warning.png) David Adler (dadler) - IBM owns (c) has
+-   :warning: David Adler (dadler) - IBM owns (c) has
     forwarded document to legal department
 
-![(tick)](images/icons/emoticons/check.png) Institut für Technologie in den Tropen
+:white_check_mark: Institut für Technologie in den Tropen
 
--   ![(tick)](images/icons/emoticons/check.png) Jackson Roehrig (jroehrig) - reportedly away
+-   :white_check_mark: Jackson Roehrig (jroehrig) - reportedly away
     travelling
--   ![(tick)](images/icons/emoticons/check.png) Sanjay Jena (sanjayjena) - needs to contact Dr.
+-   :white_check_mark: Sanjay Jena (sanjayjena) - needs to contact Dr.
     Jackson above, assumes it is okay
 
-![(warning)](images/icons/emoticons/warning.png) IVU Traffic Technologies AG - pending review?
+:warning: IVU Traffic Technologies AG - pending review?
 
--   ![(warning)](images/icons/emoticons/warning.png) Tim Englich (tim.englich) - will need to wait
+-   :warning: Tim Englich (tim.englich) - will need to wait
     for his chief to approve
 
 Leica Geosystems:
 
--   ![(warning)](images/icons/emoticons/warning.png) Jeff Yutzler (jyutzler) for work done while at
+-   :warning: Jeff Yutzler (jyutzler) for work done while at
     Ionic - needs more time as Ionic has been purchased by Leica Geosystems
 
-![(tick)](images/icons/emoticons/check.png) Lisasoft: signed by Cameron Shorter
+:white_check_mark: Lisasoft: signed by Cameron Shorter
 
--   ![(tick)](images/icons/emoticons/check.png) Jody Garnett (jgarnett|jive)
--   ![(error)](images/icons/emoticons/error.png) Stefan Hansen (shansen) - will check with Cameron.
--   ![(tick)](images/icons/emoticons/check.png) Mark Leslie (mleslie)
--   ![(tick)](images/icons/emoticons/check.png) Cameron Shorter (camerons)
+-   :white_check_mark: Jody Garnett (jgarnett|jive)
+-   :no_entry: Stefan Hansen (shansen) - will check with Cameron.
+-   :white_check_mark: Mark Leslie (mleslie)
+-   :white_check_mark: Cameron Shorter (camerons)
 
-![(warning)](images/icons/emoticons/warning.png) MassGIS: Saul has asked for some more time for his
+:warning: MassGIS: Saul has asked for some more time for his
 employer to review
 
--   ![(tick)](images/icons/emoticons/check.png) Saul Farber (saul.farber)
+-   :white_check_mark: Saul Farber (saul.farber)
 
-![(tick)](images/icons/emoticons/check.png) Open Planning Project care of Chris Holmes
+:white_check_mark: Open Planning Project care of Chris Holmes
 
--   ![(tick)](images/icons/emoticons/check.png) Andrea Aaime (aaime)
--   ![(tick)](images/icons/emoticons/check.png) Chris Holmes (cholmes)
--   ![(tick)](images/icons/emoticons/check.png) Gabriel Roldan (groldan)
--   ![(tick)](images/icons/emoticons/check.png) Justin Deolivera (jdeolive)
+-   :white_check_mark: Andrea Aaime (aaime)
+-   :white_check_mark: Chris Holmes (cholmes)
+-   :white_check_mark: Gabriel Roldan (groldan)
+-   :white_check_mark: Justin Deolivera (jdeolive)
 
-![(tick)](images/icons/emoticons/check.png) Penn State: care of Ian Turton
+:white_check_mark: Penn State: care of Ian Turton
 
--   ![(error)](images/icons/emoticons/error.png) Garry Shepard (shepshep), covered as part of Penn
+-   :no_entry: Garry Shepard (shepshep), covered as part of Penn
     State?
--   ![(tick)](images/icons/emoticons/check.png) Ian Turton (ianturton)
--   ![(tick)](images/icons/emoticons/check.png) Jamison Conley (jfc173)
+-   :white_check_mark: Ian Turton (ianturton)
+-   :white_check_mark: Jamison Conley (jfc173)
 
-![(tick)](images/icons/emoticons/check.png) Refractions Research care of Jeff Lounsbury
+:white_check_mark: Refractions Research care of Jeff Lounsbury
 
--   ![(tick)](images/icons/emoticons/check.png) Amr Alam (aalam)
--   ![(tick)](images/icons/emoticons/check.png) Graham Davis (gdavis)
+-   :white_check_mark: Amr Alam (aalam)
+-   :white_check_mark: Graham Davis (gdavis)
 
-![(tick)](images/icons/emoticons/check.png) Camptocamp care of Jesse Eichar
+:white_check_mark: Camptocamp care of Jesse Eichar
 
--   ![(tick)](images/icons/emoticons/check.png) Jesse Eichar
+-   :white_check_mark: Jesse Eichar
 
-![(error)](images/icons/emoticons/error.png) US Forest Service - cannot legally sign all work
+:no_entry: US Forest Service - cannot legally sign all work
 belongs in the public domain
 
--   ![(warning)](images/icons/emoticons/warning.png) Bryce Nordgren (bnordgren) - see above, acuster
+-   :warning: Bryce Nordgren (bnordgren) - see above, acuster
     was going to talk to him?
 
 Members at Large:
 
--   ![(error)](images/icons/emoticons/error.png) ckl - email address needed
--   ![(error)](images/icons/emoticons/error.png) seangeo - email address needed
--   ![(error)](images/icons/emoticons/error.png) jjray - email address needed
--   ![(error)](images/icons/emoticons/error.png) dledmonds - email address needed
--   ![(error)](images/icons/emoticons/error.png) Ian Schneider (ianschneider) - email address failed
--   ![(tick)](images/icons/emoticons/check.png) Richard Gould (rgould), previous work covered by
+-   :no_entry: ckl - email address needed
+-   :no_entry: seangeo - email address needed
+-   :no_entry: jjray - email address needed
+-   :no_entry: dledmonds - email address needed
+-   :no_entry: Ian Schneider (ianschneider) - email address failed
+-   :white_check_mark: Richard Gould (rgould), previous work covered by
     Refractions
--   ![(tick)](images/icons/emoticons/check.png) Brent Owens (bowens), previous work covered by
+-   :white_check_mark: Brent Owens (bowens), previous work covered by
     Refractions / Open Planning Project
--   ![(error)](images/icons/emoticons/error.png) David Zwiers (dzwiers), previous work covered by
+-   :no_entry: David Zwiers (dzwiers), previous work covered by
     Refractions. "As previously stated I have no intention of granting copyright; this should be a
     non-issue as the code/contributions are currently licensed as LGPL."
--   ![(tick)](images/icons/emoticons/check.png) Paul Ramsey (pramsey), previous work covered by
+-   :white_check_mark: Paul Ramsey (pramsey), previous work covered by
     Refractions
--   ![(error)](images/icons/emoticons/error.png) Debasish Sahu (debasishs) - email address failed
--   ![(error)](images/icons/emoticons/error.png) jakefear - email address needed
--   ![(error)](images/icons/emoticons/error.png) knutejoh - email address needed
--   ![(error)](images/icons/emoticons/error.png) crotwell - email address needed
--   ![(error)](images/icons/emoticons/error.png) tnolli - email address needed
--   ![(error)](images/icons/emoticons/error.png) jmeagher - email address needed
--   ![(error)](images/icons/emoticons/error.png) proshun - email address needed
--   ![(tick)](images/icons/emoticons/check.png) Pati Tozer (ptozer), previous work covered by
+-   :no_entry: Debasish Sahu (debasishs) - email address failed
+-   :no_entry: jakefear - email address needed
+-   :no_entry: knutejoh - email address needed
+-   :no_entry: crotwell - email address needed
+-   :no_entry: tnolli - email address needed
+-   :no_entry: jmeagher - email address needed
+-   :no_entry: proshun - email address needed
+-   :white_check_mark: Pati Tozer (ptozer), previous work covered by
     Refractions
--   ![(error)](images/icons/emoticons/error.png) lpercich - email address needed
--   ![(error)](images/icons/emoticons/error.png) prizzi - email address needed
--   ![(tick)](images/icons/emoticons/check.png) Cory Horner (chorner), previous work covered by
+-   :no_entry: lpercich - email address needed
+-   :no_entry: prizzi - email address needed
+-   :white_check_mark: Cory Horner (chorner), previous work covered by
     Refractions Research
--   ![(error)](images/icons/emoticons/error.png) gaoang - email address needed
--   ![(error)](images/icons/emoticons/error.png) Dap - email contact needed
--   ![(error)](images/icons/emoticons/error.png) vmpazos - email contact needed
--   ![(error)](images/icons/emoticons/error.png) eauvinet - email contact needed
--   ![(error)](images/icons/emoticons/error.png) lilirui26 - email contact needed
--   ![(error)](images/icons/emoticons/error.png) chrisr - email contact needed
--   ![(tick)](images/icons/emoticons/check.png) Jan Jezek (jezekjan)
--   ![(tick)](images/icons/emoticons/check.png) Hans Haggstrom (zzorn)
--   ![(error)](images/icons/emoticons/error.png) czerwonka - email contact needed
--   ![(tick)](images/icons/emoticons/check.png) Bolla Péter (buci)
+-   :no_entry: gaoang - email address needed
+-   :no_entry: Dap - email contact needed
+-   :no_entry: vmpazos - email contact needed
+-   :no_entry: eauvinet - email contact needed
+-   :no_entry: lilirui26 - email contact needed
+-   :no_entry: chrisr - email contact needed
+-   :white_check_mark: Jan Jezek (jezekjan)
+-   :white_check_mark: Hans Haggstrom (zzorn)
+-   :no_entry: czerwonka - email contact needed
+-   :white_check_mark: Bolla Péter (buci)
 -   Christian Mueller (christian.mueller)
--   ![(error)](images/icons/emoticons/error.png) dblasby - cannot sign for himself, expects to be
+-   :no_entry: dblasby - cannot sign for himself, expects to be
     covered by Open Planning Project
 
 CVS {#GeoToolsContributorStatus-CVS}
@@ -155,36 +155,36 @@ CVS {#GeoToolsContributorStatus-CVS}
 
 From Source Forge: bulk email sent out ...
 
--   ![(error)](images/icons/emoticons/error.png) Alexandre Djioev (adjioev) - SF email bounced
+-   :no_entry: Alexandre Djioev (adjioev) - SF email bounced
 -   Andrew Hallam (ahallam)
--   ![(error)](images/icons/emoticons/error.png) Alistair Walder (alistair) - SF email bounced
--   ![(error)](images/icons/emoticons/error.png) Andy Turner (andyt) - SF email bounced
--   ![(error)](images/icons/emoticons/error.png) Michael Becke (becke)
--   ![(error)](images/icons/emoticons/error.png) Cruisecontrol User (ccuser) - all take and no give
--   ![(error)](images/icons/emoticons/error.png) Christiaan ten Klooster (ctenklooster)
--   ![(error)](images/icons/emoticons/error.png) Erik Engstrom (eman) - SF email address failed as
+-   :no_entry: Alistair Walder (alistair) - SF email bounced
+-   :no_entry: Andy Turner (andyt) - SF email bounced
+-   :no_entry: Michael Becke (becke)
+-   :no_entry: Cruisecontrol User (ccuser) - all take and no give
+-   :no_entry: Christiaan ten Klooster (ctenklooster)
+-   :no_entry: Erik Engstrom (eman) - SF email address failed as
     spam (from erik.engstrom at dot.state.mn.us)
--   ![(error)](images/icons/emoticons/error.png) John Fereira (fereira)
--   ![(error)](images/icons/emoticons/error.png) Jeff Turner (jeff\_turner)
--   ![(error)](images/icons/emoticons/error.png) Juliet L (jluiz) - SF email address failed with
+-   :no_entry: John Fereira (fereira)
+-   :no_entry: Jeff Turner (jeff\_turner)
+-   :no_entry: Juliet L (jluiz) - SF email address failed with
     (error from jluiz at echoworx.com)
--   ![(error)](images/icons/emoticons/error.png) Karen Eliot (karen\_eliot)
--   ![(error)](images/icons/emoticons/error.png) Artur Hefczyc (kobit)
--   ![(error)](images/icons/emoticons/error.png) M Faulise (lefty2shoes)
--   ![(tick)](images/icons/emoticons/check.png) Liu Zehua (liuzh)
--   ![(error)](images/icons/emoticons/error.png) Linda Oxnard (loxnard)
--   ![(error)](images/icons/emoticons/error.png) Nigel Davis (ndavis)
--   ![(error)](images/icons/emoticons/error.png) Nathan G. Freier (nfreier)
--   ![(error)](images/icons/emoticons/error.png) Oliver Duke-Williams (oliverdw)
--   ![(error)](images/icons/emoticons/error.png) Ray Gallagher (omyar)
--   ![(error)](images/icons/emoticons/error.png) Peter Paul Catalasan (pcatalasan)
--   ![(error)](images/icons/emoticons/error.png) Steven Citron-Pousty (poobear) - SF email bounced
--   ![(error)](images/icons/emoticons/error.png) Rob Hranac (robhranac) - covered by Open Planning
+-   :no_entry: Karen Eliot (karen\_eliot)
+-   :no_entry: Artur Hefczyc (kobit)
+-   :no_entry: M Faulise (lefty2shoes)
+-   :white_check_mark: Liu Zehua (liuzh)
+-   :no_entry: Linda Oxnard (loxnard)
+-   :no_entry: Nigel Davis (ndavis)
+-   :no_entry: Nathan G. Freier (nfreier)
+-   :no_entry: Oliver Duke-Williams (oliverdw)
+-   :no_entry: Ray Gallagher (omyar)
+-   :no_entry: Peter Paul Catalasan (pcatalasan)
+-   :no_entry: Steven Citron-Pousty (poobear) - SF email bounced
+-   :no_entry: Rob Hranac (robhranac) - covered by Open Planning
     Project
--   ![(error)](images/icons/emoticons/error.png) Frank Warmerdam (warmerda) - cannot remember what
+-   :no_entry: Frank Warmerdam (warmerda) - cannot remember what
     he did; records show ant build.xml files
--   ![(error)](images/icons/emoticons/error.png) William Stockhausen (wtstockhausen)
--   ![(error)](images/icons/emoticons/error.png) Roh Gyeong-Min (zensource) - email appears to have
+-   :no_entry: William Stockhausen (wtstockhausen)
+-   :no_entry: Roh Gyeong-Min (zensource) - email appears to have
     bounced; trail ends with sundosoft.com spam bot hating me
 
 

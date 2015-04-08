@@ -61,7 +61,7 @@ And reorganized in svn as follows:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 trunk/
   docs/
     devel/
@@ -102,12 +102,12 @@ Voting:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1 (current OSGeo representative)
+-   [Jody Garnett](https://github.com/jodygarnett) +1 (current OSGeo representative)
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#SphinxDocumentationProcess-Tasks}
 -----
@@ -117,29 +117,29 @@ Tasks {#SphinxDocumentationProcess-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  Reorganize docs in svn ![(tick)](images/icons/emoticons/check.png)
-2.  Add doc generation to maven build ![(tick)](images/icons/emoticons/check.png)
-3.  Update assembly to produce doc artifacts ![(tick)](images/icons/emoticons/check.png)
-4.  Add doc build to build server ![(tick)](images/icons/emoticons/check.png)
-5.  Modify doc build to push out new website on updates![(tick)](images/icons/emoticons/check.png)
-6.  Port wiki content ![(tick)](images/icons/emoticons/check.png)
+1.  Reorganize docs in svn :white_check_mark:
+2.  Add doc generation to maven build :white_check_mark:
+3.  Update assembly to produce doc artifacts :white_check_mark:
+4.  Add doc build to build server :white_check_mark:
+5.  Modify doc build to push out new website on updates:white_check_mark:
+6.  Port wiki content :white_check_mark:
 
 API Changes {#SphinxDocumentationProcess-APIChanges}
 -----------

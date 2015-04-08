@@ -6,7 +6,7 @@ OSGeo graduation
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive) [Adrian
+[Jody Garnett](https://github.com/jodygarnett) [Adrian
 Custer](http://docs.codehaus.org/display/~acuster)
 
 Tagline:
@@ -77,7 +77,7 @@ The board has met and approved a letter for us to sign:
 -   [GtCopyright](attachments/9765352/53903362.pdf)
 
 GeoTools IRC Meeting of January 21, 2008 accepted this document and made the decision to go ahead.
-After email discussion, [Jody Garnett](http://docs.codehaus.org/display/~jive) made the decision to
+After email discussion, [Jody Garnett](https://github.com/jodygarnett) made the decision to
 require new contributors to sign this document prior to handing out svn access.
 
 2007 {#GraduatefromOSGeo-2007}
@@ -131,9 +131,9 @@ following:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Community support:
 
@@ -149,7 +149,7 @@ decision has been to go forward with the OSGeo agreement.
 Left unresolved during this meeting was the question of whether to force future contributors to sign
 the agreement or not, with several people suggesting that would be a good idea.
 
-After email discussion, [Jody Garnett](http://docs.codehaus.org/display/~jive) went ahead with the
+After email discussion, [Jody Garnett](https://github.com/jodygarnett) went ahead with the
 assumption; we are no longer accepting new contributors until the sign and send in the contributors
 agreement. [Adrian Custer](http://docs.codehaus.org/display/~acuster) was kind enough to update the
 developers guide
@@ -162,19 +162,19 @@ Tasks {#GraduatefromOSGeo-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -182,26 +182,26 @@ volunteer needed
 Get a Contributors Agreement and Sign it {#GraduatefromOSGeo-GetaContributorsAgreementandSignit}
 ----------------------------------------
 
-1.  ![(tick)](images/icons/emoticons/check.png) acuster: Attend November 2nd [OSGeo Board
+1.  :white_check_mark: acuster: Attend November 2nd [OSGeo Board
     Meeting](http://wiki.osgeo.org/index.php/Thirtieth_Board_Meeting), ask board for a direction
     they are comfortable with.
-2.  ![(tick)](images/icons/emoticons/check.png) osgeo: Review and Approve the contributors agreement
+2.  :white_check_mark: osgeo: Review and Approve the contributors agreement
     <http://wiki.osgeo.org/index.php/Thirty_Second_Board_Meeting>
-3.  ![(tick)](images/icons/emoticons/check.png) acuster: Confirm direction with geotools community
+3.  :white_check_mark: acuster: Confirm direction with geotools community
     [Proposal to assign our copyright to
     OSGeo](Proposal-to-assign-our-copyright-to-OSGeo), with attach sample contributor
     agreement.
-4.  ![(tick)](images/icons/emoticons/check.png) jgarnett: write up a letter to send to code
+4.  :white_check_mark: jgarnett: write up a letter to send to code
     contributors
     -   [GtCopyright](attachments/9765352/53903362.pdf)
 
-5.  ![(tick)](images/icons/emoticons/check.png) Obtain contact information by:
+5.  :white_check_mark: Obtain contact information by:
     -   svn access list, and CIA (<http://cia.vc/stats/project/geotools>)
     -   cvs access list at source forge, and OHLOH (<http://www.ohloh.net/projects/3405>)
 
-6.  ![(tick)](images/icons/emoticons/check.png) Code contributors: signs documents and sends them as
+6.  :white_check_mark: Code contributors: signs documents and sends them as
     a FAX to OSGeo central
-7.  ![(tick)](images/icons/emoticons/check.png) Shut off svn access for members who have not signed
+7.  :white_check_mark: Shut off svn access for members who have not signed
     by end of March
     -   Access list available here: [GeoTools Contributor
         Status](GeoTools-Contributor-Status)
@@ -254,7 +254,7 @@ Normal Headers are a mix of boiler plate, initial (c) holders and some license i
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    GeoTools - OpenSource mapping toolkit
  *    http://geotools.org
@@ -280,7 +280,7 @@ package org.geotools.catalog;
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    GeoTools - The Open Source Java GIS Toolkit
  *    http://geotools.org
@@ -317,7 +317,7 @@ Empty Headers are something that was probably just added to the library
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.demo.example;
 ```
 
@@ -327,7 +327,7 @@ package org.geotools.demo.example;
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    GeoTools - The Open Source Java GIS Toolkit
  *    http://geotools.org
@@ -376,7 +376,7 @@ it from the pom.xml build.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    Geotools2 - OpenSource mapping toolkit
  *    http://geotools.org
@@ -426,7 +426,7 @@ it from the pom.xml build.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /*
  *    GeoTools - The Open Source Java GIS Toolkit
  *    http://geotools.org

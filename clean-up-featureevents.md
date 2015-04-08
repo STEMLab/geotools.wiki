@@ -122,9 +122,9 @@ Voting is open:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
@@ -152,32 +152,32 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Deprecate CollectionListener / CollectionEvent -
+1.  :white_check_mark: Deprecate CollectionListener / CollectionEvent -
     asking people to listen to the FeatureSource instead
-2.  ![(tick)](images/icons/emoticons/check.png) Introduce RefernecedEnvelope.EVERYTHING
-3.  ![(tick)](images/icons/emoticons/check.png) Add Filter to FeatureEvent
-4.  ![(tick)](images/icons/emoticons/check.png) Add Filter and Bounds "building" methods to
+2.  :white_check_mark: Introduce RefernecedEnvelope.EVERYTHING
+3.  :white_check_mark: Add Filter to FeatureEvent
+4.  :white_check_mark: Add Filter and Bounds "building" methods to
     FeatureEvent( update: Implemented as BatchFeatureEvent)
-5.  ![(tick)](images/icons/emoticons/check.png) Update the DataStore Tutorial section on
+5.  :white_check_mark: Update the DataStore Tutorial section on
     FeatureEvents based on the ArcSDE experience
-6.  ![(warning)](images/icons/emoticons/warning.png) Provide an example of using a listening with
+6.  :warning: Provide an example of using a listening with
     FeatureEvents in the user guide
 
 API Changes {#CleanupFeatureEvents-APIChanges}
@@ -189,7 +189,7 @@ API Changes {#CleanupFeatureEvents-APIChanges}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ReferencedEnvelope {
     ....
 }
@@ -206,7 +206,7 @@ Deprecate code that is orphaned (maybe done in GeoTools 2.4?):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureCollection {
     /**
      * @deprecated Please use FeatureSource.addFeatureListener
@@ -226,7 +226,7 @@ Expand ReferencedEnvelope to include the definition of everything:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ReferencedEnvelope {
      static final RefernecedEnvelope EVERYTHING = new RefernecedEnvelope(){
           ... over ride methods as needed this is an infinite envelope of any CRS ...
@@ -241,7 +241,7 @@ a good change notification:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureEvent {     
      int FEATURES_ADDED = 1;
      int ADDED = 1;
@@ -287,7 +287,7 @@ as a change event with no known bounds.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class BatchFeatureEvent {     
      public static in COMMIT = 5;
      public static in ROLLBACK = 6;
@@ -327,7 +327,7 @@ With the following changes to javadocs documenting expected behaviour:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureWriter {
    /**
     * Advance to the next feature - notice no event fired 
@@ -384,7 +384,7 @@ We also need to allow our FeatureIdImpl to be "updated" during the commit:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class FeatureIdImpl implements FeatureId {
     String fid;
     String origionalFid;
@@ -406,7 +406,7 @@ public class FeatureIdImpl implements FeatureId {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
  
 ```
 

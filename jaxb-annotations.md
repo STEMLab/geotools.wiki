@@ -90,7 +90,7 @@ be changed as below:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @Retention(RetentionPolicy.SOURCE)
 ```
 
@@ -119,9 +119,9 @@ Java 5 vs Java 6.
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) (waiting for email vote)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
@@ -135,35 +135,35 @@ Tasks {#JAXBannotations-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 [Cédric Briançon](http://docs.codehaus.org/display/~cedricbr) will be doing the following work:
 
-1.  ![(tick)](images/icons/emoticons/check.png) Add a `build/maven` (or `build/mock`, or other name
+1.  :white_check_mark: Add a `build/maven` (or `build/mock`, or other name
     to be determined) module for allowing Java 5 users to get annotation erased.
-2.  ![(tick)](images/icons/emoticons/check.png) Updated `modules/library/metadata/pom.xml` with Java
+2.  :white_check_mark: Updated `modules/library/metadata/pom.xml` with Java
     5 and Java 6 profiles.
-3.  ![(tick)](images/icons/emoticons/check.png) Add adapters in `org.geotools.resources.jaxb` or
+3.  :white_check_mark: Add adapters in `org.geotools.resources.jaxb` or
     some other package invisible to users.
-4.  ![(tick)](images/icons/emoticons/check.png) Add annotations to the Metadata implementations.
-5.  ![(tick)](images/icons/emoticons/check.png) User document page for the metadata module showing
+4.  :white_check_mark: Add annotations to the Metadata implementations.
+5.  :white_check_mark: User document page for the metadata module showing
     how to generate an XML document.
-6.  ![(tick)](images/icons/emoticons/check.png) User document page for the metadata module showing
+6.  :white_check_mark: User document page for the metadata module showing
     how to parse an XML document
 
 Progression state {#JAXBannotations-Progressionstate}
@@ -186,7 +186,7 @@ BEFORE {#JAXBannotations-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class CitationImpl extends MetadataEntity implements Citation {
 ...
     /**
@@ -214,7 +214,7 @@ AFTER {#JAXBannotations-AFTER}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @XmlType(propOrder={"title", ...})
 @XmlRootElement(name = "CI_Citation")
 public class CitationImpl extends MetadataEntity implements Citation {

@@ -6,7 +6,7 @@ Use of an EPSG Authority implementation in a Java EE environment
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -40,7 +40,7 @@ This proposal was reviewed and accepted:
 
 -   [IRC Meeting - 2 April
     2007](http://docs.codehaus.org/display/GEOTOOLS/2007/04/02/IRC+Meeting+-+2+April+2007)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   martin +1
 -   .... proposal accepted by default w/ two weeks and no negative votes
 
@@ -108,19 +108,19 @@ Tasks {#DataSourceHintforEPSG-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -136,13 +136,13 @@ Milestone 1
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Initial Implementation for oracle-epsg
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Testing and review
 
@@ -154,13 +154,13 @@ Milestone 2
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 test and release
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 update documentation
 
@@ -193,7 +193,7 @@ This change involves the introduction of a new Hint to control the lookup string
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Hints {
 
     /**
@@ -219,7 +219,7 @@ implementations would be connected based on:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public CoordinateReferenceSystem acquireCRS(){
     return CRS.decode( "EPSG:4326", hints );
 }
@@ -241,7 +241,7 @@ classpath.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * Please note hints will need to be used every time.
  */

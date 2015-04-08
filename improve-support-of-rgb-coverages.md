@@ -32,7 +32,7 @@ BEFORE {#ImprovesupportofRGBcoverages-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class GridCoverage2D {
    GridCoverage2D geophysics(boolean);
 }
@@ -45,7 +45,7 @@ AFTER {#ImprovesupportofRGBcoverages-AFTER}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 enum ViewType {
     NATIVE, PACKED, RENDERED, GEOPHYSICS, PHOTOGRAPHIC, SAME
 }

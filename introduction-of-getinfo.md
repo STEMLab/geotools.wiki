@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive), [Johann
+[Jody Garnett](https://github.com/jodygarnett), [Johann
 Sorel](http://docs.codehaus.org/display/~eclesia)
 
 Tracker:
@@ -272,10 +272,10 @@ This proposal has been accepted:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1 with comments (see
     below)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
@@ -290,41 +290,41 @@ Tasks {#IntroductionofgetInfo-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Move catalog stuff out of the way to an
+1.  :white_check_mark: Move catalog stuff out of the way to an
     unsupported/module to prevent confusion
-2.  ![(tick)](images/icons/emoticons/check.png) Add **org.geotools.data.ServiceInfo** and
+2.  :white_check_mark: Add **org.geotools.data.ServiceInfo** and
     **org.geotools.data.ResourceInfo** (remove a few stray getTile methods)
-3.  ![(tick)](images/icons/emoticons/check.png) Add getInfo methods to WFSDataStore for gabriel to
+3.  :white_check_mark: Add getInfo methods to WFSDataStore for gabriel to
     review
-4.  ![(tick)](images/icons/emoticons/check.png) Add getInfo methods to ShapefileDataSTore for Jesse
+4.  :white_check_mark: Add getInfo methods to ShapefileDataSTore for Jesse
     to review
-5.  ![(tick)](images/icons/emoticons/check.png) Add getInfo method to AbstractGridCoverage2DReader
-6.  ![(tick)](images/icons/emoticons/check.png) Add getInfo method to DataStore and stub at the
+5.  :white_check_mark: Add getInfo method to AbstractGridCoverage2DReader
+6.  :white_check_mark: Add getInfo method to DataStore and stub at the
     AbstractDataStore, JDBCDataStore, ContentDataStore, Implement for stand alone implementations
     like ArcSDE
-7.  ![(tick)](images/icons/emoticons/check.png) Take the best of geotools or udig getInfo code as
+7.  :white_check_mark: Take the best of geotools or udig getInfo code as
     the implementation
-8.  ![(tick)](images/icons/emoticons/check.png) Cut over uDig to use this code as the final sanity
+8.  :white_check_mark: Cut over uDig to use this code as the final sanity
     check\
     This was done to communicate WFS GetCapabilities information 
-9.  ![(tick)](images/icons/emoticons/check.png) Provide an example use in the user
+9.  :white_check_mark: Provide an example use in the user
     guide: <http://docs.geotools.org/latest/userguide/library/api/datastore.html>
 
 API Changes {#IntroductionofgetInfo-APIChanges}
@@ -334,7 +334,7 @@ API Changes {#IntroductionofgetInfo-APIChanges}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.catalog;
 interface ServiceInfo {
    ...
@@ -345,7 +345,7 @@ interface ServiceInfo {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.catalog;
 interface GeoResourceInfo {
    ...
@@ -360,7 +360,7 @@ Move ServiceInfo to org.geotools.data.ServiceInfo
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.data;
 interface ServiceInfo {
    String getTitle();
@@ -379,7 +379,7 @@ Move GeoResourceInfo to org.geotools.data.ResourceInfo:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 package org.geotools.data;
 interface ResourceInfo {
   // Dublin Core
@@ -402,7 +402,7 @@ ServiceInfo can be accessed from DataStore:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.data.ServiceInfo;
 interface DataStore {
     ServiceInfo getInfo();
@@ -415,7 +415,7 @@ ResourceInfo can be accessed from FeatureSource:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.data.ResourceInfo;
 interface FeatureSource {
     ResourceInfo getInfo();
@@ -428,7 +428,7 @@ ServiceInfo and ResourceInfo can be accessed from AbstractGridCoverageReader2DRe
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.data.ServiceInfo;
 import org.geotools.data.ResourceInfo;
 interface AbstractGridCoverageReader2DReader{
@@ -443,7 +443,7 @@ ServiceInfo and ResourceInfo can be accessed from WebMapServer:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class WebMapServer extends AbstractOpenWebService {
   ServiceInfo getInfo();
 }

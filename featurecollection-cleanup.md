@@ -6,7 +6,7 @@ FeatureCollection is not a java.util.Collection
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive),[Michael
+[Jody Garnett](https://github.com/jodygarnett),[Michael
 Bedward](http://docs.codehaus.org/display/~mbedward),[Andrea
 Aime](http://docs.codehaus.org/display/~aaime)
 
@@ -116,7 +116,7 @@ populate this feature collection using the add method.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 SimpleFeatureCollection collection = FeatureCollections.newCollection();
 collection.add( feature ); // <-- WILL NOT WORK!
 ```
@@ -128,7 +128,7 @@ implementation returned by newCollection() above).
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 DefaultFeatureCollection collection = new DefaultFeatureCollection();
 collection.add( feature );
 ```
@@ -145,7 +145,7 @@ documented way of avoiding all this streaming nonsense and loading your data int
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 SimpleFeatureCollection collection = DataUtilities.collection( featureCollection );
 ```
 
@@ -170,7 +170,7 @@ The following methods cover the care and feeding of Iterators:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   void close(FeatureIterator<SimpleFeature>)
   Iterator<SimpleFeature> iterator()
   void close(Iterator<SimpleFeature>);
@@ -190,7 +190,7 @@ not fit with the "Prepaired Statement" model of a FeatureCollection.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   // modification of in memory feature collections
   // (recommend using featuresource instead)
   boolean add(SimpleFeature)
@@ -215,7 +215,7 @@ It sounds like this is just an additional method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    AttributeDescriptor getDescriptor();
    FeatureType getSchema();
 ```
@@ -235,7 +235,7 @@ Here is what SimpleFeatureCollection looks like after the change:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature> {
   // feature access - close when done!
   SimpleFeatureIterator features();
@@ -280,7 +280,7 @@ Points raised during discussion:
 -   getDescriptor is technically accurate; however we are used to working with FeatureType
 -   isEmpty() earns its keep; size() == 0 is not a replacement as you need to count the whole set
 -   with that in mind containsAll falls into the same idea; how to prevent a multi pass operation
--   accepts earns its keep for [Jody Garnett](http://docs.codehaus.org/display/~jive),\
+-   accepts earns its keep for [Jody Garnett](https://github.com/jodygarnett),\
     [Andrea Aime](http://docs.codehaus.org/display/~aaime) wants the javadocs cleaned up so it is
     obvious that the feature being visited is a Flyweight (ie the same object with just the values
     changing inside each time)
@@ -288,7 +288,7 @@ Points raised during discussion:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature> {
   SimpleFeatureIterator features();
   String getID();
@@ -323,7 +323,7 @@ Here are the new DataUtilities methods:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 DataUtilities.visit( FeatureCollection, FeatureVisitor, ProgerssListener )
 DataUtilities.bounds( FeatureCollection ) <-- already existed
 DataUtilities.bounds( FeatureIterator ) 
@@ -390,97 +390,97 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#FeatureCollectioncleanup-Tasks}
 -----
 
-1.  ![(tick)](images/icons/emoticons/check.png) JG: Deprecate methods for 8.0 release\
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Deprecate Collection methods
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Deprecate CollectionListener
+1.  :white_check_mark: JG: Deprecate methods for 8.0 release\
+    -   :white_check_mark: FeatureCollection Deprecate Collection methods
+    -   :white_check_mark: FeatureCollection Deprecate CollectionListener
         (and methods)
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Deprecate FeatureCollection
+    -   :white_check_mark: FeatureCollection Deprecate FeatureCollection
         Iterator methods
 
 2.  JG: Changes for 9.0 master\
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Remove Collection methods
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Remove CollectionListener (and
+    -   :white_check_mark: FeatureCollection Remove Collection methods
+    -   :white_check_mark: FeatureCollection Remove CollectionListener (and
         methods)
-    -   ![(tick)](images/icons/emoticons/check.png) FeatureCollection Remove FeatureCollection
+    -   :white_check_mark: FeatureCollection Remove FeatureCollection
         Iterator methods
-    -   ![(tick)](images/icons/emoticons/check.png) Deprecate FeatureCollections factory
+    -   :white_check_mark: Deprecate FeatureCollections factory
 
-3.  Fix support classes (![(warning)](images/icons/emoticons/warning.png) used to mark anything that
+3.  Fix support classes (:warning: used to mark anything that
     did not go smoothly)\
-    -   ![(tick)](images/icons/emoticons/check.png) DataFeatureCollection remains based on
+    -   :white_check_mark: DataFeatureCollection remains based on
         FeatureReader
-    -   ![(tick)](images/icons/emoticons/check.png) AbstractFeatureCollection will remain based on
+    -   :white_check_mark: AbstractFeatureCollection will remain based on
         iteartor()\
         -   ForceCoordinateSystemFeatureResults
         -   MemoryFeatureCollection
         -   ReprojectFeatureResults
         -   TransformFeatureCollection
-    -   ![(tick)](images/icons/emoticons/check.png) BaseFeatureCollection created to be based on
+    -   :white_check_mark: BaseFeatureCollection created to be based on
         features()\
-        -   ![(tick)](images/icons/emoticons/check.png) SubCollection migrated to
+        -   :white_check_mark: SubCollection migrated to
             BaseFeatureCollection
-        -   ![(tick)](images/icons/emoticons/check.png) SortFeatureList migrated to
+        -   :white_check_mark: SortFeatureList migrated to
             BaseFeatureCollection
     -   AdaptorFeatureCollection - base class used by uDig
-    -   ![(tick)](images/icons/emoticons/check.png)ContentFeatureCollection
+    -   :white_check_mark:ContentFeatureCollection
     -   DecoratingSimpleFeatureCollection\
-        -   ![(tick)](images/icons/emoticons/check.png)FilteringSimpleFeatureCollection: migrated to
+        -   :white_check_mark:FilteringSimpleFeatureCollection: migrated to
             FilteringFeatureIterator (from FilteringIterator)
-        -   ![(tick)](images/icons/emoticons/check.png)MaxSimpleFeatureCollection: migrated to
+        -   :white_check_mark:MaxSimpleFeatureCollection: migrated to
             MaxFeaturesSimpleFeatureIterator (from MaxFeaturesIterator)
-        -   ![(tick)](images/icons/emoticons/check.png) ReprojectingFeatureCollection: migrated to
+        -   :white_check_mark: ReprojectingFeatureCollection: migrated to
             ReprojectingFeatureIterator (from ReprojectingIterator)
-        -   ![(tick)](images/icons/emoticons/check.png) ReTypingFeatureCollection: migrated to
+        -   :white_check_mark: ReTypingFeatureCollection: migrated to
             ReTypingFeatureIterator (from ReTypingIterator)
-    -   ![(tick)](images/icons/emoticons/check.png)DefaultFeatureCollection - remains based on
+    -   :white_check_mark:DefaultFeatureCollection - remains based on
         TreeSet\
         -   GMLFeatureCollection: subclass of DefaultFeatureCollection
-        -   ![(tick)](images/icons/emoticons/check.png) MemoryFeatureCollection: copy of
+        -   :white_check_mark: MemoryFeatureCollection: copy of
             DefaultFeatureCollection
-        -   ![(warning)](images/icons/emoticons/warning.png) TreeSetFeatureCollection: copy of
+        -   :warning: TreeSetFeatureCollection: copy of
             DefaultFeatureCollection changed to no longer implement Collection
-    -   ![(tick)](images/icons/emoticons/check.png) DefaultVersionedFeatureCollection: add is now
+    -   :white_check_mark: DefaultVersionedFeatureCollection: add is now
         protected and use during init to populate the collection
-    -   ![(warning)](images/icons/emoticons/warning.png) <span
+    -   :warning: <span
         style="color: rgb(0,0,0);">PropertyValueCollection - this is not a FeatureCollection it was
         being used to return Collection\<Attribute\> I have changed it to return a Feature
         (containing the expected Attribute) but cannot untangle the Encoder well enough to make the
         test pass.</span>
 
 4.  Fix geotools modules (notes on any thing interesting, also check commit logs)\
-    -   ![(tick)](images/icons/emoticons/check.png) In general pretty smooth transition
-    -   ![(warning)](images/icons/emoticons/warning.png) app-schema makes "dangerous" use of feature
+    -   :white_check_mark: In general pretty smooth transition
+    -   :warning: app-schema makes "dangerous" use of feature
         collection support classes (that internally assume SimpleFeature)
-    -   ![(warning)](images/icons/emoticons/warning.png) StreamingRenderer required code duplication
+    -   :warning: StreamingRenderer required code duplication
         to handle Collection.iterator() and FeatureCollection.features()
-    -   ![(tick)](images/icons/emoticons/check.png) Many cases where try/finally was used to ensure
+    -   :white_check_mark: Many cases where try/finally was used to ensure
         featureIterator.close() was called
-    -   ![(warning)](images/icons/emoticons/warning.png) PropertyValueCollection and
+    -   :warning: PropertyValueCollection and
         ValueCollectionTypeBindingTest is broken as is conflicted between FeatureCollection and
         Collection\<Attribute\>\
-        -   ![(tick)](images/icons/emoticons/check.png) Thanks to Justin for redoing the EMF
+        -   :white_check_mark: Thanks to Justin for redoing the EMF
             bindings to support a Collection\<Attribute\> so this could be handled
 
 5.  Documentation - see Documentation Changes below 
 6.  Integration party\
-    1.  ![(tick)](images/icons/emoticons/check.png) JG: Stage work on
+    1.  :white_check_mark: JG: Stage work on
         branch: <https://github.com/geotools/geotools/tree/featurecollection_cleanup>
-    2.  ![(tick)](images/icons/emoticons/check.png) JG: Submit pull
+    2.  :white_check_mark: JG: Submit pull
         request: <https://github.com/geotools/geotools/pull/44>
-    3.  ![(tick)](images/icons/emoticons/check.png) JG: deploy 9.0-M0-SNAPSHOT as a migration target
-    4.  ![(tick)](images/icons/emoticons/check.png) JD: GeoServer pull
+    3.  :white_check_mark: JG: deploy 9.0-M0-SNAPSHOT as a migration target
+    4.  :white_check_mark: JD: GeoServer pull
         request: <https://github.com/geoserver/geoserver/pull/61>
-    5.  ![(tick)](images/icons/emoticons/check.png) JG: uDig pull
+    5.  :white_check_mark: JG: uDig pull
         request: <https://github.com/uDig/udig-platform/pull/161>
 
 Documentation Changes {#FeatureCollectioncleanup-DocumentationChanges}
@@ -488,12 +488,12 @@ Documentation Changes {#FeatureCollectioncleanup-DocumentationChanges}
 
 The following documentation needs to be updated:
 
--   ![(tick)](images/icons/emoticons/check.png) Fix up
+-   :white_check_mark: Fix up
     the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) instructions
--   ![(tick)](images/icons/emoticons/check.png) Update [feature
+-   :white_check_mark: Update [feature
     tutorial](http://docs.geotools.org/latest/userguide/tutorial/feature/csv2shp.html) to use
     ListFeatureCollection (to preserve order)
--   ![(tick)](images/icons/emoticons/check.png) Update [feature collection
+-   :white_check_mark: Update [feature collection
     examples](http://docs.geotools.org/latest/userguide/library/main/collection.html#performance-options)
 
 Upgrade Instructions {#FeatureCollectioncleanup-UpgradeInstructions}
@@ -535,7 +535,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 SimpleFeatureCollection features = FeatureCollections.newCollection();
 
 for( SimpleFeature feature : list ){
@@ -552,7 +552,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 DefaultFeatureCollection features = new DefaultFeatureCollection();
 for( SimpleFeature feature : list ){
    features.add( feature );
@@ -565,7 +565,7 @@ ALTERNATE (will throw exception if FeatureColleciton does not implement java.uti
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Collection<SimpleFeature> collection = DataUtilities.collectionCast( featureCollection );
 collection.addAll( list );
 ```
@@ -576,7 +576,7 @@ ALTERNATE DETAIL:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 SimpleFeatureCollection features = FeatureCollections.newCollection();
 if( features instanceof Collection ){
     Collection<SimpleFeature> collection = (Collection) features;
@@ -602,7 +602,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Iterator i=featureCollection.iterator();
 try {
     while( i.hasNext(); ){
@@ -621,7 +621,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FeatureIterator i=featureCollection.features();
 try {
      while( i.hasNext(); ){
@@ -640,7 +640,7 @@ JAVA7 (using try-with-resource):
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 try ( FeatureIterator i=featureCollection.features()){
     while( i.hasNext() ){
          SimpleFeature feature = i.next();
@@ -667,7 +667,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Iterator iterator = collection.iterator();
 try {
    ...
@@ -684,7 +684,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Iterator iterator = collection.iterator();
 try {
    ...
@@ -699,7 +699,7 @@ DETAIL:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Iterator iterator = collection.iterator();
 try {
    ...
@@ -722,7 +722,7 @@ JAVA7: using try-with-resource syntax for iterators that implement Closeable
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 try ( FeatureIterator i=featureCollection.features()){
     ...
 }

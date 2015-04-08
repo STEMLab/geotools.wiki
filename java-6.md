@@ -56,11 +56,11 @@ Voting is underway:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at): +1
+-   [Christian Mueller](https://github.com/mcrmcr): +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#Java6-Tasks}
 =====
@@ -70,32 +70,32 @@ Tasks {#Java6-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) aa: check build in Java 6 an apply eventual patches
-    -   ![(tick)](images/icons/emoticons/check.png) Update pom to indicate 1.6 as a compiler setting
-    -   ![(tick)](images/icons/emoticons/check.png) Exemplars used for image comparison tests will
+1.  :white_check_mark: aa: check build in Java 6 an apply eventual patches
+    -   :white_check_mark: Update pom to indicate 1.6 as a compiler setting
+    -   :white_check_mark: Exemplars used for image comparison tests will
         have to be updated
-    -   ![(tick)](images/icons/emoticons/check.png) the tests were also modified to allow for
+    -   :white_check_mark: the tests were also modified to allow for
         differences in font metrics
 
-2.  ![(tick)](images/icons/emoticons/check.png) jd: Update hudson configuration
-    -   ![(tick)](images/icons/emoticons/check.png) commit change to pom.xml
+2.  :white_check_mark: jd: Update hudson configuration
+    -   :white_check_mark: commit change to pom.xml
 
 3.  Update developers guide build instructions
     -   mcr: <http://docs.geotools.org/latest/developer/guide/building/java.html>
@@ -104,7 +104,7 @@ volunteer needed
     -   jg: check the instructions (setting up a fresh machine)
 
 4.  Update user guide
-    -   ![(tick)](images/icons/emoticons/check.png) Quickstart tutorial already advises use of
+    -   :white_check_mark: Quickstart tutorial already advises use of
         latest JDK
 
 Java 5 Volunteers {#Java6-Java5Volunteers}

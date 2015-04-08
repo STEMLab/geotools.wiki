@@ -6,7 +6,7 @@ Be consistent about parsing.
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -88,10 +88,10 @@ Votes are currently being collected:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Chris Holmes](http://docs.codehaus.org/display/~cholmes)
 -   Ian Turton
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   Martin Desruisseaux
 -   [Richard Gould](http://docs.codehaus.org/display/~rgould) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 It would be nice to have this approved this week so the work can be in the release\
  this month.
@@ -160,19 +160,19 @@ Tasks {#ProvideParsersinaconsistentfashion-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -188,13 +188,13 @@ Milestone 1
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Move cql to library
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Added org.geotools.geometry.WKTParser
 
@@ -206,13 +206,13 @@ Added org.geotools.geometry.WKTParser
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 test and release
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 update documentation
 
@@ -284,7 +284,7 @@ This change introduces new API:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public void exampleMethod( ... ){
      Point point = primitiveFactory.createPoint( 32.0, 32.0 );
 }
@@ -300,7 +300,7 @@ public void exampleMethod( ... ){
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.geotools.geometry.iso.Spatial;
 
 // holds the WKT parser but is not needed by client code

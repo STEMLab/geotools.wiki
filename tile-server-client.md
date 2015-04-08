@@ -56,7 +56,7 @@ Represents a single tile server, actual protocol negotiated by TileStrategy obje
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class TileServer {
     TileServer( URL server, ProgressMonitor monitor );
     TileServer( GridInfo info ); // incase info was created beforehand
@@ -73,7 +73,7 @@ rendering:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class TileMap {
     TileMap( TileMapInfo info );
 
@@ -104,7 +104,7 @@ Metadata for the TileServer needs to capture enough information for discovery:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class TileService extends Service {
     TileService ( URI, Memento ); // Memento holds associated state
 
@@ -123,7 +123,7 @@ Metadata for each TileMap captures enough information to set up a display pipeli
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class TileResource extends GeoResource {
     TileResource( URI, Memento );
     
@@ -156,7 +156,7 @@ We need a strategy object capturing the protocol specific behavior:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface TileStrategy {
     CRS getCoordinateReferenceSystem();
     ReferencedEnvelope getBounds(); // Bounds include CRS
@@ -172,7 +172,7 @@ negotiation is also needed (as in the WMS case).
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface TileStrategyFactory {
     boolean canTile( URL uri );
     TileInfo createInfo( URI uri ); // used to parse descriptors
@@ -188,7 +188,7 @@ Part of the fun of having TileRange is the ability to interact smoothly with a C
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface TileCache {
      TileRange createRange( TileDraw draw, int row, int col, int rows, int cols );
 }
@@ -200,7 +200,7 @@ TileDraw is used to isolate the TileCache; for reuse by those working with WMS o
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface TileDraw {
      GridCoverage drawPlaceholder( int row, int col );
      GridCoverage drawTile( int row, int col );
@@ -224,7 +224,7 @@ loading\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class TileRange {
     ReferencedEnvelope getBounds(); // bounds of tiles represented, w/ CRS
 

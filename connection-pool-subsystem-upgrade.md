@@ -119,9 +119,9 @@ This propsal is ready for discussion and vote.
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 On the 2.4-ds branch the basic interfaces and implementations are shelled out, and Postgis, Postgis
 versioned, H2 and Oracle datastores have been migrated to use DataSource (all their tests are still
@@ -191,19 +191,19 @@ Tasks {#Connectionpoolsubsystemupgrade-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -217,26 +217,26 @@ Milestone 1
 
  
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 
 Prototype out DataSourceFactorySPI
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 
 Prototype out Unwrapper
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 
 Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle,
 MySql)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 
@@ -249,7 +249,7 @@ Switch DB2 to DataSource and the old factories to DBCP
 Switch GeoMedia to DataSource and the old factories to DBCP (this may just lead GeoMedia datastore
 out of the build, it's unmantained afaik)
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 
@@ -257,13 +257,13 @@ Create new "advanced" factories that use the DataSource parameter
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 update use documentation
 
  
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Outline JDBC Guide
 
@@ -297,7 +297,7 @@ and new code:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 PostgisConnectionFactory factory1 = new PostgisConnectionFactory(host, port, database);
 ConnectionPool pool = factory1.getConnectionPool(user, password);
         
@@ -313,7 +313,7 @@ data = new PostgisDataStore(pool, config, PostgisDataStore.OPTIMIZE_SAFE);
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 DataSource ds = DataSourceUtil.buildDefaultDataSource("jdbc:postgresql://" + host + ":" + port + "/" + database, "org.postgresql.Driver", user, password, null, false);
 JDBCDataStoreConfig config = JDBCDataStoreConfig.createWithNameSpaceAndSchemaName( namespace, schema );        
 data = new PostgisDataStore(ds, config, PostgisDataStore.OPTIMIZE_SAFE);
@@ -329,7 +329,7 @@ New users will be able to setup a custom data source with the following code:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Map map = new HashMap();
 map.put(DBCPDataSourceFactory.DRIVERCLASS.key, "org.h2.Driver");
 map.put(DBCPDataSourceFactory.JDBC_URL.key, "jdbc:h2:mem:test_mem");

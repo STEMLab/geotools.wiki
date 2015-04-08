@@ -44,7 +44,7 @@ The first step is to take FeatureTypeStyle and add a **transformation** field wh
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
 
     /**
@@ -96,7 +96,7 @@ This allows to build a transformation in SLD that looks as follows:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
       <FeatureTypeStyle>
         <Transformation>
           <ogc:Function name="gs:Contour">
@@ -131,7 +131,7 @@ One of the major performance points in a rendering chain is reading only the dat
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * An interface to be implemented by processes or by filter functions meant to be integrated as
  * feature collection/grid coverage transformations in a rendering chain.
@@ -178,7 +178,7 @@ Processes wishing to participate in the rendering will implement a similar one, 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * An interface to be implemented by processes meant to be integrated as feature collection/grid
  * coverage transformations in a rendering chain.
@@ -337,12 +337,12 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 API Changes {#Renderingtransformations-APIChanges}
 -----------

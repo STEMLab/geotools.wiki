@@ -23,21 +23,21 @@ Moving the new xml parser from unsupported to supported. All the xml modules mee
 criteria for supported modules:
 
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Visibility
 
 Used extensively as part of wfs 1.1 support for GeoServer
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 IP Check
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 Test Coverage
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 User Documentation
 
@@ -69,9 +69,9 @@ Voting has not started yet:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 
 

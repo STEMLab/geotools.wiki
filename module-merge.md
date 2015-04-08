@@ -223,9 +223,9 @@ Pickle was not transfered to the plugin folder (intended for caching).
 
 
 
-![(warning)](images/icons/emoticons/warning.png) I am stuck at this last mv command (it won't let me
+:warning: I am stuck at this last mv command (it won't let me
 play) - do I have to move files over one at a time?\
- ![(warning)](images/icons/emoticons/warning.png) I am not sure how to merge sdocbook folders as
+ :warning: I am not sure how to merge sdocbook folders as
 their are name conflicts.
 
 

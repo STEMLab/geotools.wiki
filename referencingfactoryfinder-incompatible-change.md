@@ -44,7 +44,7 @@ If this proposal is accepted, I can declare two `ReferencingFactoryFinder` insta
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ReferencingFactoryFinder.getFooFactory(...)
 ```
 
@@ -54,7 +54,7 @@ by:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ReferencingFactoryFinder.DEFAULT.getFooFactory(...)
 ```
 
@@ -79,10 +79,10 @@ This proposal is currently underconstruction:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Chris Holmes](http://docs.codehaus.org/display/~cholmes)
 -   Ian Turton
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
 -   [Richard Gould](http://docs.codehaus.org/display/~rgould)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#ReferencingFactoryFinderincompatiblechange-Tasks}
 =====
@@ -102,7 +102,7 @@ BEFORE {#ReferencingFactoryFinderincompatiblechange-BEFORE}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ReferencingFactoryFinder {
    ReferencingFactoryFinder() {
         // singleton
@@ -122,7 +122,7 @@ Client code using global settings with ReferencingFactoryFinder:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 CRSAuthorityFactory epsgAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("EPSG", null);
 CRSAuthorityFactory autoAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("AUTO", null);
 ```
@@ -133,7 +133,7 @@ GeoTools code using `ReferencingFactoryFinder` internally:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Hints hints = new Hints(Hints.FORCE_LONGITUDE_FIRST_AXIS_ORDER, Boolean.FALSE);
 CRSAuthorityFactory crsAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("URN", hints);
 ```
@@ -145,7 +145,7 @@ AFTER {#ReferencingFactoryFinderincompatiblechange-AFTER}
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class ReferencingFactoryFinder {
    /** The default factory finder instance. User-provided hints are merged with global hints. */
    public static final ReferencingFactoryFinder DEFAULT = new ReferencingFactoryFinder(null, true);
@@ -196,7 +196,7 @@ Client code using global settings with `ReferencingFactoryFinder`:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 CRSAuthorityFactory epsgAuthority = ReferencingFactoryFinder.DEFAULT.getCRSAuthorityFactory("EPSG");
 CRSAuthorityFactory autoAuthority = ReferencingFactoryFinder.DEFAULT.getCRSAuthorityFactory("AUTO", null);
 ```
@@ -207,7 +207,7 @@ GeoTools code using `ReferencingFactoryFinder` instance:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Hints hints = new Hints(Hints.FORCE_AXIS_ORDER_HONORING, Boolean.TRUE);
 CRSAuthorityFactory crsAuthority = ReferencingFactoryFinder.STRICT.getCRSAuthorityFactory("EPSG");
 ```

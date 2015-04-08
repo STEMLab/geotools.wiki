@@ -117,7 +117,7 @@ originals:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface DataStore{
  /** @since 2.4 */
  public void createSchema(SimpleFeatureType featureType) 

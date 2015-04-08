@@ -28,26 +28,26 @@ Items need to be completed in descending order.
 +----------------------------------------------------+----------------------------------------------------+
 | status                                             | task                                               |
 +----------------------------------------------------+----------------------------------------------------+
-| ![(tick)](images/icons/emoticons/check.png)        | class renaming/package questions answered          |
+| :white_check_mark:        | class renaming/package questions answered          |
 +----------------------------------------------------+----------------------------------------------------+
-| ![(tick)](images/icons/emoticons/check.png)        | code committed to trunk                            |
+| :white_check_mark:        | code committed to trunk                            |
 +----------------------------------------------------+----------------------------------------------------+
 | pending                                            | code QA'd/reviewed                                 |
 +----------------------------------------------------+----------------------------------------------------+
-|                                                    | ![(warning)](images/icons/emoticons/warning.png)   |
+|                                                    | :warning:   |
 |                                                    | supported datastores moved from SQLEncoder to      |
 |                                                    | 'new' SQLEncoder                                   |
 +----------------------------------------------------+----------------------------------------------------+
-|                                                    | ![(warning)](images/icons/emoticons/warning.png)   |
+|                                                    | :warning:   |
 |                                                    | unsupported datastores moved from SQLEncoder to    |
 |                                                    | 'new' SQLEncoder                                   |
 +----------------------------------------------------+----------------------------------------------------+
-| ![(tick)](images/icons/emoticons/check.png)        | SDE datastore moved from SQLEncoder to 'new'       |
+| :white_check_mark:        | SDE datastore moved from SQLEncoder to 'new'       |
 |                                                    | SQLEncoder                                         |
 +----------------------------------------------------+----------------------------------------------------+
 
 
-![(warning)](images/icons/emoticons/warning.png) I'm committed to tracking down any code that uses
+:warning: I'm committed to tracking down any code that uses
 the old SQLUnpacker or SQLEncoder classes and either:
 
 -   Bugging the maintainer to change it

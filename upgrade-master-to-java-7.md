@@ -2,7 +2,7 @@
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -25,11 +25,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#UpgrademastertoJava7-Tasks}
 =====
@@ -43,12 +43,12 @@ Tasks {#UpgrademastertoJava7-Tasks}
 
 3.  <span style="line-height: 1.4285715;">**justin**: Setup linux build box </span>with:
     1.  <span style="line-height: 1.4285715;">master building against OpenJDK 7</span>
-    2.  <span style="line-height: 1.4285715;">![(tick)](images/icons/emoticons/check.png) stable and
+    2.  <span style="line-height: 1.4285715;">:white_check_mark: stable and
         maintenance using Oracle Java 6</span>
 
 4.  <span style="line-height: 1.4285715;">**aaime**: Upgrade windows build box</span>
     1.  <span style="line-height: 1.4285715;">master building against with Oracle JDK 7</span>
-    2.  <span style="line-height: 1.4285715;">![(tick)](images/icons/emoticons/check.png) stable and
+    2.  <span style="line-height: 1.4285715;">:white_check_mark: stable and
         maintenance using Oracle Java 6</span>
 
 <span style="line-height: 1.5;">Documentation Changes</span> {#UpgrademastertoJava7-DocumentationChanges}

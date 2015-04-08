@@ -35,7 +35,7 @@ remove it.\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface DataAccess {
     ...
     /**
@@ -58,7 +58,7 @@ Whilst the DataStore interface will see the following new method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface DataStore {
     ...
     /**
@@ -89,12 +89,12 @@ This proposal was approved, but has been on hold waiting funding:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton +1](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks {#Addabilitytoremovefeaturetypes-Tasks}
 -----
@@ -107,46 +107,46 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 1.  DataStore API changed based on Description\
-    1.  ![(tick)](images/icons/emoticons/check.png)Update Interfaces
-    2.  ![(tick)](images/icons/emoticons/check.png)Unsupported Operation for ContentDataStore and
+    1.  :white_check_mark:Update Interfaces
+    2.  :white_check_mark:Unsupported Operation for ContentDataStore and
         AbstractDataStore
 
 2.  Implement for JDBCDataStore
-    1.  ![(tick)](images/icons/emoticons/check.png) Implement using drop table
-    2.  ![(warning)](images/icons/emoticons/warning.png)Individual Dialects may need additional
+    1.  :white_check_mark: Implement using drop table
+    2.  :warning:Individual Dialects may need additional
         hooks to allow for spatial index maintenance, geometry columns and so on
-    3.  [![(tick)](images/icons/emoticons/check.png) https://github.com/geotools/geotools/pull/308](https://github.com/geotools/geotools/pull/308)
+    3.  [:white_check_mark: https://github.com/geotools/geotools/pull/308](https://github.com/geotools/geotools/pull/308)
 
-3.  ![(warning)](images/icons/emoticons/warning.png)User Guide - datastore code example
+3.  :warning:User Guide - datastore code example
 4.  Implement Shapefile DataStore
-    1.  ![(warning)](images/icons/emoticons/warning.png) Implementation will need to remove
+    1.  :warning: Implementation will need to remove
         associated sidecar files
     2.  <https://jira.codehaus.org/browse/GEOT-4613>
 
 5.  Implement DirectoryDataStore
-    1.  ![(warning)](images/icons/emoticons/warning.png)Implementation will need to delegate to
+    1.  :warning:Implementation will need to delegate to
         FileDataStore (and may require API change)
 
-6.  ![(warning)](images/icons/emoticons/warning.png) Implement PropertyDataStore
-7.  ![(warning)](images/icons/emoticons/warning.png)Backport JDBCDataStore implementation to stable
+6.  :warning: Implement PropertyDataStore
+7.  :warning:Backport JDBCDataStore implementation to stable
     series
 
 

@@ -6,7 +6,7 @@ Allow concurrent access to a CRS authority with caching support
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)\
+[Jody Garnett](https://github.com/jodygarnett)\
  [Cory Horner](http://docs.codehaus.org/display/~chorner)
 
 Tracker:
@@ -48,9 +48,9 @@ This proposal has been approved!
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Initial feedback has resulted in the request to combine the "Concurrency and Cache" issue with the
 "DataSource and Connection" issue as both must be considered together for an effective solution.
@@ -111,80 +111,80 @@ Tasks {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
 2.4-M4:
 
-1.  ![(tick)](images/icons/emoticons/check.png) [Jody
+1.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Rename CRSAuthortyFactory classes for clarity
-2.  ![(tick)](images/icons/emoticons/check.png) [Cory
+2.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) Isolate ObjectCache
-3.  ![(tick)](images/icons/emoticons/check.png) [Martin
+3.  :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review ObjectCache API
-4.  ![(tick)](images/icons/emoticons/check.png) [Jody
+4.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Review and
     [document](http://docs.codehaus.org/display/GEOTDOC/ObjectCache) ObjectCache
-5.  ![(tick)](images/icons/emoticons/check.png) [Cory
+5.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) Create DefaultObject Cache and stress test
-6.  ![(tick)](images/icons/emoticons/check.png) [Jody
+6.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Break BufferedAuthorityFactory into three
     parts; one for each responsibility
 
 2.4-RC0:
 
-1.  ![(tick)](images/icons/emoticons/check.png) [Jody
+1.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Create WeakObject and FixedObjectCache for
     stress testing
-2.  ![(tick)](images/icons/emoticons/check.png) [Cory
+2.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) AbstractCachedAuthorityFactory - inject
     ObjectCache into worker
-3.  ![(tick)](images/icons/emoticons/check.png) [Cory
+3.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) AbstractCachedAuthorityMediator - provide
     Hints to control Object Pool
-4.  ![(tick)](images/icons/emoticons/check.png) [Jody
+4.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Set up OracleDialectEpsgFactory lifecycle for
     Connection use
-5.  ![(tick)](images/icons/emoticons/check.png) [Jody
+5.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Using HsqlDialectEpsgMediator - confirm
     ObjectPool can manage a single worker
-6.  ![(tick)](images/icons/emoticons/check.png) [Jody
+6.  :white_check_mark: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Finish renaming the EpsgFactory classes for
     clarity
-7.  ![(tick)](images/icons/emoticons/check.png) [Martin
+7.  :white_check_mark: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review and update Naming in
     response to Implementation
-8.  ![(tick)](images/icons/emoticons/check.png) [Cory
+8.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) Provided a test to Break ObjectCache memory
     limit
-9.  ![(tick)](images/icons/emoticons/check.png) [Cory
+9.  :white_check_mark: [Cory
     Horner](http://docs.codehaus.org/display/~chorner) Use WeakReferences to keep withing memory
     limit
 
 2.4-RC1:
 
-1.  ![(error)](images/icons/emoticons/error.png) [Martin
+1.  :no_entry: [Martin
     Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review HSQL implementation and
     deprecate old approach
-2.  ![(error)](images/icons/emoticons/error.png) [Jody
+2.  :no_entry: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Complete documentation
-3.  ![(error)](images/icons/emoticons/error.png) [Jody
+3.  :no_entry: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Stress test epsg-oracle module
-4.  ![(error)](images/icons/emoticons/error.png) [Jody
+4.  :no_entry: [Jody
     Garnett](http://docs.codehaus.org/display/~jive) Bring oracle-epsg up to supported status |
 
 API Changes {#ImproveCRSAuthorityConcurrencyCachingandConnectionUse-APIChanges}

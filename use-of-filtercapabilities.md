@@ -6,7 +6,7 @@ Make use of FilterCapabilitiesImpl
 
 Contact:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)
+[Jody Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -68,7 +68,7 @@ style="text-decoration: line-through;">FilterCapabilities</span> class (to help 
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 Capabilities capabilities = new Capabilities( filterCapabilities );
 capabilities.addType( Beyond.class ); // add to SpatialCapabilities
 capabilities.addType( PropertyIsEqualTo.class ); // add to ScalarCapabilities
@@ -99,7 +99,7 @@ make everything method and field compatible but that would waste our time:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 capabilities2.addType( Capabilities.LIKE );    // Capabiities.LIKE is now PropertyIsLike.class
 ```
 
@@ -112,10 +112,10 @@ This proposal has been accepted as the voting period has now ended.
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) 0 (as a consequence of starting without
+-   [Jody Garnett](https://github.com/jodygarnett) 0 (as a consequence of starting without
     the voting process)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#UseofFilterCapabilities-Tasks}
 -----
@@ -125,36 +125,36 @@ Tasks {#UseofFilterCapabilities-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Write a Capabilities wrapper around
+1.  :white_check_mark: Write a Capabilities wrapper around
     FilterCapabilties data structure to perform tests in a method compatible way with the old <span
     style="text-decoration: line-through;">FilterCapabilities</span> class
-2.  ![(tick)](images/icons/emoticons/check.png) Make FilterCapabilitiesImpl data structure mutable
+2.  :white_check_mark: Make FilterCapabilitiesImpl data structure mutable
     so Capabilities wrapper can build it up as needed
-3.  ![(tick)](images/icons/emoticons/check.png) Add static NAME fields to the GeoAPI interfaces we
+3.  :white_check_mark: Add static NAME fields to the GeoAPI interfaces we
     are trying to map between; even if just to minimize cut and paste mistakes
-4.  ![(tick)](images/icons/emoticons/check.png) Change FilterCapabilities data structure to use
+4.  :white_check_mark: Change FilterCapabilities data structure to use
     Collection (so we can use a Set behind the scenes)
-5.  ![(tick)](images/icons/emoticons/check.png) Change Operator interfaces to implement equals and
+5.  :white_check_mark: Change Operator interfaces to implement equals and
     hashCode based on getName()
 6.  Add FunctionFinder.getFilterCapabilities()
-7.  ![(tick)](images/icons/emoticons/check.png) Add Function.getArgumentNames() to GeoAPI
+7.  :white_check_mark: Add Function.getArgumentNames() to GeoAPI
 8.  Migrate **FilterToSQLSDE** to use new data structure; as an example
 9.  Create Capabilities and FitlerCapabiities user documentation
 10. Suffer a performance review from Andrea - and probably introduce HashMaps rather than HashSets
@@ -170,7 +170,7 @@ style="text-decoration: line-through;">FilterCapabilities</span> class.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.opengis.filter.capabilities.FilterCapabilties;
 public class Capabilities {
     public Capabilities( FilterCapabilities contents );
@@ -201,7 +201,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @XmlElement("PropertyIsNull")
 public interface PropertyIsNull extends Filter {
     Expression getExpression();
@@ -214,7 +214,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 @XmlElement("PropertyIsNull") // XML Element from filter.xsd
 public interface PropertyIsNull extends Filter {
     /** Operator name used to check FilterCapabilities */
@@ -239,7 +239,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface Operator { 
     String getName();
 }
@@ -251,7 +251,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface Operator { 
     String getName();
     public boolean equals(Object obj);
@@ -270,7 +270,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class FilterCapabilitiesImpl implements FilterCapabilities {
     public FilterCapabilitiesImpl();
     FilterCapabilitiesImpl( String, ScalarCapabilities, SpatialCapabilities, IdCapabilities);
@@ -288,7 +288,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public class FilterCapabilitiesImpl implements FilterCapabilities {
     public FilterCapabilitiesImpl();
     FilterCapabilitiesImpl( String, ScalarCapabilities, SpatialCapabilities, IdCapabilities);
@@ -319,7 +319,7 @@ This is an UNRELATED CHANGE THAT WAS FUN (and will let me write a query builder)
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FunctionName extends Operator {
     int getArgumentCount();
 }
@@ -331,7 +331,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface FunctionName extends Operator {
     int getArgumentCount();
     List<String> getArgumentNames(); // may be null if unknown
@@ -348,7 +348,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class FunctionFinder {
    FunctionFinder(Hints)
    Function findFunction(String);
@@ -361,7 +361,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class FunctionFinder {
    FunctionFinder(Hints)
    Function findFunction(String);

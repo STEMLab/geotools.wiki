@@ -52,7 +52,7 @@ that we can have a Proxy that just stores the ID.\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Assoication extends Complex {
    ID getReferencedID(); // used to report ID of "contained" content.
    Type getReferenceType(); // report Type of contain content
@@ -70,7 +70,7 @@ Or conversly just treat this as a matter of Schema:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Assoication<Type> extends Schema.Choice {
     List<Node> options(); // contents are Type and ReferenceType
 }
@@ -87,7 +87,7 @@ Application:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Application extends Complex {
     ApplicationSchema getSchema();
     Object ref( String ID );
@@ -107,7 +107,7 @@ assume client code provides us with a SchemaFactory configured in some manner.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class SchemaFactory {
     ApplicationSchema create( GenericName name );
 }
@@ -123,7 +123,7 @@ single Thing.\
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 class Association<Type> extends Complex {
    ...
    Choice getSchema(){
@@ -150,7 +150,7 @@ that ID is a concept valuable for more then just Features. Specifically in GML G
 have a gml:id, and it is used to allow two features to share a single Geometry.
 
 Q: Should it actually move to Attribute?\
- A: Yes ![(warning)](images/icons/emoticons/warning.png) - Moved to Attribute in order to allow
+ A: Yes :warning: - Moved to Attribute in order to allow
 GeometryAttribute to be represented as non Complex.
 
 ### Super {#FeatureModelDiscussion-Super}
@@ -241,7 +241,7 @@ Here is the bare minimum:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Filter {
     boolean evaulate( Object content );
 }
@@ -366,14 +366,14 @@ Q: Where is ComplexType (or Complex for that matter)?\
 Revision of GeoTools 2.1 API <span id="FeatureModelDiscussion-revision" class="confluence-anchor-link"></span> {#FeatureModelDiscussion-RevisionofGeoTools2.1APIrevision}
 --------------------------------------------------------------------------------------------------------------
 
-![(warning)](images/icons/emoticons/warning.png) This approach was rejected, as was the revison of
+:warning: This approach was rejected, as was the revison of
 GeoAPI in favour of a shared model. It is only included for comparison.
 
 Revision of GeoTools would require the following minumum changes:\
  ![(plus)](images/icons/emoticons/add.png) added\
  ![(minus)](images/icons/emoticons/forbidden.png) removed\
- ![(warning)](images/icons/emoticons/warning.png) changed\
- ![(info)](images/icons/emoticons/information.png) explained
+ :warning: changed\
+ :information_source: explained
 
 
  
@@ -472,7 +472,7 @@ getAttribute( AttribtueType )
 
  
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 Object
 
@@ -488,7 +488,7 @@ BoundedFeature
 
 Bounds are manditory
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Envelope
 
@@ -496,7 +496,7 @@ getBounds()
 
 required to be non null
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 FeatureType
 
@@ -520,7 +520,7 @@ required to have FeatureType.BOUNDED as a super type
 
 attribute multiplicity not supported
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 int
 
@@ -528,7 +528,7 @@ getNumberOfAttributes()
 
 return getFeatureType().getAttributeCount()
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 AttributeType[]
 
@@ -536,7 +536,7 @@ getAttributeTypes();
 
 return getFeatureType().getAttributes()
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object[]
 
@@ -544,7 +544,7 @@ getAttributes()
 
 Values in order described by getAttributeTypes()
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object
 
@@ -552,7 +552,7 @@ getAttribute( AttribtueType )
 
 We can be sure of one value or null
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object
 
@@ -576,7 +576,7 @@ We can be sure of one value or null
 
 Supports multiplicty and complex attributes
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 int
 
@@ -584,7 +584,7 @@ getNumberOfAttributes()
 
 number of attribtues for **this** feature
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 AttributeType[]
 
@@ -592,7 +592,7 @@ getAttributeTypes()
 
 matches actual content, in order provided
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object[]
 
@@ -600,7 +600,7 @@ getAttributes()
 
 values in order described by getAttributeTypes()
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object
 
@@ -608,7 +608,7 @@ getAttribute( AttributeType )
 
 single instance or List based on multiplicity
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Object
 
@@ -632,7 +632,7 @@ has child features
 
 extends Collection, BoundedFeature
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 FeatureType
 
@@ -640,7 +640,7 @@ getFeatureType()
 
 required to have FeatureType.COLLECTION (and BOUNDED) as a super type
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 Envelope
 
@@ -656,7 +656,7 @@ features()
 
 Sames as Iterator\<Feature\> if we had Java 5
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 void
 
@@ -664,7 +664,7 @@ addListener( CollectionListener )
 
 not hooked up for most implementations
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 void
 
@@ -672,7 +672,7 @@ removeListener( CollectionListener )
 
 not hooked up for most implementations
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 int
 
@@ -704,7 +704,7 @@ has ordered features
 
 Support random access for Shapefile and Postgis, Think Filter 1.1 "SortBy"
 
-![(info)](images/icons/emoticons/information.png)
+:information_source:
 
 int
 

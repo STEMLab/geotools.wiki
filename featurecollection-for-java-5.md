@@ -118,7 +118,7 @@ that we need. The following is what we come up with:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface FeatureCollection {
 
     /** The type of the features in the collection. */
@@ -155,7 +155,7 @@ interface FeatureCollection {
 The above is a minimal implementation. In the following sections are things we may wish to add to
 the interface and are open to feedback and discussion.
 
-![(warning)](images/icons/emoticons/warning.png) See the [Backward
+:warning: See the [Backward
 Compatibility](FeatureCollection-for-Java-5) section for additional notes on
 maintaining backwards compatibility.
 
@@ -165,7 +165,7 @@ The ability to filter a feature collection on the fly:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   FeatureCollection subCollection( Filter filter );
 ```
 
@@ -177,13 +177,13 @@ The ability to sort a feature collection on the fly:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   FeatureCollection sort( SortBy sortBy );
 ```
 
 
 
-### Write Access ![(error)](images/icons/emoticons/error.png) {#FeatureCollectionforJava5-WriteAccess}
+### Write Access :no_entry: {#FeatureCollectionforJava5-WriteAccess}
 
 Using an iterator from a FeatureCollection is a alternative to using a FeatureReader. And there are
 indeed many implementations which back a FeatureReader directly onto a FeatureCollection iterator,
@@ -195,7 +195,7 @@ writing.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   FeatureIterator writer();
 ```
 
@@ -206,7 +206,7 @@ This would also involve adding some methods to the FeatureIterator interface, na
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   interface FeatureIterator {
 
      /** remove the current feature from underlying storage */
@@ -224,7 +224,7 @@ FeatureWriter:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FeatureCollection features = ...;
 FeatureIterator writer = features.writer();
 
@@ -247,7 +247,7 @@ FeatureCollection is necessary:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   FeatureIterator appender();
 ```
 
@@ -257,7 +257,7 @@ Or alternatively a flag to the `writer` method:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
   FeatureIterator writer( int mode );
 ```
 
@@ -267,7 +267,7 @@ Regardless, inserting new features uses the same FeatureIterator api:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FeatureCollection features = ...;
 
 FeatureIterator writer = features.appender();
@@ -296,7 +296,7 @@ Ability to index a feature collection, as an extension:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface RandomAccessFeatureCollection extends FeatureCollection {
 
   /** gets a feature from the feature collection by index */
@@ -316,7 +316,7 @@ load the feature from storage by fid and then do the equals comparison.
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 boolean contains( SimpleFeature feature );
 ```
 
@@ -391,7 +391,7 @@ AbstractFeatureCollection class which all the implementations can extend:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 abstract class AbstractFeatureCollection implements FeatureCollection {
 
   /** return the number of features in the collection */
@@ -423,13 +423,13 @@ Tasks {#FeatureCollectionforJava5-Tasks}
 GeoTools 2.5 - the follow tasks are needed right now to prevent users tripping over the Java
 for/each syntax (see: [GEOT-1922](http://jira.codehaus.org/browse/GEOT-1922) )
 
--   ![(tick)](images/icons/emoticons/check.png) FeatureCollection extends ResourceCollection does
+-   :white_check_mark: FeatureCollection extends ResourceCollection does
     not extends java.util.Collection
--   ![(tick)](images/icons/emoticons/check.png) Deprecate unused java.util.Collection methods left
+-   :white_check_mark: Deprecate unused java.util.Collection methods left
     in ResourceCollection; as measued by not being implemented
--   ![(tick)](images/icons/emoticons/check.png) If FeatureCollection is the only implementation of
+-   :white_check_mark: If FeatureCollection is the only implementation of
     ResoruceCollection merge the two interfaces
--   ![(tick)](images/icons/emoticons/check.png) Stop FeatureCollection extending SimpleFeature;
+-   :white_check_mark: Stop FeatureCollection extending SimpleFeature;
     cleaning up any utility classes like FeatureState
 
 

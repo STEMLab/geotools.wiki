@@ -103,12 +103,12 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) (current OSGeo representative)
+-   [Jody Garnett](https://github.com/jodygarnett) (current OSGeo representative)
 -   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#Partial3Ddatasupport-Tasks}
 -----
@@ -121,19 +121,19 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -144,8 +144,8 @@ volunteer needed
 3.  change the rendering code to force 2D coordinates when reading (aaime)
 4.  change the geometry transformation code to carry on the third dimension (aaime)
 5.  update the docs
-6.  upgrade the shapefile datastore ![(question)](images/icons/emoticons/help_16.png)
-7.  upgrade the jdbc-ng datastores ![(question)](images/icons/emoticons/help_16.png)
+6.  upgrade the shapefile datastore :negative_squared_cross_mark:
+7.  upgrade the jdbc-ng datastores :negative_squared_cross_mark:
 
 Updating the datastores to allow returning the third dimension is an activity that can be performed
 in time, a datastore that keeps behaving as before won't be broken by the changes and won't affect
@@ -160,7 +160,7 @@ will have to pass down the FEATURE\_2D hint, like this:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
    FeatureSource fs = ...;
    DefaultQuery q = new DefaultQuery("my3dType");
    q.setHints(new Hints(Hints.FEATURE_2D, true));

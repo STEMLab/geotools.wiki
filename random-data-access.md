@@ -86,7 +86,7 @@ Use is as expected:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
       Iterator iterator = collection.iterator();
       try {
           while( iterator.hasNext();){
@@ -105,7 +105,7 @@ And purge is used to clean up after others:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
      Collections.sort( collection );
      collection.purge(); 
 ```

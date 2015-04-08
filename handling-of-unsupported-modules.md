@@ -79,9 +79,9 @@ We would like to close up this issue in a timely fashion for the 2.5.0 release:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Discussion
 
@@ -99,24 +99,24 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) API changed based on BEFORE / AFTER patch is waiting
+1.  :white_check_mark: API changed based on BEFORE / AFTER patch is waiting
     to be applied, this is required to make 2.5.0 ready for release
 2.  (jive) Update the developers guide and ask for review
 3.  Ask a module to step through the process in order to "debug" the procedure
@@ -131,7 +131,7 @@ profile like "archive" if the code does not compile).
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
   <profiles>
      <profile>
        <id>gdal</id>
@@ -199,7 +199,7 @@ common -Dall command line setting:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 ...
   <profiles>
      <profile>

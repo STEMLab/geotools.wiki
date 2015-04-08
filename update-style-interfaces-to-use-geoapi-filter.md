@@ -38,10 +38,10 @@ free (it serves as a very valuable test of GeoTools API stability if and only if
 do everything without using deprecated code).
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
 -   [Chris Holmes](http://docs.codehaus.org/display/~cholmes) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 
 
@@ -68,7 +68,7 @@ create literals etc...
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.opengis.filter.expression.Expression;
 interface AnchorPoint {
     ...
@@ -88,7 +88,7 @@ interface AnchorPoint {
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 import org.opengis.filter.expression.Expression;
 interface AnchorPoint {
     void setAnchorPointX(Expression x);
@@ -103,7 +103,7 @@ This is also a good chance to make sure the FilterFactoryFinder calls are remove
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface AnchorPoint {
     private static final java.util.logging.Logger LOGGER = java.util.logging.Logger
         .getLogger("org.geotools.core");

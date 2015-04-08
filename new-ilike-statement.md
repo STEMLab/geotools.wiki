@@ -67,9 +67,9 @@ This work has completed, voting results were not recorded:
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
+-   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#NewILIKEstatement-Tasks}
 -----
@@ -79,30 +79,30 @@ Tasks {#NewILIKEstatement-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) PropertyIsLike.isMatchingCase() method available
-2.  ![(tick)](images/icons/emoticons/check.png) Update default implementation LikeFilterImpl
-3.  ![(tick)](images/icons/emoticons/check.png) Update the CQL or ECQL
+1.  :white_check_mark: PropertyIsLike.isMatchingCase() method available
+2.  :white_check_mark: Update default implementation LikeFilterImpl
+3.  :white_check_mark: Update the CQL or ECQL
     parser: [GEOT-2359](http://jira.codehaus.org/browse/GEOT-2359)
-4.  ![(warning)](images/icons/emoticons/warning.png) Change the SQL
+4.  :warning: Change the SQL
     Encoders: [GEOT-2426](http://jira.codehaus.org/browse/GEOT-2426)
-5.  ![(tick)](images/icons/emoticons/check.png) Update the user guide example
+5.  :white_check_mark: Update the user guide example
 
 Technical debt:
 

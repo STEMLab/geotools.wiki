@@ -125,11 +125,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) è1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) è1
 
 Tasks {#EfficientsupportformultiplecoveragesinGridCoverageReader-Tasks}
 =====
@@ -139,19 +139,19 @@ Tasks {#EfficientsupportformultiplecoveragesinGridCoverageReader-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
@@ -175,7 +175,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface GridCoverageReader {
   Format getFormat();
   Object getSource();
@@ -196,7 +196,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface GridCoverageReader {
     /**
      * Returns the format handled by this {@code GridCoverageReader}.
@@ -382,7 +382,7 @@ GridCoverage2DReader (new interface extending GridCoverageReader) {#Efficientsup
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface GridCoverage2DReader extends GridCoverageReader {
     /**
      * The time domain (comma separated list of values)
@@ -644,7 +644,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public String[] listSubNames() {
     throw new UnsupportedOperationException("Unsupported operation.");
 }
@@ -686,7 +686,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * @deprecated use {@link #getGridCoverageNames()}
  */
@@ -797,7 +797,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** Sample code usage */
 public void testSingleCoverageReader() {
     ...
@@ -821,7 +821,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /** Sample code usage */
 public void testMultipleCoverageReader() {
     ...

@@ -104,11 +104,11 @@ Voting has not started yet:
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at)
+-   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
--   [Jody Garnett](http://docs.codehaus.org/display/~jive)
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss)
+-   [Jody Garnett](https://github.com/jodygarnett)
+-   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks {#JAI-EXTintegrationinGeoTools-Tasks}
 =====
@@ -121,27 +121,27 @@ has enough paid or volunteer time lined up to be a success*
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER ![(tick)](images/icons/emoticons/check.png)
+1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Update default implementation of the gt-coverage/gt-render modules in order to accept both JAI
-    and JAI-EXT data ![(tick)](images/icons/emoticons/check.png)
-3.  Move JAI related code from GeoTools to JAI-EXT ![(tick)](images/icons/emoticons/check.png)
+    and JAI-EXT data :white_check_mark:
+3.  Move JAI related code from GeoTools to JAI-EXT :white_check_mark:
 4.  Update the user guide
 
 API Changes {#JAI-EXTintegrationinGeoTools-APIChanges}
@@ -154,7 +154,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
  * Creates a new uninitialized worker with RenderingHints for a {@linkplain #mosaic mosaic operation}
  */
@@ -254,7 +254,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private static final Object[] AUTHORITIES = {
              "com.sun.media.jai", Citations.JAI,
              "org.geotools",      Citations.GEOTOOLS,
@@ -268,7 +268,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 private static final Object[] AUTHORITIES = {
              "com.sun.media.jai", Citations.JAI,
              "org.geotools",      Citations.GEOTOOLS,
@@ -289,7 +289,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public CoverageProcessor() {
         this(null);
 }
@@ -303,7 +303,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 protected CoverageProcessor() {
         this(null);
 }
@@ -368,7 +368,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridGeometry2D dst, final double nodata) {
          return create(src, dst, nodata, null);
 }  
@@ -392,7 +392,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridGeometry2D dst, final double nodata) {
         return create(src, dst, nodata, null, null);
 }
@@ -434,7 +434,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
   * Constructs a grid coverage operation backed by a JAI operation. The operation descriptor
   * must supports the {@code "rendered"} mode (which is the case for most JAI operations).
@@ -530,7 +530,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
   * Constructs a default {@code "Crop"} operation.
   */
@@ -548,7 +548,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 /**
   * Constructs a default {@code "Crop"} operation.
   */
@@ -603,7 +603,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public static NoDataContainer getNoDataProperty(GridCoverage2D coverage){
         final Object noData = coverage.getProperty(NoDataContainer.GC_NODATA);
         if(noData != null){
@@ -656,7 +656,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 <!-- JAIExt -->
 <dependency>
         <groupId>it.geosolutions.jaiext.affine</groupId>

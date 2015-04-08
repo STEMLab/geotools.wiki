@@ -216,11 +216,11 @@ This proposal is completed.
 
 -   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
 -   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
--   [Christian Mueller](http://docs.codehaus.org/display/~christian.mueller@nvoe.at) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
 -   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Jody Garnett](http://docs.codehaus.org/display/~jive) +1
--   [Simone Giannecchini](http://docs.codehaus.org/display/~simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks {#TemporalFilters-Tasks}
 =====
@@ -230,27 +230,27 @@ Tasks {#TemporalFilters-Tasks}
 
 no progress
 
-![(tick)](images/icons/emoticons/check.png)
+:white_check_mark:
 
 done
 
-![(error)](images/icons/emoticons/error.png)
+:no_entry:
 
 impeded
 
-![(warning)](images/icons/emoticons/warning.png)
+:warning:
 
 lack mandate/funds/time
 
-![(question)](images/icons/emoticons/help_16.png)
+:negative_squared_cross_mark:
 
 volunteer needed
 
 
-1.  ![(tick)](images/icons/emoticons/check.png) Roll gt-temporal into gt-main
-2.  ![(tick)](images/icons/emoticons/check.png) Add temporal filter interfaces to gt-opengis
-3.  ![(tick)](images/icons/emoticons/check.png) Implement filter interfaces in gt-main
-4.  ![(tick)](images/icons/emoticons/check.png) Update FilterVisitor implementations
+1.  :white_check_mark: Roll gt-temporal into gt-main
+2.  :white_check_mark: Add temporal filter interfaces to gt-opengis
+3.  :white_check_mark: Implement filter interfaces in gt-main
+4.  :white_check_mark: Update FilterVisitor implementations
 5.  Update wiki module matrix
 6.  Add to the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) to 8.0
     instructions
@@ -290,7 +290,7 @@ BEFORE:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FilterVisitor {
   ...
 }
@@ -302,7 +302,7 @@ AFTER:
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 FilterVisitor {
   visit(After)
   visit(Before)
