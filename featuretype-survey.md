@@ -1,47 +1,4 @@
-
-Table of contents {#FeatureTypeSurvey-Tableofcontents}
-=================
-
--   [\#Introduction](FeatureType-Survey)
--   [\#Goals](FeatureType-Survey)
--   [\#Schema mapping essentials](FeatureType-Survey)
--   [\#Current API overview](FeatureType-Survey)
-    -   [\#Feature related architectural layers](FeatureType-Survey)
-    -   [\#Feature API](FeatureType-Survey)
-    -   [\#AttributeType class diagram](FeatureType-Survey)
--   [\#XML/GML Schema support requirements](FeatureType-Survey)
-    -   [\#XML Schema simple types that needs to be supported](FeatureType-Survey)
-        -   [\#Simple types breakdown](FeatureType-Survey)
-            -   [\#List data types](FeatureType-Survey)
-            -   [\#Union data types](FeatureType-Survey)
-            -   [\#String data types](FeatureType-Survey)
-            -   [\#Temporal data types](FeatureType-Survey)
-            -   [\#Numeric data types](FeatureType-Survey)
-            -   [\#Miscellaneous data types](FeatureType-Survey)
-            -   [\#Types that does not needs support](FeatureType-Survey)
-    -   [\#Complex type constructs that needs to be supported](FeatureType-Survey)
-        -   [\#Multiple geometric attributes](FeatureType-Survey)
-        -   [\#Complex content models](FeatureType-Survey)
-            -   [\#choice](FeatureType-Survey)
-            -   [\#sequence](FeatureType-Survey)
-            -   [\#all](FeatureType-Survey)
-        -   [\#Nested Features](FeatureType-Survey)
-            -   [\#XLinking](FeatureType-Survey)
-        -   [\#Multiple namespaces](FeatureType-Survey)
-        -   [FeatureCollection's Feature API](FeatureType-Survey)
-        -   [\#Object Identity](FeatureType-Survey)
-        -   [\#Association type](FeatureType-Survey)
--   [\#Current requirements support report](FeatureType-Survey)
-    -   [\#Simple types support report](FeatureType-Survey)
-        -   [\#Restriction support](FeatureType-Survey)
-    -   [\#Complex types support report](FeatureType-Survey)
--   [\#Enhancement requirements](FeatureType-Survey)
-    -   [Minimum requirements: Level 0 Profile of GML3 for WFS](FeatureType-Survey)
-    -   [Requirements break down](FeatureType-Survey)
--   [\#Enhancements proposal](FeatureType-Survey)
-
-<span id="FeatureTypeSurvey-Introduction" class="confluence-anchor-link"></span>Introduction {#FeatureTypeSurvey-IntroductionIntroduction}
-============================================================================================
+# Introduction 
 
 The GeoTools FeatureType model has born with the concept of being mappeable to GML schemas, in the
 hope of being directly usable by a Web Feature Service implementation. The concepts governing the
@@ -65,23 +22,19 @@ identify the key aspects that still need to be enhanced, and hopefully outline a
 achievement of the level of expressiveness needed to take a FeatureType instance and construct a to
 more meaningful GML schema.
 
-<span id="FeatureTypeSurvey-Goals" class="confluence-anchor-link"></span>Goals {#FeatureTypeSurvey-GoalsGoals}
-==============================================================================
+# Goals 
 
 -   To evaluate the current coverage level of the FeatureType API regarding GML Schemas
 -   To propose the enhancements needed for a better, if not optimal, coverage of the GML Schema
     constructs
 
-<span id="FeatureTypeSurvey-Schemamappingessentials" class="confluence-anchor-link"></span>Schema mapping essentials. {#FeatureTypeSurvey-SchemamappingessentialsSchemamappingessentials.}
-=====================================================================================================================
+# Schema mapping essentials. 
 
 The current FeatureType capabilities includes only the representation of flat schemas. A flat
 schema, or simple feature type, maps to a complex xml type whose attributes are only a sequence of
 scalar attributes:
 
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:element name="road">
   <xs:complexType>
     <xs:sequence>
@@ -98,7 +51,7 @@ Simple attributes may also have restrictions (aka, facets):
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:element name="road">
   <xs:complexType>
     <xs:sequence>
@@ -128,7 +81,7 @@ to express the restriction, and convenient methods for expressing multiplicity a
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 public interface AttributeType{
 ...
   Filter getRestriction();
@@ -143,8 +96,7 @@ public interface AttributeType{
 
 The drawback is that still no DataStore implementation is able of meaningfully using this abilities.
 
-<span id="FeatureTypeSurvey-XMLattributes" class="confluence-anchor-link"></span>XML attributes {#FeatureTypeSurvey-XMLattributesXMLattributes}
------------------------------------------------------------------------------------------------
+## XML attributes 
 
 It is **not** the goal of the GeoTools FeatureType API to be able of reflecting each and every
 possible XML schema, but only those valid for GML. Better said, GML schemas.\
@@ -165,22 +117,17 @@ be modeled.\
 attributes, or to XML at all, beyond ensuring that it provides a straightforward mechanism of
 modeling a GML schema.
 
-<span id="FeatureTypeSurvey-Relatedfeatures" class="confluence-anchor-link"></span>Related features {#FeatureTypeSurvey-RelatedfeaturesRelatedfeatures}
----------------------------------------------------------------------------------------------------
+## Related features 
 
 GML supports relationships between features via a simple "association" property that allows inline
 containment of related features, or use of xlink to reference them. The latter is perhaps the
 critical one to implement, since duplication of contained features with identical gml:ids is not
-legal.\
- We also need to expose the types of related features through the API because it is necessary to
+legal.
+
+We also need to expose the types of related features through the API because it is necessary to
 formulate requests - e.g. find roads that join junction B33454
 
-
-<span class="error">Unable to render {include}</span> The included page could not be found.
-
-
-<span id="FeatureTypeSurvey-XML/GMLSchemasupportrequirements" class="confluence-anchor-link"></span>XML/[GML Schema support requirements](GML-Schema-support-requirements) {#FeatureTypeSurvey-XML/GMLSchemasupportrequirementsXML/}
-=====================================================================================================================================================================================
+# XML/[GML Schema support requirements](GML-Schema-support-requirements) 
 
 To support the mapping of a GML schema, the FeatureType API needs at least to support the basic XML
 Schema types.\
@@ -209,8 +156,7 @@ Schema types.\
 Simple types may have restrictions, also called **facets**, which are a limitation of its value
 space.
 
-<span id="FeatureTypeSurvey-XMLSchemasimpletypesthatneedstobesupported" class="confluence-anchor-link"></span>XML Schema simple types that needs to be supported {#FeatureTypeSurvey-XMLSchemasimpletypesthatneedstobesupportedXMLSchemasimpletypesthatneedstobesupported}
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+## XML Schema simple types that needs to be supported 
 
 > F.2.1.2.11 Predefined basic types (page 527)\
 >  The simple types from the XML Schema and GML namespace listed in the left hand column of Table 22
@@ -220,26 +166,21 @@ space.
 This sections contains a review of the relevant XML Schema types that the API should support in
 order to allow a bidirectional mapping of an XML Schema and a FeatureType instance.
 
-![](attachments/30523/1216.gif)\
- This diagram shows primitive and derived built in data type of XML Schema that needs to be
+#[](attachments/featuretype-survey/1216.gif)
+
+This diagram shows primitive and derived built in data type of XML Schema that needs to be
 supported by the AttributeType model for strongly mapping a GML schema.
 
-### <span id="FeatureTypeSurvey-Simpletypesbreakdown" class="confluence-anchor-link"></span>Simple types breakdown {#FeatureTypeSurvey-SimpletypesbreakdownSimpletypesbreakdown}
+### Simple types breakdown 
 
-#### <span id="FeatureTypeSurvey-Listdatatypes" class="confluence-anchor-link"></span>List data types {#FeatureTypeSurvey-ListdatatypesListdatatypes}
+#### List data types 
 
 List data types are simple types that are defined as an aggregation or collection of a given atomic
 data type. Thus, they're always derived from the concrete atomic type.
 
 Example:
 
-
-
-
-
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
  <xs:element name="byteList">
   <xs:simpleType>
    <xs:list itemType="xs:byte"/>
@@ -247,26 +188,14 @@ Example:
  </xs:element>
 ```
 
-
-
-
-
-this XML Schema fragment defines an element named `byteList` whose instances may hold only a space
+This XML Schema fragment defines an element named `byteList` whose instances may hold only a space
 separated list of `byte` literals. If we had to represent it in Java, would do it simply with a
 `List<Byte>`.\
  An instance of this element may look like:
 
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <byteList>1 2 3 127</byteList>
 ```
-
-
-
-
-
-
 
 The following facets apply to list data types:
 
@@ -279,7 +208,7 @@ The following facets apply to list data types:
 
 When evaluating a length type restriction, the unit of length is measured in number of list items.
 
-#### <span id="FeatureTypeSurvey-Uniondatatypes" class="confluence-anchor-link"></span>Union data types {#FeatureTypeSurvey-UniondatatypesUniondatatypes}
+#### Union data types 
 
 The - value space- and - lexical space- of a - union- datatype are the union of the - value space- s
 and - lexical space- s of its - memberTypes- . - union- datatypes are always - derived- . The member
@@ -287,13 +216,7 @@ types of a union data type may be any combination of one or more **atomic or lis
 
 Example:
 
-
-
-
-
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
   <xs:simpleType name="aUniontType">
     <xs:union>
       <xs:simpleType>
@@ -309,48 +232,33 @@ Example:
   </xs:simpleType>
 ```
 
-
-
-
-
-this XML Schema fragment defines an type whose instances may hold either a `gml:booleanOrNull`,
+This XML Schema fragment defines an type whose instances may hold either a `gml:booleanOrNull`,
 `gml:doubleOrNull`, or `xs:token`\
  Instances of this element may look like:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <unionInstance xsi:type="aUnionType">Null</unionInstance>
 <unionInstance xsi:type="aUnionType">1.0</unionInstance>
 <unionInstance xsi:type="aUnionType">JUST_A_TOKEN</unionInstance>
 <unionInstance xsi:type="aUnionType">1</unionInstance>
 ```
 
-
-
-
-
-
-
-![(info)](images/icons/emoticons/information.png) There are no facets defined for union data types.
+:information_source: There are no facets defined for union data types.
 Instead, value instances may validate against one of the member data types of the union.
 
-#### <span id="FeatureTypeSurvey-Stringdatatypes" class="confluence-anchor-link"></span>String data types {#FeatureTypeSurvey-StringdatatypesStringdatatypes}
+#### String data types 
 
-
-Type name
-
-Description
-
-Restrictions
-
-[ID](http://www.w3.org/TR/xmlschema-2/#ID)
+Type name: [ID](http://www.w3.org/TR/xmlschema-2/#ID)
 
 A string that represents the ID attribute in XML.The BNF for an ID attribute is as follows:\
  NCName ::= (Letter |'\_') (NCNameChar)\* /\* An XML Name, minus the ":" \*/\
  NCNameChar ::= Letter |Digit |'.' |'-' |'\_'
 |[CombiningChar](http://www.w3.org/TR/REC-xml#NT-CombiningChar) |
 [Extender](http://www.w3.org/TR/REC-xml#NT-Extender)
+
+Restrictions:
 
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [length](http://www.w3.org/TR/xmlschema-2/#rf-length)
@@ -359,38 +267,32 @@ A string that represents the ID attribute in XML.The BNF for an ID attribute is 
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-[normalizedString](http://www.w3.org/TR/xmlschema-2/#normalizedString)
+Type name: [normalizedString](http://www.w3.org/TR/xmlschema-2/#normalizedString)
 
 A string that does not contain line feeds, carriage returns, or tabs
 
-"
+Restrictions: none
 
-[string](http://www.w3.org/TR/xmlschema-2/#string)
+Type name: [string](http://www.w3.org/TR/xmlschema-2/#string)
 
 A string
 
-"
+Restrictions: none
 
-[token](http://www.w3.org/TR/xmlschema-2/#token)
+Restrictions: [token](http://www.w3.org/TR/xmlschema-2/#token)
 
 A string that does not contain line feeds, carriage returns, tabs, leading or trailing spaces, or
 multiple spaces
 
-"
+Restrictions: none
 
+#### Temporal data types 
 
-#### <span id="FeatureTypeSurvey-Temporaldatatypes" class="confluence-anchor-link"></span>Temporal data types {#FeatureTypeSurvey-TemporaldatatypesTemporaldatatypes}
-
-
-Type name
-
-Description
-
-Restrictions
-
-[date](http://www.w3.org/TR/xmlschema-2/#date)
+Type name: [date](http://www.w3.org/TR/xmlschema-2/#date)
 
 Defines a date value
+
+Restrictions: 
 
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [maxExclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxExclusive)
@@ -400,67 +302,45 @@ Defines a date value
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-[dateTime](http://www.w3.org/TR/xmlschema-2/#dateTime)
+Type name: [dateTime](http://www.w3.org/TR/xmlschema-2/#dateTime)
 
 Defines a date and time value
 
-"
-
-[duration](http://www.w3.org/TR/xmlschema-2/#duration)
+Type name: [duration](http://www.w3.org/TR/xmlschema-2/#duration)
 
 Defines a time interval
 
-"
-
-[gDay](http://www.w3.org/TR/xmlschema-2/#gDay)
+Type name: [gDay](http://www.w3.org/TR/xmlschema-2/#gDay)
 
 Defines a part of a date - the day (DD)
 
-"
-
-[gMonth](http://www.w3.org/TR/xmlschema-2/#gMonth)
+Type name: [gMonth](http://www.w3.org/TR/xmlschema-2/#gMonth)
 
 Defines a part of a date - the month (MM)
 
-"
-
-[gMonthDay](http://www.w3.org/TR/xmlschema-2/#gMonthDay)
+Type name: [gMonthDay](http://www.w3.org/TR/xmlschema-2/#gMonthDay)
 
 Defines a part of a date - the month and day (MM-DD)
 
-"
-
-[gYear](http://www.w3.org/TR/xmlschema-2/#gYear)
+Type name: [gYear](http://www.w3.org/TR/xmlschema-2/#gYear)
 
 Defines a part of a date - the year (YYYY)
 
-"
-
-[gYearMonth](http://www.w3.org/TR/xmlschema-2/#gYearMonth)
+Type name: [gYearMonth](http://www.w3.org/TR/xmlschema-2/#gYearMonth)
 
 Defines a part of a date - the year and month (YYYY-MM)
 
-"
-
-[time](http://www.w3.org/TR/xmlschema-2/#time)
+Type name: [time](http://www.w3.org/TR/xmlschema-2/#time)
 
 Defines a time value
 
-"
+#### Numeric data types 
 
-
-#### <span id="FeatureTypeSurvey-Numericdatatypes" class="confluence-anchor-link"></span>Numeric data types {#FeatureTypeSurvey-NumericdatatypesNumericdatatypes}
-
-
-Type name
-
-Description
-
-Restrictions
-
-[byte](http://www.w3.org/TR/xmlschema-2/#byte)
+Type name: [byte](http://www.w3.org/TR/xmlschema-2/#byte)
 
 A signed 8-bit integer
+
+Restrictions:
 
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [fractionDigits](http://www.w3.org/TR/xmlschema-2/#rf-fractionDigits)
@@ -472,120 +352,83 @@ A signed 8-bit integer
 -   [totalDigits](http://www.w3.org/TR/xmlschema-2/#rf-totalDigits)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-[float](http://www.w3.org/TR/xmlschema-2/#float)
+Type name: [float](http://www.w3.org/TR/xmlschema-2/#float)
 
 IEEE single-precision 32-bit floating point type
 
-"
-
-[double](http://www.w3.org/TR/xmlschema-2/#double)
+Type name: [double](http://www.w3.org/TR/xmlschema-2/#double)
 
 IEEE double-precision 64-bit floating point type
 
-"
-
-[decimal](http://www.w3.org/TR/xmlschema-2/#decimal)
+Type name: [decimal](http://www.w3.org/TR/xmlschema-2/#decimal)
 
 A decimal value
 
-"
-
-[int](http://www.w3.org/TR/xmlschema-2/#int)
+Type name: [int](http://www.w3.org/TR/xmlschema-2/#int)
 
 A signed 32-bit integer
 
-"
-
-[integer](http://www.w3.org/TR/xmlschema-2/#integer)
+Type name: [integer](http://www.w3.org/TR/xmlschema-2/#integer)
 
 An integer value whose value space is the infinite set
 
-"
+Type name: [long](http://www.w3.org/TR/xmlschema-2/#long)
 
-[long](http://www.w3.org/TR/xmlschema-2/#long)
+A signed 64-bit integer. long is derived from integer by setting the value of maxInclusive to be 9223372036854775807 and minInclusive to be -9223372036854775808.
 
-A signed 64-bit integer.\
- long is derived from integer by setting the value of\
- - maxInclusive- to be 9223372036854775807 and\
-- minInclusive- to be -9223372036854775808.
-
-"
-
-[negativeInteger](http://www.w3.org/TR/xmlschema-2/#negativeInteger)
+Type name: [negativeInteger](http://www.w3.org/TR/xmlschema-2/#negativeInteger)
 
 An integer \<= -1
 
-"
-
-[nonNegativeInteger](http://www.w3.org/TR/xmlschema-2/#nonNegativeInteger)
+Type name: [nonNegativeInteger](http://www.w3.org/TR/xmlschema-2/#nonNegativeInteger)
 
 An integer \>= 0
 
-"
-
-[nonPositiveInteger](http://www.w3.org/TR/xmlschema-2/#nonPositiveInteger)
+Type name: [nonPositiveInteger](http://www.w3.org/TR/xmlschema-2/#nonPositiveInteger)
 
 An integer \<= 0
-
-"
 
 [positiveInteger](http://www.w3.org/TR/xmlschema-2/#positiveInteger)
 
 An integer \<= 1
 
-"
-
-[short](http://www.w3.org/TR/xmlschema-2/#short)
+Type name: [short](http://www.w3.org/TR/xmlschema-2/#short)
 
 A signed 16-bit integer
-
-"
 
 [unsignedLong](http://www.w3.org/TR/xmlschema-2/#unsignedLong)
 
 An unsigned 64-bit integer
 
-"
-
-[unsignedInt](http://www.w3.org/TR/xmlschema-2/#unsignedInt)
+Type name: [unsignedInt](http://www.w3.org/TR/xmlschema-2/#unsignedInt)
 
 An unsigned 32-bit integer
 
-"
-
-[unsignedShort](http://www.w3.org/TR/xmlschema-2/#unsignedShort)
+Type name: [unsignedShort](http://www.w3.org/TR/xmlschema-2/#unsignedShort)
 
 An unsigned 16-bit integer
 
-"
-
-[unsignedByte](http://www.w3.org/TR/xmlschema-2/#unsignedByte)
+Type name: [unsignedByte](http://www.w3.org/TR/xmlschema-2/#unsignedByte)
 
 An unsigned 8-bit integer
 
-"
+#### Miscellaneous data types 
 
-
-#### <span id="FeatureTypeSurvey-Miscellaneousdatatypes" class="confluence-anchor-link"></span>Miscellaneous data types {#FeatureTypeSurvey-MiscellaneousdatatypesMiscellaneousdatatypes}
-
-
-Type name
-
-Description
-
-Restrictions
-
-[boolean](http://www.w3.org/TR/xmlschema-2/#boolean)
+Type name: [boolean](http://www.w3.org/TR/xmlschema-2/#boolean)
 
 boolean has the - value space- required to support the mathematical concept of binary-valued logic:
 {true, false, 1, 0}.
 
+Restrictions: 
+
 -   [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-[base64Binary](http://www.w3.org/TR/xmlschema-2/#base64Binary)
+Type name: [base64Binary](http://www.w3.org/TR/xmlschema-2/#base64Binary)
 
 represents Base64-encoded arbitrary binary data
+
+Restrictions:
 
 -   [length](http://www.w3.org/TR/xmlschema-2/#rf-length) (measured in octets (8 bits) of binary
     data)
@@ -595,15 +438,15 @@ represents Base64-encoded arbitrary binary data
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-[hexBinary](http://www.w3.org/TR/xmlschema-2/#hexBinary)
+Type name: [hexBinary](http://www.w3.org/TR/xmlschema-2/#hexBinary)
 
 represents arbitrary hex-encoded binary data
 
-"
-
-[anyURI](http://www.w3.org/TR/xmlschema-2/#anyURI)
+Type name: [anyURI](http://www.w3.org/TR/xmlschema-2/#anyURI)
 
 represents a Uniform Resource Identifier Reference (URI)
+
+Restrictions:
 
 -   [length](http://www.w3.org/TR/xmlschema-2/#rf-length)
 -   [minLength](http://www.w3.org/TR/xmlschema-2/#rf-minLength)
@@ -612,25 +455,23 @@ represents a Uniform Resource Identifier Reference (URI)
 -   [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 -   [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
-
-#### <span id="FeatureTypeSurvey-Typesthatdoesnotneedssupport" class="confluence-anchor-link"></span>Types that does not needs support {#FeatureTypeSurvey-TypesthatdoesnotneedssupportTypesthatdoesnotneedssupport}
+#### Types that does not needs support 
 
 I think the following types needs not to have direct mappings at the AttributeType level, though I
 may be wrong with some of them:\
  QName, NOTATION, language, Name, NCName, NMTOKEN, NMTOKENS, IDREF, IDREFS, ENTITY, ENTITIES.
 
-<span id="FeatureTypeSurvey-Complextypeconstructsthatneedstobesupported" class="confluence-anchor-link"></span>Complex type constructs that needs to be supported {#FeatureTypeSurvey-ComplextypeconstructsthatneedstobesupportedComplextypeconstructsthatneedstobesupported}
------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Complex type constructs that needs to be supported 
 
 One of the main goals of the "complex schema" support project is that the GeoTools FeatureType API
 becomes expressive enough as to seamlessly represent a GML3 schema. That is, one with complex
 features.\
- <span style="text-decoration: underline;">Complex features</span> are those that <span
-style="text-decoration: underline;">have complex properties</span>.\
+ Complex features are those that <span
+style="text-decoration: underline;">have complex properties.\
  Complex properties may be as complex as any [XML Schema complex type
 definition](http://www.w3.org/TR/xmlschema-1/#Complex_Type_Definitions)\
- A complex property may be <span style="text-decoration: underline;">complex by its own</span>, or
-because it is a <span style="text-decoration: underline;">Feature association</span>.
+ A complex property may be complex by its own, or
+because it is a Feature association.
 
 The following are the requirements that our API must support in order to be capable of modeling
 complex features:
@@ -638,7 +479,7 @@ complex features:
 
 Jody's feedback
 
-<span class="aui-icon icon-hint">Icon</span>
+:information_source:
 
 In particular ensuring that the modeling power of FeatureType / AttributeType are capable of
 describing both FeatureCollections and Features. One way I have approached the problem is to ensure
@@ -652,13 +493,11 @@ This leads me to the following simple QA tests:
 -   Using FeatureCollection.getFeatureType() can I figure out what the child features are?
 
 
-
-
 Is FeatureType an AttributeType?
 
-<span class="aui-icon icon-hint">Icon</span>
+:information_source:
 
-[Jody Garnett](http://docs.codehaus.org/display/~jive)\
+[Jody Garnett](https://github.com/jodygarnett)\
  The relationship between FeatureType (not present in your diagram), ListAttributeType and
 FeatureAttributeType leads me to think that FeatureType may better be served extending
 AttributeType.\
@@ -670,9 +509,7 @@ too much responsibility on the FeatureType if it extends AttributeType, it start
 when it should just do one. I can dig up the arguments again if needed, as I always forget, but
 every time I read them I'm convinced again.
 
-
-
-### <span id="FeatureTypeSurvey-Multiplegeometricattributes" class="confluence-anchor-link"></span>Multiple geometric attributes {#FeatureTypeSurvey-MultiplegeometricattributesMultiplegeometricattributes}
+### Multiple geometric attributes 
 
 A complex FeatureType may have zero to N geometric attributes.\
  Geometric attributes are those whose values are a Geometry primitive or a Geometry aggregation. For
@@ -682,7 +519,7 @@ for the actual geometry element. For example:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Road>
  <code>66</code>
  <the_geom>
@@ -700,7 +537,7 @@ properties are of a geometry type. Like in:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Road>
  <code>66</code>
  <from_point>
@@ -724,7 +561,7 @@ In this case, the Road feature type has three geometric attributes, `from_point`
 -   the bounds of a Feature instance is the union of the bounds of all its geometric attributes.
 -   one of the geometric attributes must be the *default* geometry.
 
-![(info)](images/icons/emoticons/information.png) fortunately this issues are already well covered
+:information_source: fortunately this issues are already well covered
 by the GeoTools Feature API:
 
 -   a FeatureType may have as many GeometryAttributes as it wants
@@ -736,7 +573,7 @@ by the GeoTools Feature API:
     `Feature::getDefaultGeometry():Geometry`, and which attribute type is the default geometric one
     is obtained through `FeatureType::getDefaultGeometry():GeometryAttributeType`
 
-### <span id="FeatureTypeSurvey-Complexcontentmodels" class="confluence-anchor-link"></span>Complex content models {#FeatureTypeSurvey-ComplexcontentmodelsComplexcontentmodels}
+### Complex content models 
 
 A complex property is one that contains other complex or scalar properties.\
  There are three different kinds of complex properties, mandated by the XML Schema order indicators:
@@ -748,7 +585,7 @@ belongs to, independently of the *type* of values of the properties they allow a
 Following is a brief explanation of how these three different content models for complex properties
 act:
 
-#### <span id="FeatureTypeSurvey-choice" class="confluence-anchor-link"></span>choice {#FeatureTypeSurvey-choicechoice}
+#### choice 
 
 A *choice* is like a union in C. It contains another properties but a value instance of this type
 has to of one of the types in the choice:
@@ -759,7 +596,7 @@ has to of one of the types in the choice:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:element name="the_geom">
   <xs:complexType>
    <xs:choice>
@@ -775,7 +612,7 @@ has to of one of the types in the choice:
 In this case, an instance of this property may consist of either a `gml:Point` or a `gml:Polygon`
 element, but not both.
 
-#### <span id="FeatureTypeSurvey-sequence" class="confluence-anchor-link"></span>sequence {#FeatureTypeSurvey-sequencesequence}
+#### sequence 
 
 A *sequence* indicator specifies that the nested attributes must appear in the specified order
 
@@ -785,7 +622,7 @@ A *sequence* indicator specifies that the nested attributes must appear in the s
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:element name="the_geom">
   <xs:complexType>
    <xs:sequence>
@@ -801,7 +638,7 @@ A *sequence* indicator specifies that the nested attributes must appear in the s
 In this case, an instance of this property may consist of any number of `gml:Point` elemets (see
 minoccurs and maxoccurs), followed by one `gml:Polygon` element, in that order.
 
-#### <span id="FeatureTypeSurvey-all" class="confluence-anchor-link"></span>all {#FeatureTypeSurvey-allall}
+#### all 
 
 The *all* indicator specifies that the child elements can appear in any order and that each child
 element must occur once and only once\
@@ -814,7 +651,7 @@ element must occur once and only once\
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:element name="the_geom">
   <xs:complexType>
    <xs:all>
@@ -830,7 +667,7 @@ element must occur once and only once\
 In this case, an instance of this property may consist of zero or one `gml:Point` elemets and one
 `gml:Polygon` element, in any order.
 
-### <span id="FeatureTypeSurvey-NestedFeatures" class="confluence-anchor-link"></span>Nested Features {#FeatureTypeSurvey-NestedFeaturesNestedFeatures}
+### Nested Features 
 
 In GML, a Feature property value may be indeed another Feature instance. We'll call them *nested*
 Features.\
@@ -845,7 +682,7 @@ sample insance
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:complexType name="RoadType">
   <xs:complexContent>
     <xs:extension base="gml:AbstractFeatureType">
@@ -890,7 +727,7 @@ sample insance
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <City gml:id="city.1">
   <cityName>Bilbao</cityName>
    <roadProperty>
@@ -921,17 +758,16 @@ instance, the feature property definition is inlined on the corresponding xml el
 reference* means that it exists somewhere else in the document, and thus it is remotely referenced
 by its **unique identifier** by using a `xlink:href` element attribute.
 
-#### <span id="FeatureTypeSurvey-XLinking" class="confluence-anchor-link"></span>XLinking {#FeatureTypeSurvey-XLinkingXLinking}
+#### XLinking 
 
 There is a restriction, though, on the way that nested features can be encoded in a GML document:
 
 -   Features has a FID
 -   FIDs are used to uniquely identify a feature instance through the `gml:id` attribute
 -   IDs must be unique on a GML document
--   ![(warning)](images/icons/emoticons/warning.png) so you can't encode the same feature twice on
-    the same GML document.
+-   :warning: so you can't encode the same feature twice on the same GML document.
 
-![(warning)](images/icons/emoticons/warning.png) Note that remotely referencing a Feature property
+:warning: Note that remotely referencing a Feature property
 is not optional: Features have ids, ids are unique, so if a Feature instance appears more than one
 time on a document, all but one occurrence **must** be referenced properties, and only one must be a
 valued property.
@@ -939,7 +775,7 @@ valued property.
 
 Mad Idea
 
-<span class="aui-icon icon-warning">Icon</span>
+:information_source:
 
 This makes me think ahead on the concept of a LazyFeature, one that has only FID. Actually it may be
 proxied, so if client code doesn't know about the existence of LazyFeatures, the feature instance
@@ -956,7 +792,7 @@ choose not to consume it, since it knows the Feature contents were previously ac
 
 
 
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+``` 
  FeatureIterator features = ...
  while(features.hasNext()){
    Feature f = features.next();
@@ -1000,7 +836,7 @@ choose not to consume it, since it knows the Feature contents were previously ac
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <wfs:FeatureCollection>
  <gml:boundedBy>...
 
@@ -1044,7 +880,7 @@ the features on the slave table.
 
 
 
-### <span id="FeatureTypeSurvey-Multiplenamespaces" class="confluence-anchor-link"></span>Multiple namespaces {#FeatureTypeSurvey-MultiplenamespacesMultiplenamespaces}
+### Multiple namespaces 
 
 As in XML Schema, namespaces are used in GML schemas to relate to externally defined types. This is
 extremelly important for building *community schemas*, which aims for *semantic* interoperability
@@ -1056,7 +892,7 @@ the roads from the transportation schema, for each city:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <urb:City>
   <urb:cityName>Bilbao</urb:cityName>
    <tr:roadProperty>
@@ -1092,7 +928,7 @@ The urbanism schema may look something like this:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:schema targetNamespace="http://myprov.org/urbanism"
   xmlns:urb="http://myprov.org/urbanism" 
   xmlns:tr="http://mycountry.org/transportation" 
@@ -1123,13 +959,13 @@ The urbanism schema may look something like this:
 
 
 There is a problem, though, that arises from an attribute being able of belonging to a different
-namespace: ![(warning)](images/icons/emoticons/warning.png) two attributes may have the same "local"
+namespace: :warning: two attributes may have the same "local"
 name, and different namespaces.\
  For example:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <element name="nameAttribute">
  <complexType>
   <choice>
@@ -1152,7 +988,7 @@ An instance of this schema fragment can be either
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <myNs:nameAttribute>
  <myNs:name>theName</myNs:name>
 <myNs:nameAttribute>
@@ -1168,7 +1004,7 @@ or
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <myNs:nameAttribute>
  <gml:name>theName</gml:name>
 <myNs:nameAttribute>
@@ -1182,67 +1018,37 @@ or
 
 now try to do `feature.setAttribute("nameAttribute", "theName")`....
 
-![(lightbulb)](images/icons/emoticons/lightbulb_on.png) it may be the case that a single attribute
+:bulb: it may be the case that a single attribute
 name is not enough to set an attribute value, we might need QNames (qualified names). So it may
 worth taking a look at GeoAPI's
 [GenericName](http://geoapi.sourceforge.net/2.0/javadoc/org/opengis/util/GenericName.html)
 
-By the other hand, ![(question)](images/icons/emoticons/help_16.png) what would be really
+By the other hand, :negative_squared_cross_mark: what would be really
 consistent:
 
-1.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+1.  
+    ```java
      feature.setAttribute("nameAttribute", "theName") 
     ```
 
-    </div>
-
-    </div>
-
-2.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+2.  
+    ```java
      feature.setAttribute("nameAttribute/gml:name", "theName") 
     ```
-
-    </div>
-
-    </div>
-
-3.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+3.  
+    ```java
      feature.setAttribute("nameAttribute", Arrays.asList( new String[]{null, "theName"} ) 
     ```
-
-    </div>
-
-    </div>
-
-4.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+4.  
+    ```java
      AttributeType type = feature.getFeatureType().getAttributeType("nameAttribute").getAttributeType("http://www.opengis.org/gml", "name");
     feature.setAttribute(type, "theName" ) 
     ```
 
-    </div>
-
-    </div>
-
 Example \#1 does not solves the problem, its ambiguous.\
  Example \#2 may be enough, provided that at least [relative location
 paths](http://www.w3.org/TR/xpath#NT-RelativeLocationPath) are directly supported.\
- ![(info)](images/icons/emoticons/information.png) Example \#3 exemplifies the current approach for
+ :information_source: Example \#3 exemplifies the current approach for
 dealing with complex types: **every** complex type value is a `java.util.List`. Note it has some
 invonvenients, though: It *partially* addresses the ambiguity described above, since attribute
 values are *order dependant* of the declaration of child types, **BUT**: this order dependence is
@@ -1255,57 +1061,26 @@ there is a strong dependence of the internal data structure.
 
 Now lets try the inverse case: getting the attribute value:
 
-1.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+1.  
+    ```java
      Object value = feature.getAttribute("nameAttribute") 
     ```
-
-    </div>
-
-    </div>
-
-2.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+2.  
+    ```java 
      Object value1 = feature.getAttribute("nameAttribute/gml:name")
     Object value2 = feature.getAttribute("nameAttribute/myNs:name") 
     ```
-
-    </div>
-
-    </div>
-
-3.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+3.  
+    ```java
      List values = (List) feature.getAttribute("nameAttribute") 
     ```
-
-    </div>
-
-    </div>
-
-4.  <div class="code panel pdl" style="border-width: 1px;">
-
-    <div class="codeContent panelContent pdl">
-
-    ``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+4.  
+    ```java
      AttributeType type1 = feature.getFeatureType().getAttributeType("nameAttribute").getAttributeType("http://www.opengis.org/gml", "name");
     AttributeType type2 = feature.getFeatureType().getAttributeType("nameAttribute").getAttributeType("http://www.myNs.org", "name");
     Object val1 = feature.getAttribute(type) 
     Object val2 = feature.getAttribute(type) 
     ```
-
-    </div>
-
-    </div>
 
 To evaluate the usefulness of those constructs, lets suppose we have to encode a GML document based
 on the previous reading examples:\
@@ -1324,11 +1099,9 @@ name, on our case, its attribute).
 
 What about....
 
-<span class="aui-icon icon-success">Icon</span>
+:information_source:
 
-
-
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 //a tuple for handling attribute values
 interface AttributeValue{
  /** which attribute type the value belongs to */
@@ -1349,15 +1122,9 @@ interface AttributeValue{
 }
 ```
 
-
-
-
-
 **Feature.java**
 
-
-
-``` {.theme: .Confluence; .brush: .java; .gutter: .false style="font-size:12px;"}
+```java
 interface Feature{
  ...
  /** value.getType() may address a leaf attribute (aka, a SimpleAttributeType),
@@ -1378,8 +1145,6 @@ interface Feature{
 }
 ```
 
-
-
 Though this example is far from being a complete model, its intention is to show that:
 
 -   A Feature instance, as a complex structure, actually holds a sequence of tree like attribute
@@ -1389,9 +1154,7 @@ Though this example is far from being a complete model, its intention is to show
     -   uniquelly identifies a node in the hierarchy
     -   avoids ambiguity in the interpretation of the value's type
 
-
-
-### <span id="FeatureTypeSurvey-FeatureCollection" class="confluence-anchor-link"></span> FeatureCollection's Feature API {#FeatureTypeSurvey-FeatureCollectionFeatureCollection'sFeatureAPI}
+###  FeatureCollection's Feature API 
 
 A FeatureCollection is defined in GML as a **Feature** of type FeatureCollectionType, which in turn
 extends AbstractFeatureType.
@@ -1404,17 +1167,16 @@ But if you need such a thing, the recomendation is to use a FeatureCollection in
 the wheel, since that's why there are so many predefined elements and types in GML.
 
 So, as FeatureCollection is already well defined, it has a well defined schema:\
- <span id="FeatureTypeSurvey-FeatureCollectionschema" class="confluence-anchor-link"></span>
+ 
 
 
-
+```java
     abstract AbstractFeatureCollectionType extends AbstractFeatureType
      featureMember (0..N)
      featureMembers (0..1)
      
     FeatureCollectionType extends AbstractFeatureCollectionType
-
-
+```
 
 where featureMember is the FeatureCollection's AttributeType (following the gml:AssociationType
 pattern) that allows it to hold *any* number of features of *any* FeatureType, and
@@ -1430,11 +1192,11 @@ With all this small backgroung in mind, what worths being said is that you can u
 FeatureCollection the same way as you use a Feature instance, that a FeatureCollection's member may
 indeed be another FeatureCollection, and so on.
 
-![(lightbulb)](images/icons/emoticons/lightbulb_on.png) The other notably thing is, as long as GML
+:bulb: The other notably thing is, as long as GML
 is intended as a basis for defining specific application domain schemas, its obvious that you can
 extend (actually restrict) the value space of a FeatureCollection so its schema decalres what
 exactly are the allowable Feature types for the collection.\
- ![(info)](images/icons/emoticons/information.png) So keep in mind the previous statement for
+ :information_source: So keep in mind the previous statement for
 further discussion, as it seems there is some confusion (it could be me, of cuorse):
 
 -   a FeatureCollection, as defined, allows for the containment of ***any*** type of Feature
@@ -1447,72 +1209,63 @@ further discussion, as it seems there is some confusion (it could be me, of cuor
 Feature in a number of situations, *though it is possible nowadays*, the following is a list of
 current situation:
 
-1.  ![(green star)](images/icons/emoticons/star_green.png) FeatureCollection properly requires that
+1.  :green_heart: FeatureCollection properly requires that
     its schema is of `gml:AbstractFeatureCollectionType` type
-2.  ![(star)](images/icons/emoticons/star_yellow.png) FeatureCollection is thought on the basis of
+2.  :yellow_heart: FeatureCollection is thought on the basis of
     GML \< 3.1.1, where `gml:AbstractFeatureCollectionType` descends from `gml:BoundedFeatureType`,
     making `boundedBy` property mandatory. **This is no more the case** as for GML 3.1.1, which we
     should target, as it is the first version that completely validates and the one that will drive
     future developments in the short term.
-3.  ![(star)](images/icons/emoticons/star_yellow.png) it may act as a derived FeatureCollection, due
+3.  :yellow_heart: it may act as a derived FeatureCollection, due
     to the ability of knowing the FeatureType of its contained Feature instances (note the
     distinction between the [\#FeatureCollection schema](GML-Schema-support-requirements)
     and the schema of its contained features). This ability is useful since most the time you will
     make a query over a DataStore's FeatureType and obtain a FeatureCollection as result, all of
-    which are of the same type. ![(info)](images/icons/emoticons/information.png) So in this case
+    which are of the same type. :information_source: So in this case
     we're gracefuly extending gml:FeatureCollection adding this extra behavior: *restricting its
     value space*. The way to notice the existence of this restriction is if
     `getSchema():FeatureType` does not returns `null`. \\(on) So a more usefull extention may be the
     ability to restrict the allowable features to more than one `FeatureType`, by replacing
-    <div class="preformatted panel" style="border-width: 1px;">
-
-    <div class="preformattedContent panelContent">
-
+    
+```java
         getSchema():FeatureType
-
-    </div>
-
-    </div>
+```
+    
 
     by
-    <div class="preformatted panel" style="border-width: 1px;">
-
-    <div class="preformattedContent panelContent">
-
+    
+```java
         getAllowedMemberTypes():Set<FeatureType>
+```
 
-    </div>
-
-    </div>
-
-4.  ![(star)](images/icons/emoticons/star_yellow.png) The current Feature API implementation for
+4.  :yellow_heart: The current Feature API implementation for
     FeatureCollection **does not** respects the association type pattern:
     1.  It acts like a `gml:FeatureArrayPropertyType` itself, by allowing to query a member as
         `getAttribute("typeName")`, where "typeName" is the ame of a child FeatureType.
     2.  In order to complain with the `FeatureCollectionType` definition, it should be:
         `getAttribute("featureMember")`, which may return a `java.util.List<Feature>`, since the
         `featureMember` association multiplicity is (0..N).
-    3.  ![(warning)](images/icons/emoticons/warning.png) **BUT** a derived FeatureCollection is not
+    3.  :warning: **BUT** a derived FeatureCollection is not
         mandated to have `featureMember(s)` properties. The point of being able to derive them is,
         apart of being able of restricting its members to a given type(s), **to be able of calling
         the member property as you like**. For example, you can define a RiverCollection that
         derives from FeatureCollection, whose association attribute is called `riverMember` instead
         of `fetureMember`.
 
-### Conclusion {#FeatureTypeSurvey-Conclusion}
+### Conclusion 
 
 -   It is clear that for simplicity of use, programmers should be able of using a FeatureCollection
     instance through a conventient interface, like `FeatureCollection.features():FeatureIterator`
 -   But, if we're going to be able of using a FeatureCollection through its Feature API, we'll need:
-    1.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) a FeatureCollectionType, as well as
+    1.  :bulb: a FeatureCollectionType, as well as
         we have a FeatureType
-    2.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) a convenient way of restricting its
+    2.  :bulb: a convenient way of restricting its
         members to one or more Feature types
-    3.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) a convenient way of redefining the
+    3.  :bulb: a convenient way of redefining the
         name of its feature association attribute name (like for replacing featureMember by
         riverMember)
 
-<span id="FeatureTypeSurvey-ObjectIdentity" class="confluence-anchor-link"></span> Object Identity {#FeatureTypeSurvey-ObjectIdentityObjectIdentity}
+ Object Identity 
 --------------------------------------------------------------------------------------------------
 
 From GML 3.1.1 spec, page 23: (paragraph numbers are mine)
@@ -1540,11 +1293,11 @@ Implications:
 complex type that you define may inherit from AbstractGMLType or not. If it does, it *may* have
 identity, as well as metadataProperty, description and name.
 
-(2): that's what a simple Attribute and a Complex one means
+\(2): that's what a simple Attribute and a Complex one means
 
-(4): that's where the gml:AssociationType pattern comes from. Currently, when we encode a
+\(4): that's where the gml:AssociationType pattern comes from. Currently, when we encode a
 GeometryAttribute to GML, we respect that rule just because we *already know* how geometries should
-be encoded. ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) Adding the ability to know if a
+be encoded. :bulb: Adding the ability to know if a
 complex attribute "*is identified*" makes it more explicit and allows for user defined types to
 derive from AbstractGMLType
 
@@ -1554,7 +1307,7 @@ derive from AbstractGMLType
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <sco:wq_plus gml:id="_41010901">
   <sco:sitename>BALRANALD WEIR</sco:sitename>
   <sco:anzlic_no>ANZNS0359100023</sco:anzlic_no>
@@ -1580,13 +1333,12 @@ derive from AbstractGMLType
 Given (5), `<sco:measurement>` is apparently wrong, since it is both a property and a GML Object
 (its type derives from AbstractGMLType, or its badly defined, because of (1) and (6)).
 
-![(lightbulb)](images/icons/emoticons/lightbulb_on.png) So that's the requirement, adding a identity
+:bulb: So that's the requirement, adding a identity
 capable complex attribute, since its clear that not only features may have id, there are plenty of
 them in the GML spec (for example, Geometry), and a user should be able of defining its own complex
 type with identity.
 
-<span id="FeatureTypeSurvey-Associationtype" class="confluence-anchor-link"></span>Association type {#FeatureTypeSurvey-AssociationtypeAssociationtype}
----------------------------------------------------------------------------------------------------
+## Association type 
 
 From the above points, we had learned that the `gml:AssociationType` pattern is widely used. It is a
 container property for a complex attribute that's generally defined externally to the FeatureType
@@ -1601,18 +1353,18 @@ such: `FeatureAttributeType` and `GeometryAttributeType`.\
 FeatureType. Note this is different from having a FeatureType property that has a complex structure
 by itself.
 
-![(lightbulb)](images/icons/emoticons/lightbulb_on.png) So there exists the need to be able of
+:bulb: So there exists the need to be able of
 explicitly modeling a property which acts as a container of an entity whose type is defined
 externally to a given FeatureType, wether such an entity is or not a Feature, it could be any kind
 of complex type (like a topology type).
 
-<span id="FeatureTypeSurvey-Currentrequirementssupportreport" class="confluence-anchor-link"></span> [Current requirements support report](Current-requirements-support-report) {#FeatureTypeSurvey-Currentrequirementssupportreport}
-==========================================================================================================================================================================================
+# Current requirements support report
 
-<span id="FeatureTypeSurvey-Simpletypessupportreport" class="confluence-anchor-link"></span>Simple types support report {#FeatureTypeSurvey-SimpletypessupportreportSimpletypessupportreport}
------------------------------------------------------------------------------------------------------------------------
+Reference: http://old.geotools.org/Current-requirements-support-report_30521.html
 
-The goal of the following table is to expose if the current API is able of expressing the needed
+## Simple types support report 
+
+The goal of the following section is to expose if the current API is able of expressing the needed
 simple types.\
  This evaluation does **not** takes in count if they check or not that the restrictions applied
 through a Filter adheres to each type allowed restrictions, since for all the current AttributeTypes
@@ -1621,252 +1373,244 @@ another chapter by itself.\
  What this table does exposes is if there are a current AttributeType mapping for each primitive
 type.
 
+Level of support legend:
 
-Type
+ -   :broken_heart: unsupported
+ -   :yellow_heart: partially supported
+ -   :green_heart: supported
 
-Level of support
+### list
 
-Description
-
-list
-
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 Not supported. Passing `List.class` as type argument for `DefaultAttributeType` will not be enough.
 **list** data types nees to know the type of its elements, and the type may be a derived atomic one,
 so it has to deal with the item type restrictions, etc.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) list data types may need their own
+ :bulb: list data types may need their own
 AttributeType
 
-union
+### union
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 Not supported\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) union will definitely need its own
+ :bulb: union will definitely need its own
 AttributeType.\
- ![(warning)](images/icons/emoticons/warning.png) it may be too difficult to parse a literal to the
+ :warning: it may be too difficult to parse a literal to the
 correct member type! (think of a union of nonNegativeInteger and decimal, you receive a Integer(0),
 how to decide?)
 
-string
+### string
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 TextualAttributeType fully handles plain strings
 
-boolean
+### boolean
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 When a Boolean attribute is needed, we simply use DefaultAttributeType passing it Boolean.class as
 its type. Since we're going stronger,\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) boolean may need its own AttributeType
+ :bulb: boolean may need its own AttributeType
 implementation, at least to deal with allowed restrictions?
 
-decimal
+### decimal
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 it may be specified by passing BigDecimal.class as the type of a NumericAttributeType
 
-float
+### float
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 passing Float.class as the type of a NumericAttributeType
 
-double
+### double
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 passing Double.class as the type of a NumericAttributeType
 
-duration
+### duration
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 duration can be stored as an instance of java.util.Date, thus mapping to TemporalAttributeType.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) But we need a way of distinguishing the
+ :bulb: But we need a way of distinguishing the
 exact XML Schema type given an instance of TemporalAttributeType. Otherwise we'll not be able of
 correctly encoding a GML schema from a FeatureType instance
 
-dateTime
+### dateTime
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 its the current exact match for TemporalAttributeType
 
-time
+### time
 
-![(star)](images/icons/emoticons/star_yellow.png)
-
-same as duration
-
-date
-
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 same as duration
 
-gYearMonth
+### date
 
-![(star)](images/icons/emoticons/star_yellow.png)
-
-same as duration
-
-gYear
-
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 same as duration
 
-gMonthDay
+### gYearMonth
 
-![(star)](images/icons/emoticons/star_yellow.png)
-
-same as duration
-
-gDay
-
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 same as duration
 
-gMonth
+### gYear
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 same as duration
 
-hexBinary
+### gMonthDay
 
-![(red star)](images/icons/emoticons/star_red.png)
+:yellow_heart:
+
+### same as duration
+
+### gDay
+
+:yellow_heart:
+
+same as duration
+
+### gMonth
+
+:yellow_heart:
+
+same as duration
+
+### hexBinary
+
+:broken_heart:
 
 has no current mapping
 
-base64Binary
+### base64Binary
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 has no current mapping
 
-anyURI
+### anyURI
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 has no current mapping, though it may be inferred by using a DefaultAttributeType with URI.class as
 its type
 
-normalizedString
+### normalizedString
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 may map to TextualAttributeType, but it has no way of enforcing or validating a normalizedString
 
-token
+### token
 
-![(star)](images/icons/emoticons/star_yellow.png)
-
-same as above
-
-ID
-
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 same as above
 
-integer
+### ID
 
-![(green star)](images/icons/emoticons/star_green.png)
+:yellow_heart:
+
+same as above
+
+### integer
+
+:green_heart:
 
 supported by passing BigInteger.class as the type of a NumericAttributeType
 
-nonPositiveInteger
+### nonPositiveInteger
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 NumericAttributeType has no way of validating the type value space, and in such a case, there is no
 way of differentiating a positive from a negative type since there is no direct equivalences to Java
 classes and NumericAttributeType relies on the Class passed as its constructor argument to set the
 type.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) We need to extend NumericAttributeType in a
+ :bulb: We need to extend NumericAttributeType in a
 way that all the XML Schema basic type derived from **decimal** could be mapped with no ambiguities
 
-negativeInteger
+### negativeInteger
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 same as above
 
-long
+### long
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 Exact match for NumericAttributeType with Long.class as type argument
 
-int
+### int
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 Exact match for NumericAttributeType with Integer.class as type argument
 
-short
+### short
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 Exact match for NumericAttributeType with Short.class as argument
 
-byte
+### byte
 
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 Exact match for NumericAttributeType with Byte.class as argument
 
-nonNegativeInteger
+### nonNegativeInteger
 
-![(red star)](images/icons/emoticons/star_red.png)
-
-same as nonPositiveInteger
-
-unsignedLong
-
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 same as nonPositiveInteger
 
-unsignedInt
+### unsignedLong
 
-![(red star)](images/icons/emoticons/star_red.png)
-
-same as nonPositiveInteger
-
-unsignedShort
-
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 same as nonPositiveInteger
 
-unsignedByte
+### unsignedInt
 
-![(red star)](images/icons/emoticons/star_red.png)
-
-same as nonPositiveInteger
-
-positiveInteger
-
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 same as nonPositiveInteger
 
+### unsignedShort
 
-> Level of support legend:
->
-> -   ![(red star)](images/icons/emoticons/star_red.png) unsupported
-> -   ![(star)](images/icons/emoticons/star_yellow.png) partially supported
-> -   ![(green star)](images/icons/emoticons/star_green.png) supported
+:broken_heart:
 
-### <span id="FeatureTypeSurvey-Restrictionsupport" class="confluence-anchor-link"></span>Restriction support {#FeatureTypeSurvey-RestrictionsupportRestrictionsupport}
+same as nonPositiveInteger
+
+### unsignedByte
+
+:broken_heart:
+
+same as nonPositiveInteger
+
+### positiveInteger
+
+:broken_heart:
+
+same as nonPositiveInteger
+
+## Restriction support 
 
 As each simple type has its own set of allowed restrictions, the first step is to ensure that all
 the possible restriction types can be represented. The current approach to define a restriction on
@@ -1878,28 +1622,15 @@ facets](http://www.w3.org/TR/xmlschema-2/#rf-facets) and how they could be repre
 Filter. The power of this is such that, even if there is no predefined filter expression types to
 match a given facet, there is a huge chance that it still can be used by a Function expression.
 
-
-Facet
-
-Description
-
-Restriction example
-
-Comments
-
-[length](http://www.w3.org/TR/xmlschema-2/#rf-length)
+### [length](http://www.w3.org/TR/xmlschema-2/#rf-length)
 
 enforces the length of value to be equal to the declared length. length is the number of units of
 length, where units of length varies depending on the type that is being - derived- from (\#of chars
 for a string type, \#of octets for a binary type, etc)
 
-
-
 **schema**
 
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
   <xs:restriction base="xs:string">
    <xs:length value="10"/>
@@ -1907,15 +1638,9 @@ for a string type, \#of octets for a binary type, etc)
  </xs:simpleType>
 ```
 
-
-
-
-
 **matching filter**
 
-
-
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsEqualTo>
   <Function name="strLength">
@@ -1926,23 +1651,19 @@ for a string type, \#of octets for a binary type, etc)
 </Filter>
 ```
 
-
-
-that works for string based types. ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) A new
+Comments: that works for string based types. :bulb: A new
 function expression should have to be created to check the length of binary data types
 
-[minLength](http://www.w3.org/TR/xmlschema-2/#rf-minLength)
+### [minLength](http://www.w3.org/TR/xmlschema-2/#rf-minLength)
 
 enforces the length of attribute value to be lower than or equal to the non negative integer
 specified as the value of the restriction
-
-
 
 **schema**
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
   <xs:minLength value="10"/>
@@ -1958,7 +1679,7 @@ specified as the value of the restriction
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsGreaterThanOrEqualTo>
   <Function name="strLength">
@@ -1969,11 +1690,9 @@ specified as the value of the restriction
 </Filter>
 ```
 
+Comments:  same as above
 
-
-same as above
-
-[maxLength](http://www.w3.org/TR/xmlschema-2/#rf-maxLength)
+### [maxLength](http://www.w3.org/TR/xmlschema-2/#rf-maxLength)
 
 enforces the length of attribute value to be greater than or equal to the non negative integer
 specified as the value of the restriction
@@ -1984,7 +1703,7 @@ specified as the value of the restriction
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
   <xs:maxLength value="10"/>
@@ -2000,7 +1719,7 @@ specified as the value of the restriction
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsLessThanOrEqualTo>
   <Function name="strLength">
@@ -2013,9 +1732,9 @@ specified as the value of the restriction
 
 
 
-same as above
+Comments: same as above
 
-[pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
+### [pattern](http://www.w3.org/TR/xmlschema-2/#rf-pattern)
 
 specifies a regular expression that the attribute value must match to. **Note**: It is a consequence
 of the schema representation constraint [Multiple
@@ -2030,7 +1749,7 @@ together.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
   <xs:pattern value="[A-Z]*"/>
@@ -2046,7 +1765,7 @@ together.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsEqualTo>
   <Function name="strMatches">
@@ -2058,16 +1777,14 @@ together.
 </Filter>
 ```
 
-
-
-**pattern** applies to all basic types (temporal, string, boolean, numeric, binary and anyURI)\
- ![(warning)](images/icons/emoticons/warning.png) may we assume that the string representation of
+Comments: **pattern** applies to all basic types (temporal, string, boolean, numeric, binary and anyURI)\
+ :warning: may we assume that the string representation of
 each of type should be used to test pattern matching?\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) verify that the XML Schema regular
+ :bulb: verify that the XML Schema regular
 expressions are compatible with Java1.4 ones, or find a regular expression evaluation engine that
 does
 
-[enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
+### [enumeration](http://www.w3.org/TR/xmlschema-2/#rf-enumeration)
 
 constrains the - value space- to a specified set of values.
 
@@ -2077,7 +1794,7 @@ constrains the - value space- to a specified set of values.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
   <xs:enumeration value="option 1"/>
@@ -2094,7 +1811,7 @@ constrains the - value space- to a specified set of values.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <Or>
   <PropertyIsEqualTo>
@@ -2109,13 +1826,11 @@ constrains the - value space- to a specified set of values.
 </Filter>
 ```
 
-
-
-Thanks to Dave: According to OGC Filter implementation, \<Functions\> **must** have a pre-defined
+Comments:  Thanks to Dave: According to OGC Filter implementation, \<Functions\> **must** have a pre-defined
 number of arguments. You can always implement "in" with a set of
 "\<Or\>...\<PropertyIsEqualTo\>..."s.
 
-[whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
+### [whiteSpace](http://www.w3.org/TR/xmlschema-2/#rf-whiteSpace)
 
 constrains the - value space- of types - derived- from string such that the various behaviors
 specified in [Attribute Value
@@ -2129,7 +1844,7 @@ of {preserve, replace, collapse}
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
   <!-- one of collapse|preserve|replace -->
@@ -2139,10 +1854,9 @@ of {preserve, replace, collapse}
 ```
 
 
+Comments: :warning: no matching filter construct
 
-![(warning)](images/icons/emoticons/warning.png) no matching filter construct
-
-[maxInclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxInclusive)
+### [maxInclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxInclusive)
 
 is the - inclusive upper bound- of the - value space. for a datatype with the - ordered- property
 
@@ -2152,7 +1866,7 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
   <xs:maxInclusive value="2005-08-09"/>
@@ -2168,7 +1882,7 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsLessThanOrEqualTo>
   <PropertyName>date_att</PropertyName>
@@ -2179,14 +1893,14 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
 
 
 
-applies to all numeric and temporal types. Fully supported for numeric types.\
- ![(warning)](images/icons/emoticons/warning.png) proper support for temporal types may need that
+Comment: applies to all numeric and temporal types. Fully supported for numeric types.\
+ :warning: proper support for temporal types may need that
 the comparisons be aware of the value space. i.e., avoiding to compare the "fields" that does not
 apply to the concrete temporal type, for example, comparing only the month and day parts of a
 gMonthDay type, ignoring the year and time. This could be easily done with `java.util.Calendar` and
 knowledge of the concrete temporal type
 
-[maxExclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxExclusive)
+### [maxExclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxExclusive)
 
 is the - exclusive upper bound- of the - value space- for a datatype with the - ordered- property
 
@@ -2196,7 +1910,7 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
   <xs:maxExclusive value="2005-08-09"/>
@@ -2212,7 +1926,7 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsLessThan>
   <PropertyName>date_att</PropertyName>
@@ -2222,10 +1936,9 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
 ```
 
 
+Comments: same as above
 
-same as above
-
-[minExclusive](http://www.w3.org/TR/xmlschema-2/#rf-minExclusive)
+### [minExclusive](http://www.w3.org/TR/xmlschema-2/#rf-minExclusive)
 
 is the - exclusive lower bound- of the - value space- for a datatype with the - ordered- property
 
@@ -2235,7 +1948,7 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
   <xs:minExclusive value="2005-08-09"/>
@@ -2251,7 +1964,7 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsGreaterThan>
   <PropertyName>date_att</PropertyName>
@@ -2262,9 +1975,9 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-same as above
+Comments: same as above
 
-[minInclusive](http://www.w3.org/TR/xmlschema-2/#rf-minInclusive)
+### [minInclusive](http://www.w3.org/TR/xmlschema-2/#rf-minInclusive)
 
 is the - inclusive lower bound- of the - value space- for a datatype with the - ordered- property
 
@@ -2274,7 +1987,7 @@ is the - inclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
   <xs:minInclusive value="2005-08-09"/>
@@ -2290,7 +2003,7 @@ is the - inclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <Filter>
  <PropertyIsGreaterThanOrEqualTo>
   <PropertyName>date_att</PropertyName>
@@ -2299,18 +2012,16 @@ is the - inclusive lower bound- of the - value space- for a datatype with the - 
 </Filter>
 ```
 
+Comments: same as above
 
-
-same as above
-
-[totalDigits](http://www.w3.org/TR/xmlschema-2/#rf-totalDigits)
+### [totalDigits](http://www.w3.org/TR/xmlschema-2/#rf-totalDigits)
 
 controls the maximum number of values in the - value space- of datatypes - derived- from decimal, by
 restricting it to numbers that are expressible as `i × 10^``n` <span
-style="text-decoration: line-through;">where i and n are integers such that</span>
-`|i| < 10^totalDigits` <span style="text-decoration: line-through;">and</span>
-`0 <= n <= totalDigits`<span style="text-decoration: line-through;">. The value of totalDigits -
-must</span> be a positiveInteger.
+style="text-decoration: line-through;">where i and n are integers such that
+`|i| < 10^totalDigits` and
+`0 <= n <= totalDigits`. The value of totalDigits -
+must be a positiveInteger.
 
 
 
@@ -2318,7 +2029,7 @@ must</span> be a positiveInteger.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="decimal_att">
  <xs:restriction base="xs:string">
   <xs:totalDigits value="10"/>
@@ -2326,20 +2037,16 @@ must</span> be a positiveInteger.
 </xs:simpleType>
 ```
 
+Comments:  :warning: no matching filter construct. :bulb: a new function expression should be easily created following the facet rules
 
-
-![(warning)](images/icons/emoticons/warning.png) no matching filter construct.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) a new function expression should be easily
-created following the facet rules
-
-[fractionDigits](http://www.w3.org/TR/xmlschema-2/#rf-fractionDigits)
+### [fractionDigits](http://www.w3.org/TR/xmlschema-2/#rf-fractionDigits)
 
 controls the size of the minimum difference between values in the - value space- of datatypes -
 derived- from decimal, by restricting the - value space- to numbers that are expressible as
-`i × 10^``n` <span style="text-decoration: line-through;">where</span> `i` <span
-style="text-decoration: line-through;">and</span> `n` <span
-style="text-decoration: line-through;">are integers and</span> `0 <= n <= fractionDigits`<span
-style="text-decoration: line-through;">. The value of fractionDigits - must</span> be a
+`i × 10^``n` where `i` <span
+style="text-decoration: line-through;">and `n` <span
+style="text-decoration: line-through;">are integers and `0 <= n <= fractionDigits`<span
+style="text-decoration: line-through;">. The value of fractionDigits - must be a
 nonNegativeInteger.
 
 
@@ -2348,7 +2055,7 @@ nonNegativeInteger.
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:simpleType name="decimal_att">
  <xs:restriction base="xs:string">
   <xs:fractionDigits value="10"/>
@@ -2356,36 +2063,26 @@ nonNegativeInteger.
 </xs:simpleType>
 ```
 
+Comments: :warning: no matching filter construct. :bulb: a new function expression should be easilycreated following the facet rules
 
 
-![(warning)](images/icons/emoticons/warning.png) no matching filter construct.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) a new function expression should be easily
-created following the facet rules
+## Complex types support report 
 
+This section outlines the requirement, level of support and description for complex types.
 
-<span id="FeatureTypeSurvey-Complextypessupportreport" class="confluence-anchor-link"></span>Complex types support report {#FeatureTypeSurvey-ComplextypessupportreportComplextypessupportreport}
--------------------------------------------------------------------------------------------------------------------------
+### Multiple geometric attributes
 
-
-Requirement
-
-Level of support
-
-Description
-
-Multiple geometric attributes
-
-![(green star)](images/icons/emoticons/star_green.png)
+:green_heart:
 
 support for multiple geometric attributes was in there from the inseption of the GeoTools Feature
 API\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) Though we should make sure that a complex
+ :bulb: Though we should make sure that a complex
 attribute (not a Feature association) that contains a GeometricAttribute shall be treated as well??
 Foe example:
 
 
 
-``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+```xml
 <xs:complexType name="MyFeatureType">
   <xs:complexContent>
     <xs:extension base="gml:AbstractFeatureType">
@@ -2407,12 +2104,12 @@ Foe example:
 
 
 
-![(question)](images/icons/emoticons/help_16.png) have both `MyFeatureType/the_geom` and
+:negative_squared_cross_mark: have both `MyFeatureType/the_geom` and
 `MyFeatureType/aComplexAtt/complexAttGeom` to be taken in count?
 
-choice
+### choice
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 Current API has initial support for the different content models defined in XML Schema. Of the
 three, *choice* is the one that is more tested, though the following considerations should be noted
@@ -2422,82 +2119,79 @@ property values of a complex feature instance are structured in a tree like fash
 "node" should be addressable by a expression language (like an XPath's *location path*), and its
 value, either *simple* or *complex* must not only respect the type's value space, but also must be
 structured in a way that respects its *content model*.\
- ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) We have found that explicitly separating
+ :bulb: We have found that explicitly separating
 both concerns, **type system** and **content model** (or *schema*) may lead to a simpler and more
 powerful API
 
-sequence
+### sequence
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 Currently, ListAttributeType is meant to represent a *sequence* content model and define the type of
 the allowed content, though the same considerations than for *choice* support applies.
 
-all
+### all
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 The current SetAttributeType is intended to reflect the *all* content model, though its
 implementation still has order dependant code that makes difficult to ensure the content model is
 respected by a value instance.
 
-Nested Features
+### Nested Features
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 There exists a FeatureAttributeType to denote a nested feature property, though the lack of
 DataStore implementations that can make use of it limits the ability to evaluate its appliance to
 real world use cases.
 
-Multiple namespaces
+### Multiple namespaces
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 currently there are no support for a Feature property belonging to a different namespace than the
 Feature's FeatureType one
 
-FeatureCollection's Feature API
+### FeatureCollection's Feature API
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 if we're going to be able of using a FeatureCollection through its Feature API, we'll need:
 
-1.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) FeatureCollectionType, as well as we
+1.  :bulb: FeatureCollectionType, as well as we
     have a FeatureType
-2.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) convenient way of restricting its
+2.  :bulb: convenient way of restricting its
     members to one or more Feature types
-3.  ![(lightbulb)](images/icons/emoticons/lightbulb_on.png) convenient way of redefining the name of
+3.  :bulb: convenient way of redefining the name of
     its feature association attribute name (like for replacing featureMember by riverMember)
 
-Object Identity
+### Object Identity
 
-![(red star)](images/icons/emoticons/star_red.png)
+:broken_heart:
 
 The current API has no knowledge of object identity beyond `Feature`
 
-Association type
+### Association type
 
-![(star)](images/icons/emoticons/star_yellow.png)
+:yellow_heart:
 
 Currently there exist a `NestedAttributeType` which is intended to reflect that it is refering to an
 externally defined object type, but:
 
-1.  ![(warning)](images/icons/emoticons/warning.png) it has no knowledge of identity
-2.  ![(warning)](images/icons/emoticons/warning.png) it derives from `ListAttributeType`, which
+1.  :warning: it has no knowledge of identity
+2.  :warning: it derives from `ListAttributeType`, which
     limits its content model to the equivalence of a XML Schema `sequence`
 3.  It seems it's not being used across the GeoTools code base
 
-
-<span id="FeatureTypeSurvey-Enhancementrequirements" class="confluence-anchor-link"></span>[Enhancement requirements](Enhancement-requirements) {#FeatureTypeSurvey-Enhancementrequirements}
-==========================================================================================================================================================
+# Enhancement requirements
 
 Supporting all the features mentioned above seems like a lot of work. We have, though, a driven
 specification that will help limit scope. Actually it's an OGC discussion paper, but is what the
 project stakeholders are interested in for the short time: [Level 0 Profile of GML3 for
 WFS](http://portal.opengeospatial.org/files/?artifact_id=4347).
 
-<span id="FeatureTypeSurvey-Level0ProfileofGML3forWFS" class="confluence-anchor-link"></span> Minimum requirements: Level 0 Profile of GML3 for WFS {#FeatureTypeSurvey-Level0ProfileofGML3forWFSMinimumrequirements:Level0ProfileofGML3forWFS}
----------------------------------------------------------------------------------------------------------------------------------------------------
+## Minimum requirements: Level 0 Profile of GML3 for WFS 
 
 The intent of that document is to specify the encoding of application schemas sufficiently so that
 WFS client implementations do not need to deal with the entire scope of XML-Schema and GML but only
@@ -2511,57 +2205,20 @@ achieve a minimum level of interoperability.
 From the mentioned discussion paper, table 4, page 21, the following are the allowed geometry types:
 
 
-GML Geometric Property Type
-
-Defined in GML Schema File
-
-Restrictions
-
-gml:PointPropertyType
-
-geometryBasic0d1d.xsd
-
-none
-
-gml:CurvePropertyType
-
-geometryBasic0d1d.xsd
-
-only LineString allowed as value
-
-gml:SurfacePropertyType
-
-geometryBasic2d.xsd
-
-only Polygon allowed as value
-
-gml:MultiCurvePropertyType
-
-geometryAggregates.xsd
-
-only MultiLineString allowed as value
-
-gml:MultiSurfacePropertyType
-
-geometryAggregates.xsd
-
-MultiPolygon and MultiSurface allowed as value; MultiSurface can use only linear (sub)geometries
-
-gml:LinearRingPropertyType
-
-geometryBasic2d.xsd
-
-this was missing in GML- 2 and has justifiably been added to GML- 3
-
-gml:RingPropertyType
-
-geometryPrimitives.xsd
-
-only LinearRing or Ring with LineStrings can appear as value
+GML Geometric Property Type | Defined in GML Schema File | Restrictions   
+----------------------------|----------------------------|----------------
+gml:PointPropertyType       | geometryBasic0d1d.xsd      | none           
+gml:CurvePropertyType       | geometryBasic0d1d.xsd      | only LineString allowed as value
+gml:SurfacePropertyType     | geometryBasic2d.xsd        | only Polygon allowed as value
+gml:MultiCurvePropertyType  | geometryAggregates.xsd     | only MultiLineString allowed as value
+gml:MultiSurfacePropertyType| geometryAggregates.xsd     | MultiPolygon and MultiSurface allowed as value; MultiSurface can use only linear (sub)geometries
+gml:LinearRingPropertyType  | geometryBasic2d.xsd        | This was missing in GML- 2 and has justifiably been added to GML- 3
+gml:RingPropertyType        | geometryPrimitives.xsd     | only LinearRing or Ring with LineStrings can appear as value
 
 
-That's good, we already handle most of them.\
- As for simple types, section 7.5.2 Basic Data Types, page 26, limits the set of available basic
+That's good, we already handle most of them.
+
+As for simple types, section 7.5.2 Basic Data Types, page 26, limits the set of available basic
 types to a smaller subset. The rational being that a smaller common set of supported basic data
 types is likely to be more interoperable.
 
@@ -2575,11 +2232,11 @@ The list of supported basic data types is:
 6.  Binary data, both *base64Binary* and *hexBinary*, with no restriction on facets, and the
     aggregate of the attributes *url*, *mimeType*, and *role*, as specified in the following
     fragment:
-    <div class="code panel pdl" style="border-width: 1px;">
+    
 
-    <div class="codeContent panelContent pdl">
+    
 
-    ``` {.theme: .Confluence; .brush: .xml; .gutter: .false style="font-size:12px;"}
+    ```xml
     <xs:element name="propertyName" minOccurs="0|N" maxOccurs="0|N|unbounded">
      <xs:complexType>
       <xs:simpleContent>
@@ -2596,18 +2253,18 @@ The list of supported basic data types is:
     </xs:element>
     ```
 
-    </div>
+    
 
-    </div>
+    
 
-![(lightbulb)](images/icons/emoticons/lightbulb_on.png) so we may be able of coming back with a
+:bulb: so we may be able of coming back with a
 flexible design that addresses this essential requirements and leaves place for the wider
 implementation of the rest.
 
 
 Be careful
 
-<span class="aui-icon icon-warning">Icon</span>
+:information_source:
 
 GML Level 0 profile is about **simple features**, so the explanation above aplies only to the
 **simple attributes** support requirements. We **still need** to support multiple geometric
@@ -2615,10 +2272,9 @@ attributes, related features, and complex attribute types.
 
 
 
-<span id="FeatureTypeSurvey-Requirementsbreakdown" class="confluence-anchor-link"></span> Requirements break down: {#FeatureTypeSurvey-RequirementsbreakdownRequirementsbreakdown:}
-------------------------------------------------------------------------------------------------------------------
+## Requirements break down
 
-### Simple support for simple types {#FeatureTypeSurvey-Simplesupportforsimpletypes}
+### Simple support for simple types 
 
 It is **not** a requirement (at least for this phase of the project) to cover all the mappings
 between simple types to the predefined XML Schema simple types.\
@@ -2627,12 +2283,12 @@ String-\>xs:string, Date-\>xs:date, etc.
 
 There is no need of having mappings to XML Schema `list` and `union` simple types.
 
-### Keep it simple. {#FeatureTypeSurvey-Keepitsimple.}
+### Keep it simple. 
 
 The majority of available data sources are producers of Simple Features. So the API shuold be kept
 simple enough that it adds no significant complexity for simple cases.
 
-### Separation of concerns {#FeatureTypeSurvey-Separationofconcerns}
+### Separation of concerns 
 
 We have discovered that the current approach has difficulties to express, in a single type
 hierarchy, what the valid structure of a type instance is, and what's the exact type of each of the
@@ -2643,12 +2299,12 @@ components of such an instance.\
 2.  state the content model of a type (multiplicity and tree structure)
 3.  provide an unambiguous containment model
 
-### Multiple namespaces {#FeatureTypeSurvey-Multiplenamespaces}
+### Multiple namespaces 
 
 A type always belongs to a namespace. A nested object type may belong to a different namespace than
 its parent.
 
-### Identity beyond Feature {#FeatureTypeSurvey-IdentitybeyondFeature}
+### Identity beyond Feature 
 
 Not only Feature instances has identity (for Feature, it is its FID). It should be possible to
 define a type hose values has a unique identifier inside its namespace. These are always complex
@@ -2656,14 +2312,14 @@ types.\
  A common case are Geometries. Two or more Features may share the same Geometry. In GML, Geometries
 are allowed to have an id. So both Features may share the same geometry value, by reference.
 
-### Make explicit the association type pattern. {#FeatureTypeSurvey-Makeexplicittheassociationtypepattern.}
+### Make explicit the association type pattern. 
 
 A Feature property follows the association type pattern. A Geometry property too. In fact, all
 Feature attributes whose type is defined externally to the feature's type, or internally but may
 have identity, should be referenced by an association element. That's what will allow to reference a
 remote value instance.
 
-### Derived types {#FeatureTypeSurvey-Derivedtypes}
+### Derived types 
 
 All the types that can be defined are derived from another one. If it is a simple type, it derives
 from a primitive type. It is a complex type, either it derives from `gml:_Object`, or if it may have
@@ -2678,13 +2334,13 @@ since due to cross namespace hinheritance, it would be the task of a **repositor
 obtain a type instance. **But** due to the use of qualified names to identify types, a given type
 **may be able of returning the qualified name of its parent**.
 
-### Keep expressions out, make an easily navigable model. {#FeatureTypeSurvey-Keepexpressionsout,makeaneasilynavigablemodel.}
+### Keep expressions out, make an easily navigable model. 
 
 Do not stick the modeling power of the API to XPath. XPath is an expression language and there can
 exist others.\
  We must provide an API that makes easy the implementation of an expression language against it.
 
-### Give FeatureCollection its place {#FeatureTypeSurvey-GiveFeatureCollectionitsplace}
+### Give FeatureCollection its place 
 
 FeatureCollection is a well known construct, with a well known type, as well as Geometry and its
 derivatives are.\
@@ -2693,7 +2349,7 @@ a geometry. Instead of having to do that, GML provides thes e predefined constru
 of GIS users, so lets integrate FeatureCollection in the modeling system in a way that it is not
 needed to have a special treatment to deal with them, but simply using its Feature API.
 
-### Make restrictions implementation independent {#FeatureTypeSurvey-Makerestrictionsimplementationindependent}
+### Make restrictions implementation independent 
 
 The restrictions on the value space of a simple type is given by its "*facets*".\
  The restrictions on the value space of a complex type is given by its "*content model*".\
@@ -2707,34 +2363,12 @@ having a complete Feature instance, which the current Filter API does not allows
 Instead, the restrictions on a type's value space could be expressed by a simple API and give
 implementations the freedom to validate them as they like.
 
-<span id="FeatureTypeSurvey-Enhancementsproposal" class="confluence-anchor-link"></span>[Enhancements proposal](Enhancements-proposal) {#FeatureTypeSurvey-Enhancementsproposal}
-=================================================================================================================================================
+# Enhancements proposal
 
 This is an API change proposal to address the previously stated needs.
 
-<span id="FeatureTypeSurvey-FeatureAPIarchitectureproposal" class="confluence-anchor-link"></span>Feature API architecture proposal {#FeatureTypeSurvey-FeatureAPIarchitectureproposalFeatureAPIarchitectureproposal}
------------------------------------------------------------------------------------------------------------------------------------
+## Feature API architecture proposal 
 
-![](attachments/30527/1287.png)
+[[attachments/featuretype-survey/1287.png]]
 
-Refer to the [Feature Model Design
-Discussion](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+Design+Discussion) document, and
-specially to the
-[Discussion](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+Design+Discussion#FeatureModelDesignDiscussion-FeatureModelDesign-discussion)
-section for an insight on the process the lead to this proposal.
-
-
-
-
-Attachments: {#attachments .pageSectionTitle}
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [gt2.2.M0\_featuretype\_model.zargo](attachments/29389/1106.zargo)
-(application/octet-stream)\
-
-
-
-
-
+Refer to the [[feature-model-discussion]] document, and specially to the *Discussion* section for an insight on the process the lead to this proposal.
