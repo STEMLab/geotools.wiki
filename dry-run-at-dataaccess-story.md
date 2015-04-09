@@ -108,7 +108,7 @@ Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `
 
 3) introduces a full layer of abstraction over DataStore, FeatureSource/Store/Locking, FeatureReader/Writer, FeatureCollection
 
-4) Breaks less/no existing code. Only requires the addition of Name vs. String (ie. DataStore.getNames():List\<Name\> vs\ DataStore.getTypeNames():String[])
+4) Breaks less/no existing code. Only requires the addition of Name vs. String (ie. `DataStore.getNames():List<Name>` vs `DataStore.getTypeNames():String[])`
 
 FeatureSource Before
 
@@ -163,8 +163,8 @@ In this approach we try for a hybrid of (1) and (2) above.
 
 Original idea: if we use one super class:
 
--   Data\<FQ extends FeatureQuery\>: is for generic Feature
--   DataStore extends Data\<Query\>: is for SimpleFeature
+-   `Data<FQ extends FeatureQuery>`: is for generic Feature
+-   `DataStore extends Data<Query>`: is for SimpleFeature
 
 The idea is nice, problem being that once you get to code you find yourself being forced to
 parametrize, at least, Query, FeatureCollection and FeatureReader, the last two ideally being
