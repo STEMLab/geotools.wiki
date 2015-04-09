@@ -1,6 +1,4 @@
-
-2006 Geotools decides to join OSGeo 
-===================================
+# 2006 Geotools decides to join OSGeo 
 
 In 2006, the Project Management Committee (PMC) governing the Geotools project decided to join the
 newly formed [Open Source Geospatial Foundation](http://www.osgeo.org), known informally as OSGeo.
@@ -8,8 +6,7 @@ newly formed [Open Source Geospatial Foundation](http://www.osgeo.org), known in
 OSGeo currently aims to serve as an umbrella organization for free and open source software projects
 in the domain of Geographic Information Systems.
 
-2006-2008 Geotools in OSGeo incubation 
-======================================
+# 2006-2008 Geotools in OSGeo incubation 
 
 Starting in 2006, Geotools has been undergoing the OSGeo incubation process during which all new
 projects resolve all outstanding issues required to be resolved prior to acceptance in the
@@ -22,8 +19,7 @@ license of all the materials. Geotools has been working concurrently on two aspe
 2.  The formal review of the provenance and licensing of all the project material, principally the
     code.
 
-Copyright Assignment Agreement 
-------------------------------
+## Copyright Assignment Agreement 
 
 Many Geotools contributors had assigned their copyright to the Geotools Project Management
 Committee. This was intended to make it easier for the project to adapt to new legal situations by
@@ -43,8 +39,7 @@ Format](attachments/9765352/53903361.odt).
 In late january 2008, a proposal will be made to have all core contributors sign the document and
 thus bring the bulk of the copyright to the OSGeo foundation.
 
-Provenance Review 
------------------
+## Provenance Review 
 
 The provenance of the Geotools code has undergone a complete review between releases 2.2 and 2.4 to
 establish the origins of the code which it contains. The bulk of geotools is code contributed by
@@ -104,20 +99,7 @@ Several of the core Geotools programmers have agreed to propose that Geotools fo
 strategy and that all contributors to Geotools sign a copyright transfer agreement to grant OSGeo
 the copyright over their contributions.
 
+## Attachments:
 
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [FiduciaryAgreement.avc.v1.pdf](attachments/73072/3434.pdf)
-(application/pdf)\
- ![](images/icons/bullet_blue.gif) [FiduciaryAgreement.avc.v1.odt](attachments/73072/3435.odt)
-(application/vnd.oasis.opendocument.text)\
-
-
-
-
-
+- [[attachments/osgeo-membership/FiduciaryAgreement.avc.v1.pdf]]
+- [[attachments/osgeo-membership/FiduciaryAgreement.avc.v1.odt]]
