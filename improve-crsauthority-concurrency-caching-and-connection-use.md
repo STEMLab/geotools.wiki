@@ -51,18 +51,6 @@ Martin also pointed us in the direction of a JSR about caching; we have changed 
 of ObjectCache in order to be method compatible.
 
 
-
-
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
-
-
-\
-
-
-
-
-
 #### Resources 
 
 
@@ -71,21 +59,11 @@ supported</span>
 
 For background reading on the design of the GeoTools referencing system:
 
--   [0 Referencing Overview](http://docs.codehaus.org/display/GEOTDOC/0+Referencing+Overview)
--   [3 Authorities backed by the EPSG
-    Database](http://docs.codehaus.org/display/GEOTDOC/3+Authorities+backed+by+the+EPSG+Database)
-
-
-
+-   [Referencing Internals](http://docs.geotools.org/stable/userguide/library/referencing/internal.html)
 -   [CRS Authority Allowing Multiple Users](CRS-Authority-Allowing-Multiple-Users)
 -   [CRS Authority Cache Handling](CRS-Authority-Cache-Handling)
 -   [CRS Authority Connection Use](CRS-Authority-Connection-Use)
 -   [CRS Authorty Alternative Proposals](CRS-Authorty-Alternative-Proposals)
-
-\
-
-
-
 
 
 ## Tasks 
@@ -190,210 +168,30 @@ Requests:
     vote +1
 
 
-BEFORE
-
-Proposed
-
-AFTER
-
-Role and Responsibility
-
-[[attachments/improve-crsauthority/ReferencingOrigional.png]]
-
-[[attachments/improve-crsauthority/ReferencingWorker.png]]
-
- 
-
-Class diagrams, additional diagrams follow.
-
-`AbstractFactory`
-
-unchanged
-
-unchanged
-
-`ReferencingFactory`
-
-unchanged
-
-unchanged
-
-`AbstractAuthorityFactory`
-
-`AbstractAuthority`
-
-`AbstractAuthorityFactory`
-
-Authority providing the definition of referencing objects for a code
-
-BEFORE
-
-Proposed
-
-AFTER
-
-Role and Responsibility
-
-`BufferedAuthorityFactory`
-
-`ThreadedAuthority`
-
-`AbstractAuthorityMediator`
-
-Manages a shared cache and worker creation/dispatch/reuse for multiple threads
-
- 
-
- 
-
-`CachedAuthorityDecorator`
-
-Decorator used to wrap cache support around an existing authority
-
- 
-
- 
-
-`AbstractCachedAuthorityFactory`
-
-Acts as a super class for authority factories making use of a cache
-
- 
-
-`DefaultReferencingObjectCache`
-
-`DefaultReferencingObjectCache`
-
-Shared cache implementation
-
- 
-
-`ObjectPool`
-
-`ObjectPool`
-
-An off the shelf component from commons-pool
-
-`DeferredAuthorityFactory`
-
- 
-
- 
-
-remove
-
-`DefaultFactory`
-
-`EPSGThreadedAuthority`
-
-`EpsgMediator`
-
-Implementation backed by official EPSG database
-
-`FactoryOnOracleSQL`
-
-`EPSGOracleThreadedAuthority`
-
-`OracleEpsgMediator`
-
-When the EPSG database is loaded into Oracle
-
-BEFORE
-
-Proposed
-
-AFTER
-
-Role and Responsibility
-
-`DirectAuthorityFactory`
-
-`DirectAuthority`
-
-`AbstractCachedAuthorityFactory`
-
-Direct access to an authority
-
- 
-
-`NullReferencingObjectCache`
-
-`NullObjectCache`
-
-NullObject used to maintain stand-alone functionality
-
-`FactoryUsingSQL`
-
-`EPSGDirectAuthority`
-
-`EpsgFactory`
-
-Consult an offical EPSG database for CRS definition
-
- 
-
- 
-
-`AccessDialectEpsgFactory`
-
-Dialect for Access SQL
-
-`FactoryUsingAnsiSQL`
-
-`EPSGAnsiDirectAuthority`
-
-`AnsiDialectEpsgFactory`
-
-Dialect for ANSI SQL
-
-`FactoryUsingOracleSQL`
-
-`EPSGOracleDirectAuthority`
-
-`OracleDialectEpsgFactory`
-
-Dialect for Oracle SQL
-
-BEFORE
-
-Proposed
-
-AFTER
-
-Role and Responsibility
-
-`FactoryGroup`
-
-`ReferencingFactoryContainer`
-
-`ReferencingFactoryContainer`
-
-Holds all the factories needed to create stuff.
-
-`GeotoolsFactory`
-
-`ReferencingObjectFactory`
-
-`ReferencingObjectFactory`
-
-Creates the default implementations provided by the GeoTool library
-
-`WeakHashSet`
-
-`WeakHashSet`
-
-`WeakHashSet`
-
-Uses weak references to store set contents
-
- 
-
-`CanonicalSet`
-
-`CanonicalSet`
-
-Isolate toUnique method in order to implement "intern" functionality
-
+BEFORE               | Proposed | AFTER | Role and Responsibility
+---------------------|----------|-------|--------------------------
+[[attachments/improve-crsauthority/ReferencingOrigional.png]] | [[attachments/improve-crsauthority/ReferencingWorker.png]] |   | Class diagrams, additional diagrams follow.
+`AbstractFactory`    | unchanged | unchanged |
+`ReferencingFactory` | unchanged | unchanged |
+`AbstractAuthorityFactory` | `AbstractAuthority` | `AbstractAuthorityFactory`  | Authority providing the definition of referencing objects for a code
+`BufferedAuthorityFactory` | `ThreadedAuthority` | `AbstractAuthorityMediator` | Manages a shared cache and worker creation/dispatch/reuse for multiple threads
+                           |                 | `CachedAuthorityDecorator`      | Decorator used to wrap cache support around an existing authority
+                           |                 |`AbstractCachedAuthorityFactory` | Acts as a super class for authority factories making use of a cache
+            |`DefaultReferencingObjectCache` | `DefaultReferencingObjectCache` | Shared cache implementation
+                           | `ObjectPool`    | `ObjectPool`                    | An off the shelf component from commons-pool
+`DeferredAuthorityFactory` |                 |                                 | remove
+`DefaultFactory`           | `EPSGThreadedAuthority` | `EpsgMediator`          | Implementation backed by official EPSG database
+`FactoryOnOracleSQL`       | `EPSGOracleThreadedAuthority` | `OracleEpsgMediator` | When the EPSG database is loaded into Oracle
+`DirectAuthorityFactory`   | `DirectAuthority` | `AbstractCachedAuthorityFactory` |Direct access to an authority
+                | `NullReferencingObjectCache` | `NullObjectCache`                | NullObject used to maintain stand-alone functionality
+`FactoryUsingSQL` | `EPSGDirectAuthority` | `EpsgFactory` | Consult an offical EPSG database for CRS definition
+|  | `AccessDialectEpsgFactory` | Dialect for Access SQL
+`FactoryUsingAnsiSQL` | `EPSGAnsiDirectAuthority` | `AnsiDialectEpsgFactory` | Dialect for ANSI SQL
+`FactoryUsingOracleSQL` | `EPSGOracleDirectAuthority` | `OracleDialectEpsgFactory` | Dialect for Oracle SQL
+`FactoryGroup` | `ReferencingFactoryContainer` | `ReferencingFactoryContainer` | Holds all the factories needed to create stuff.
+`GeotoolsFactory` | `ReferencingObjectFactory` | `ReferencingObjectFactory` | Creates the default implementations provided by the GeoTool library
+`WeakHashSet` | `WeakHashSet` | `WeakHashSet` | Uses weak references to store set contents
+   | `CanonicalSet` | `CanonicalSet` | Isolate toUnique method in order to implement "intern" functionality
 
 Design Changes 
 --------------
@@ -406,22 +204,15 @@ please review the comments of [GEOT-1286](http://jira.codehaus.org/browse/GEOT-1
 
 Runtime Overview
 
-Class Diagram
-
-Sequence Diagram
-
 [[attachments/improve-crsauthority/RuntimeOverviewOrigional.png]]
+
+Class Diagram
 
 [[attachments/improve-crsauthority/ReferencingOrigional.png]]
 
+Sequence Diagram
+
 [[attachments/improve-crsauthority/FactoryUsingOracleCascade.png]]
-
-
-For background reading on the design of the GeoTools referencing system:
-
--   [0 Referencing Overview](http://docs.codehaus.org/display/GEOTDOC/0+Referencing+Overview)
--   [3 Authorities backed by the EPSG
-    Database](http://docs.codehaus.org/display/GEOTDOC/3+Authorities+backed+by+the+EPSG+Database)
 
 #### Allowing Multiple Users 
 
@@ -465,57 +256,24 @@ Runtime Overview
 
 [[attachments/improve-crsauthority/RuntimeOverview.png]]
 
-Dispatch and Adapters
+   | Dispatch and Adapters
+---|------------------------
+`DefaultAuthorityDecorator` | The default CRSAuthorityFactory used by client code such as the CRS facade
+`OrderedAxisAuthorityDecorator` | Decorator often used to reorder axis to agree with the expectations of simple web software
+`AllAuthority` | Acts as an "Adapter", making all known crs authorities avaialble for one stop shopping
+`ReferencingFactoryFinder` | Uses a FactoryRegistry to manage as singletons all the following ....
 
-`DefaultAuthorityDecorator`
+   | Authority Implementations
+---|------------------------
+`EPSGOracleThreadedAuthority` | A "Builder" is able to convert from epsg code into full `CoordinateReferenceSystem` instances, delegates out work to a pool of `EPSGOracleDirectAuthority` instances.
+`AutoAuthority` | A "Builder" that takes hard coded definitions of "AUTO" and "AUTO2" codes and makes them available
+`EPSGPropertyFileAuthority` | Used to hoist "extra" epsg codes definitions in common use
 
-The default CRSAuthorityFactory used by client code such as the CRS facade
-
-`OrderedAxisAuthorityDecorator`
-
-Decorator often used to reorder axis to agree with the expectations of simple web software
-
-`AllAuthority`
-
-Acts as an "Adapter", making all known crs authorities avaialble for one stop shopping
-
-`ReferencingFactoryFinder`
-
-Uses a FactoryRegistry to manage as singletons all the following ....
-
- 
-
-Authority Implementations
-
-`EPSGOracleThreadedAuthority`
-
-A "Builder" is able to convert from epsg code into full `CoordinateReferenceSystem` instances,
-delegates out work to a pool of `EPSGOracleDirectAuthority` instances.
-
-`AutoAuthority`
-
-A "Builder" that takes hard coded definitions of "AUTO" and "AUTO2" codes and makes them available
-
-`EPSGPropertyFileAuthority`
-
-Used to hoist "extra" epsg codes definitions in common use
-
- 
-
-Internals
-
-`ReferencingObjectCache`
-
-A cache used for storing referencing objects
-
-`ObjectPool`
-
-From the apache commons library, used to manage worker lifecycle
-
-`EPSGOracleDirectAuthority`
-
-A "Builder" that uses the definitions provided by the EPSG database loaded into oracle tables
-
+   | Internals
+---|------------------------
+`ReferencingObjectCache` | A cache used for storing referencing objects
+`ObjectPool` | From the apache commons library, used to manage worker lifecycle
+`EPSGOracleDirectAuthority` | A "Builder" that uses the definitions provided by the EPSG database loaded into oracle tables
 
 #### Allowing Multiple Users 
 
@@ -531,30 +289,11 @@ Class Diagram
 To build compound objects the workers will need to share the cache with the parent.
 
 
-Class
-
-Theadsafe
-
- 
-
-`EPSGOracleThreadedAuthority`
-
-yes
-
-Allows multiple threads
-
-`EPSGOracleDirectAuthority`
-
-yes
-
-All public methods are **synchronized** (allowing class to be used in a standalone fashion
-
-`ReferencingObjectCache`
-
-yes
-
-Allows multiple readers, read/write lock used on individual cache entries
-
+Class | Theadsafe | Description
+------|-----------|----------
+`EPSGOracleThreadedAuthority` | yes | Allows multiple threads
+`EPSGOracleDirectAuthority` | yes | All public methods are **synchronized** (allowing class to be used in a standalone fashion
+`ReferencingObjectCache` | yes | Allows multiple readers, read/write lock used on individual cache entries
 
 The following sequence diagram shows the behaviour of `EPSGOracleThreadedAuthority` when responding
 to a **createDatum** request. Initially the requested datum is not in the cache, a worker is
@@ -577,35 +316,15 @@ The ReferencingObjectCache stores an internal Map\<Obj,Reference\> as described 
 table.
 
 
-Reference
+Reference   | Use
+------------|-----------
+weak        | Used by default to store cache contents
+strong      | Used for frequently used objects up until a configured threshold (default of 50)
+placeholder | Placed into the cache to block readers, used to indicate work in progress during object construction
 
-Use
-
-weak
-
-Used by default to store cache contents
-
-strong
-
-Used for frequently used objects up until a configured threshold (default of 50)
-
-placeholder
-
-Placed into the cache to block readers, used to indicate work in progress during object construction
-
-
--   During a Cache Hit: The entry is looked up in the internal map, if the value is found it is
-    returned. If a soft reference is found the value is extracted if needed (the soft reference may
-    be changed into a strong reference if needed).
--   During a Cache Miss: A worker is produced to construct the appropriate object; the worker will
-    reserve the spot in the cache with a placeholder reference, produce the required object and
-    place it into the cache. The placeholder will then be removed and all threads waiting for the
-    value released.
--   During a Cache Conflict: More than one worker is released to construct the appropriate object;
-    the first worker will reserve using a placeholder object - and the second will block. When the
-    placeholder is released the second worker will consider itself as having undergone a cache hit
-    and behave as normal.
-
+-   During a Cache Hit: The entry is looked up in the internal map, if the value is found it is returned. If a soft reference is found the value is extracted if needed (the soft reference may be changed into a strong reference if needed).
+-   During a Cache Miss: A worker is produced to construct the appropriate object; the worker will reserve the spot in the cache with a placeholder reference, produce the required object and place it into the cache. The placeholder will then be removed and all threads waiting for the value released.
+-   During a Cache Conflict: More than one worker is released to construct the appropriate object; the first worker will reserve using a placeholder object - and the second will block. When the placeholder is released the second worker will consider itself as having undergone a cache hit and behave as normal.
 
 Sequence Diagram
 
@@ -630,21 +349,11 @@ To facilitate this work flow:
 -   A separate **softCache** is maintained - configured to only use weak references. This
     **softCache** uses the real **cache** as its parent.
 
-
-
-\
-
-
 **Implementation Note - Making good use of Memory**
-
-
 
 `ReferencingObjectFactory` uses an internal CanonicalSet to prevent more than one referencing object
 with the same definition being in circulation. The internal pool makes use of weak references.
 
-
-
-\
 #### Connection Issues 
 
 `EPSGOracleThreadedAuthority` is the keeper of a `DataSource` which is provided to
@@ -670,20 +379,18 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 Documentation Changes 
 ---------------------
 
-Update [Module matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) pages
+Update Module matrix pages
 
--   [Referencing Module](http://docs.codehaus.org/display/GEOTOOLS/Referencing+Module)
--   [EPSG-Oracle Plugin](http://docs.codehaus.org/display/GEOTOOLS/EPSG-Oracle+Plugin)
+-   Referencing Module
+-   EPSG-Oracle Plugin
 
-Update [User Guide](http://docs.codehaus.org/display/GEOTDOC/Home):
+Update User Guide:
 
--   [ObjectCache](http://docs.codehaus.org/display/GEOTDOC/ObjectCache) - done
--   Update [Referencing Developers
-    Guide](http://docs.codehaus.org/display/GEOTDOC/Referencing+Developers+Guide)
-    -   [0 Referencing Overview](http://docs.codehaus.org/display/GEOTDOC/0+Referencing+Overview)
-    -   [2 Referencing Factories](http://docs.codehaus.org/display/GEOTDOC/2+Referencing+Factories)
-    -   [3 Authorities backed by the EPSG
-        Database](http://docs.codehaus.org/display/GEOTDOC/3+Authorities+backed+by+the+EPSG+Database)
+-   ObjectCache
+-   Update Referencing Developers Guide
+    -   Referencing Overview
+    -   Referencing Factories
+    -   Authorities backed by the EPSG Database
 
 Issue Tracker:
 
