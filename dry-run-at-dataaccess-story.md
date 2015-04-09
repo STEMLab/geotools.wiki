@@ -90,6 +90,14 @@ on the type and content it serves (`<FeatureType, Feature>` vs `SimpleFeatureTyp
  the runtime erasing of generics. Yet, its easily fixable with a regular\
  expression search and replace.
 
+DataStore before:
+
+[[attachments//dry-run-at-dataaccess-story/DataStore_before.gif]]
+
+DataStore after:
+
+[[attachments//dry-run-at-dataaccess-story/DataStore_after.gif]]
+
 ### Generics + FeatureSource Hierarchy 
 
 Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `FeatureSource`,
@@ -104,6 +112,14 @@ Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `
  4) Breaks less/no existing code. Only requires the addition of Name vs.\
  String (ie. DataStore.getNames():List\<Name\> vs\
  DataStore.getTypeNames():String[])
+
+FeatureSource Before
+
+[[attachments/dry-run-at-dataaccess-story/FeatureSource_before.gif]]
+
+FeatureSource After:
+
+[[attachments//dry-run-at-dataaccess-story/FeatureSource_after.gif]]
 
 ### Nogenerics 
 
@@ -160,28 +176,6 @@ type safety warnings.
 
 
 
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [FeatureSource\_after.gif](attachments/68027/65634307.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [FeatureSource\_before.gif](attachments/68027/65634308.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [DataStore\_after.gif](attachments/68027/65634305.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [DataStore\_before.gif](attachments/68027/65634306.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [DataStore\_after.gif](attachments/68027/65372164.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [DataStore\_before.gif](attachments/68027/65372165.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [FeatureSource\_after.gif](attachments/68027/65372162.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [FeatureSource\_before.gif](attachments/68027/65372163.gif)
-(image/gif)\
 
 
 
