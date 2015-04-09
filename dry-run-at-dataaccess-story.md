@@ -7,8 +7,7 @@ of success, and lead to the definition of the new GeoAPI interfaces and an imple
 an unsupported module for some time now.
 
 The GeoTools data access layer has moved from its own Feature/Type system to the GeoAPI
-SimpleFeature/Type interfaces.\
- GeoAPI SimpleFeature/Type are extensions to the more generic Feature/Type interfaces, that provide
+SimpleFeature/Type interfaces. GeoAPI SimpleFeature/Type are extensions to the more generic Feature/Type interfaces, that provide
 for convenient assumptions over the Feature structures being flat.
 
 Now we *need* to be able of dealing with complex features, generally coming from WFS instances such
@@ -42,7 +41,7 @@ Goals / API
 
 At a Source level: Identification should be handled with with a qualified name rather than a
 "TypeName". We are getting too many collisions. For the GeoAPI Feature to be located correcly we
-need to get rid of the idea that TypeName == FeatureName (eg, "topp:states" != "topp:states\_Type".
+need to get rid of the idea that TypeName == FeatureName (eg, "topp:states" != "topp:states_Type".
 They may even be in different namespaces!)
 
 ### SimpleFeature/Type backwards compatibility, out of the box usage as the general case 
@@ -57,8 +56,7 @@ Approach(es)
 There were good debate, see the following [email
 thread](http://sourceforge.net/p/geotools/mailman/geotools-devel/thread/47AA4A81.4080903%40refractions.net/#msg18545728)
 
-Basically in term of approaches to cover the above goals we managed this three possibilities:\
- Debate lead to people asking for actual code examples so the three were spiked:
+Basically in term of approaches to cover the above goals we managed this three possibilities: Debate lead to people asking for actual code examples so the three were spiked:
 
 1.  Generics + DataStore superclass
     -   code: <https://github.com/geotools/geotools/tree/master/spike/jdeolive/api>
@@ -72,23 +70,22 @@ Basically in term of approaches to cover the above goals we managed this three p
     -   code: <https://github.com/geotools/geotools/tree/master/spike/gabriel/api-nogenerics>
     -   example: package org.geotools.data.sample
 
-4.  Hybrid\
-     (no spike, see bellow)
+4.  Hybrid
+    
+    no spike, see bellow)
 
 ### Generics + DataStore superclass 
 
 Introduce a superclass for `DataStore` and parametrize FeatureSource, FeatureCollection etc, based
 on the type and content it serves (`<FeatureType, Feature>` vs `SimpleFeatureType, SimpleFeature`.
 
-1\) cleaner abstract api\
- 2) does not incur in naming conflicts (no need to find good names beyond the\
- ones already in use and a superclass for DataStore)\
- 3) introduces only one more interface, a pull up of DataStore. This allows\
- for the separation of generic Feature capable datastores and\
- SimpleFeature-only capable ones.\
- 4) will break some existing client code when upgrading to geotools 2.5 due to\
- the runtime erasing of generics. Yet, its easily fixable with a regular\
- expression search and replace.
+1) cleaner abstract api
+
+2) does not incur in naming conflicts (no need to find good names beyond the ones already in use and a superclass for DataStore)
+
+3) introduces only one more interface, a pull up of DataStore. This allows for the separation of generic Feature capable datastores and SimpleFeature-only capable ones.
+
+4) will break some existing client code when upgrading to geotools 2.5 due to the runtime erasing of generics. Yet, its easily fixable with a regular expression search and replace.
 
 DataStore before:
 
@@ -105,13 +102,13 @@ Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `
 `DataStore extends DataAccess<SimpleFeatureType, SimpleFeature>`,
 `FeatureSource extends Source<SimpleFeatureType, SimpleFeature>`, etc.
 
-1\) cleaner concrete api for the DataStore case (ie, SimpleFeature)\
- 2) Incurs in naming hell since the good ones are already taken\
- 3) introduces a full layer of abstraction over DataStore,\
- FeatureSource/Store/Locking, FeatureReader/Writer, FeatureCollection\
- 4) Breaks less/no existing code. Only requires the addition of Name vs.\
- String (ie. DataStore.getNames():List\<Name\> vs\
- DataStore.getTypeNames():String[])
+1) cleaner concrete api for the DataStore case (ie, SimpleFeature)
+
+2) Incurs in naming hell since the good ones are already taken
+
+3) introduces a full layer of abstraction over DataStore, FeatureSource/Store/Locking, FeatureReader/Writer, FeatureCollection
+
+4) Breaks less/no existing code. Only requires the addition of Name vs. String (ie. DataStore.getNames():List\<Name\> vs\ DataStore.getTypeNames():String[])
 
 FeatureSource Before
 
