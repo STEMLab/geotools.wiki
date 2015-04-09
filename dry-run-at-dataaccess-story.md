@@ -55,7 +55,7 @@ Approach(es)
 ------------
 
 There were good debate, see the following [email
-thread](http://www.nabble.com/FeatureAccess-proposal-ready-td15315301.html#a15315301)
+thread](http://sourceforge.net/p/geotools/mailman/geotools-devel/thread/47AA4A81.4080903%40refractions.net/#msg18545728)
 
 Basically in term of approaches to cover the above goals we managed this three possibilities:\
  Debate lead to people asking for actual code examples so the three were spiked:
