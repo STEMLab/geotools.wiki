@@ -1,21 +1,10 @@
+Motivation: Allow concurrent access to a CRS authority with caching support
 
+Contact: [Jody Garnett](https://github.com/jodygarnett), Cory Horner
 
-Motivation:
+Tracker: <http://jira.codehaus.org/browse/GEOT-1286>
 
-Allow concurrent access to a CRS authority with caching support
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)\
- [Cory Horner](http://docs.codehaus.org/display/~chorner)
-
-Tracker:
-
-<http://jira.codehaus.org/browse/GEOT-1286>
-
-Tagline:
-
-Got CRS?
+Tagline: Got CRS?
 
 
 This page represents the **current** plan; for discussion please check the tracker link above.
@@ -38,10 +27,6 @@ subsystem in a highly threaded environment with thousands of users some shortcom
 
 This proposal has been accepted; implemented and is waiting the attentions of the Module Maintainer
 for referencing. We are currently running **two** implementations of the various base classes.
-
-
-
-
 
 This proposal has been approved!
 
@@ -229,9 +214,9 @@ AFTER
 
 Role and Responsibility
 
-![](attachments/79550/3866.png)
+[[attachments/improve-crsauthority/ReferencingOrigional.png]]
 
-![](attachments/79550/3870.png)
+[[attachments/improve-crsauthority/ReferencingWorker.png]]
 
  
 
@@ -441,11 +426,11 @@ Class Diagram
 
 Sequence Diagram
 
-![](attachments/79550/3865.png)
+[[attachments/improve-crsauthority/RuntimeOverviewOrigional.png]]
 
-![](attachments/79550/3866.png)
+[[attachments/improve-crsauthority/ReferencingOrigional.png]]
 
-![](attachments/79550/3838.png)
+[[attachments/improve-crsauthority/FactoryUsingOracleCascade.png]]
 
 
 For background reading on the design of the GeoTools referencing system:
@@ -494,11 +479,7 @@ The referencing module functions as normal, classes have been renamed according 
 
 Runtime Overview
 
-![](attachments/79550/3835.png)
-
-
-
- 
+[[attachments/improve-crsauthority/RuntimeOverview.png]]
 
 Dispatch and Adapters
 
@@ -561,8 +542,7 @@ in the event of a cache miss.
 
 Class Diagram
 
-![](attachments/79550/3870.png)
-
+[[attachments/improve-crsauthority/ReferencingWorker.png]]
 
 To build compound objects the workers will need to share the cache with the parent.
 
@@ -600,7 +580,7 @@ retrieved from the `ObjectPool` and used to perform the work. Of interest is the
 
 Sequence Diagram
 
-![](attachments/79550/3880.png)
+[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityCascade.png]]
 
 
 #### Cache Handling 
@@ -645,7 +625,7 @@ Placed into the cache to block readers, used to indicate work in progress during
 
 Sequence Diagram
 
-![](attachments/79550/3882.png)
+[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityConcurrent.png]]
 
 
 As noted above the `ReferencingObjectCache` class is thread safe.
@@ -725,60 +705,42 @@ Issue Tracker:
 
 -   check related issues to see of problems are affected
 
-
-
-
 Attachments: 
 ------------
 
+````
+[concurrency-object.jpg](attachments/improve-crsauthority/3825.jpg)
+[concurrency-class.jpg](attachments/improve-crsauthority/3826.jpg)
+[RuntimeOverview.png](attachments/improve-crsauthority/3840.png)
+[CRSAuthorityAtRuntime.png](attachments/improve-crsauthority/3841.png)
+[[attachments/improve-crsauthority/FactoryUsingOracleCascade.png]]
+[RuntimeOverview.png](attachments/improve-crsauthority/3842.png) 
+[CRSAuthorityAtRuntime.png](attachments/improve-crsauthority/3837.png)
 
+[RuntimeOverview.png](attachments/improve-crsauthority/3859.png) 
+[RuntimeOverview.png](attachments/improve-crsauthority/3869.png) 
 
-![](images/icons/bullet_blue.gif) [concurrency-object.jpg](attachments/79550/3825.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [concurrency-class.jpg](attachments/79550/3826.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3840.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [CRSAuthorityAtRuntime.png](attachments/79550/3841.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [FactoryUsingOracleCascade.png](attachments/79550/3838.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3842.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [CRSAuthorityAtRuntime.png](attachments/79550/3837.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3859.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3869.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverviewOrigional.png](attachments/79550/3868.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [ReferencingOrigional.png](attachments/79550/3867.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [ReferencingOrigional.png](attachments/79550/3875.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverviewOrigional.png](attachments/79550/3876.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3873.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3899.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [ReferencingOrigional.png](attachments/79550/3866.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverviewOrigional.png](attachments/79550/3877.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverviewOrigional.png](attachments/79550/3865.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif)
-[ThreadedOracleEPSGAuthorityCascade.png](attachments/79550/3904.png) (image/png)\
- ![](images/icons/bullet_blue.gif)
-[ThreadedOracleEPSGAuthorityConcurrent.png](attachments/79550/3903.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3902.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79550/3835.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [ReferencingWorker.png](attachments/79550/3901.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [ReferencingWorker.png](attachments/79550/3900.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [ReferencingWorker.png](attachments/79550/3874.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [ReferencingWorker.png](attachments/79550/3870.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif)
-[ThreadedOracleEPSGAuthorityConcurrent.png](attachments/79550/3882.png) (image/png)\
- ![](images/icons/bullet_blue.gif)
-[ThreadedOracleEPSGAuthorityCascade.png](attachments/79550/3880.png) (image/png)\
+[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3868.png)
 
+[ReferencingOrigional.png](attachments/improve-crsauthority/3867.png)
+[ReferencingOrigional.png](attachments/improve-crsauthority/3875.png)
 
+[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3876.png)
+[RuntimeOverview.png](attachments/improve-crsauthority/3873.png) 
+[RuntimeOverview.png](attachments/improve-crsauthority/3899.png) 
+[ReferencingOrigional.png](attachments/improve-crsauthority/ReferencingOrigional.png)
+[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3877.png)
+[[attachments/improve-crsauthority/RuntimeOverviewOrigional.png]]
 
+[ThreadedOracleEPSGAuthorityCascade.png](attachments/improve-crsauthority/3904.png) 
+[ThreadedOracleEPSGAuthorityConcurrent.png](attachments/improve-crsauthority/3903.png) 
+[RuntimeOverview.png](attachments/improve-crsauthority/3902.png)
+[[attachments/improve-crsauthority/RuntimeOverview.png]]
+[ReferencingWorker.png](attachments/improve-crsauthority/3901.png)
+[ReferencingWorker.png](attachments/improve-crsauthority/3900.png) 
+[ReferencingWorker.png](attachments/improve-crsauthority/3874.png) 
+[ReferencingWorker.png](attachments/improve-crsauthority/ReferencingWorker.png)
 
-
+[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityConcurrent.png]]
+[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityCascade.png]]
+````
