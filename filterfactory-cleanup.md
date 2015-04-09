@@ -107,8 +107,6 @@ API Changes
 
 BEFORE
 
-
-
 ```java
 public interface FilterFactory {
     ...
@@ -122,11 +120,7 @@ public interface FilterFactory2 extends FilterFactory {
 }
 ```
 
-
-
 AFTER
-
-
 
 ```java
 public interface FilterFactory {
@@ -143,8 +137,6 @@ public interface FilterFactory2 extends FilterFactory {
     // empty
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

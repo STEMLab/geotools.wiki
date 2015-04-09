@@ -42,8 +42,6 @@ The recent evolutions in processing land suggest we can do these kind of transfo
 The first step is to take FeatureTypeStyle and add a **transformation** field which would\
  specify a source to target transformation applied on the data:
 
-
-
 ```java
 public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
 
@@ -56,8 +54,6 @@ public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
     Expression getTransformation();
 }
 ```
-
-
 
 The transformation would be feeded with the source data, either a FeatureCollection or\
  a GridCoverage2D, and would return another set of data, agains as a FeatureCollection\
@@ -94,8 +90,6 @@ This takes care of all the normal needs, that is, passing the source dataset to 
 
 This allows to build a transformation in SLD that looks as follows:
 
-
-
 ```xml
       <FeatureTypeStyle>
         <Transformation>
@@ -120,16 +114,12 @@ This allows to build a transformation in SLD that looks as follows:
         ...
 ```
 
-
-
 ### Step three: optimize rendering 
 
 One of the major performance points in a rendering chain is reading only the data\
  strictly needed to paint the current request.\
  Rendering transformations can alter the current query/raster read area significantly,\
  if so, it should implement the following interface:
-
-
 
 ```java
 /**
@@ -171,12 +161,8 @@ public interface RenderingTransformation extends Function {
 }
 ```
 
-
-
 Processes wishing to participate in the rendering will implement a similar one, which will\
  be adapted to the above one by the filter/process bridge:
-
-
 
 ```java
 /**
@@ -215,8 +201,6 @@ public interface RenderingProcess extends Process {
             GridGeometry targetGridGeometry);
 }
 ```
-
-
 
 In case the above support is not available the original data will be read in any case within the
 limits\

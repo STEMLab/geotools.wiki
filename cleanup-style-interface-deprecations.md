@@ -148,8 +148,6 @@ of the interfaces including the Symbolizers and FeatureTypeStyle.
 Currently all set methods are deprecated; and any method with a planned replacement is also
 deprecated.
 
-
-
 ```java
 public interface ContrastEnhancement {
     @Deprecated // to be replaced by ContrastMethod in 2.6
@@ -166,15 +164,11 @@ public interface ContrastEnhancement {
 }
 ```
 
-
-
 ### AFTER GeoTools 2.5 Change 
 
 Minimal change will be performed to line up GeoTools 2.5 with intended result; no sense deprecating
 a method that is going to be maintained. We also need to restore any method for which the
 replacement is not ready (getType in this example).
-
-
 
 ```java
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement{
@@ -202,15 +196,11 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
 }
 ```
 
-
-
 ### AFTER: Final GeoAPI 2.6 interface 
 
 Any geoapi interfaces that need to be extended (or type narrowed) are sorted out. Any overrides are
 supliemented with our own javadoc (getters) and a mutibility allowed (addition of a setter method).
 Any honest mistakes (like getType and setType) remain deprecated.
-
-
 
 ```java
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement{
@@ -249,8 +239,6 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
 
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

@@ -46,8 +46,6 @@ Description
 
 The goal is to enable the following code example that uses xpath namespaces:
 
-
-
 ```java
     NamespaceSupport namespaceSupport = new NamespaceSupport();
     namespaceSupport.declairPrefix("foo", "urn:cgi:xmlns:CGI:GeoSciML:2.0" );
@@ -58,24 +56,16 @@ The goal is to enable the following code example that uses xpath namespaces:
     FeatureCollection features = featureSource.getFeatures( filter );
 ```
 
-
-
 Additionally, the interface for PropertyName should be should allow getting namespace information ,
 especially for duplication purposes:
-
-
 
 ```java
    NamespaceSupport namespaceSupport = propertyName.getNamespaceSupport();
         ...
 ```
 
-
-
 Query should be extended to support the PropertyName type rather than just strings, for greater
 control of properties returned:
-
-
 
 ```java
     Query query = new Query( typeName );
@@ -86,8 +76,6 @@ control of properties returned:
             ff.property("foo:description/foo:label", namespaceSupport)});
 ```
 
-
-
 For backward compatibility, the existing getter and setter with String[] rather than PropertyName[]
 with remain supported.
 
@@ -97,8 +85,6 @@ in.
 This is a straight up API change to roll in the work of FilterFactoryImplNamespaceAware for broader
 use. This issue also effects the use of Query (another place where NamespaceSupport is required in
 order to understand propertyName expressions).
-
-
 
 ```java
 public class FilterFactoryImplNamespaceAware extends FilterFactoryImpl {
@@ -116,8 +102,6 @@ public class FilterFactoryImplNamespaceAware extends FilterFactoryImpl {
     }
 }
 ```
-
-
 
 The above code allows a NamespaceSupport instances provided along side an PropertyName. This can be
 used to sort out any prefix information mentioned by the PropertyName XPath expression.
@@ -193,8 +177,6 @@ API Changes
 
 BEFORE:
 
-
-
 ```java
 interface FilterFactory2 extends FilterFactory {
    ...
@@ -203,11 +185,7 @@ interface FilterFactory2 extends FilterFactory {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 interface FilterFactory2 extends FilterFactory {
@@ -218,13 +196,9 @@ interface FilterFactory2 extends FilterFactory {
 }
 ```
 
-
-
 ### Query 
 
 BEFORE:
-
-
 
 ```java
 public class Query {
@@ -243,11 +217,7 @@ public class Query {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public class Query {
@@ -272,15 +242,11 @@ public class Query {
 }
 ```
 
-
-
 ### PropertyName 
 
 Pending the acceptance of [Refactor OpenGIS](Refactor-OpenGIS).
 
 BEFORE:
-
-
 
 ```java
 public interface PropertyName extends Expression {
@@ -288,11 +254,7 @@ public interface PropertyName extends Expression {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface PropertyName extends Expression {
@@ -300,8 +262,6 @@ public interface PropertyName extends Expression {
     NamespaceContext getNameSpaceContext();
 }
 ```
-
-
 
 
 

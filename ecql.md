@@ -232,8 +232,6 @@ API Changes
 
 #### Facade Class 
 
-
-
 ```java
 class ECQL {
     Expression toExpression( String );
@@ -244,8 +242,6 @@ class ECQL {
     List<Filter> toFilterList(String,FilterFactory);
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

@@ -10,15 +10,11 @@ Compilation errors related to generic types
 
 In codes like below:
 
-
-
 ```java
 FactoryRegistry registry = new FactoryCreator(Arrays.asList(new Class[] {
     MyFactorySpi.class
 }));
 ```
-
-
 
 The `new Class[]` statement needs to be replaced by `new Class<?>[]`.
 

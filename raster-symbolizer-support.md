@@ -132,8 +132,6 @@ it is hidden within the GridCoverageRender. Let's show some example how usage.
 The following code provides an example of applying raster symbolizer on a sea bottom coverage
 through parsing of an SLD file.
 
-
-
 ```java
 // ////////////////////////////////////////////////////////////////////
 //
@@ -157,11 +155,7 @@ final RasterSymbolizer rs_1 = (RasterSymbolizer) rule.getSymbolizers()\[0\];
 rsh_SLD.visit(rs_1).show();
 ```
 
-
-
 StyleBuilder can also be used to manually build the Raster Symboliser element, see below.
-
-
 
 ```java
 // ////////////////////////////////////////////////////////////////////
@@ -197,8 +191,6 @@ rsb_1.setOverlap(sldBuilder.literalExpression("AVERAGE"));
 rsh_StyleBuilder.visit(rsb_1).show();
 ```
 
-
-
 Here below the results of the code above with an input sonar image at which an Histogram Contrast
 Enhancement has been applied
 
@@ -215,8 +207,6 @@ Symbolized Image
 ### Applying SLD to DEM data 
 
 The SLD used:
-
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -270,8 +260,6 @@ http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd?" version="1.0.0"
 ```
 
 
-
-
 *Original Image*
 
 *Gray Channel*
@@ -289,8 +277,6 @@ http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd?" version="1.0.0"
 
 A snippet of the original file:
 
-
-
 ```java
 NCOLS 278
 NROWS 144
@@ -303,11 +289,7 @@ NODATA_VALUE \-9.0
 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 0.36357998847961426 0.45179998874664307 0.5112000107765198 ...
 ```
 
-
-
 Portrayal using an SLD with no Color Map, Gray Channel selection and Histogram Contrast Enhancement:
-
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -346,14 +328,10 @@ Portrayal using an SLD with no Color Map, Gray Channel selection and Histogram C
 </StyledLayerDescriptor>
 ```
 
-
-
 Sample output:\
  ![](attachments/73302189/73400356.png)
 
 Portrayal using an& SLD with Color Map and Gray Channel selection
-
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -403,8 +381,6 @@ Portrayal using an& SLD with Color Map and Gray Channel selection
   </UserLayer>
 </StyledLayerDescriptor>
 ```
-
-
 
 Sample output:\
  ![](attachments/73302189/73400357.png)

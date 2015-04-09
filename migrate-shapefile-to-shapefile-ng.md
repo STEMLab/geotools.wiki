@@ -142,8 +142,6 @@ Using ShapefileDataStore directly
 
 BEFORE:
 
-
-
 ```java
 ShapefileDataStore store = new ShapefileDataStore(url, new URI("theNamespace"), /*memoryMapped*/ true);
 
@@ -151,11 +149,7 @@ store.setStringCharset(...);
 store.setDbfTimeZone(...);
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 ShapefileDataStore store = new ShapefileDataStore(url);
@@ -164,8 +158,6 @@ store.setMemoryMapped(true);
 store.setCharset(...);
 store.setTimeZone(...);
 ```
-
-
 
 
 

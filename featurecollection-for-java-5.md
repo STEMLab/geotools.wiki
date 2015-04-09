@@ -116,8 +116,6 @@ that we need. The following is what we come up with:
 
 **FeatureCollection**
 
-
-
 ```java
 interface FeatureCollection {
 
@@ -150,8 +148,6 @@ interface FeatureCollection {
 }
 ```
 
-
-
 The above is a minimal implementation. In the following sections are things we may wish to add to
 the interface and are open to feedback and discussion.
 
@@ -163,25 +159,17 @@ maintaining backwards compatibility.
 
 The ability to filter a feature collection on the fly:
 
-
-
 ```java
   FeatureCollection subCollection( Filter filter );
 ```
-
-
 
 ### Sorting 
 
 The ability to sort a feature collection on the fly:
 
-
-
 ```java
   FeatureCollection sort( SortBy sortBy );
 ```
-
-
 
 ### Write Access :no_entry: 
 
@@ -193,18 +181,12 @@ While the FeatureCollection interface provides some api for modification via `ad
 `clear` its incomplete. What would be nice is the ability to have an iterator that can be used for
 writing.
 
-
-
 ```java
   FeatureIterator writer();
 ```
 
-
-
 This would also involve adding some methods to the FeatureIterator interface, namely `remove` and
 `write`.
-
-
 
 ```java
   interface FeatureIterator {
@@ -217,12 +199,8 @@ This would also involve adding some methods to the FeatureIterator interface, na
   }
 ```
 
-
-
 So what would this look like to client code. Well it would look very much like using a
 FeatureWriter:
-
-
 
 ```java
 FeatureCollection features = ...;
@@ -240,32 +218,20 @@ while( writer.hasNext() ) {
 }
 ```
 
-
-
 What about inserting new features? The same FeatureIterator api can be used but another method on
 FeatureCollection is necessary:
-
-
 
 ```java
   FeatureIterator appender();
 ```
 
-
-
 Or alternatively a flag to the `writer` method:
-
-
 
 ```java
   FeatureIterator writer( int mode );
 ```
 
-
-
 Regardless, inserting new features uses the same FeatureIterator api:
-
-
 
 ```java
 FeatureCollection features = ...;
@@ -288,13 +254,9 @@ while( writer.hasNext() ) {
 }
 ```
 
-
-
 ### Random Access 
 
 Ability to index a feature collection, as an extension:
-
-
 
 ```java
 interface RandomAccessFeatureCollection extends FeatureCollection {
@@ -304,8 +266,6 @@ interface RandomAccessFeatureCollection extends FeatureCollection {
 }
 ```
 
-
-
 <span id="FeatureCollectionforJava5-contains" class="confluence-anchor-link"></span>
 
 ### contains() 
@@ -314,13 +274,9 @@ The proposed FeatureCollection interface above does not include the `contains` m
 be made for this method providing a quick way to do the lookup of a feature. An implementation could
 load the feature from storage by fid and then do the equals comparison.
 
-
-
 ```java
 boolean contains( SimpleFeature feature );
 ```
-
-
 
 <span id="FeatureCollectionforJava5-backwardCompatibility" class="confluence-anchor-link"></span>
 
@@ -389,8 +345,6 @@ AbstractFeatureCollection class which all the implementations can extend:
 
 **AbstractFeatureCollection**
 
-
-
 ```java
 abstract class AbstractFeatureCollection implements FeatureCollection {
 
@@ -404,8 +358,6 @@ abstract class AbstractFeatureCollection implements FeatureCollection {
   protected abstract FeatureIteartor createFeatureIterator() throws IOException;
 }
 ```
-
-
 
 Subclasses have up to 3 responsibilities:
 

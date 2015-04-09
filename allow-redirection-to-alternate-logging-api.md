@@ -31,8 +31,6 @@ control the log level accurately. The downsides of this approach are discussed i
 
 The proposal here is to extend the `org.geotools.util.Logging` class with the following method:
 
-
-
 ```java
 public class Logging { 
   /**
@@ -42,11 +40,7 @@ public class Logging {
 }
 ```
 
-
-
 And provide a global configuration option to change the kind of Logger produced:
-
-
 
 ```java
 public class GeoTools {
@@ -57,19 +51,13 @@ public class GeoTools {
 }
 ```
 
-
-
 Where the `LoggerFactory` interface generates the user desired Logger:
-
-
 
 ```java
 public interface LoggerFactory {
   public Logger getLogger(String name);
 }
 ```
-
-
 
 This factory class will return the most appropriate `Logger` implementation depending on the
 redirection set up:
@@ -161,8 +149,6 @@ This example shows how redirection to Log4J is setup and how logging is used.\
 logging (no point in doing that) or to Log4J, we assume that commons logging is really used to
 redirect logging to Log4J.
 
-
-
 ```java
 // on gt2 startup
 Logging.GEOTOOLS.redirectToCommonsLogging();
@@ -173,11 +159,7 @@ import java.util.logging.logger;
 private static final Logger LOGGER = Logger.getLogger("org.geotools.rendering");
 ```
 
-
-
 #### AFTER 
-
-
 
 ```java
 // on gt2 startup
@@ -189,8 +171,6 @@ import org.geotools.util.Logging;
 ...
 private static final Logger LOGGER = Logging.getLogger("org.geotools.rendering");
 ```
-
-
 
 Documentation Changes 
 ---------------------

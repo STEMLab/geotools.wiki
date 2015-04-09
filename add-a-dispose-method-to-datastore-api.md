@@ -127,8 +127,6 @@ Before datastore users could only release the connection and hope the datastore 
 itself somehow (usually letting the garbage collector tear down whatever resource was held into
 memory):
 
-
-
 ```java
    DataStore myDataStore = ...;
    // use datastore
@@ -137,13 +135,9 @@ memory):
    System.gc(); System.gc(); System.gc(); // clean up pretty please!!!
 ```
 
-
-
 #### AFTER 
 
 The proposed change is:
-
-
 
 ```java
 public interface DataStore {
@@ -159,11 +153,7 @@ public interface DataStore {
 }
 ```
 
-
-
 Sample use:
-
-
 
 ```java
    DataStore myDataStore = null;
@@ -176,8 +166,6 @@ Sample use:
        myDataStore.dipose();
    }
 ```
-
-
 
 Documentation Changes 
 ---------------------

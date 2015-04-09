@@ -121,8 +121,6 @@ API Changes
 
 BEFORE
 
-
-
 ```java
 interface DataAccess<T extends FeatureType, F extends Feature>{
     /**
@@ -149,11 +147,7 @@ interface DataAccess<T extends FeatureType, F extends Feature>{
 }
 ```
 
-
-
 AFTER
-
-
 
 ```java
     /**
@@ -192,49 +186,31 @@ AFTER
 }
 ```
 
-
-
 ### FeatureSource 
 
 BEFORE
 
-
-
 ```java
 ```
-
-
 
 AFTER
 
-
-
 ```java
 ```
-
-
 
 ### FeatureCollection 
 
 BEFORE
 
-
-
 ```java
 ```
 
-
-
 AFTER
-
-
 
 ```java
 /** The featureName being published */
 Name getName();
 ```
-
-
 
 Documentation Changes 
 ---------------------

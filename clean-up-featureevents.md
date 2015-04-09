@@ -187,8 +187,6 @@ API Changes
 
 *describe subject is being changed*
 
-
-
 ```java
 class ReferencedEnvelope {
     ....
@@ -198,13 +196,9 @@ class FeatureEvent {
 }
 ```
 
-
-
 #### AFTER 
 
 Deprecate code that is orphaned (maybe done in GeoTools 2.4?):
-
-
 
 ```java
 interface FeatureCollection {
@@ -220,11 +214,7 @@ interface FeatureCollection {
 }
 ```
 
-
-
 Expand ReferencedEnvelope to include the definition of everything:
-
-
 
 ```java
 class ReferencedEnvelope {
@@ -234,12 +224,8 @@ class ReferencedEnvelope {
 }
 ```
 
-
-
 Add helper methods to FeatureEvent so DataStore implementors do not have to work so hard to build up
 a good change notification:
-
-
 
 ```java
 interface FeatureEvent {     
@@ -279,13 +265,9 @@ class FeatureEventImpl {
 }
 ```
 
-
-
 Subclass to provide batch notification on Commit / Rollback. This is used by FeatureListenerManager
 to report a bit more detail on transaction commit() and rollback(). Right now these changes show up
 as a change event with no known bounds.
-
-
 
 ```java
 class BatchFeatureEvent {     
@@ -321,11 +303,7 @@ class BatchFeatureEvent {
 }
 ```
 
-
-
 With the following changes to javadocs documenting expected behaviour:
-
-
 
 ```java
 interface FeatureWriter {
@@ -378,11 +356,7 @@ class FeatureListenerManager {
 }
 ```
 
-
-
 We also need to allow our FeatureIdImpl to be "updated" during the commit:
-
-
 
 ```java
 public class FeatureIdImpl implements FeatureId {
@@ -402,15 +376,9 @@ public class FeatureIdImpl implements FeatureId {
 }
 ```
 
-
-
-
-
 ```java
  
 ```
-
-
 
 Documentation Changes 
 ---------------------

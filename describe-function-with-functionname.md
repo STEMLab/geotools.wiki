@@ -114,8 +114,6 @@ Function API Change
 
 BEFORE
 
-
-
 ```java
 public interface Function extends Expression {
     String getName();
@@ -133,11 +131,7 @@ class FunctionFinder {
 }
 ```
 
-
-
 AFTER
-
-
 
 ```java
 public interface Function extends Expression {
@@ -159,8 +153,6 @@ class FunctionFinder {
    ..
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

@@ -173,8 +173,6 @@ GridCoverageReader
 
 BEFORE:
 
-
-
 ```java
 public interface GridCoverageReader {
   Format getFormat();
@@ -190,11 +188,7 @@ public interface GridCoverageReader {
  }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface GridCoverageReader {
@@ -375,12 +369,8 @@ public interface GridCoverageReader {
 }
 ```
 
-
-
 GridCoverage2DReader (new interface extending GridCoverageReader) 
 -----------------------------------------------------------------
-
-
 
 ```java
 public interface GridCoverage2DReader extends GridCoverageReader {
@@ -632,8 +622,6 @@ public interface GridCoverage2DReader extends GridCoverageReader {
 }
 ```
 
-
-
 Default implementation changes 
 ==============================
 
@@ -641,8 +629,6 @@ AbstractGridCoverage2DReader
 ----------------------------
 
 BEFORE:
-
-
 
 ```java
 public String[] listSubNames() {
@@ -680,11 +666,7 @@ public String getMetadataValue(final String name) {
   
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 /**
@@ -788,14 +770,10 @@ public String[] getMetadataValue(final String coverageName, final String name) {
 }
 ```
 
-
-
 Code Examples 
 -------------
 
 BEFORE:
-
-
 
 ```java
 /** Sample code usage */
@@ -815,11 +793,7 @@ public void testSingleCoverageReader() {
  
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 /** Sample code usage */
@@ -842,8 +816,6 @@ public void testMultipleCoverageReader() {
     ...
 }
 ```
-
-
 
 Documentation Changes 
 =====================

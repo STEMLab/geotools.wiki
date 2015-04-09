@@ -117,8 +117,6 @@ Style Creation
 We will be adding additional methods as needed to the GeoTools StyleFactoryImpl. When we are happy
 with the result we will create a GeoAPI StyleFactory with the needed methods.
 
-
-
 ```java
 class StyleFactoryImpl extends AbstractStyleFactory implements StyleFactory2,
                                                            /** org.opengis.style.StyleFactory*/ {
@@ -146,8 +144,6 @@ class StyleFactoryImpl extends AbstractStyleFactory implements StyleFactory2,
 }
 ```
 
-
-
 We will be using single words (no "create" prefix) similar to FilterFactory. We must be careful to
 provide each and every parameter during construction of the immutable objects. For mutable objects
 we will have two methods; one taking only the required parameters; and one taking each and every
@@ -161,8 +157,6 @@ org.geotools.styling and org.opengis.style interfaces. The acceptance test is to
 still compile; and to migrate the renderers to the new interfaces.
 
 BEFORE:
-
-
 
 ```java
 public interface LineSymbolizer extends Symbolizer {
@@ -178,11 +172,7 @@ public interface LineSymbolizer extends Symbolizer {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface LineSymbolizer extends Symbolizer implements org.opengis.style.LineSymbolizer {
@@ -200,16 +190,12 @@ public interface LineSymbolizer extends Symbolizer implements org.opengis.style.
 }
 ```
 
-
-
 Direct Collection Use 
 ---------------------
 
 We are setting up new methods for direct manipulation of collection based access. Modifications made
 to the collection will issue change events.\
  BEFORE:
-
-
 
 ```java
 public interface FeatureTypeStyle {
@@ -223,11 +209,7 @@ public interface Rule {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface FeatureTypeStyle extends org.opengis.FeatureTypeStyle {
@@ -255,8 +237,6 @@ public interface Rule extends org.opengis.Rule {
 }
 ```
 
-
-
 NOTES:
 
 -   We cannot use the List in the Factory - we will need to use our own collection internally that
@@ -266,8 +246,6 @@ Listeners for Mutable Classes
 -----------------------------
 
 AFTER:
-
-
 
 ```java
 public interface FeatureTypeStyle extends org.opengis.FeatureTypeStyle {
@@ -285,8 +263,6 @@ public StyleList extends ArrayList {
 }
 ```
 
-
-
 Note each data structure is having its own set of listeners.
 
 Notes:
@@ -301,8 +277,6 @@ AFTER:
 
 
 **FeatureTypeStyle.java**
-
-
 
 ```java
 NEW METHODS
@@ -340,8 +314,6 @@ NEW METHODS
     Set<SemanticType> getSemanticTypeIdentifiers();
 ```
 
-
-
 New Methods for Symbolizer 
 --------------------------
 
@@ -350,8 +322,6 @@ AFTER:
 
 
 **Symbolizer.java**
-
-
 
 ```java
 NEW METHOD
@@ -376,8 +346,6 @@ NEW METHOD
     Unit getUnitOfMeasure();
 ```
 
-
-
 API Change for ColorMap 
 -----------------------
 
@@ -386,8 +354,6 @@ BEFORE :
 
 
 **ColorMap.java**
-
-
 
 ```java
 public interface ColorMap {
@@ -413,15 +379,11 @@ public interface ColorMap {
 }
 ```
 
-
-
 AFTER:
 
 
 
 **ColorMap.java**
-
-
 
 ```java
 public interface ColorMap {
@@ -429,8 +391,6 @@ public interface ColorMap {
     Function getFunction();
 }
 ```
-
-
 
 NOTES:
 

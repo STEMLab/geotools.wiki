@@ -93,14 +93,10 @@ From what I can tell, here are the dependencies that need further investigation:
 Initially thought we would need to update our **ogc **and **w3c** artifacts. Reviewing the pom.xml
 shows they should be okay.
 
-
-
 ```java
 <groupId>org.geotools.ogc</groupId>
 <artifactId>net.opengis.csw</artifactId>
 ```
-
-
 
 So it appears all our artifacts are listed under **org.geotools.\*** as required by maven central.
 

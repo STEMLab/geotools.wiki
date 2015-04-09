@@ -67,13 +67,9 @@ them a statically defined set of symbolizers.\
 and simplicity of CQL to circumvent this limitation.\
  The typical Mark/ExternalGraphic name will become:
 
-
-
 ```java
 protocol://path
 ```
-
-
 
 Where the `protocol` most of the time identifies the factory that will generate the symbol, and the
 path is going to be a standard URL GET request. Single factories may decide to accept only static
@@ -104,8 +100,6 @@ URL styles may assume various styles. Some could be:
 
 An SLD example 
 --------------
-
-
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -145,8 +139,6 @@ An SLD example
 </PointSymbolizer>
 ```
 
-
-
 In the above example above:
 
 -   the first is a normal external graphic reference
@@ -162,8 +154,6 @@ Proposal MarkFactory interfaces
 ### API 
 
 Here are the interfaces for Mark and ExternalSymbolizer factories:
-
-
 
 ```java
 /**
@@ -194,8 +184,6 @@ public interface ExternalGraphicFactory {
 }
 ```
 
-
-
 The MarkFactory is meant to generate `java.awt.Shape` objects that can be sized, filled and stroked
 at will (even TTF symbols can be turned into a shape using.\
  The ExternalGraphicFactory on the other side has to generate finished images that will be
@@ -225,8 +213,6 @@ Original Suggestion
 Original suggestion to handle MIL2525B was to use WellKnownName and allow the usage of an Expression
 in it:
 
-
-
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <PointSymbolizer version="1.1.0"
@@ -252,8 +238,6 @@ in it:
     </Graphic>
 </PointSymbolizer>
 ```
-
-
 
 In the above example the WellKnownName is defined by the attribute **symbol** - and we provide a
 WellKnownNameFactory to generate additional glyphs beyond those provided by the specification (ie
@@ -293,8 +277,6 @@ expression is a literal string, whilst the expression will be left as is to hand
 the Expression has been build by code directly (and thus does not need expansion of the embedded
 \${cqlExpression} items).
 
-
-
 ```java
     /**
      * Evaluates as CQL expressions embedded in the url as
@@ -303,8 +285,6 @@ the Expression has been build by code directly (and thus does not need expansion
     Expression expand(String url, Feature feature);
   }
 ```
-
-
 
 Given an URL like `mil2525b://${mil2525Att`} and a Feature whose mil2525Att value is
 "SFGPUCAAA-\*\*\*\*\*", calling ExpressionExpander.expand(...) would result in a OGC expression like

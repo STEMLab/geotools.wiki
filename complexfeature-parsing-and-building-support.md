@@ -186,8 +186,6 @@ Public API for making WFS request
 
 ##### BEFORE (Example of SIMPLE feature request) 
 
-
-
 ```java
 // 1. Configure:
 String getCapabilitiesURL = "http://services.auscope.org/geodesy/wfs?REQUEST=GetCapabilities";
@@ -235,11 +233,7 @@ try {
 }
 ```
 
-
-
 ##### AFTER (Example of COMPLEX feature request) 
-
-
 
 ```java
 // 1. Configure:
@@ -289,8 +283,6 @@ try {
 }
 ```
 
-
-
 Take note of the comments enclosed by double asterix, i.e; /\*\* *comment* \*\*/. They point out
 some important differences between the two code samples. Each one has letter identifier preceded by
 a hash. I will hearafter refer back to these identifiers to elaborate more on the code they
@@ -330,8 +322,6 @@ builder.set(descriptor.getLocalName(), attributeValue);
 SimpleFeature feature = builder.buildFeature(fid);
 ```
 
-
-
 The attributeValue, above, is created by a static Converters.convert(...) method which takes a raw
 text value and a binding (Java Class object).
 
@@ -352,8 +342,6 @@ builder.append(descriptor.getLocalName(), propertyValue);
 // Once the properties are added you build the complex feature itself
 Feature feature = builder.buildFeature(fid);
 ```
-
-
 
 In the case of ComplexFeatures the propertyValue, above, is constructed with an AttributeBuilder and
 bound to a Java Class object.
@@ -495,8 +483,6 @@ public void test_buildFeature_noLocationSet_throwsIllegalStateException() {
     }
 }
 ```
-
-
 
  
 

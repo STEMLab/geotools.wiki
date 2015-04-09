@@ -135,8 +135,6 @@ Category
 
 BEFORE:
 
-
-
 ```java
 private Category(final CharSequence name,
                       final int[]        ARGB,
@@ -178,11 +176,7 @@ public Category rescale(final MathTransform1D sampleToGeophysics) {...}
 public Category geophysics(final boolean geo) {...}
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 private Category(final CharSequence name,
@@ -273,14 +267,10 @@ public Category rescale(final MathTransform1D sampleToGeophysics) {...}
 public Category geophysics(final boolean geo) {...}
 ```
 
-
-
 SampleDimension 
 ---------------
 
 AFTER:
-
-
 
 ```java
 @Deprecated
@@ -288,14 +278,10 @@ AFTER:
 MathTransform1D getSampleToGeophysics();
 ```
 
-
-
 GridSampleDimension 
 -------------------
 
 BEFORE:
-
-
 
 ```java
 private GridSampleDimension(final CharSequence description, final CategoryList list) {...}
@@ -307,11 +293,7 @@ public GridSampleDimension geophysics(final boolean geo) {...}
 public GridSampleDimension rescale(final double scale, final double offset) {...}
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 private GridSampleDimension(final CharSequence description, final CategoryList list, double scale, double offset) {...}
@@ -328,42 +310,30 @@ public GridSampleDimension geophysics(final boolean geo) {...}
 public GridSampleDimension rescale(final double scale, final double offset) {...}
 ```
 
-
-
 Calculator2D 
 ------------
 
 AFTER:
-
-
 
 ```java
 @Deprecated
 public abstract class Calculator2D extends GridCoverage2D {...}
 ```
 
-
-
 ViewType 
 --------
 
 AFTER:
-
-
 
 ```java
 @Deprecated
 public enum ViewType {...}
 ```
 
-
-
 GridCoverage2D 
 --------------
 
 BEFORE:
-
-
 
 ```java
 public GridCoverage2D view(final ViewType type) {...}
@@ -371,11 +341,7 @@ public GridCoverage2D view(final ViewType type) {...}
 public synchronized Set<ViewType> getViewTypes() {...}
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 @Deprecated
@@ -384,8 +350,6 @@ public GridCoverage2D view(final ViewType type) {...}
 @Deprecated
 public synchronized Set<ViewType> getViewTypes() {...}
 ```
-
-
 
  
 
@@ -394,8 +358,6 @@ CoverageUtilities
 
 BEFORE:
 
-
-
 ```java
 public static boolean hasRenderingCategories(final GridCoverage gridCoverage) {...}
 
@@ -405,13 +367,9 @@ public static ViewType preferredViewForOperation(final GridCoverage2D coverage, 
 
 public static ViewType preferredViewAfterOperation(final GridCoverage2D coverage) {...}
 ```
-
-
 
 AFTER:
 
-
-
 ```java
 @Deprecated
 public static boolean hasRenderingCategories(final GridCoverage gridCoverage) {...}
@@ -425,8 +383,6 @@ public static ViewType preferredViewForOperation(final GridCoverage2D coverage, 
 @Deprecated
 public static ViewType preferredViewAfterOperation(final GridCoverage2D coverage) {...}
 ```
-
-
 
  
 

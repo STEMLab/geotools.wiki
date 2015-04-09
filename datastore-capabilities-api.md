@@ -49,8 +49,6 @@ This proposal tries to address the above by introducing a new class, DataCapabil
 used to perform the above questions. The DataAccess interface will be extended by adding a new
 method:
 
-
-
 ```java
    /**
     * Returns the store capabilities
@@ -58,11 +56,7 @@ method:
    DataCapabilities getCapabilities();
 ```
 
-
-
 where DataCapabilities is defined as:
-
-
 
 ```java
 public class DataCapabilities {
@@ -86,8 +80,6 @@ public class DataCapabilities {
 
 }
 ```
-
-
 
 DataCapabilities has been defined as a class so that it can be extended in the future without
 breaking the API.
@@ -151,8 +143,6 @@ API Changes
 
 This is some bits of code trying to create a schema and then trying to insert some data
 
-
-
 ```java
    SimpleFeatureType ft = ...;
    DataStore ds = ...;
@@ -178,15 +168,11 @@ This is some bits of code trying to create a schema and then trying to insert so
    }
 ```
 
-
-
 ### AFTER 
 
 By quering the capabilities it's possible to know in advance what can be done without\
  having to actually try to do it, meaning it's possible to build a GUI that only has the\
  operations that are actually available.
-
-
 
 ```java
    DataStore ds = ...;
@@ -215,8 +201,6 @@ By quering the capabilities it's possible to know in advance what can be done wi
      }
    }
 ```
-
-
 
 Documentation Changes 
 ---------------------

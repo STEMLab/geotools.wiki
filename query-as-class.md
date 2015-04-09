@@ -43,8 +43,6 @@ keep and represents needless complexity.
 
 To simplify turn Query into a class and pull up method implementations from DefaultQuery:
 
-
-
 ```java
 class Query {
   ...
@@ -57,8 +55,6 @@ class DefaultQuery extends Query {
   // empty
 }
 ```
-
-
 
 Patch is available on the attached bug report; it also updates the query Java docs (something else
 that can be improved without a proposal).

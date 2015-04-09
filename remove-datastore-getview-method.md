@@ -60,27 +60,19 @@ API Changes
 
 Before:
 
-
-
 ```java
 DataStore ds = ...
 Query query = ...
 SimpleFeatureSource view = ds.getView( query );
 ```
 
-
-
 After:
-
-
 
 ```java
 DataStore ds = ...
 Query query = ...
 SimpleFeatureSource view = DataUtilities.createView( ds, query );
 ```
-
-
 
 Status 
 ======

@@ -158,16 +158,12 @@ Since access to coordinate dimensions is explicit and JTS always offered a Z in 
 class, no real change in the user code is needed. Only, if certain code absolutely needs 2D data, it
 will have to pass down the FEATURE\_2D hint, like this:
 
-
-
 ```java
    FeatureSource fs = ...;
    DefaultQuery q = new DefaultQuery("my3dType");
    q.setHints(new Hints(Hints.FEATURE_2D, true));
    FeatureCollection coll = fs.getFeatures(q);
 ```
-
-
 
 Also, it is expected ReferencedEnvelope to gain support for further dimensions. The interface is
 already n-dimensional capable, but fields will need to be added to support dimensions over the first

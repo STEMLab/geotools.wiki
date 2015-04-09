@@ -165,8 +165,6 @@ Apache 2.0 License
 
 BEFORE:
 
-
-
 ```java
 /*
  *    GeoTools - The Open Source Java GIS Toolkit
@@ -189,11 +187,7 @@ BEFORE:
  */  
 ```
 
-
-
 AFTER (using wording of current apache license):
-
-
 
 ```java
 /*
@@ -216,8 +210,6 @@ AFTER (using wording of current apache license):
  * OpenGIS consortium's work is fully acknowledged here.
  */
 ```
-
-
 
 Code Contribution Reference Material 
 ====================================

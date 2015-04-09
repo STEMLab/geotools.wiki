@@ -173,8 +173,6 @@ Oh wait it says Cameron Shorter (gasp!)
 
 Here is where we are at today:
 
-
-
 ```java
 public interface MapLayer {
   getFeatureSource()
@@ -195,11 +193,7 @@ public interface MapLayer {
 }
 ```
 
-
-
 There is **one** implementation with an impressive array of constructors:
-
-
 
 ```java
 public class DefaultMapLayer implements MapLayer {
@@ -218,8 +212,6 @@ public class DefaultMapLayer implements MapLayer {
    ...
 }
 ```
-
-
 
 Over time they have been hooked up to more and different kinds of data with some truly amazing
 twists and turns in order to:
@@ -273,8 +265,6 @@ Here is a plan to tame map layer; while not breaking any existing client code:
 
 Note the class MapLayer gained the following method:
 
-
-
 ```java
 @Deprecated
 public interface MapLayer(){
@@ -282,8 +272,6 @@ public interface MapLayer(){
   Layer toLayer();
 }
 ```
-
-
 
 Notes:
 

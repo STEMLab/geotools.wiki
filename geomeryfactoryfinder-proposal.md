@@ -64,8 +64,6 @@ API Changes
 
 To make GeometryFactory instances available in GeoTools we need a "Factory Finder":
 
-
-
 ```java
 public class GeometryFactoryFinder {
    PositionFactory getPositionFactory( CoordinateReferenceSystem, Hints );
@@ -74,13 +72,9 @@ public class GeometryFactoryFinder {
 }
 ```
 
-
-
 The GeoAPI geometry factories are very complicated to use out of the box. Usually we create a
 builder to simplify the common use case for a factory, in this case we have created a
 `GeometryBuilder` to simplify every use.
-
-
 
 ```java
 public class GeometryBuilder {
@@ -98,16 +92,12 @@ public class GeometryBuilder {
 }
 ```
 
-
-
 The major "improvement" with the use of a Builder is that you can set the CoordinateReferenceSystem
 as you go, it will look up the correct factory implementations as needed. Please note that
 GeometryBuilder cannot implement the Factory interfaces directly (as builders are not stateless or
 threadsafe).
 
 #### Code Example 
-
-
 
 ```java
 GeometryBuilder build = new GeometryBuilder("EPSG:4326");
@@ -119,8 +109,6 @@ DirectPosition here = build.createPosition( 48.44, -123.37 );
 Point point = build.createPoint(here);
 Point point2 = build.createPoint( 48.44, -123.37 );
 ```
-
-
 
 Documentation Changes 
 ---------------------

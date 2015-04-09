@@ -84,8 +84,6 @@ I have set up ResourceCollection and AbstractResourceCollection to be the follow
 
 Use is as expected:
 
-
-
 ```java
       Iterator iterator = collection.iterator();
       try {
@@ -99,18 +97,12 @@ Use is as expected:
       }
 ```
 
-
-
 And purge is used to clean up after others:
-
-
 
 ```java
      Collections.sort( collection );
      collection.purge(); 
 ```
-
-
 
 All of this is in the Javadocs.
 

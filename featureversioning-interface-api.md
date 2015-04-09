@@ -102,8 +102,6 @@ FeatureSourceVersioning
 
 NEW
 
-
-
 ```java
 package org.geotools.data;
 import java.io.IOException;
@@ -117,14 +115,10 @@ public interface FeatureSourceVersioning <T extends FeatureType, F extends Featu
 }
 ```
 
-
-
 FeatureVersioning 
 -----------------
 
 NEW
-
-
 
 ```java
 package org.geotools.data;
@@ -135,14 +129,10 @@ public interface FeatureVersioning <T extends FeatureType, F extends Feature>  
 }
 ```
 
-
-
 FeatureDiffReader 
 -----------------
 
 NEW
-
-
 
 ```java
 package org.geotools.data;
@@ -159,14 +149,10 @@ public interface FeatureDiffReader {
 }
 ```
 
-
-
 FeatureDiff 
 -----------
 
 NEW
-
-
 
 ```java
 package org.geotools.data;
@@ -179,8 +165,6 @@ public interface FeatureDiff {
     public Feature getOldFeature();
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

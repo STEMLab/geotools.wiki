@@ -105,8 +105,6 @@ object.
 The following is an example of a GetGmlObject request in which an individual feature with the id
 "PrimitiveGeoFeature.1" is being requested:
 
-
-
 ```java
 <wfs:GetGmlObject xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" 
     version="1.1.0" service="WFS">
@@ -114,11 +112,7 @@ The following is an example of a GetGmlObject request in which an individual fea
 </wfs:GetGmlObject>
 ```
 
-
-
 The response to this request is the feature encoded in gml:
-
-
 
 ```java
 <sf:PrimitiveGeoFeature xmlns:sf="http://cite.opengeossptial.org/gmlsf" xmlns:gml="http://www.opengis.net/gml" gml:id="PrimitiveGeoFeature.1">
@@ -134,12 +128,8 @@ The response to this request is the feature encoded in gml:
 </sf:PrimitiveGeoFeature>
 ```
 
-
-
 The GetGmlObject operation can also be used to retreive individual geometries. The following is an
 example in which an individual point with the id "point.1" is being requested:
-
-
 
 ```java
 <wfs:GetGmlObject xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" 
@@ -148,19 +138,13 @@ example in which an individual point with the id "point.1" is being requested:
 </wfs:GetGmlObject>
 ```
 
-
-
 The response is the point encoded in gml:
-
-
 
 ```java
 <gml:Point xmlns:gml="http://www.opengis.net/gml" gml:id="point.1">
   <gml:pos>12 34</gml:pos>
 </gml:Point>
 ```
-
-
 
 Providing support in Geotools for this operation is broken out into two alternatives which will be
 explained in greater detail in the following sections. The first alternative requires a DataStore
@@ -174,8 +158,6 @@ Proposal
 
 As stated above, the first alternative is centered around an extension to the DataStore api. An
 additional interface called `GmlObjectStore` is added:
-
-
 
 ```java
 /**
@@ -205,8 +187,6 @@ public interface GmlObjectStore {
 }
 ```
 
-
-
 The interface adds a single method which takes a `GmlObjectId` (from the filter model), and produces
 an object. The object being a `Feature`, or a `Geometry`.
 
@@ -215,8 +195,6 @@ this additional interface. A client wishing to use this functionality must do an
 against the interface.
 
 As an example consider the implementation of the GetGmlObject operation in GEoServer:
-
-
 
 ```java
 class GetGmlObject {
@@ -245,14 +223,10 @@ class GetGmlObject {
 }
 ```
 
-
-
 ### Alternative 2: Hints 
 
 An alternative to extending the datastore api is to use a combination of the old api and the hint
 system. A hint called "GML\_OBJECT\_ID" is added:
-
-
 
 ```java
 class Hints {
@@ -270,12 +244,8 @@ class Hints {
 }
 ```
 
-
-
 A client must supply this hint to a data store via a `Query` object. Again consider the
 implementation of the GetGmlObject operation in GeoServer:
-
-
 
 ```java
 class GetGmlObject {
@@ -300,13 +270,9 @@ class GetGmlObject {
 }
 ```
 
-
-
 At this point it is up to the particular data store implementation to honor the hint passed in. Now
 this is where things get a big fuzzy. In the case where a particular Feature is being requested the
 answer is simple. Just return a single feature:
-
-
 
 ```java
   //execute the query
@@ -325,12 +291,8 @@ answer is simple. Just return a single feature:
   }
 ```
 
-
-
 However, what about the case where a particular Geometry is being requested? The existing data store
 api limits us to returning features. So for this case we must wrap the geometry in a feature.
-
-
 
 ```java
   //execute the query
@@ -352,13 +314,9 @@ api limits us to returning features. So for this case we must wrap the geometry 
   }
 ```
 
-
-
 It gets a bit more complicated in that the client code must know which type of object corresponds to
 the requested id, since it needs to know if it should unwrap the feature or not. A possible solution
 to this is to use "user data" for the data store to report back the type of the object:
-
-
 
 ```java
   //execute the query
@@ -386,8 +344,6 @@ to this is to use "user data" for the data store to report back the type of the 
     reader.close();
   }
 ```
-
-
 
 API Changes 
 -----------

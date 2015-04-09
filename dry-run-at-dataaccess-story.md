@@ -115,8 +115,6 @@ cost of new overloaded methods in the subclasses.
 ie, DataStore implementations get two new methods each, which are overloaded versions of the
 originals:
 
-
-
 ```java
 interface DataStore{
  /** @since 2.4 */
@@ -142,8 +140,6 @@ interface FeatureStore{
  public void setFeatures(Reader reader)
 }
 ```
-
-
 
 #### Hybrid 
 

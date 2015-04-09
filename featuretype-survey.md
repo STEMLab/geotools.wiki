@@ -45,11 +45,7 @@ scalar attributes:
 </xs:element>
 ```
 
-
-
 Simple attributes may also have restrictions (aka, facets):
-
-
 
 ```xml
 <xs:element name="road">
@@ -69,8 +65,6 @@ Simple attributes may also have restrictions (aka, facets):
 </xs:element>
 ```
 
-
-
 The GeoTools AttributeType interface, which is the superinterface for all the different possible
 types of attributes, has an initial attempt of supporting restrictions, or facets, by using a Filter
 to express the restriction, and convenient methods for expressing multiplicity and nillability:
@@ -78,8 +72,6 @@ to express the restriction, and convenient methods for expressing multiplicity a
 
 
 **AttributeType.java**
-
-
 
 ```java
 public interface AttributeType{
@@ -91,8 +83,6 @@ public interface AttributeType{
 ...
 }
 ```
-
-
 
 The drawback is that still no DataStore implementation is able of meaningfully using this abilities.
 
@@ -235,8 +225,6 @@ Example:
 This XML Schema fragment defines an type whose instances may hold either a `gml:booleanOrNull`,
 `gml:doubleOrNull`, or `xs:token`\
  Instances of this element may look like:
-
-
 
 ```xml
 <unionInstance xsi:type="aUnionType">Null</unionInstance>
@@ -517,8 +505,6 @@ instance, Point, LineString, MultiPoint, etc.\
  They're always represented in GML as an association, where the property name is the place holder
 for the actual geometry element. For example:
 
-
-
 ```xml
 <Road>
  <code>66</code>
@@ -528,14 +514,10 @@ for the actual geometry element. For example:
 </Road>
 ```
 
-
-
 is an instance of a Road feature type, with a geometric property named `the_geom`.
 
 That a feature type supports multiple geometric attributes means that more than one of its
 properties are of a geometry type. Like in:
-
-
 
 ```xml
 <Road>
@@ -551,8 +533,6 @@ properties are of a geometry type. Like in:
  </the_geom>
 </Road>
 ```
-
-
 
 In this case, the Road feature type has three geometric attributes, `from_point`, `to_point`, and
 `the_geom`.\
@@ -594,8 +574,6 @@ has to of one of the types in the choice:
 
 **choice**
 
-
-
 ```xml
 <xs:element name="the_geom">
   <xs:complexType>
@@ -606,8 +584,6 @@ has to of one of the types in the choice:
   </xs:complexType>
 </xs:element>
 ```
-
-
 
 In this case, an instance of this property may consist of either a `gml:Point` or a `gml:Polygon`
 element, but not both.
@@ -620,8 +596,6 @@ A *sequence* indicator specifies that the nested attributes must appear in the s
 
 **sequence**
 
-
-
 ```xml
 <xs:element name="the_geom">
   <xs:complexType>
@@ -632,8 +606,6 @@ A *sequence* indicator specifies that the nested attributes must appear in the s
   </xs:complexType>
 </xs:element>
 ```
-
-
 
 In this case, an instance of this property may consist of any number of `gml:Point` elemets (see
 minoccurs and maxoccurs), followed by one `gml:Polygon` element, in that order.
@@ -649,8 +621,6 @@ element must occur once and only once\
 
 **all**
 
-
-
 ```xml
 <xs:element name="the_geom">
   <xs:complexType>
@@ -661,8 +631,6 @@ element must occur once and only once\
   </xs:complexType>
 </xs:element>
 ```
-
-
 
 In this case, an instance of this property may consist of zero or one `gml:Point` elemets and one
 `gml:Polygon` element, in any order.
@@ -679,8 +647,6 @@ gml:AssociationType pattern.
 schema
 
 sample insance
-
-
 
 ```xml
 <xs:complexType name="RoadType">
@@ -723,10 +689,6 @@ sample insance
 <xs:element name='City' type='CityType' substitutionGroup="gml:_Feature" />
 ```
 
-
-
-
-
 ```xml
 <City gml:id="city.1">
   <cityName>Bilbao</cityName>
@@ -748,8 +710,6 @@ sample insance
    </roadProperty>
 </City>
 ```
-
-
 
 
 A feature association instance can be encoded by *value* or by
@@ -830,11 +790,7 @@ choose not to consume it, since it knows the Feature contents were previously ac
 
 
 
-
-
 **Output**
-
-
 
 ```xml
 <wfs:FeatureCollection>
@@ -872,8 +828,6 @@ choose not to consume it, since it knows the Feature contents were previously ac
 
 
 
-
-
 **Benefit**: such an approach may easy the job of cross DataStore joins, by not having to do a full
 join at all, if you can guarantee or force that the "foreign key" on your master table is the FID of
 the features on the slave table.
@@ -889,8 +843,6 @@ instead of just common protocols.\
 inter-agency interchange of transportation information. By the other hand, your province admin
 urbanism department has a schema modeling the urban infrastructures, which includes information of
 the roads from the transportation schema, for each city:
-
-
 
 ```xml
 <urb:City>
@@ -914,8 +866,6 @@ the roads from the transportation schema, for each city:
 </urb:City>
 ```
 
-
-
 > In this example, the `urb` namespace prefix belongs to the feature types defined in a hipotetical
 > urbanism schema, and `tr` namespace prefix to the ones defined in the hipotetical transportation
 > schema.
@@ -925,8 +875,6 @@ The urbanism schema may look something like this:
 
 
 **hipotetical urbanism schema**
-
-
 
 ```xml
 <xs:schema targetNamespace="http://myprov.org/urbanism"
@@ -956,14 +904,10 @@ The urbanism schema may look something like this:
 </xs:schema>
 ```
 
-
-
 There is a problem, though, that arises from an attribute being able of belonging to a different
 namespace: :warning: two attributes may have the same "local"
 name, and different namespaces.\
  For example:
-
-
 
 ```xml
 <element name="nameAttribute">
@@ -976,13 +920,9 @@ name, and different namespaces.\
 </element>
 ```
 
-
-
 Despite its aparent unusefulness, it's a completely valid example.
 
 An instance of this schema fragment can be either
-
-
 
 
 
@@ -996,11 +936,7 @@ An instance of this schema fragment can be either
 
 
 
-
-
 or
-
-
 
 
 
@@ -1009,8 +945,6 @@ or
  <gml:name>theName</gml:name>
 <myNs:nameAttribute>
 ```
-
-
 
 
 
@@ -1168,8 +1102,6 @@ the wheel, since that's why there are so many predefined elements and types in G
 
 So, as FeatureCollection is already well defined, it has a well defined schema:\
  
-
-
 ```java
     abstract AbstractFeatureCollectionType extends AbstractFeatureType
      featureMember (0..N)
@@ -1305,8 +1237,6 @@ derive from AbstractGMLType
 
 \(5) the following is a real world example:
 
-
-
 ```xml
 <sco:wq_plus gml:id="_41010901">
   <sco:sitename>BALRANALD WEIR</sco:sitename>
@@ -1327,8 +1257,6 @@ derive from AbstractGMLType
   <sco:project_no>RWWQ0004</sco:project_no>
 </sco:wq_plus>
 ```
-
-
 
 Given (5), `<sco:measurement>` is apparently wrong, since it is both a property and a GML Object
 (its type derives from AbstractGMLType, or its badly defined, because of (1) and (6)).
@@ -1661,8 +1589,6 @@ specified as the value of the restriction
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
@@ -1673,11 +1599,7 @@ specified as the value of the restriction
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1701,8 +1623,6 @@ specified as the value of the restriction
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
@@ -1713,11 +1633,7 @@ specified as the value of the restriction
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1729,8 +1645,6 @@ specified as the value of the restriction
  </PropertyIsLessThanOrEqualTo>
 </Filter>
 ```
-
-
 
 Comments: same as above
 
@@ -1747,8 +1661,6 @@ together.
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
@@ -1759,11 +1671,7 @@ together.
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1792,8 +1700,6 @@ constrains the - value space- to a specified set of values.
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
@@ -1805,11 +1711,7 @@ constrains the - value space- to a specified set of values.
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1842,8 +1744,6 @@ of {preserve, replace, collapse}
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="att_name">
  <xs:restriction base="xs:string">
@@ -1852,8 +1752,6 @@ of {preserve, replace, collapse}
  </xs:restriction>
 </xs:simpleType>
 ```
-
-
 Comments: :warning: no matching filter construct
 
 ### [maxInclusive](http://www.w3.org/TR/xmlschema-2/#rf-maxInclusive)
@@ -1863,8 +1761,6 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
 
 
 **schema**
-
-
 
 ```xml
 <xs:simpleType name="date_att">
@@ -1876,11 +1772,7 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1890,8 +1782,6 @@ is the - inclusive upper bound- of the - value space. for a datatype with the - 
  </PropertyIsLessThanOrEqualTo>
 </Filter>
 ```
-
-
 
 Comment: applies to all numeric and temporal types. Fully supported for numeric types.\
  :warning: proper support for temporal types may need that
@@ -1908,8 +1798,6 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
@@ -1920,11 +1808,7 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1934,8 +1818,6 @@ is the - exclusive upper bound- of the - value space- for a datatype with the - 
  </PropertyIsLessThan>
 </Filter>
 ```
-
-
 Comments: same as above
 
 ### [minExclusive](http://www.w3.org/TR/xmlschema-2/#rf-minExclusive)
@@ -1945,8 +1827,6 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
 
 
 **schema**
-
-
 
 ```xml
 <xs:simpleType name="date_att">
@@ -1958,11 +1838,7 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -1972,8 +1848,6 @@ is the - exclusive lower bound- of the - value space- for a datatype with the - 
  </PropertyIsGreaterThan>
 </Filter>
 ```
-
-
 
 Comments: same as above
 
@@ -1985,8 +1859,6 @@ is the - inclusive lower bound- of the - value space- for a datatype with the - 
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="date_att">
  <xs:restriction base="xs:date">
@@ -1997,11 +1869,7 @@ is the - inclusive lower bound- of the - value space- for a datatype with the - 
 
 
 
-
-
 **matching filter**
-
-
 
 ```xml
 <Filter>
@@ -2027,8 +1895,6 @@ must be a positiveInteger.
 
 **schema**
 
-
-
 ```xml
 <xs:simpleType name="decimal_att">
  <xs:restriction base="xs:string">
@@ -2052,8 +1918,6 @@ nonNegativeInteger.
 
 
 **schema**
-
-
 
 ```xml
 <xs:simpleType name="decimal_att">
@@ -2080,8 +1944,6 @@ API\
 attribute (not a Feature association) that contains a GeometricAttribute shall be treated as well??
 Foe example:
 
-
-
 ```xml
 <xs:complexType name="MyFeatureType">
   <xs:complexContent>
@@ -2101,8 +1963,6 @@ Foe example:
   </xs:complexContent>
 </xs:complexType>
 ```
-
-
 
 :negative_squared_cross_mark: have both `MyFeatureType/the_geom` and
 `MyFeatureType/aComplexAtt/complexAttGeom` to be taken in count?

@@ -127,8 +127,6 @@ API Changes
     coordinates*
 3.  *GridRange2D IS a Ractangle and is mutable now!*
 
-
-
 ```java
 import org.geotools.coverage.grid.GeneralGridRange;
 final Rectangle actualDim = new Rectangle(0, 0, hrWidth, hrHeight);
@@ -147,13 +145,9 @@ final Rectangle rect = (Rectangle)originalGridRange2D.clone();
  
 ```
 
-
-
 ### AFTER 
 
 \
-
-
 
 ```java
 import org.geotools.coverage.grid.GeneralGridEnvelope;
@@ -170,8 +164,6 @@ final int w = originalGridRange2D.getSpan(0);
 final int maxx = originalGridRange2D.getHigh(0)+1;
 final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 ```
-
-
 
 \
 \

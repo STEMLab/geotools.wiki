@@ -204,8 +204,6 @@ StructuredCoverageGridReader
 
 <span style="font-size: 10.0pt;line-height: 13.0pt;">AFTER:</span>
 
-
-
 ```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     /**
@@ -321,16 +319,12 @@ public interface DimensionDescriptor {
 }  
 ```
 
-
-
 GranuleSource 
 -------------
 
  
 
 <span>AFTER:</span>
-
-
 
 ```java
 public interface GranuleSource {
@@ -375,14 +369,10 @@ public interface GranuleSource {
 } 
 ```
 
-
-
 GranuleStore 
 ------------
 
 AFTER:
-
-
 
 ```java
 public interface GranuleStore extends GranuleSource {
@@ -456,8 +446,6 @@ public interface GranuleStore extends GranuleSource {
     void setTransaction(Transaction transaction);
 }
 ```
-
-
 
 Documentation changes 
 =====================

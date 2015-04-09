@@ -28,8 +28,6 @@ The bad old days
 In the bad old days we would need to write a for loop to do something like "count" the number of
 features.
 
-
-
 ```java
 URL url = SampleTest.class.getResource("bc_elections_2000.shp");
 DataStore shapefile = new ShapefileDataStore( url );
@@ -49,8 +47,6 @@ try {
 }
 System.out.println("Count:"+count);
 ```
-
-
 
  
 
@@ -83,15 +79,11 @@ So yeah Visitor Pattern
 
 Normally when you want to hide internal structure you break out the visitor pattern ... see GOF.
 
-
-
 ```java
 interface FeatureVisitor {
    public void visit( Feature feature )
 }
 ```
-
-
 
  
 
@@ -102,15 +94,11 @@ loop}
 
 Sample use:
 
-
-
 ```java
 aFeatureCollection.accepts( new FeatureVisitor() {
    public void visit( Feature feature ){ System.out.println( feature ); }
 });
 ```
-
-
 
  
 
@@ -131,8 +119,6 @@ Where is this Going?
 --------------------
 
 From email:
-
-
 
 ```java
 interface FeatureCalculate extends FeatureVisitor {
@@ -162,15 +148,11 @@ class Count implements FeatureCalculate {
 }
 ```
 
-
-
  
 
  
 
 ...
-
-
 
 ```java
 FilterFactory ff = FilterFactory.createFilterFactory();
@@ -180,15 +162,11 @@ aFeatureCollection.accepts(uniqueVisitor);
 Set value1 = uniqueVisitor.getResult().toSet();
 ```
 
-
-
  
 
  
 
 or alternatively:
-
-
 
 ```java
 Expression attrExpression = ff.createAttributeExpression(null, "featureMember/*/foo");
@@ -199,15 +177,11 @@ double sum = sumResult.toDouble();
 System.out.println( "Sum = " + sum );
 ```
 
-
-
  
 
  
 
 or even better:
-
-
 
 ```java
 ExpressionBuilder eb = new ExpressionBuilder();
@@ -216,15 +190,11 @@ double sum = ((Number) expr.getValue(aFeatureCollection)).doubleValue();
 System.out.println( "Sum = " + sum );
 ```
 
-
-
  
 
  
 
 and we can do more fun stuff too:
-
-
 
 ```java
 ...
@@ -234,15 +204,11 @@ CalcResult averageResult = sumResult.merge(countResult);
 System.out.println( "Average = " + averageResult.toDouble() );
 ```
 
-
-
  
 
  
 
 Other stuff that Jody wrote that hasn't been implemented yet:
-
-
 
 ```java
 Sum length = new Sum( "length" );
@@ -250,8 +216,6 @@ Count count = new Count() ;
 aFeatureCollection.accepts( new FeatureVisitor[]{ length,  count } );
 System.out.println( "Average length:"+ length.getTotal()/count.getCount() );
 ```
-
-
 
  
 

@@ -64,11 +64,7 @@ interface Reference<Type> {
 }
 ```
 
-
-
 Or conversly just treat this as a matter of Schema:
-
-
 
 ```java
 interface Assoication<Type> extends Schema.Choice {
@@ -76,16 +72,12 @@ interface Assoication<Type> extends Schema.Choice {
 }
 ```
 
-
-
 But this would require us to declare how ID may be resolved, if we did not do this then out data
 constructs would not be interopterable between systems. It does us no good to represent content and
 not be able to have it be used:
 
 The obvious way to provide for ID look up witht he XMLSchema concepts of ApplicationSchema and
 Application:
-
-
 
 ```java
 interface Application extends Complex {
@@ -100,12 +92,8 @@ interface ApplicationSchema extends Node {
 }
 ```
 
-
-
 You can see this just puts us in a situtation where we need to find out the dependencies ... lets a
 assume client code provides us with a SchemaFactory configured in some manner.
-
-
 
 ```java
 class SchemaFactory {
@@ -113,15 +101,11 @@ class SchemaFactory {
 }
 ```
 
-
-
 So long term Assoication looks like a Complex choice between a Thing and Reference to a Thing.
 
 We are thinking of the short term solution of representing an Assoication as a Complex choice of a
 single Thing.\
  This is fully representable in the proposed modeling system and would not require further changes.
-
-
 
 ```java
 class Association<Type> extends Complex {
@@ -132,8 +116,6 @@ class Association<Type> extends Complex {
    ...
 }
 ```
-
-
 
 This represents something that can be accomplished in the short term, and is forward compatable with
 longer term solutions such as ApplicationSchema above. Note this does speak to the need to
@@ -246,8 +228,6 @@ general need:
 
 Here is the bare minimum:
 
-
-
 ```java
 interface Filter {
     boolean evaulate( Object content );
@@ -256,8 +236,6 @@ interface Expression {
     Object evaulate( Object content );
 }
 ```
-
-
 
 Gabriel has an excellent breakdown of the GeoTools mappings here: [FeatureType
 Survey\#Restrictionsupport](FeatureType-Survey#FeatureTypeSurvey-Restrictionsupport)

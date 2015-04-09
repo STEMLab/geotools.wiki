@@ -102,8 +102,6 @@ impact few peoples.
 BEFORE 
 ------
 
-
-
 ```java
 import javax.units.SI;
 import javax.units.NonSI;
@@ -116,12 +114,8 @@ Unit PPM = Unit.ONE.multiply(1E-6);
 UnitFormat.label(PPM, "ppm");
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 import javax.measure.unit.SI;
@@ -134,8 +128,6 @@ import javax.measure.converter.ConversionException;
 Unit PPM = Unit.ONE.times(1E-6);
 UnitFormat.getInstance().label(PPM, "ppm");
 ```
-
-
 
 Note the class name change from `Converter` to `UnitConverter`.
 

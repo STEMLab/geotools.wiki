@@ -41,8 +41,6 @@ This proposal adds hints to allow:
 
 To support advertisement QueryCapabilities gets a new method:
 
-
-
 ```java
 public class QueryCapabilities {
 
@@ -61,12 +59,8 @@ public class QueryCapabilities {
 }
 ```
 
-
-
 To support uses in asking the FID to be used a new well know hint has been added, that need to be
 specified in the Feature user map (see example below):
-
-
 
 ```java
 pubilc class Hints {
@@ -85,8 +79,6 @@ pubilc class Hints {
 
 }
 ```
-
-
 
 Implementation wise the JDBC data stores and the property data store will be modified to support the
 `USE_EXISTING_FID` hint.
@@ -117,8 +109,6 @@ Usage example
 
 The following unit tests shows checking for `USE_EXISTING_FID` hint support and asking the FID to be
 used during insertion.
-
-
 
 ```java
 public void testAddFeaturesUseExisting() throws IOException {
@@ -161,8 +151,6 @@ public void testAddFeaturesUseExisting() throws IOException {
     }
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

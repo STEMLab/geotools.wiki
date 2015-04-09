@@ -67,15 +67,9 @@ We cannot implement Collection\<Feature\> and expect to stay happy. The combinat
 syntatic sugar (like foreach / break) and IDE code completion means that users are forver writing
 code like the following:
 
-
-
 ```java
 return collection.iterator().next();
 ```
-
-
-
-
 
 ```java
 for( Feature feature : collection ){
@@ -84,8 +78,6 @@ for( Feature feature : collection ){
     }
 }
 ```
-
-
 
 I each case we have a problem - the user has not "closed" the iterator, leaving streams or
 connections in use. These kind of errors only show up in production (after an application has been
@@ -110,8 +102,6 @@ Long term:
 The amount of code needed to protect yourself from invalid data means that almost all client code
 breaks when presented with data that is out of sync with its indicated FeatureType.
 
-
-
 ```java
 FeatureCollection featureCollection = featureSource.getFeatures(filter);
 Iterator iterator = null;
@@ -135,8 +125,6 @@ finally {
 }
 System.out.println("Skiped "+problems+" out of "+count );
 ```
-
-
 
 Short term:
 
@@ -165,25 +153,17 @@ not closing connections (hi everyone else).
 
 Either as a helper method on FeatureCollection (as was done on FeatureResults previously):
 
-
-
 ```java
 interface FeatureCollection extends Feature {
     Collection<Feature> collection(); // in memory collection 
 }
 ```
 
-
-
 Or as a DataUtilities method:
-
-
 
 ```java
 Collection<Feature> DataUtilities.collection( FeatureCollection features );
 ```
-
-
 
 In both cases the goals are the same
 
@@ -194,8 +174,6 @@ In both cases the goals are the same
 #### Split FeatureResults from FeatureCollection again :no_entry: 
 
 We could have FeatureSource.getFeatures( Query ) return a "FeatureResults" class again.
-
-
 
 ```java
 interface FeatureSource {
@@ -213,8 +191,6 @@ interface FeatureResults {
    int getCount();
 }
 ```
-
-
 
 There is too much similarity between this interface and the responsibilities of FeatureSource, we
 should instead work on DataStore.getView( typeName, filter ) and ensure that it meets our needs of a

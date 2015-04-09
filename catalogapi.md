@@ -116,8 +116,6 @@ The uDig Catalog API uses Eclipse's IProgressMonitor to signal progress of lengt
 interested classes or to the user. This very same task is done by org.geotools.util.ProgressListener
 in GeoTools. However the two interfaces have fundamental differences:
 
-
-
 ```java
     ProgressListener:
       public abstract String getDescription();
@@ -185,16 +183,12 @@ Further suggestions to backport:
 
 What format should images returned by info objects. The following is the uDig implementation:
 
-
-
 ```java
 public class IServiceInfo {
    ...
    public org.eclipse.jface.resource.ImageDescriptor getIcon();
 }
 ```
-
-
 
 Possible Solutions:
 
@@ -231,8 +225,6 @@ Client code can do things like:
 
 **SWT**
 
-
-
 ```java
    IServiceInfo info = ...;
    ImageDescriptor id = info.adapt(ImageDescriptor.class):
@@ -240,18 +232,12 @@ Client code can do things like:
 
 
 
-
-
 **Swing**
-
-
 
 ```java
    IServiceInfo info = ...;
    Image image = info.adapt(Image.class):
 ```
-
-
 
 The pain here is that different IServiceInfo objects are needed for different platforms (SWT vs
 Swing).

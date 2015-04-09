@@ -33,8 +33,6 @@ The current DataAccess/DataStore API provides means to create and update a schem
 remove it.\
  The DataAccess interface will be modified as follows:
 
-
-
 ```java
 interface DataAccess {
     ...
@@ -52,11 +50,7 @@ interface DataAccess {
 }
 ```
 
-
-
 Whilst the DataStore interface will see the following new method:
-
-
 
 ```java
 interface DataStore {
@@ -74,8 +68,6 @@ interface DataStore {
     ...
 }
 ```
-
-
 
 The code base will be modified, on trunk only, so that the new methods are implemented by throwing
 an UnsupportedOperationException in the common base classes, and making sure all the code base keeps

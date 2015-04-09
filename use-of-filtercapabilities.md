@@ -66,8 +66,6 @@ The idea is to easily switch back and forth between operator names and Filter in
 the methods line up with the old <span
 style="text-decoration: line-through;">FilterCapabilities</span> class (to help people migrate).
 
-
-
 ```java
 Capabilities capabilities = new Capabilities( filterCapabilities );
 capabilities.addType( Beyond.class ); // add to SpatialCapabilities
@@ -89,21 +87,15 @@ capabilities2.addAll( capabilities );
 capabilities2.addAll( Capabilities.LOGICAL ); // Capabilities.LOGICAL is a FilterCapabilities
 ```
 
-
-
 #### OUT OF SCOPE 
 
 Above we are defining some methods and classes constants to match the old <span
 style="text-decoration: line-through;">FilterCapabilities</span> class, we could go even further
 make everything method and field compatible but that would waste our time:
 
-
-
 ```java
 capabilities2.addType( Capabilities.LIKE );    // Capabiities.LIKE is now PropertyIsLike.class
 ```
-
-
 
 #### Status 
 
@@ -168,8 +160,6 @@ to Operation.getName().\
  Where possible make this method comptible with the old <span
 style="text-decoration: line-through;">FilterCapabilities</span> class.
 
-
-
 ```java
 import org.opengis.filter.capabilities.FilterCapabilties;
 public class Capabilities {
@@ -193,13 +183,9 @@ public class Capabilities {
 }
 ```
 
-
-
 #### Add NAME constants to non abstract GeoAPI Filer interfaces 
 
 BEFORE:
-
-
 
 ```java
 @XmlElement("PropertyIsNull")
@@ -208,11 +194,7 @@ public interface PropertyIsNull extends Filter {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 @XmlElement("PropertyIsNull") // XML Element from filter.xsd
@@ -222,8 +204,6 @@ public interface PropertyIsNull extends Filter {
     Expression getExpression();
 }
 ```
-
-
 
 [Adrian Custer](http://docs.codehaus.org/display/~acuster) asked about the difference here:
 
@@ -237,19 +217,13 @@ The interface **Operator** is part of the filterCapabilities.xsd based data stru
 
 BEFORE:
 
-
-
 ```java
 public interface Operator { 
     String getName();
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface Operator { 
@@ -259,16 +233,12 @@ public interface Operator {
 }
 ```
 
-
-
 #### Make FilterCapabilitiesImpl mutable 
 
 Change the FilterCapabilitiesImpl classes to be mutable, with both a copy constructor and an addAll
 method for use when combining several FilterCapabilities data structures into one.
 
 BEFORE:
-
-
 
 ```java
 public class FilterCapabilitiesImpl implements FilterCapabilities {
@@ -282,11 +252,7 @@ public class FilterCapabilitiesImpl implements FilterCapabilities {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public class FilterCapabilitiesImpl implements FilterCapabilities {
@@ -310,14 +276,10 @@ public class FilterCapabilitiesImpl implements FilterCapabilities {
 }
 ```
 
-
-
 #### Add Optional getArgumentNames() to FunctionName: 
 
 This is an UNRELATED CHANGE THAT WAS FUN (and will let me write a query builder).\
  BEFORE:
-
-
 
 ```java
 public interface FunctionName extends Operator {
@@ -325,11 +287,7 @@ public interface FunctionName extends Operator {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface FunctionName extends Operator {
@@ -338,15 +296,11 @@ public interface FunctionName extends Operator {
 }
 ```
 
-
-
 #### Access Functions data structure from FuntionFinder 
 
 The interface **Functions** is part of the filterCapabilities.xsd based data structures.
 
 BEFORE:
-
-
 
 ```java
 class FunctionFinder {
@@ -355,11 +309,7 @@ class FunctionFinder {
    Function findFunction(String, List);
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 class FunctionFinder {
@@ -368,8 +318,6 @@ class FunctionFinder {
    Function findFunction(String, List);
    Functions getFunctions();
 ```
-
-
 
 Documentation Changes 
 ---------------------

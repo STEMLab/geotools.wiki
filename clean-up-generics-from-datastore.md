@@ -69,8 +69,6 @@ Current relationship:
 Win? Well DataStore is "clean" and did not require more detail, but ... the **basic** example for
 geotools now looks like this:
 
-
-
 ```java
 String typeName = newDataStore.getTypeNames()[0];
    FeatureSource<SimpleFeatureType,SimpleFeature> featureSource =
@@ -87,8 +85,6 @@ String typeName = newDataStore.getTypeNames()[0];
    }
 ```
 
-
-
 It get's worse when you add FeatureCollection\<SimpleFeatureType,SimpleFeature\> into the mix...
 
 Introduce SimpleFeatureSource 
@@ -97,8 +93,6 @@ Introduce SimpleFeatureSource
 The other option for [DataAccess super class for
 DataStore](DataAccess-super-class-for-DataStore) was to introduce super classes for
 FeatureSource and use type narrowing rather then generics:
-
-
 
 ```java
 public interface DataAccess {
@@ -112,12 +106,8 @@ public interface DataStore extends DataAccess<SimpleFeatureType, SimpleFeature> 
 }
 ```
 
-
-
 That is water under the bridge (we cannot change now without breaking client code) - but the
 approach still needs to be used.
-
-
 
 ```java
 public interface DataAccess<T,F> {
@@ -140,8 +130,6 @@ public interface SimpleFeatureSource extends SimpleFeatureSource<SimpleFeatureTy
 }
 ```
 
-
-
 This does not represent any new methods; SimpleFeatureSource simply extends
 FeatureSource\<SimpleFeatureType,SimpleFeature\>; it represents the same API and does not break any
 client code. Some of the implementation code does have to change; but if they are extending geotools
@@ -162,8 +150,6 @@ The approach is the same:
 -   Update the GeoTools implementations to refer to the new user interface (literally search and
     replace)
 
-
-
 ```java
 public interface DataAccess<T,F> {
   ...
@@ -183,8 +169,6 @@ public interface SimpleFeatureSource extends FeatureSource<SimpleFeatureType,Sim
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature {
 }
 ```
-
-
 
 This is represented as simplefeaturecollection.patch - the creation of the patch went smoothly; in
 the few cases where a feature collection was actually generic I created a copy rather then take away

@@ -86,14 +86,10 @@ DataStore class.
 
 To use Hints, the Query class will have to be extended with two methods:
 
-
-
 ```java
   void setHints(Hints hints); 
   Hints getHints();
 ```
-
-
 
 Since hints are optional, there should be a way to tell which hints have been used for real.\
  The FeatureSource interface shoud also be changed to provide a list of supported hints (which would
@@ -103,13 +99,9 @@ supported only means that the FeatureSource is able to handle it, but not that i
 good. At the moment there is no way to check if the hint was honored or not, the user will have to
 resort to custom tests to assess the hints was supported for real.
 
-
-
 ```java
   public Set<RenderingHints.Key> getSupportedHints();
 ```
-
-
 
 API Changes 
 -----------
@@ -120,23 +112,17 @@ API Changes
 
 **Example.java**
 
-
-
 ```java
   DefaultQuery query = new DefaultQuery(DefaultQuery.ALL);
   FeatureCollection coll = featureSource.getFeatures(query);
 }
 ```
 
-
-
 #### AFTER 
 
 
 
 **Example.java**
-
-
 
 ```java
 public void exampleMethodFeatureSource source, Filter filter){
@@ -151,8 +137,6 @@ public void exampleMethodFeatureSource source, Filter filter){
     FeatureCollection coll = featureSource.getFeatures(query);
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

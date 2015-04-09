@@ -282,23 +282,17 @@ This change introduces new API:
 
 **Example.java**
 
-
-
 ```java
 public void exampleMethod( ... ){
      Point point = primitiveFactory.createPoint( 32.0, 32.0 );
 }
 ```
 
-
-
 #### AFTER 
 
 
 
 **Example.java**
-
-
 
 ```java
 import org.geotools.geometry.iso.Spatial;
@@ -314,8 +308,6 @@ public void exampleMethod( ... ){
     Point = (Point) Spatial.parseWKT( "POINT 32 32" );
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

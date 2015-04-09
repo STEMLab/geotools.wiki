@@ -327,8 +327,6 @@ Filter
 
 BEFORE:
 
-
-
 ```java
 package org.geotools.styling;
 
@@ -339,11 +337,7 @@ public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 package org.geotools.styling;
@@ -364,8 +358,6 @@ public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
     Map<String,String> getOptions();
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

@@ -14,8 +14,6 @@ along and finish filling things in...)\
 
 ##### DataStore 
 
-
-
 ```java
 interface DataStore {
     // Gets a list of all the names of the types held in this DataStore.
@@ -38,11 +36,7 @@ interface DataStore {
 }
 ```
 
-
-
 ##### Feature 
-
-
 
 ```java
 interface Feature {
@@ -59,11 +53,7 @@ interface Feature {
 }
 ```
 
-
-
 ##### FeatureCollection 
-
-
 
 ```java
 interface FeatureCollection extends Feature, Collection {
@@ -115,11 +105,7 @@ interface FeatureCollection extends Feature, Collection {
 }
 ```
 
-
-
 ##### FeatureType 
-
-
 
 ```java
 interface FeatureType {
@@ -136,11 +122,7 @@ interface FeatureType {
 }
 ```
 
-
-
 ##### QName 
-
-
 
 ```java
 interface QName {
@@ -155,19 +137,13 @@ interface QName {
 }
 ```
 
-
-
 As an example, suppose we have some feature xml that looks like this:
-
-
 
 ```xml
 <xyz:MajorRoads xmlns:xyz="http://www.foo.com/data/majorroads">
   ...
 </xyz:MajorRoads>
 ```
-
-
 
 For a QName describing this Feature, `getNamespaceURI()` would return
 `"http://www.foo.com/data/majorroads"`, `getLocalName()` would return `"MajorRoads"`, and
@@ -181,8 +157,6 @@ implementing `finalize()`) is a bad idea.
 CSD - Do we want to extend ListIterator? I suspect not... Although nothing prevents a given
 DataStore from returning one if it can easily seek.
 
-
-
 ```java
 interface FeatureIterator extends Iterator {
     // For clarity, here are the methods from Iterator:
@@ -195,11 +169,7 @@ interface FeatureIterator extends Iterator {
 }
 ```
 
-
-
 ##### FeatureListener 
-
-
 
 ```java
 interface FeatureListener {
@@ -209,11 +179,7 @@ interface FeatureListener {
 }
 ```
 
-
-
 ##### FeatureEvent 
-
-
 
 ```java
 class FeatureEvent extends java.util.EventObject {
@@ -235,15 +201,11 @@ class FeatureEvent extends java.util.EventObject {
 }
 ```
 
-
-
 ### Usage 
 
 Examples of using the interfaces in common situations.
 
 ##### Reading features from a datastore 
-
-
 
 ```java
 public class Test {
@@ -269,8 +231,6 @@ public class Test {
     }
 }
 ```
-
-
 
 ##### Writing features to a new datastore 
 

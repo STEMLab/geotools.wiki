@@ -81,8 +81,6 @@ API Changes
 
 Query interface will sport a new property:
 
-
-
 ```java
 interface Query {
 
@@ -95,15 +93,11 @@ interface Query {
 }
 ```
 
-
-
 Using a combination of `offset` and the already available `maxFeatures` allows to completely support
 the tipical DBMS support for offset/limit, see [the PostgreSQL
 case](http://www.postgresql.org/docs/8.2/static/queries-limit.html) for an example.
 
 FeatureSource will sport a new property as well:
-
-
 
 ```java
 interface FeatureSource {
@@ -168,8 +162,6 @@ public abstract class QueryCapabilities {
 }
 ```
 
-
-
 As a rule, paging is supported only if sorting is supported on at least one SortBy.NATURAL\_ORDER,
 and isOffsetSupported() returns true.\
  The following conditions will cause an exception to be thrown:
@@ -186,8 +178,6 @@ should return the expected results:
 
 Example usage, trying to extract features in positions between 101 and 110 (included), for a paging
 ui table:
-
-
 
 ```java
 FeatureSource fs = ...;
@@ -223,8 +213,6 @@ FeatureSource fs = ...;
     ...
   }
 ```
-
-
 
 This example shows how a client can use the native offset support, if available, or alternatively
 roll your own (an alternative approach would be to give up and throw an exception).

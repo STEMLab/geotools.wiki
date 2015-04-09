@@ -191,8 +191,6 @@ look up String "epsg/authority".
 
 This change involves the introduction of a new Hint to control the lookup string used.
 
-
-
 ```java
 class Hints {
 
@@ -207,8 +205,6 @@ class Hints {
 }
 ```
 
-
-
 #### BEFORE 
 
 This functionality was based on a documented behaviour - previously the JDBC EPSG Authority
@@ -217,15 +213,11 @@ implementations would be connected based on:
 -   which one was included in the classpath
 -   lookup of "epsg/authority" in JNDI
 
-
-
 ```java
 public CoordinateReferenceSystem acquireCRS(){
     return CRS.decode( "EPSG:4326", hints );
 }
 ```
-
-
 
 For the above to work only a single epsg authority plugin is allowed to be on the class path, for
 example "epsg-postgres".
@@ -239,8 +231,6 @@ classpath.
 
 **Example.java**
 
-
-
 ```java
 /**
  * Please note hints will need to be used every time.
@@ -251,8 +241,6 @@ public CoordinateReferenceSystem acquireCRS(){
     return CRS.decode( "EPSG:4326", hints );
 }
 ```
-
-
 
 It appears that we should control the "default" (ie when Hints is null) by use of a System property.
 

@@ -98,13 +98,9 @@ Implementation Changes
 The optional key `skip.on.failure` may be added to an `OnlineTestCase` fixture property file. For
 example:
 
-
-
 ```java
 skip.on.failure = false
 ```
-
-
 
 If this key is absent or set to `true`, the original behaviour is retained.
 

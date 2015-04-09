@@ -129,8 +129,6 @@ API Changes
 Currently all children of unsupported/pom.xml are included in the build (or they are placed into a
 profile like "archive" if the code does not compile).
 
-
-
 ```xml
   <profiles>
      <profile>
@@ -190,14 +188,10 @@ profile like "archive" if the code does not compile).
 </project>
 ```
 
-
-
 ### AFTER 
 
 We need to place the majority of unsupported modules into individual profiles; activated with a
 common -Dall command line setting:
-
-
 
 ```java
 ...
@@ -308,8 +302,6 @@ common -Dall command line setting:
   </modules>
 </project>
 ```
-
-
 
 Documentation Changes 
 ---------------------

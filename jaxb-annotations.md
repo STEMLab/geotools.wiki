@@ -88,13 +88,9 @@ create a new module in the `org.geotools.maven` group, which will be used **at c
 This module will contains a copy of JAXB annotations we use, except that their retention policy will
 be changed as below:
 
-
-
 ```java
 @Retention(RetentionPolicy.SOURCE)
 ```
-
-
 
 According Javadoc: "*Annotations are to be discarded by the compiler*". The results for Java 5 build
 will be as if no annotation have been declared.
@@ -184,8 +180,6 @@ Only implementations are annotated.
 BEFORE 
 ------
 
-
-
 ```java
 public class CitationImpl extends MetadataEntity implements Citation {
 ...
@@ -207,12 +201,8 @@ public class CitationImpl extends MetadataEntity implements Citation {
 }
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 @XmlType(propOrder={"title", ...})
@@ -237,8 +227,6 @@ public class CitationImpl extends MetadataEntity implements Citation {
 ...
 }
 ```
-
-
 
 
 

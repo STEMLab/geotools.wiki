@@ -38,23 +38,17 @@ names like GeoTools `h2-2.5-SNAPSHOT.jar` with the `h2-1.0-SNAPSHOT.jar` databas
 version number distinguish them, which is fragile. In order to keep some prefix in the JAR name, a
 possible approach is to use the `<finalName>` element in `pom.xml` like below:
 
-
-
 ```xml
 <build>
   <finalName>gt-${artifactId}-${version}</finalName>
 </build>
 ```
 
-
-
 However as of Maven 2.0.8, prefix specified that way are not propagated to the online repository and
 in the JAR downloaded by users. A custom plugin defined in GeoTools, `jar-collector`, can take care
 of copying the JAR in a target directory with the right prefix. Every users (**not** just the ones
 building GeoTools) can get this flat directory providing they put the following in their own
 `pom.xml`:
-
-
 
 ```xml
 <build>
@@ -74,8 +68,6 @@ building GeoTools) can get this flat directory providing they put the following 
   </plugins>
 </build>
 ```
-
-
 
 Original proposal 
 -----------------

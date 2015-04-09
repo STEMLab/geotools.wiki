@@ -111,8 +111,6 @@ FunctionName
 
 BEFORE:
 
-
-
 ```java
 interace FunctionName {
 
@@ -122,13 +120,9 @@ interace FunctionName {
 }
 ```
 
-
-
 AFTER:
 
 New interface:
-
-
 
 ```java
 package org.opengis.parameter;
@@ -149,11 +143,7 @@ interface Parameter {
 }
 ```
 
-
-
 Existing Parameter class to extend new interface:
-
-
 
 ```java
 package org.geotools.data;
@@ -162,11 +152,7 @@ class Parameter implements org.opengis.parmameter.Parameter {
 }
 ```
 
-
-
 Modify FunctionName:
-
-
 
 ```java
 interace FunctionName {
@@ -183,8 +169,6 @@ interace FunctionName {
 }
 ```
 
-
-
 FilterFactory2 
 --------------
 
@@ -192,13 +176,9 @@ AFTER:
 
 New method:
 
-
-
 ```java
     FunctionName functionName(String name, List<Parameter<?>> args, Parameter<?> ret);
 ```
-
-
 
 Existing Functions 
 ==================
@@ -228,8 +208,6 @@ list of specified strings. The function arguments are the string being tested fo
 boolean determining whether case should be taken into account, and finally a variable list of
 candidate string values.
 
-
-
 ```java
 public class StringInFunction extends FunctionImpl {
 
@@ -245,8 +223,6 @@ public class StringInFunction extends FunctionImpl {
     ....
 }
 ```
-
-
 
 The `functionName` method is static and avaialble to all subclasses of `FunctionImpl` and
 `FunctionExpressionImpl`.
@@ -270,17 +246,11 @@ Sanity check - Existing Variable Length Functions
 Note **existing** variable length functions from app-schema and Symbology Encoding (concatenate,
 interpolate) has been defined without regards to the above convention.
 
-
-
 ```java
 public static final FunctionName NAME = functionName("Concatenate", "text:String,2,");
 ```
 
-
-
 Interpolate represents a worst case senario where repeating pairs are required as shown below:
-
-
 
 ```java
     /**
@@ -313,20 +283,14 @@ Interpolate represents a worst case senario where repeating pairs are required a
 ```
 
 
-
-
 <span class="aui-icon icon-success">Icon</span>
 
 If you are interested the above interpolate function can be used as in this CQL example (to repalce
 a lot of code you often use Rules for):
 
-
-
 ```java
  Interpolate(POP_CNTRY, 0,'#ffffff',1000000,'#cccccc',10000000,'#9999aa',1000000000,'#5555ff',''linear','color')
 ```
-
-
 
 Note the "table" parameter must have a minimum of 4 values to form an interpolation range. The above
 example has 4 pairs forming three smooth gradients. Choosing a different MODE would result in a

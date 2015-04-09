@@ -332,18 +332,12 @@ API Changes
 
 #### BEFORE 
 
-
-
 ```java
 package org.geotools.catalog;
 interface ServiceInfo {
    ...
 }
 ```
-
-
-
-
 
 ```java
 package org.geotools.catalog;
@@ -352,13 +346,9 @@ interface GeoResourceInfo {
 }
 ```
 
-
-
 #### AFTER 
 
 Move ServiceInfo to org.geotools.data.ServiceInfo
-
-
 
 ```java
 package org.geotools.data;
@@ -373,11 +363,7 @@ interface ServiceInfo {
 }
 ```
 
-
-
 Move GeoResourceInfo to org.geotools.data.ResourceInfo:
-
-
 
 ```java
 package org.geotools.data;
@@ -396,11 +382,7 @@ interface ResourceInfo {
 }
 ```
 
-
-
 ServiceInfo can be accessed from DataStore:
-
-
 
 ```java
 import org.geotools.data.ServiceInfo;
@@ -409,11 +391,7 @@ interface DataStore {
 }
 ```
 
-
-
 ResourceInfo can be accessed from FeatureSource:
-
-
 
 ```java
 import org.geotools.data.ResourceInfo;
@@ -422,11 +400,7 @@ interface FeatureSource {
 }
 ```
 
-
-
 ServiceInfo and ResourceInfo can be accessed from AbstractGridCoverageReader2DReader:
-
-
 
 ```java
 import org.geotools.data.ServiceInfo;
@@ -437,11 +411,7 @@ interface AbstractGridCoverageReader2DReader{
 }
 ```
 
-
-
 ServiceInfo and ResourceInfo can be accessed from WebMapServer:
-
-
 
 ```java
 class WebMapServer extends AbstractOpenWebService {
@@ -451,8 +421,6 @@ class Layer {
   ResourceInfo getInfo();
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

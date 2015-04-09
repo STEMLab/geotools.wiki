@@ -42,23 +42,15 @@ this approach) would be affected. The `CRS` convenience class would not be affec
 If this proposal is accepted, I can declare two `ReferencingFactoryFinder` instances: `DEFAULT` and
 `STRICT`. Users would need to replace every calls to:
 
-
-
 ```java
 ReferencingFactoryFinder.getFooFactory(...)
 ```
 
-
-
 by:
-
-
 
 ```java
 ReferencingFactoryFinder.DEFAULT.getFooFactory(...)
 ```
-
-
 
 We can do that with a search-and-replace tool like we did for `Logging` (actually it is easier than
 `Logging`, since there is no import statement or class name to change).
@@ -100,8 +92,6 @@ API Change
 BEFORE 
 ------
 
-
-
 ```java
 class ReferencingFactoryFinder {
    ReferencingFactoryFinder() {
@@ -116,34 +106,22 @@ class ReferencingFactoryFinder {
 }
 ```
 
-
-
 Client code using global settings with ReferencingFactoryFinder:
-
-
 
 ```java
 CRSAuthorityFactory epsgAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("EPSG", null);
 CRSAuthorityFactory autoAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("AUTO", null);
 ```
 
-
-
 GeoTools code using `ReferencingFactoryFinder` internally:
-
-
 
 ```java
 Hints hints = new Hints(Hints.FORCE_LONGITUDE_FIRST_AXIS_ORDER, Boolean.FALSE);
 CRSAuthorityFactory crsAuthority = ReferencingFactoryFinder.getCRSAuthorityFactory("URN", hints);
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 class ReferencingFactoryFinder {
@@ -190,29 +168,19 @@ class ReferencingFactoryFinder {
 }
 ```
 
-
-
 Client code using global settings with `ReferencingFactoryFinder`:
-
-
 
 ```java
 CRSAuthorityFactory epsgAuthority = ReferencingFactoryFinder.DEFAULT.getCRSAuthorityFactory("EPSG");
 CRSAuthorityFactory autoAuthority = ReferencingFactoryFinder.DEFAULT.getCRSAuthorityFactory("AUTO", null);
 ```
 
-
-
 GeoTools code using `ReferencingFactoryFinder` instance:
-
-
 
 ```java
 Hints hints = new Hints(Hints.FORCE_AXIS_ORDER_HONORING, Boolean.TRUE);
 CRSAuthorityFactory crsAuthority = ReferencingFactoryFinder.STRICT.getCRSAuthorityFactory("EPSG");
 ```
-
-
 
 
 

@@ -21,8 +21,6 @@ FeatureResults was deprecated for the 2.1 release, and it is passing out\
 
 #### Before (GeoTools 2.1 Code) 
 
-
-
 ```java
 public example(FeatureSource featureSource) throws IOException ){
     FeatureResults results = featureSource.getFeatures();
@@ -41,11 +39,7 @@ public example(FeatureSource featureSource) throws IOException ){
 }
 ```
 
-
-
 #### Quick Alternative (GeoTools 2.3 Code) 
-
-
 
 ```java
     FeatureCollection results = featureSource.getFeatures();
@@ -64,8 +58,6 @@ public example(FeatureSource featureSource) throws IOException ){
 }
 ```
 
-
-
 1.  Search and replace:
     -   search: FeatureResults replace: FeatureCollection
 
@@ -82,8 +74,6 @@ You may need to remove IOException handling code.
 You can also transition directly to use of java.util.Iterator; this will put you in better standing
 for the transition to GeoAPI FeatureCollection.
 
-
-
 ```java
     Iterator reader = results.iterator();
     try {
@@ -97,8 +87,6 @@ for the transition to GeoAPI FeatureCollection.
 }
 ```
 
-
-
 1.  Transition to Iterator
     -   (Feature) reader.next(); // was reader.next();
     -   results.close( reader ); // was reader.close();
@@ -111,8 +99,6 @@ changed!
 
 #### BEFORE (GeoTools 2.2 code) 
 
-
-
 ```java
 import org.geotools.renderer.lite.GridCoverageRenderer;
 ...
@@ -121,11 +107,7 @@ GridCoverageRenderer renderer = new GridCoverageRenderer(gc, crs);
 renderer.paint(graphics);
 ```
 
-
-
 #### AFTER (GeoTools 2.3 code) 
-
-
 
 ```java
 import org.geotools.renderer.lite.gridcoverage2d.GridCoverageRenderer;
@@ -137,8 +119,6 @@ RasterSymbolizer rasterSymbolizer = factory.createRasterSymbolizer();
                   
 renderer.paint( destination, gc, rasterSymbolizer );
 ```
-
-
 
 
 

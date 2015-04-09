@@ -55,8 +55,6 @@ Only 3d geometries that qualify for the min and max pairs for all three axes are
 \
 Furthermore, OGC filters in POST requests will also support 3D BoundingBoxes, as for example:
 
-
-
 ```xml
 <ogc:Filter>" 
  <ogc:BBOX>" 
@@ -67,8 +65,6 @@ Furthermore, OGC filters in POST requests will also support 3D BoundingBoxes, as
  </ogc:BBOX>
 </ogc:Filter>
 ```
-
-
 
 In order to accomplish this, Geotools must support
 
@@ -382,8 +378,6 @@ Filter
 
 BEFORE:
 
-
-
 ```java
 Envelope env = new ReferencedEnvelope(minx, maxx, miny, maxy, crs)
 
@@ -397,11 +391,7 @@ BBOX otherFilter = ...
 BBOX filter = filterfac.bbox(propertyName, otherfilter.getMinX(), ... , srs); 
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 BoundingBox3D env = public ReferencedEnvelope3D(x1, x2, y1, y2, z1, z2, crs)
@@ -411,8 +401,6 @@ boolean result = filter.eval(geom);
 BBOX otherFilter = ...
 BBOX filter = filterfac.bbox(propertyName, otherfilter.getBounds());
 ```
-
-
 
 Documentation Changes 
 ---------------------

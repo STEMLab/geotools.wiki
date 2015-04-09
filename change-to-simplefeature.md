@@ -135,22 +135,16 @@ API Changes
 
 **org.geotools.feature.Feature**
 
-
-
 ```java
 public interface Feature {
 }
 ```
-
-
 
 #### AFTER 
 
 
 
 **org.geotools.feature.Feature**
-
-
 
 ```java
 import org.opengis.feature.simple.SimpleFeature;
@@ -162,8 +156,6 @@ import org.opengis.feature.simple.SimpleFeature;
 public interface Feature implements SimpleFeature {
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

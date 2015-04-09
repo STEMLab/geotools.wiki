@@ -59,8 +59,6 @@ Documentation will be organized into three categories:
 
 And reorganized in svn as follows:
 
-
-
 ```java
 trunk/
   docs/
@@ -70,8 +68,6 @@ trunk/
   modules/
   ...
 ```
-
-
 
 Doc Generation 
 --------------

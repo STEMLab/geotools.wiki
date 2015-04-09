@@ -192,8 +192,6 @@ API Changes
 
 pom.xml
 
-
-
 ```java
 <profile>
       <id>site.rr</id>
@@ -223,13 +221,9 @@ pom.xml
   </scm>
 ```
 
-
-
 ### AFTER 
 
 Move to osgeo servers:
-
-
 
 ```java
 <distributionManagement>
@@ -250,8 +244,6 @@ Move to osgeo servers:
   <url>http://svn.geotools.org/trunk</url>
  </scm>
 ```
-
-
 
 Documentation Changes 
 ---------------------

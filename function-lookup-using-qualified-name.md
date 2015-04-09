@@ -108,8 +108,6 @@ Filter
 
 BEFORE:
 
-
-
 ```java
 interface FunctionFactory {
     List<FunctionName> getFunctionNames();
@@ -122,22 +120,14 @@ class FunctionFinder {
 }
 ```
 
-
-
 A quick code example:
-
-
 
 ```java
 Expression expr = ff.function("buffer",ff.property("geom"), ff.literal(0.3));
 Expression expr2 = CQL.expression("buffer( geom, 0.3 )");
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 interface FunctionFactory {
@@ -154,11 +144,7 @@ class FunctionFinder {
 }
 ```
 
-
-
 A quick code example:
-
-
 
 ```java
 // qualify buffer to use the Process implementation of buffer
@@ -176,8 +162,6 @@ Expression expr = ff.function("buffer",ff.property("geom"), ff.literal(0.3));
 // factory can split on ":" 
 Expression expr = ff.function("jts:buffer",ff.property("geom"), ff.literal(0.3), ff.literal(32), ff.literal("round") );
 ```
-
-
 
 Documentation Changes 
 ---------------------

@@ -95,8 +95,6 @@ API Changes
 
 This is a change in dependency only, as such it will effect client projects pom.xml.
 
-
-
 ```java
 import java.util.logging.logger;
 ...
@@ -111,11 +109,7 @@ LOGGER.logp(Level.FINE, "org.geotools.myClass", "myMethod", "bla bla);
 LOGGER.logrb(Level.FINE, "org.geotools.myClass", "myMethod", "myResourceBundle", "bla bla);
 ```
 
-
-
 #### AFTER 
-
-
 
 ```java
 import org.apache.commons.logging.*;
@@ -130,8 +124,6 @@ if(LOGGER.isWarningEnabled())
 // logp in un-translatable to commons logging
 // log4b is un-translatable to commons logging
 ```
-
-
 
 Documentation Changes 
 ---------------------

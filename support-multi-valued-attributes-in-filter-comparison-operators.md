@@ -87,8 +87,6 @@ EXAMPLE
 The following example illustrates the use of the matchAction attribute. Consider the following XML\
  fragment, which is an instance of a GML (see ISO 19136) feature:
 
-
-
 ```xml
 <ex:Building gml:id="b123">
   <gml:name>175 Fifth Ave.</gml:name>
@@ -98,11 +96,7 @@ The following example illustrates the use of the matchAction attribute. Consider
 </ex:Building>
 ```
 
-
-
 And consider the following filter expression:
-
-
 
 ```xml
 <fes:Filter>
@@ -112,8 +106,6 @@ And consider the following filter expression:
   </fes:PropertyIsEqualTo>
 </fes:Filter>
 ```
-
-
 
 If the value of the matchAction attribute is set to Any, this predicate will evaluate to true since
 there is at least\
@@ -161,25 +153,17 @@ Update FilterFactory and FilterFactory2 interfaces to allow MatchAction to be su
 
 For reference here is a code example showing how things stand:
 
-
-
 ```java
 Filter filter1 = ff.equals( expr1, expr2); // assume default case sensitive match
 Filter filter2 = ff.equals( expr1, expr2, false ); // case insensitive match
 ```
 
-
-
 The idea is to explicitly allow for MatchCase enumeration:
-
-
 
 ```java
 Filter filter3 = ff.equals( expr1, expr2, MatchCase.ANY );
 Filter filter4 = ff.equals( expr1, expr2, true, MatchCase.ONE );
 ```
-
-
 
 ### Update Filter implementations 
 
@@ -187,8 +171,6 @@ Inside the implementation of equals we will need to update the code to expect a 
 (rather than a single value).
 
 Here is an example of how any filter implementation can be made compatible with multiple values:
-
-
 
 ```java
 public boolean evaluate(Object feature) {
@@ -230,8 +212,6 @@ public boolean evaluate(Object feature) {
 
 public abstract boolean evaluateInternal(Object value1, Object value2);
 ```
-
-
 
 Status 
 ======
@@ -295,8 +275,6 @@ API Changes
 
 BEFORE:
 
-
-
 ```java
 interface FilterFactory {
 ...
@@ -306,11 +284,7 @@ PropertyIsEqualTo equal(Expression expr1, Expression expr2, boolean matchCase);
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 interface FilterFactory {
@@ -322,15 +296,11 @@ PropertyIsEqualTo equal(Expression expr1, Expression expr2, boolean matchCase, M
 }
 ```
 
-
-
 (This is done for any filter that supports matchAction).
 
 ### Filters 
 
 BEFORE:
-
-
 
 ```java
 public interface BinaryComparisonOperator extends Filter {
@@ -349,11 +319,7 @@ public interface SpatialOperator extends Filter {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface MultiValuedFilter extends Filter {
@@ -378,8 +344,6 @@ public interface SpatialOperator extends MultiValuedFilter {
 ...
 }
 ```
-
-
 
 (The same is done for PropertyIsBetween, PropertyIsLike and SpatialOperator )
 

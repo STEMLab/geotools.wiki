@@ -54,8 +54,6 @@ So what does this client interface going to look like:
 
 Represents a single tile server, actual protocol negotiated by TileStrategy object.
 
-
-
 ```java
 class TileServer {
     TileServer( URL server, ProgressMonitor monitor );
@@ -66,12 +64,8 @@ class TileServer {
 }
 ```
 
-
-
 Content is described and accessed through TileMap instances, these have enough information for
 rendering:
-
-
 
 ```java
 class TileMap {
@@ -96,13 +90,9 @@ class TileSet {
 }
 ```
 
-
-
 ### Tile Service/Resource Metadata 
 
 Metadata for the TileServer needs to capture enough information for discovery:
-
-
 
 ```java
 class TileService extends Service {
@@ -117,11 +107,7 @@ interface TileServiceInfo extends ServiceInfo {
 }
 ```
 
-
-
 Metadata for each TileMap captures enough information to set up a display pipeline.
-
-
 
 ```java
 class TileResource extends GeoResource {
@@ -142,8 +128,6 @@ class ZoomLevel(){
 }
 ```
 
-
-
 Extension Interface for Protocol Support 
 ----------------------------------------
 
@@ -154,8 +138,6 @@ WMS implementation.
 
 We need a strategy object capturing the protocol specific behavior:
 
-
-
 ```java
 interface TileStrategy {
     CRS getCoordinateReferenceSystem();
@@ -164,13 +146,9 @@ interface TileStrategy {
 }
 ```
 
-
-
 The factory has the difficult decision of deciding what URI it can support; factory negotiation
 determines the protocol used. Addition information may may be required if protocol version
 negotiation is also needed (as in the WMS case).
-
-
 
 ```java
 interface TileStrategyFactory {
@@ -180,13 +158,9 @@ interface TileStrategyFactory {
 }
 ```
 
-
-
 #### TileCache Extension 
 
 Part of the fun of having TileRange is the ability to interact smoothly with a Cache.
-
-
 
 ```java
 interface TileCache {
@@ -194,11 +168,7 @@ interface TileCache {
 }
 ```
 
-
-
 TileDraw is used to isolate the TileCache; for reuse by those working with WMS or other renderers.
-
-
 
 ```java
 interface TileDraw {
@@ -206,8 +176,6 @@ interface TileDraw {
      GridCoverage drawTile( int row, int col );
 }
 ```
-
-
 
 The following implementations are desired:
 
@@ -222,8 +190,6 @@ The most common compound request is handled with a special data structure, a pro
 loading\
  process.
 
-
-
 ```java
 class TileRange {
     ReferencedEnvelope getBounds(); // bounds of tiles represented, w/ CRS
@@ -235,8 +201,6 @@ class TileRange {
     Set<GridCoverage> getTiles(); // tiles in range
 }
 ```
-
-
 
 
 

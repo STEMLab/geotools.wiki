@@ -145,8 +145,6 @@ StructuredGridCoverage2DReader
 
 BEFORE:
 
-
-
 ```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     ...
@@ -155,11 +153,7 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
@@ -183,14 +177,10 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
 }
 ```
 
-
-
 FileSetManager 
 --------------
 
 AFTER:
-
-
 
 ```java
 public interface FileSetManager {
@@ -213,12 +203,8 @@ public interface FileSetManager {
 }
 ```
 
-
-
 Usage Examples 
 --------------
-
-
 
 ```java
     final File file = new File("/data/mosaic");
@@ -227,8 +213,6 @@ Usage Examples
     // delete all files associated to that mosaic (granules, auxiliary files, DB entries, ...)
     reader.delete(true);
 ```
-
-
 
 Documentation Changes 
 ---------------------

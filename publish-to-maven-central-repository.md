@@ -137,8 +137,6 @@ API Changes
 
 trunk/pom.xml
 
-
-
 ```xml
   ...
   <distributionManagement>
@@ -158,13 +156,9 @@ trunk/pom.xml
   ...
 ```
 
-
-
 ### AFTER 
 
 Change to codehaus for publication
-
-
 
 ```xml
 <distributionManagement>
@@ -184,8 +178,6 @@ Change to codehaus for publication
     </site>
   </distributionManagement>
 ```
-
-
 
 Documentation Changes 
 ---------------------

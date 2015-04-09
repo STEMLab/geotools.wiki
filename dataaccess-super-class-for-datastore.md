@@ -94,8 +94,6 @@ Feature and FeatureType flavor they use.
 BEFORE 
 ------
 
-
-
 ```java
 /** @since 2.0 */
 interface DataStore{
@@ -106,12 +104,8 @@ interface DataStore{
 }
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 /** @since 2.5 */
@@ -134,12 +128,8 @@ interface DataStore extends DataAccess<SimpleFeatureType, SimpleFeature>{
 }
 ```
 
-
-
 BEFORE 
 ------
-
-
 
 ```java
 /** @since 2.0 */
@@ -150,12 +140,8 @@ public interface FeatureSource {
 }
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 /** @since 2.0 */
@@ -165,8 +151,6 @@ public interface FeatureSource<T extends FeatureType, F extends Feature> {
    DataAccess<T, F> getDataStore();
 }
 ```
-
-
 
 Documentation Changes 
 =====================

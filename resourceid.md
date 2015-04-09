@@ -94,8 +94,6 @@ Metadata:
 The following "syntactic sugar" methods are added to **Query** after the existing getVersion and
 setVersion:
 
-
-
 ```java
 class Query {
     ...
@@ -132,14 +130,10 @@ class Query {
 }
 ```
 
-
-
 Code Examples 
 -------------
 
 Checking if version is suppported:
-
-
 
 ```java
 if( queryCapabilities.isVersionSupported() ){
@@ -147,11 +141,7 @@ if( queryCapabilities.isVersionSupported() ){
 }
 ```
 
-
-
 Direct use of **ResourceId** during a Filter **Id** query:
-
-
 
 ```java
     Set<FeatureId> selectedIds = new HashSet<FeatureId>();
@@ -179,22 +169,14 @@ Direct use of **ResourceId** during a Filter **Id** query:
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Finding the complete history for a record:
-
-
 
 ```java
     Filter filter = ff.id( ff.resourceId("CITY.123",VersionAction.ALL) );
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Grabbing the history for an area::
-
-
 
 ```java
    Filter filter = ff.bbox( ff.property("the_geom"), ff.literal( envelope ) );
@@ -204,8 +186,6 @@ Grabbing the history for an area::
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
 
-
-
 As shown above the Query version information can be provided (it defaults to null indicating that
 the "LAST" record should be returned). The constants described by VersionAction are supported with
 the useful ones being FIRST,LAST and ALL. These values are considered to be "the default" applied is
@@ -213,8 +193,6 @@ applied to any normal filter elements including bbox.
 
 An interesting wrinkle is that this gives us a second way to pull out the complete history for a
 record.
-
-
 
 ```java
    Filter filter = ff.id( ff.featureId("city.123") );
@@ -224,8 +202,6 @@ record.
    
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
-
-
 
 In this case the Query version range of "ALL" is used as the default when understanding the
 FeatureId reference "city.123".
@@ -250,16 +226,12 @@ The results are shown in an extension of the property datastore format that allo
 
 This same technique can be used to determine history for a dataset:
 
-
-
 ```java
    Query query = new Query( "CITY");
    query.setVersion("ALL");
    query.setPropertyNames(Query.NO_NAMES); // only return fids   
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
-
-
 
 The returned FeatureCollection consists of FeatureIds; with the natural ordering sorting the results
 into ChangeSets:
@@ -283,8 +255,6 @@ Implementation
 
 The following is added to FilterFactory:
 
-
-
 ```java
 interface FilterFactory {
     ..
@@ -304,8 +274,6 @@ interface FilterFactory2 {
    Id id( FeatureId ...fids);
 }
 ```
-
-
 
 Status 
 ======
@@ -439,8 +407,6 @@ Leslie who has been working on GeoGit)
 
 ResourceId definition:
 
-
-
 ```java
 @XmlElement("FeatureId")
 public interface ResourceId extends FeatureId {
@@ -468,17 +434,11 @@ public final class Version {
 public enum VersionAction  { FIRST, LAST, ALL, NEXT, PREVIOUS; }
 ```
 
-
-
 From ResourceIdTypeBinding parse:
-
-
 
 ```java
 ResourceId resourceId = factory.resourceId(fid, featureVersion, previousRid, version, startTime, endTime);
 ```
-
-
 
 Just use FeatureId (jody) 
 -------------------------
@@ -512,8 +472,6 @@ This option is proposed by Jody as a simplification of the current statue of pla
 Pros: Does not break client code, Easier to use\
  Cons: Not implemented, addresses more that ResourceId (such as equalsExact and getTypeName() )
 
-
-
 ```java
 public interface FeatureId extends Identifier {
     String getID();
@@ -532,11 +490,7 @@ public interface FeatureId extends Identifier {
 }
 ```
 
-
-
 Code example based on ResourceIdTypeBinding parse:
-
-
 
 ```java
     Set<FeatureId> selectedIds = new HashSet<FeatureId>();
@@ -564,11 +518,7 @@ Code example based on ResourceIdTypeBinding parse:
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Finding the complete history for a record:
-
-
 
 ```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
@@ -578,11 +528,7 @@ Finding the complete history for a record:
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Grabbing the history for an area::
-
-
 
 ```java
    Filter filter = ff.bbox( ff.property("the_geom"), ff.literal( envelope ) );
@@ -592,8 +538,6 @@ Grabbing the history for an area::
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
 
-
-
 As shown above the Query version information can be provided (it defaults to null indicating that
 the "LAST" record should be returned). The constants described by VersionAction are supported with
 the useful ones being FIRST,LAST and ALL. These values are considered to be "the default" applied is
@@ -601,8 +545,6 @@ applied to any normal filter elements including bbox.
 
 An interesting wrinkle is that this gives us a second way to pull out the complete history for a
 record.
-
-
 
 ```java
    Filter filter = ff.id( ff.featureId("city.123") );
@@ -612,8 +554,6 @@ record.
    
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
-
-
 
 In this case the Query version range of "ALL" is used as the default when understanding the
 FeatureId reference "city.123".
@@ -638,16 +578,12 @@ The results are shown in an extension of the property datastore format that allo
 
 This same technique can be used to determine history for a dataset:
 
-
-
 ```java
    Query query = new Query( "CITY");
    query.setVersion("ALL");
    query.setPropertyNames(Query.NO_NAMES); // only return fids   
    SimpleFeatureCollection collection = featureSource.getFeatures( query );
 ```
-
-
 
 The returned FeatureCollection consists of FeatureIds; with the natural ordering sorting the results
 into ChangeSets:
@@ -677,8 +613,6 @@ This solution is largely the same as the previous one; it is slightly more compl
 are two concepts (FeatureId and ResourceId) however it is more explicit with its separation of
 concerns for greater clarity.
 
-
-
 ```java
 interface FeatureId extends Identifier {
    String getID();
@@ -705,11 +639,7 @@ interface ResourceId extends Identifier {
 }
 ```
 
-
-
 Code example based on ResourceIdTypeBinding parse:
-
-
 
 ```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
@@ -737,11 +667,7 @@ Code example based on ResourceIdTypeBinding parse:
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Finding the complete history for a record:
-
-
 
 ```java
     Set<ResourceId> selectedIds = new HashSet<ResourceId>();
@@ -751,17 +677,11 @@ Finding the complete history for a record:
     SimpleFeatureCollection collection = featureSource.getFeatures( filter );
 ```
 
-
-
 Grabbing the history for an area::
-
-
 
 ```java
     // not supported by this proposal
 ```
-
-
 
 
 

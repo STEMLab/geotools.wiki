@@ -152,8 +152,6 @@ ImageWorker
 
 AFTER:
 
-
-
 ```java
 /**
  * Creates a new uninitialized worker with RenderingHints for a {@linkplain #mosaic mosaic operation}
@@ -242,8 +240,6 @@ public double[] getMean() {...}
 public Histogram getHistogram(int[] numBins, double[] lowValues, double[] highValues) {...}
 ```
 
-
-
 These are only a part of the various methods added to the ImageWorker class. We added only the most
 important ones.
 
@@ -251,8 +247,6 @@ important ones.
 ----------------------------------------
 
 BEFORE:
-
-
 
 ```java
 private static final Object[] AUTHORITIES = {
@@ -262,11 +256,7 @@ private static final Object[] AUTHORITIES = {
 };
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 private static final Object[] AUTHORITIES = {
@@ -277,8 +267,6 @@ private static final Object[] AUTHORITIES = {
 };
 ```
 
-
-
 <span>\
 </span>
 
@@ -286,8 +274,6 @@ CoverageProcessor
 -----------------
 
 BEFORE:
-
-
 
 ```java
 public CoverageProcessor() {
@@ -297,11 +283,7 @@ public CoverageProcessor() {
 public CoverageProcessor(final RenderingHints hints) {...}
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 protected CoverageProcessor() {
@@ -359,14 +341,10 @@ protected void removeOperation(final Operation operation) {
         }   
 ```
 
-
-
 GridCoverage2DRIA 
 -----------------
 
 BEFORE:
-
-
 
 ```java
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridGeometry2D dst, final double nodata) {
@@ -386,11 +364,7 @@ protected GridCoverage2DRIA(final GridCoverage2D src, final GridGeometry2D dst,
              final double[] nodata) {...}
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridGeometry2D dst, final double nodata) {
@@ -425,14 +399,10 @@ protected GridCoverage2DRIA(final GridCoverage2D src, final GridGeometry2D dst,
 static class GridCoverage2DRIAPropertyGenerator extends PropertyGeneratorImpl {...}
 ```
 
-
-
 OperationJAI 
 ------------
 
 AFTER:
-
-
 
 ```java
 /**
@@ -521,14 +491,10 @@ protected void extractSources(final ParameterValueGroup parameters,
 }   
 ```
 
-
-
 Crop 
 ----
 
 BEFORE:
-
-
 
 ```java
 /**
@@ -542,11 +508,7 @@ public Crop() {
                         FORCE_MOSAIC}));
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 /**
@@ -594,14 +556,10 @@ public static final ParameterDescriptor<double[]> DEST_NODATA = new DefaultParam
  
 ```
 
-
-
 CoverageUtilities 
 -----------------
 
 AFTER:
-
-
 
 ```java
 public static NoDataContainer getNoDataProperty(GridCoverage2D coverage){
@@ -647,14 +605,10 @@ public static void setROIProperty(Map<String, Object> properties, ROI roi){
 }
 ```
 
-
-
 modules/library/coverage/pom.xml 
 --------------------------------
 
 AFTER:
-
-
 
 ```java
 <!-- JAIExt -->
@@ -759,8 +713,6 @@ AFTER:
         <artifactId>jt-vectorbin</artifactId>
 </dependency>
 ```
-
-
 
  
 

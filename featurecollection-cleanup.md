@@ -114,26 +114,18 @@ DefaultFeatureCollection
 Currently FeatureCollections.newCollection returns a SimpleFeatureCollection. Many code examples
 populate this feature collection using the add method.
 
-
-
 ```java
 SimpleFeatureCollection collection = FeatureCollections.newCollection();
 collection.add( feature ); // <-- WILL NOT WORK!
 ```
 
-
-
 The most expidient fix is to create a new DefaultFeatureCollection directly (this is the
 implementation returned by newCollection() above).
-
-
 
 ```java
 DefaultFeatureCollection collection = new DefaultFeatureCollection();
 collection.add( feature );
 ```
-
-
 
 DefaultFeatureCollection is a FeatureCollection that implements java.util.Collection . This is the
 current migration path for those wishing to have an in memory collection.
@@ -143,13 +135,9 @@ current migration path for those wishing to have an in memory collection.
 Asking for your feature collection to be "loaded" into a FeatureCollection is the currently
 documented way of avoiding all this streaming nonsense and loading your data into memory.
 
-
-
 ```java
 SimpleFeatureCollection collection = DataUtilities.collection( featureCollection );
 ```
-
-
 
 If we find a lot of users go on to call **add** we can change the DataUtilities.collection methods
 to explicitly return a DefaultFeatureCollectionOption.
@@ -168,16 +156,12 @@ Remove Iterator Methods
 
 The following methods cover the care and feeding of Iterators:
 
-
-
 ```java
   void close(FeatureIterator<SimpleFeature>)
   Iterator<SimpleFeature> iterator()
   void close(Iterator<SimpleFeature>);
   void purge()
 ```
-
-
 
 We are removing the close(FeatureIterator) method as well as it already has a serviceable
 FeatureIterator.close() method (the method was only provided to ease transition to FeatureIterator).
@@ -187,8 +171,6 @@ Remove Collection Methods
 
 The following methods are used to update and modify the contents of an in memory Collection and do
 not fit with the "Prepaired Statement" model of a FeatureCollection.
-
-
 
 ```java
   // modification of in memory feature collections
@@ -202,8 +184,6 @@ not fit with the "Prepaired Statement" model of a FeatureCollection.
   boolean retainAll(Collection<?>)
 ```
 
-
-
 getSchema and getDescriptor() 
 -----------------------------
 
@@ -213,14 +193,10 @@ FeatureMembers](FeatureCollection-Descriptor-for-FeatureMembers)
 
 It sounds like this is just an additional method:
 
-
-
 ```java
    AttributeDescriptor getDescriptor();
    FeatureType getSchema();
 ```
-
-
 
 Consider making the API consistent with a getType() method? Does not seem worth the bother.
 
@@ -232,8 +208,6 @@ FeatureCollection
 -----------------
 
 Here is what SimpleFeatureCollection looks like after the change:
-
-
 
 ```java
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature> {
@@ -265,8 +239,6 @@ public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeature
 }
 ```
 
-
-
 Points raised during discussion:
 
 -   toArray methods are there on the off chance the implementation can provide a quick
@@ -286,8 +258,6 @@ Points raised during discussion:
     changing inside each time)
 -   Minimal baseline: minimum that is functional (if we want more we need to justify it):
 
-
-
 ```java
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature> {
   SimpleFeatureIterator features();
@@ -298,8 +268,6 @@ public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeature
   int size();
 }
 ```
-
-
 
 DataUtilities  
 --------------
@@ -321,8 +289,6 @@ Here are the new DataUtilities methods:
 
  
 
-
-
 ```java
 DataUtilities.visit( FeatureCollection, FeatureVisitor, ProgerssListener )
 DataUtilities.bounds( FeatureCollection ) <-- already existed
@@ -337,8 +303,6 @@ DataUtilities.list( FeatureCollection<?,F>, int ): List<F>
 DataUtilities.iterator( FeatureIterator ): Iterator // also Closable 
 DataUtilities.collectionCast( FeatureCollection ): Collection 
 ```
-
-
 
 FeatureCollection Implementations 
 ---------------------------------
@@ -533,8 +497,6 @@ BEFORE:
 
  
 
-
-
 ```java
 SimpleFeatureCollection features = FeatureCollections.newCollection();
 
@@ -543,14 +505,10 @@ for( SimpleFeature feature : list ){
 }
 ```
 
-
-
  
 
 
 AFTER:
-
-
 
 ```java
 DefaultFeatureCollection features = new DefaultFeatureCollection();
@@ -559,22 +517,14 @@ for( SimpleFeature feature : list ){
 }
 ```
 
-
-
 ALTERNATE (will throw exception if FeatureColleciton does not implement java.util.Collection )
-
-
 
 ```java
 Collection<SimpleFeature> collection = DataUtilities.collectionCast( featureCollection );
 collection.addAll( list );
 ```
 
-
-
 ALTERNATE DETAIL:
-
-
 
 ```java
 SimpleFeatureCollection features = FeatureCollections.newCollection();
@@ -587,8 +537,6 @@ else {
 }
 ```
 
-
-
  
 
 
@@ -599,8 +547,6 @@ The deprecated FeatureCollection.iterator() method is no longer available, pleas
 FeatureCollection.features() as shown below.
 
 BEFORE:
-
-
 
 ```java
 Iterator i=featureCollection.iterator();
@@ -615,11 +561,7 @@ finally {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 FeatureIterator i=featureCollection.features();
@@ -634,11 +576,7 @@ finally {
 }
 ```
 
-
-
 JAVA7 (using try-with-resource):
-
-
 
 ```java
 try ( FeatureIterator i=featureCollection.features()){
@@ -648,8 +586,6 @@ try ( FeatureIterator i=featureCollection.features()){
     }
 }
 ```
-
-
 
  
 
@@ -665,8 +601,6 @@ make sure your Iterator implements **Closeable**.
 
 BEFORE:
 
-
-
 ```java
 Iterator iterator = collection.iterator();
 try {
@@ -678,11 +612,7 @@ try {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 Iterator iterator = collection.iterator();
@@ -693,11 +623,7 @@ try {
 }
 ```
 
-
-
 DETAIL:
-
-
 
 ```java
 Iterator iterator = collection.iterator();
@@ -716,19 +642,13 @@ try {
 }
 ```
 
-
-
 JAVA7: using try-with-resource syntax for iterators that implement Closeable
-
-
 
 ```java
 try ( FeatureIterator i=featureCollection.features()){
     ...
 }
 ```
-
-
 
 
 

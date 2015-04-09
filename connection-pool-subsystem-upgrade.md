@@ -295,8 +295,6 @@ and new code:
 
 **Old code**
 
-
-
 ```java
 PostgisConnectionFactory factory1 = new PostgisConnectionFactory(host, port, database);
 ConnectionPool pool = factory1.getConnectionPool(user, password);
@@ -307,11 +305,7 @@ data = new PostgisDataStore(pool, config, PostgisDataStore.OPTIMIZE_SAFE);
 
 
 
-
-
 **New code**
-
-
 
 ```java
 DataSource ds = DataSourceUtil.buildDefaultDataSource("jdbc:postgresql://" + host + ":" + port + "/" + database, "org.postgresql.Driver", user, password, null, false);
@@ -319,15 +313,11 @@ JDBCDataStoreConfig config = JDBCDataStoreConfig.createWithNameSpaceAndSchemaNam
 data = new PostgisDataStore(ds, config, PostgisDataStore.OPTIMIZE_SAFE);
 ```
 
-
-
 New users will be able to setup a custom data source with the following code:
 
 
 
 **Example.java**
-
-
 
 ```java
 Map map = new HashMap();
@@ -344,8 +334,6 @@ map.put("dataSource", source);
 map.put("dbType", "postgis");
 DataStore store = DataStoreFinder.getDataStore(map);
 ```
-
-
 
 Documentation Changes 
 ---------------------

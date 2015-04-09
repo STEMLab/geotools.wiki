@@ -288,19 +288,13 @@ FilterVisitor
 
 BEFORE:
 
-
-
 ```java
 FilterVisitor {
   ...
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 FilterVisitor {
@@ -309,8 +303,6 @@ FilterVisitor {
   ...
 }
 ```
-
-
 
 The only breaking change will be the `FilterVisitor` implementations. All other api changes are
 additions.

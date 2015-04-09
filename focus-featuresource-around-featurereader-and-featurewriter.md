@@ -105,18 +105,12 @@ The benefits of this are:
 
 The modifications to the current datastore api are strictly additions. Consider the following:
 
-
-
 ```java
 interface DataStore2 extends DataStore {
   FeatureSource getFeatureSource( String typeName, Transaction tx );
   FeatureSource getFeatureSource( Name typeName, Transaction tx );
 }
 ```
-
-
-
-
 
 ```java
 interface FeatureSource2 extends FeatureSource {
@@ -130,10 +124,6 @@ interface FeatureSource2 extends FeatureSource {
 
 }
 ```
-
-
-
-
 
 ```java
 interface FeatureStore2 extends FeatureStore {
@@ -155,8 +145,6 @@ interface FeatureStore2 extends FeatureStore {
  
 }
 ```
-
-
 
 As for `FeatureCollection`, with this additional api it is possible to create a single
 implementation which delegates to the `DataStore` and `FeatureSource` api. Such an implementation

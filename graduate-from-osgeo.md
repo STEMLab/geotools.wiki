@@ -252,8 +252,6 @@ Normal Headers are a mix of boiler plate, initial (c) holders and some license i
 
 ### BEFORE 
 
-
-
 ```java
 /*
  *    GeoTools - OpenSource mapping toolkit
@@ -274,11 +272,7 @@ Normal Headers are a mix of boiler plate, initial (c) holders and some license i
 package org.geotools.catalog;
 ```
 
-
-
 ### AFTER 
-
-
 
 ```java
 /*
@@ -300,8 +294,6 @@ package org.geotools.catalog;
 package org.geotools.catalog;
 ```
 
-
-
 Updating an Empty Header 
 ------------------------
 
@@ -315,17 +307,11 @@ Empty Headers are something that was probably just added to the library
 
 ### BEFORE 
 
-
-
 ```java
 package org.geotools.demo.example;
 ```
 
-
-
 ### AFTER 
-
-
 
 ```java
 /*
@@ -347,8 +333,6 @@ package org.geotools.demo.example;
  */
 package org.geotools.demo.example;
 ```
-
-
 
 Updating Something Odd 
 ----------------------
@@ -373,8 +357,6 @@ If the license really does not work (ie is non open source), down check the enti
 it from the pom.xml build.
 
 ### BEFORE 
-
-
 
 ```java
 /*
@@ -420,11 +402,7 @@ it from the pom.xml build.
  */
 ```
 
-
-
 ### AFTER 
-
-
 
 ```java
 /*
@@ -470,8 +448,6 @@ it from the pom.xml build.
  */
 package org.geotools.feature;
 ```
-
-
 
 Documentation Changes 
 =====================

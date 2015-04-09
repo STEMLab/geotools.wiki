@@ -30,20 +30,14 @@ API Change
 BEFORE 
 ------
 
-
-
 ```java
 class GridCoverage2D {
    GridCoverage2D geophysics(boolean);
 }
 ```
 
-
-
 AFTER 
 -----
-
-
 
 ```java
 enum ViewType {
@@ -54,8 +48,6 @@ class GridCoverage2D {
    GridCoverage2D view(ViewType);
 }
 ```
-
-
 
 
 

@@ -66,8 +66,6 @@ create literals etc...
 
 **AnchorPoint.java**
 
-
-
 ```java
 import org.opengis.filter.expression.Expression;
 interface AnchorPoint {
@@ -77,8 +75,6 @@ interface AnchorPoint {
     ...
 }
 ```
-
-
 
 #### AFTER 
 
@@ -86,8 +82,6 @@ interface AnchorPoint {
 
 **AnchorPoint.java**
 
-
-
 ```java
 import org.opengis.filter.expression.Expression;
 interface AnchorPoint {
@@ -97,11 +91,7 @@ interface AnchorPoint {
 }
 ```
 
-
-
 This is also a good chance to make sure the FilterFactoryFinder calls are removed:
-
-
 
 ```java
 interface AnchorPoint {
@@ -128,8 +118,6 @@ interface AnchorPoint {
     }
 }
 ```
-
-
 
 #### Effected Documentation 
 

@@ -148,8 +148,6 @@ developers, not for users. The regular datastore api remains uncahnged.
 
 ### BEFORE 
 
-
-
 ```java
 public class OracleDataStore extends JDBCDataStore {
 
@@ -162,11 +160,7 @@ public class OracleDataStore extends JDBCDataStore {
 }
 ```
 
-
-
 ### AFTER 
-
-
 
 ```java
 public final class JDBCDataStore {
@@ -184,8 +178,6 @@ public final class JDBCDataStore {
 }
 ```
 
-
-
 Documentation Changes 
 ---------------------
 
@@ -199,8 +191,6 @@ Module Changes
 
 Currently all the new code lives in the unsupported module. And all the old code remains in library
 and plugin:
-
-
 
 ```java
 library/
@@ -219,11 +209,7 @@ unsupported/
    jdbc-postgis/
 ```
 
-
-
 The following module structure is proposed:
-
-
 
 ```java
 library/
@@ -240,8 +226,6 @@ unsupported/
   postgis/
   oracle/
 ```
-
-
 
 
 

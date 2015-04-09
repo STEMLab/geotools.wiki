@@ -116,8 +116,6 @@ FeatureIterator
 
 BEFORE:
 
-
-
 ```java
 public interface FeatureIterator<F extends Feature> {
     public boolean hasNext();
@@ -126,11 +124,7 @@ public interface FeatureIterator<F extends Feature> {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 import java.lang.Closable;
@@ -141,14 +135,10 @@ public interface FeatureIterator<F extends Feature> extends Closable {
 }
 ```
 
-
-
 FeatureReader 
 -------------
 
 BEFORE:
-
-
 
 ```java
 public interface FeatureReader<T extends FeatureType, F extends Feature> {
@@ -159,11 +149,7 @@ public interface FeatureReader<T extends FeatureType, F extends Feature> {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 import java.lang.Closable;
@@ -175,14 +161,10 @@ public interface FeatureReader<T extends FeatureType, F extends Feature> extends
 }
 ```
 
-
-
 FeatureWriter 
 -------------
 
 BEFORE:
-
-
 
 ```java
 public interface FeatureWriter<T extends FeatureType, F extends Feature> {
@@ -195,11 +177,7 @@ public interface FeatureWriter<T extends FeatureType, F extends Feature> {
 }
 ```
 
-
-
 AFTER:
-
-
 
 ```java
 import java.lang.Closable;
@@ -212,8 +190,6 @@ public interface FeatureWriter<T extends FeatureType, F extends Feature> extends
     void close() throws IOException;
 }
 ```
-
-
 
 
 

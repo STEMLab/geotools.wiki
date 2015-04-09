@@ -11,16 +11,12 @@ GeoServer land): the chart is seen as an external graphic that is loaded passing
 attribute as chart data series elements.\
  An example of this is action is:
 
-
-
 ```xml
 <ExternalGraphic>
   <OnlineResource xlink:type="simple" xlink:href="http://chart.apis.google.com/chart?cht=p&chd=t:${100 * FEMALE / PERSONS},${100 * MALE /   PERSONS}&chs=100x100&chf=bg,s,FFFFFF00"/>
 <Format>image/png</Format>
 </ExternalGraphic>
 ```
-
-
 
 This combines feature attribute retrieval to show the percentage of female and male population in a
 pie chart for each state in the usual GeoServer topp:states demo.
@@ -52,13 +48,9 @@ DeeGree has introduced charting abilities in its own WMS and presented it at FOS
 
 The general idea is quite close to the Google charts usage in dynamic symbolizers, that is:
 
-
-
 ```java
 http://localhost:8080/deegree/chart?chart=Pie3D&title=&legend=false&width=250&amp;height=220&format=image/png&GDD=$GDD$&HDD=$HDD$&CDD=$CDD$"
 ```
-
-
 
 where \$attribute\$ extracts an attribute from the current feature, and GDD,HDD,CDD keys are the
 titles of the data elements in the pie chart.\

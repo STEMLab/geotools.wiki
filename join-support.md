@@ -77,23 +77,17 @@ To illustrate further with an example consider the following feature types:
 We want to perform a query that tells us what points of interest (poi's) are located within our
 favourite park. In SQL this would be accomplished with a SQL statement like:
 
-
-
 ```java
 SELECT a.name, a.type FROM POI a, Park b
  WHERE st_contains(b.geom, a.location)
    AND b.name = 'Callaway Park'
 ```
 
-
-
 In our query/join model the above looks like:
 
 ![](attachments/211976301/212140088.png)
 
 In code the above would look like:
-
-
 
 ```java
 FilterFactory ff = ...;
@@ -105,8 +99,6 @@ join.setFilter(ff.equal(ff.property("name"), ff.literal("Callaway Park")));
 query.getJoins().add(join);
 ```
 
-
-
 The above code snippet creates two filters. The first is the join filter that specifies the join
 condition, in this case containment specifying that we want poi's that are contained in a park. The
 second filter is a regular filter set on the join itself and specifies that we only want to consider
@@ -115,8 +107,6 @@ works against the joined feature type, and not the primary feature type.
 
 Let's consider a more complex query. Let's say we want to find a park that has a lake in it, but
 does not contain any tourist attractions. The following code implements this query with two joins.
-
-
 
 ```java
 Query query = new Query("Park");
@@ -132,8 +122,6 @@ join2.setFilter(ff.notEquals(ff.property("type"), ff.literal("tourism"));
 query.getJoins().add(join2);
 ```
 
-
-
 The above join illustrates the use of an "alias". Both the Park and Lake feature types contain an
 attribute named "geom". That makes any comparison between the two ambiguous. Therefore we must use
 an alias for the joined feature type and use it to qualify the property name in the join filter.
@@ -148,23 +136,15 @@ alias is used the attribute name is the same as the alias.
 
 For example, in the first query above returned features would have the following schema:
 
-
-
 ```java
 POI(location:Point, name:String, type: String, Park: SimpleFeature)
 ```
 
-
-
 The second query returns:
-
-
 
 ```java
 Park(geom:Polygon, name:String, l:SimpleFeature, POI:SimpleFeature)
 ```
-
-
 
 Status 
 ======
@@ -232,8 +212,6 @@ Query
 
 The `Query` class is modified with a list of `Join`.
 
-
-
 ```java
 public class Query {
 
@@ -244,14 +222,10 @@ public class Query {
 }
 ```
 
-
-
 QueryCapabilities 
 -----------------
 
 The `QueryCapabilities` class is modified with a new method `isJoiningSupports()`.
-
-
 
 ```java
 public class QueryCapabilities {
@@ -262,8 +236,6 @@ public class QueryCapabilities {
 
 }
 ```
-
-
 
 Documentation Changes 
 ---------------------

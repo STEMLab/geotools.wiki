@@ -59,8 +59,6 @@ API CHANGE
 
 Before:
 
-
-
 ```java
 interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
    ...
@@ -70,11 +68,7 @@ interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
 }
 ```
 
-
-
 After:
-
-
 
 ```java
 interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
@@ -91,8 +85,6 @@ interface implements FeatureStore<T,F> extends FeatureSource<T,F> {
    ...
 }
 ```
-
-
 
 The patch also updates implementations and passes tests when applied against 2.6.x at the time of
 writing.

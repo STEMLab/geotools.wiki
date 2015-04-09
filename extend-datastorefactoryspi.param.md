@@ -93,8 +93,6 @@ API Changes
 BEFORE 
 ------
 
-
-
 ```java
 public interface DataStoreFactorySpi{
     ....
@@ -107,16 +105,12 @@ public interface DataStoreFactorySpi{
 }
 ```
 
-
-
 AFTER 
 -----
 
 The idea is to introduce a Parameter interface that is used to document a key used in a Map of
 parameters. This interface gives user interface writers a common target to work from - to be used by
 both data store connection parameters and process parameters.
-
-
 
 ```java
 package org.geotools;
@@ -146,12 +140,8 @@ public class Parameter<T> {
 }
 ```
 
-
-
 The DataAccessFactory.Param class then extends this class (providing the traditional api for
 backwards compatibility):
-
-
 
 ```java
 package org.geotools.data;
@@ -164,19 +154,13 @@ public interface DataStoreFactorySpi{
 }
 ```
 
-
-
 Example use:
-
-
 
 ```java
 if( Boolean.TRUE.equals( param.metadata( IS_PASSWORD ) ) }{
     ...encode password before sending it in plain text...
 }
 ```
-
-
 
 Documentation Changes 
 =====================
