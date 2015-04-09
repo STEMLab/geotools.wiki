@@ -2,7 +2,7 @@ This proposal has been accepted and is the subject of the following active devel
 
 -   [Feature Model](http://docs.codehaus.org/display/GEO/Feature+Model) (API including nice
     diagrams)
--   [Feature Model Branch](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+Branch)
+-   [Feature Model Branch](http://old.geotools.org/Feature-Model-Branch_49404.html)
     implementation status of the fm branch
 
 This proposal was completed in the [[2.2.x]] time frame, and is the subject of development in [[2.3.x]].
@@ -97,7 +97,7 @@ Notes:
 -   Gabriel has fixed deadlines
 -   Intergration with UDIG cannot start until early Novemeber
 -   GeoTools PMC have writen a [Feature Model Letter of
-    Support](http://docs.codehaus.org/display/GEOTOOLS/Feature+Model+Letter+of+Support)
+    Support](http://old.geotools.org/Feature-Model-Letter-of-Support_31642.html)
 -   GeoAPI has a hard deadline of an OGC meeting in November, work needs to be available mid October
 
 Entries already denoted by:
@@ -123,7 +123,7 @@ August 30th, Completed
 September 9th, Completed 
 
 - **3 GT** - FeatureType survey, description of current, limitiations to be fixed, proposed aritecture
-- [ProposedAttributeTypeAPI](http://docs.codehaus.org/download/thumbnails/30527/ProposedAttributeTypeAPI.png)
+- Proposed Attribute Type API diagram shown above
 - The aritecture proposal is complete, we are struggling with a few design issues right as part of the next step
 
 September 15th 
@@ -156,7 +156,7 @@ November 1st
 - 6.1 GS start of geoserver changeover to milestone release/trunk
 - 6.2 UD udig 1.2.0 released as a stable target for development, frees up team for udig 1.3.x ...
 - 6.3 UD start of udig changeover to milestone release/trunk
-- **6.4 GT** GML Production enhancements, let geotools write out GML (origional 9-29th!)
+- **6.4 GT** GML Production enhancements, let geotools write out GML (original 9-29th!)
 
 November 15th 
 
