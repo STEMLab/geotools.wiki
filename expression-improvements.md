@@ -1,42 +1,10 @@
 
 This page captures ideas for improving expression handling over the course of
-[2.4.x](2.4.x) development.
-
-
--   [Literal Expressions](#ExpressionImprovements-LiteralExpressions)
-    -   [Acceptance Tests](#ExpressionImprovements-AcceptanceTests)
-    -   [Literal Evaulation Options](#ExpressionImprovements-LiteralEvaulationOptions)
-        -   [Alternative 0: Current
-            Implementation](#ExpressionImprovements-Alternative0:CurrentImplementation)
-        -   [Alternative 1: Use Apache Commons
-            ConvertUtils](#ExpressionImprovements-Alternative1:UseApacheCommonsConvertUtils)
-        -   [Alternative 2: Roll our own
-            Interface](#ExpressionImprovements-Alternative2:RollourownInterface)
--   [Property Expressions](#ExpressionImprovements-PropertyExpressions)
-    -   [Acceptance Test](#ExpressionImprovements-AcceptanceTest)
-    -   [Property Evaulation Options](#ExpressionImprovements-PropertyEvaulationOptions)
--   [Evaulation Context](#ExpressionImprovements-EvaulationContext)
-    -   [Acceptance Tests](#ExpressionImprovements-AcceptanceTests.1)
-    -   [API Alternatives](#ExpressionImprovements-APIAlternatives)
-        -   [Context Push / Class Context Alternative (GeoAPI
-            Change)](#ExpressionImprovements-ContextPush/ClassContextAlternative(GeoAPIChange))
-        -   [Context Pull / Value Object Alternative (GeoAPI
-            Change)](#ExpressionImprovements-ContextPull/ValueObjectAlternative(GeoAPIChange))
-        -   [Context Pull / Lazy Value Alternative (Geotools
-            Change)](#ExpressionImprovements-ContextPull/LazyValueAlternative(GeotoolsChange))
-    -   [Evaulation API Options](#ExpressionImprovements-EvaulationAPIOptions)
-        -   [Context Push Code Examples](#ExpressionImprovements-ContextPushCodeExamples)
-            -   [Context Pull Code Example](#ExpressionImprovements-ContextPullCodeExample)
--   [Geometry Filter](#ExpressionImprovements-GeometryFilter)
-    -   [Acceptance Tests](#ExpressionImprovements-AcceptanceTests.2)
-    -   [Geometry Filter Alternatives](#ExpressionImprovements-GeometryFilterAlternatives)
-        -   [Geometry Converter to JTS](#ExpressionImprovements-GeometryConvertertoJTS)
-        -   [SpatialStratagy](#ExpressionImprovements-SpatialStratagy)
-
+[[2.4.x]] development.
 
 Filter Brainstorming at Refractions:
 
--   [Filter-Brainstorming](attachments/66120/2975.jpg) (2006\_11\_08)
+[[attachments/expression-improvements/Filter.jpg]]
 
 Literal Expressions 
 ===================
@@ -63,8 +31,6 @@ constants.\
 Acceptance Tests 
 ----------------
 
-
-
 ```xml
 <Literal>1234</Literal> <!-- used as a string -->
 <Literal>1234</Literal> <!-- used as an integer -->
@@ -76,8 +42,6 @@ Acceptance Tests
 <Literal>true <!-- used as Boolean -->
 <Literal>1</Literal> <!-- used as Boolean -->
 ```
-
-
 
 Need examples of time range
 
@@ -124,9 +88,6 @@ We have reports of the implementation being based on singletons and generall not
 This approach also has the benefit of being able to wrap around ConvertUtils, or any other library
 that performs literal parsing, for instance *java.beans.PropertyEditor*. The interface might look
 something like:
-
-
-
 ```java
 interface ConverterFactory {
    Converter createConverter( Object source, Class target, Hints hints;
@@ -137,11 +98,7 @@ interface Converter {
 }
 ```
 
-
-
 Creating an implementation based on ConvertUtils:
-
-
 
 ```java
 class CommonsConverterFactory implements ConverterFactory {
@@ -151,11 +108,7 @@ class CommonsConverterFactory implements ConverterFactory {
 }
 ```
 
-
-
 And one based on PropertyEditorManager:
-
-
 
 ```java
 class CommonsConverter implements Converter {
@@ -165,14 +118,9 @@ class CommonsConverter implements Converter {
 }
 ```
 
+Q: When dealing with a Date object and more then one Converter is avilable how can one choose between them?
 
-
-Questions:\
- :negative_squared_cross_mark: When dealing with a Date object and more then one
-Converter is avilable how can one choose between them?\
- :information_source: If using the extension point, the first you get.
-The only way to counter act this is for the client to create a factory directly, or supply some kind
-of hint, liks for instance a date format.
+> If using the extension point, the first you get. The only way to counter act this is for the client to create a factory directly, or supply some kind of hint, liks for instance a date format.
 
 Property Expressions 
 ====================
@@ -193,8 +141,6 @@ Acceptance Test
 
 Easy:
 
-
-
 ```xml
 <Property>name</Property> <!-- access named attribute -->
 <Property>@gml.id</Property> <!-- access to feature id -->
@@ -202,11 +148,7 @@ Easy:
 <Property>date/year</Property> <!-- from feature to pojo -->
 ```
 
-
-
 Hard:
-
-
 
 ```xml
 <Property>foo[bar]</Property> <!-- index into an array dynamically -->
@@ -215,19 +157,13 @@ Hard:
 </sld:Label>
 ```
 
-
-
 FeatureCollection:
-
-
 
 ```xml
 <Property>*/SPEED</Property> <!-- SPEED for all contents -->
 ```
 
-
-
-Property Evaulation Options 
+Property Evaluation Options 
 ---------------------------
 
 :heavy_plus_sign: This option was implemented
@@ -238,8 +174,6 @@ Here are the links to JXPath:
 -   <http://jakarta.apache.org/commons/jxpath/users-guide.html#Customizing%20JXPath>
 
 And we will need something like the following to hook it up:
-
-
 
 ```java
 interface PropertyAccessor {
@@ -255,11 +189,7 @@ interface PropertyAccessor {
 }
 ```
 
-
-
 And of course a Factory...
-
-
 
 ```java
 interface PropertyAccessorFactory {
@@ -267,8 +197,6 @@ interface PropertyAccessorFactory {
     PropertyHandler create( Map hints );
 }
 ```
-
-
 
 Full XPath support is only one test .. so lets try for the following implementations:
 
@@ -294,8 +222,6 @@ provide an Integer.
 Acceptance Tests 
 ----------------
 
-
-
 ```xml
 <function name=sin> <!-- sin( double ): double -->
    <div>
@@ -304,10 +230,6 @@ Acceptance Tests
    </div>
 </function>
 ```
-
-
-
-
 
 ```xml
 <PropertyEqualTo>
@@ -318,8 +240,6 @@ Acceptance Tests
    </Add>
 </PropertyEqualTo>
 ```
-
-
 
 API Alternatives 
 ----------------
@@ -332,16 +252,12 @@ Here are a couple options for providing "context" to our existing filter evaulat
 
 Add an additional method to Expression which takes a Class parameter:
 
-
-
 ```java
 interface Expression {
   Object evaluate( Object object );
   Object evaluate( Object object, Class context );
 }
 ```
-
-
 
 The addition being the *Class hint* parameter, which as it states is a hint to the expression about
 which type of object to return.
@@ -355,8 +271,6 @@ This requires each and every expression (including all functions) to be able to 
 We can have the evaulate method return a Value Object (basically a value wrapper) rather then an
 explicit value:
 
-
-
 ```java
 interface Expression {
   Object evaluate( Object object ); // "natural value"
@@ -364,11 +278,7 @@ interface Expression {
 }
 ```
 
-
-
 We can then use Value to "unpack" the value into the type required for the context:
-
-
 
 ```java
 interface ExpressionValue {
@@ -377,8 +287,6 @@ interface ExpressionValue {
   Object getValue();
 }
 ```
-
-
 
 This approach matches the problem in that it let's us put off typing until it is needed (the same
 value may be used as a "compariable, string, and interger"), but it is not very cool for those
@@ -407,8 +315,6 @@ the API differences between context push and context pull.
 
 Let's start by isolating the type morphing into a single utility class for implementators:
 
-
-
 ```java
 class ExpressionValue {
     ExpressionValue( Object value );
@@ -425,11 +331,7 @@ class ExpressionValue {
 }
 ```
 
-
-
 Putting together the proposed API with ExpressionValue we have:
-
-
 
 ```java
 class Sin implements Function {
@@ -447,8 +349,6 @@ class Sin implements Function {
 }
 ```
 
-
-
 Tradeoffs:
 
 -   Pro: works, easy to read
@@ -460,19 +360,13 @@ Tradeoffs:
 
 Here is what changing Expression to use ExpressionValue would look like:
 
-
-
 ```java
 class Eval extends Expression {
     ExpressionValue eval( Object value );
 }
 ```
 
-
-
 Putting this together we have:
-
-
 
 ```java
 class Sin implements Function, Eval {
@@ -487,8 +381,6 @@ class Sin implements Function, Eval {
   }
 }
 ```
-
-
 
 Tradeoffs:
 
@@ -522,13 +414,9 @@ interface that does what is needed.
 Acceptance Tests 
 ----------------
 
-
-
 ```xml
 ..list of filter functions...
 ```
-
-
 
 All of the above examples need to work with the cross product of:
 
@@ -546,13 +434,9 @@ Using a WKT (or WKB) Converer to allow the Evaluation Context solution to conver
 the existing Spatial Filter Implementations work out of the box with no further effort. They would
 "pull" the Geometry implementation into a JTS Geometry and then proceed form there.
 
-
-
 ```java
 // no new code example needed - covered by our current needs
 ```
-
-
 
 :warning: Please note reprojection is not covered as part of
 this conversion "pull"; although it could be considered part of the process (our pull method simply
@@ -563,8 +447,6 @@ takes a class but that can be changed).
 Letting the Geometry implementations exist at the same level as JTS (and with greater range of
 expression would be a good thing.
 
-
-
 ```java
 interface SpatialStratagy {
   Class forGeometryType(); // return XXXX.class
@@ -574,11 +456,7 @@ interface SpatialStratagy {
 }
 ```
 
-
-
 Example SpatialStratagy implementation:
-
-
 
 ```java
 interface JTSSpatialStratagy {
@@ -595,14 +473,10 @@ interface JTSSpatialStratagy {
 }
 ```
 
-
-
 Our implementations would need to look up a Spatial Stratagy using the factory dance as usual. A
 SpatialStratagy implementation for each Geometry implementation would be quick to implement and
 allow for optimized performance. Adding in WKB Converters would let implementations work together
 without data loss.
-
-
 
 ```java
 class ContainsUmberImpl implements Contains {
@@ -621,20 +495,3 @@ class ContainsUmberImpl implements Contains {
     ...
 }
 ```
-
-
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [Filter.jpg](attachments/66120/2975.jpg) (image/jpeg)\
-
-
-
-
-
