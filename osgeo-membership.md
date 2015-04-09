@@ -101,5 +101,5 @@ the copyright over their contributions.
 
 ## Attachments:
 
-- [[attachments/osgeo-membership/FiduciaryAgreement.pdf]]
-- [[attachments/osgeo-membership/FiduciaryAgreement.odt]]
+- [FiduciaryAgreement.pdf](attachments/osgeo-membership/FiduciaryAgreement.pdf)
+- [FiduciaryAgreement.odt](attachments/osgeo-membership/FiduciaryAgreement.odt)
