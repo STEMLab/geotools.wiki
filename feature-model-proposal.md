@@ -84,8 +84,7 @@ There are four main projects that need to be kept in the loop for this proposal 
 Projet    | Contact        | Involvement
 ----------|----------------|--------------------------
 GeoTools  | Gabriel Roldán |
-GeoServer | Chris Holmes   | sponsor target (see [ComplexDataStore
-project](http://old.geotools.org/ComplexDataStore-project_29155.html))
+GeoServer | Chris Holmes   | sponsor target (see [ComplexDataStore project](http://old.geotools.org/ComplexDataStore-project_29155.html))
 uDig      | Jody Garnett   | (can start in Novemeber)
 GeoAPI    |                | Need proposal for November OGC meeting
 
