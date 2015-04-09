@@ -88,30 +88,14 @@ For background reading on the design of the GeoTools referencing system:
 
 
 
-Tasks 
------
+## Tasks 
 
+*This section is used to make sure your proposal is complete (did you remember documentation?) and
+has enough paid or volunteer time lined up to be a success*
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 2.4-M4:
 
