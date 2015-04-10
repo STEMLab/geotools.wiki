@@ -1,4 +1,3 @@
-
 The relationship between the FactoryUsingOracleSQL and the backpointer **buffered** is highlighted
 as a problem in most of the above alternatives. This section outlines some possible solutions.
 
@@ -17,24 +16,15 @@ cache miss we have no assurance that our origional FactoryUsingOracleSQL would b
 the request. We are open to the possibility of a second FactoryUsingOracleSQL (and a second
 connection) being used.
 
-Isolate Cache into a Separate Object and Inject 
------------------------------------------------
+## Isolate Cache into a Separate Object and Inject 
 
 The BufferedAuthorityFactory currently managed cached objects in a Map called **findPool**
 (associated with the find method). If we isolate this concept into a seperate class we can inject
 the same buffer into each worker Factory.
 
+[[attachments/crs-authority-cache-handling/cache-inject.jpg]]
 
-Object Diagram
-
-![](attachments/79811/3851.jpg)
-
-
-
-Sequence Diagram
-
-![](attachments/79811/3853.png)
-
+[[attachments/crs-authority-cache-handling/FactoryUsingOracleIsolatedCache.png]]
 
 #### Pros 
 
@@ -44,8 +34,7 @@ Clean seperation of concerns, isolates cache for stress testing
 
 A more significant design change
 
-Reduce Worker to DAO 
---------------------
+## Reduce Worker to DAO 
 
 Reduce the worker to just a DAO (producing a Map of properties). The FactoryOnOracleSQL would be
 responsible for object creation - and playing with its internal cache. We would still want to
@@ -61,18 +50,13 @@ more approachable (and normal) senario when working with databases
 The definition of the keys for the map may prove difficult (but since most creation methods seem to
 take a map of properties we should be okay).
 
-Minimize Connection Use Time 
-----------------------------
+## Minimize Connection Use Time 
 
 Basically arrange to be in a situtation where we can ignore the problem. We can reduce the amount of
 time we use a connection open to **just** the amount needed to process the result set into a Map of
 properties.
 
-
-Object Diagram
-
-![](attachments/79811/3850.jpg)
-
+[[attachments/crs-authority-cache-handling/cache-MinimalConnection.jpg]]
 
 Actually turning the Map of properties into the the next call to create should darn well occur when
 the connection has been returned).
@@ -90,23 +74,16 @@ Any cascading requests having a cache miss would have indeed have to fetch anoth
 FactoryUsingOracleSQL out of the pool, yes it means that we would have more worker factories in use
 then strictly needed, but what the heck if they are not tieing up connections.
 
-Hack Cache to Package Visibility 
---------------------------------
+## Hack Cache to Package Visibility 
 
 We can make the **get** method package visible so FactoryUsingOracleSQL can check the cache, and if
 needed perform the operation itself in the case of a cache miss.
 
-
-Object Diagram
-
-![](attachments/79811/3852.jpg)
-
-
+[[attachments/crs-authority-cache-handling/cache-hack.jpg]]
 
 Sequence Diagram
 
-![](attachments/79811/3854.png)
-
+[[attachments/crs-authority-cache-handling/FactoryUsingOracleGetHack.png]]
 
 #### Pros 
 
@@ -116,23 +93,18 @@ Quick
 
 Hack
 
-Worker Factory per Thread 
--------------------------
+## Worker Factory per Thread 
 
 We can maintain a map of Thread to FactoryUsingOracleSQL object, this information can be be used to
 route a cache miss back to the FactoryUsingOracleSQL object making the cascading request.
 
-
-Object Diagram
-
-![](attachments/79811/3849.jpg)
-
+[[attachments/crs-authority-cache-handling/cache-WorkerPerThread.jpg]]
 
 The **backingStore** method below locates the correct FactoryUsingOracleSQL instance for the current
 Thread. During the first call any free implementation in the pool is returned, during the second the
 instance associated with the thread is returned (again).
 
-![](attachments/79811/3855.png)
+[[attachments/crs-authority-cache-handling/FactoryUsingOracleCascade.png]]
 
 The diagram shows a cascade while creating a Datum, the createEllipsoid value is not available in
 the cache and needs to be retrieved with a seperate query.
@@ -148,29 +120,3 @@ It will work.
 
 We are maintaining a complicated data structure in order to facilitate recursion - it will be
 difficult to debug and maintain.
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [cache-WorkerPerThread.jpg](attachments/79811/3849.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [cache-MinimalConnection.jpg](attachments/79811/3850.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [cache-inject.jpg](attachments/79811/3851.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [cache-hack.jpg](attachments/79811/3852.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif) [FactoryUsingOracleIsolatedCache.png](attachments/79811/3853.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [FactoryUsingOracleGetHack.png](attachments/79811/3854.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [FactoryUsingOracleCascade.png](attachments/79811/3855.png)
-(image/png)\
-
-
-
-
-
