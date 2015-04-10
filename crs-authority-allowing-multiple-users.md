@@ -1,14 +1,10 @@
 
--   [\#Recomendation Use an ObjectPool of
-    FactoryUsingOracleSQL](CRS-Authority-Allowing-Multiple-Users)
+-   *Recomendation Use an ObjectPool of FactoryUsingOracleSQL*
 
 Alternatives to consider:
 
--   [\#Alternative Make FactoryUsingOracleSQL
-    Threadsafe](CRS-Authority-Allowing-Multiple-Users) - Not recommended - would force us
-    to provide a stratagy object to swap between connection management policies.
--   [\#Alternative Use Fire and Forget Worker
-    Factory](CRS-Authority-Allowing-Multiple-Users) - Acceptable
+-   *Alternative Make FactoryUsingOracleSQL Threadsafe* - Not recommended - would force us to provide a stratagy object to swap between connection management policies.
+-   *Alternative Use Fire and Forget Worker Factory* - Acceptable
 
 ## Recommendation Use an ObjectPool of FactoryUsingOracleSQL 
 

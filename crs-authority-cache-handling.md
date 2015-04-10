@@ -1,14 +1,11 @@
 The relationship between the FactoryUsingOracleSQL and the backpointer **buffered** is highlighted
 as a problem in most of the above alternatives. This section outlines some possible solutions.
 
--   [\#Isolate Cache into a Separate Object and Inject](CRS-Authority-Cache-Handling) -
-    :yellow_heart: provides a clear separation of concerns
--   [\#Reduce Worker to DAO](CRS-Authority-Cache-Handling) - acceptable, but may involve
-    too much email
--   [\#Minimize Connection Use Time](CRS-Authority-Cache-Handling) - Java EE best
-    practice, forces us to provide connection policy stratagy object for others
--   [\#Hack Cache to Package Visibility](CRS-Authority-Cache-Handling) - not recommended
--   [\#Worker Factory per Thread](CRS-Authority-Cache-Handling) - acceptable
+-   *Isolate Cache into a Separate Object and Inject* - :yellow_heart: provides a clear separation of concerns
+-   *Reduce Worker to DAO* - acceptable, but may involve too much email
+-   *Minimize Connection Use Time* - Java EE best practice, forces us to provide connection policy stratagy object for others
+-   *Hack Cache to Package Visibility* - not recommended
+-   *Worker Factory per Thread* - acceptable
 
 This problem only occurs when we are handling a FactoryUsingOracleSQL cascading request (such as
 creating a Datum) in which the recursive call to FactoryOnOracleSQL results in a cache miss. On a
