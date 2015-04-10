@@ -1,3 +1,4 @@
+# CRS Authority Connection Use
 
 There are several alternatives to consider:
 
@@ -32,8 +33,7 @@ purpose of the "20 min timeout".
 
 This performance must be maintained by the GeoTools change request we submit.
 
-Use Commons ObjectPool Lifecycle 
---------------------------------
+## Use Commons ObjectPool Lifecycle 
 
 Modify the FactoryUsingOracleSQL class to create a connection as needed. Impose a lifecycle on the
 object so it can close a connection (and cached prepaired statements) when not in use.
@@ -43,7 +43,7 @@ ObjectPool) to handle the lifecycle of FactoryUsingOracleSQL instances, we get a
 solutions - with enough controls for object eviction, timeout delays and so on ... that we can
 reproduce the existing GeoTools preformance and set things up appropriatly for Java EE.
 
-![](attachments/79812/3863.jpg)
+[[attachments/crs-authority-connection-use/connection-commons.jpg]]
 
 Please note that the number of instances allowed in the ObjectPool should be less than the
 DataSource pools size; we are using the ObjectPool basically to cache the PreparedStatements -
@@ -65,11 +65,7 @@ needed. The solution does not allow us to keep PreparedStatements around - and a
 differently (this may be offset by having access to more worker threads?). This approach forces us
 to use either the "Fire and Forget" or "Threadsafe" concurency solution.
 
-
-Object Diagram
-
-![](attachments/79812/3862.jpg)
-
+[[attachments/crs-authority-connection-use/connection-datasource.jpg]]
 
 #### Pros 
 
@@ -85,7 +81,7 @@ Since we know what we want we could very well "Just Do It"; the problem is that 
 reached on the performance gain represented by PreparedStatements. This is a classic place to apply
 the GOF Strategy Pattern - allowing us to explicitly represent (and optimize) these two policies.
 
-![](attachments/79812/3861.jpg)
+[[attachments/crs-authority-connection-use/connection-strategy.jpg]]
 
 This is straight forward object oriented practice; we would need to define a new GeoTools hint to
 allow Brunswick to specify the preferred ConnectionPolicyFactory.
@@ -116,23 +112,3 @@ For more details on the approach recommended please review this page:
 -   <http://docs.codehaus.org/display/GEOTOOLS/J2EE+and+Connection+Pools>
 
 This is a concern holding back DataSource adoption in the GeoTools library.
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [connection-strategy.jpg](attachments/79812/3861.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [connection-datasource.jpg](attachments/79812/3862.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [connection-commons.jpg](attachments/79812/3863.jpg)
-(image/jpeg)\
-
-
-
-
-
