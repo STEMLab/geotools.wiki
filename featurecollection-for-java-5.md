@@ -1,48 +1,17 @@
 * Motivation: To come up with a better api for FeatureCollection
 
-Contact: [Justin Deoliveira](https://github.com/jdeolive)
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1922>
-\
- Additional tasks needed
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1922>
 
 This page is being placed under GeoTools 2.5 to reflect what actually happened; further clean up of
 FeatureCollection is of course possible and this proposal may be used as a reference point.
 
-
-
-
-
-
--   [Description](#FeatureCollectionforJava5-Description)
--   [Status](#FeatureCollectionforJava5-Status)
--   [Proposal](#FeatureCollectionforJava5-Proposal)
-    -   [Filtering](#FeatureCollectionforJava5-Filtering)
-    -   [Sorting](#FeatureCollectionforJava5-Sorting)
-    -   [Write Access](#FeatureCollectionforJava5-WriteAccess)
-    -   [Random Access](#FeatureCollectionforJava5-RandomAccess)
-    -   [contains()](#FeatureCollectionforJava5-contains())
--   [Backward Compatibility](#FeatureCollectionforJava5-BackwardCompatibility)
-    -   [Client API](#FeatureCollectionforJava5-ClientAPI)
-    -   [Internal API](#FeatureCollectionforJava5-InternalAPI)
--   [Tasks](#FeatureCollectionforJava5-Tasks)
-
-
-
-
-Children:
+Reference:
 
 -   [FeatureCollection Clean up Motivation](FeatureCollection-Clean-up-Motivation)
 
-
-
-
-
-Description 
------------
+## Description 
 
 Over the past two years, the FeatureCollection interface has been a constant source of problems. The
 major ones being:
@@ -54,7 +23,7 @@ People have tried to implement an abstract base implementation of feature collec
 more or less been a failed attempt and now we are left with three different hierarchies of feature
 collections. The following is the class diagram:
 
-![](attachments/featurecollection-for-java-5/21528577.gif)
+[[attachments/featurecollection-for-java-5/featureCollection.gif]]
 
 Not very appealing. To add insult to injury it gets worse. FeatureCollection was come up with to
 replace FeatureReader and FeatureWriter. The motivation was the following:
@@ -69,15 +38,13 @@ FeatureCollection.
 This is a proposal to fix all this. The primary goal of which is to come up with a simple as
 possible api in which people can actually implement.
 
-Status 
-------
+## Status 
 
 This proposal was never completed and voted on; the work required to\
  prevent FeatureCollection being used by Java 5 "for each" syntax was completed as documented by the
 tasks section.
 
-Proposal 
---------
+## Proposal 
 
 The FeatureCollection interface can be made much simpler by removing the restriction that a
 FeatureCollection be a Feature. This eliminates over half of the methods one must implement. The
@@ -105,8 +72,6 @@ handling since its unchecked.
 
 So we remove the restriction that a FeatureCollection be a java Collection and add just that api
 that we need. The following is what we come up with:
-
-
 
 **FeatureCollection**
 
@@ -274,8 +239,7 @@ boolean contains( SimpleFeature feature );
 
 <span id="FeatureCollectionforJava5-backwardCompatibility" class="confluence-anchor-link"></span>
 
-Backward Compatibility 
-----------------------
+## Backward Compatibility 
 
 ### Client API 
 
@@ -325,7 +289,7 @@ can cleanly with a deprecation cycle.
 Part of this proposal is cleaning up the internal api. As stated above the internal api for feature
 collections is a mess. Ideally, we would like to transform the class diagram shown above into this:
 
-![](attachments/featurecollection-for-java-5/22249473.gif)
+[[attachments/featurecollection-for-java-5/featureCollection2.gif]]
 
 Unfortunately getting to the above picture is where most breakages occur. All of the implementations
 of FeatureCollection in geotools will have to be modified to fit into this picture. Also, this is
@@ -380,21 +344,4 @@ for/each syntax (see: [GEOT-1922](https://osgeo-org.atlassian.net/browse/GEOT-19
     ResoruceCollection merge the two interfaces
 -   :white_check_mark: Stop FeatureCollection extending SimpleFeature;
     cleaning up any utility classes like FeatureState
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [featureCollection.gif](attachments/featurecollection-for-java-5/21528577.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [featureCollection2.gif](attachments/featurecollection-for-java-5/22249473.gif)
-(image/gif)\
-
-
-
-
 
