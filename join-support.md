@@ -1,44 +1,10 @@
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3657>
 
-Contact:
+* Tagline: Adding joins to query api
 
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3657>
-Tagline:
-
-Adding joins to query api
-
-
-
-
-
-
-
--   [Description](#JoinSupport-Description)
-    -   [Join Model](#JoinSupport-JoinModel)
-    -   [Returned Feature Schema](#JoinSupport-ReturnedFeatureSchema)
--   [Status](#JoinSupport-Status)
--   [Tasks](#JoinSupport-Tasks)
--   [API Changes](#JoinSupport-APIChanges)
-    -   [Join](#JoinSupport-Join)
-    -   [Query](#JoinSupport-Query)
-    -   [QueryCapabilities](#JoinSupport-QueryCapabilities)
-    -   [Documentation Changes](#JoinSupport-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
-
-Description 
-===========
+## Description 
 
 Joins are a powerful construct for analyzing relationships among datasets. In the geo domain it gets
 even more interesting because you can start to join on spatial relationships like contains and
@@ -51,14 +17,13 @@ historically has been driven in part by requirements of WFS. Joins are the lates
 
 This proposal is to enhance the existing Query api to support joins.
 
-Join Model 
-----------
+### Join Model 
 
 A join query consists of a single query object, like in a non join query, and multiple join objects.
 A join object exists for each additional feature type in the join, referred to here as a "joined
 feature type". The query refers to the "primary feature type".
 
-![](attachments/211976301/212140085.png)
+[[attachments/join-support/model.png]]
 
 Each join specifies the condition on which to join the primary feature type to each joined feature
 type. This condition is specified by a "join filter". This filter can be a standard binary
@@ -72,7 +37,7 @@ the primary feature type, and the other references the joined feature type.
 
 To illustrate further with an example consider the following feature types:
 
-![](attachments/211976301/212140086.png)
+[[attachments/join-support/types.png]]
 
 We want to perform a query that tells us what points of interest (poi's) are located within our
 favourite park. In SQL this would be accomplished with a SQL statement like:
@@ -85,7 +50,7 @@ SELECT a.name, a.type FROM POI a, Park b
 
 In our query/join model the above looks like:
 
-![](attachments/211976301/212140088.png)
+[[attachments/join-support/join1.png]]
 
 In code the above would look like:
 
@@ -126,8 +91,7 @@ The above join illustrates the use of an "alias". Both the Park and Lake feature
 attribute named "geom". That makes any comparison between the two ambiguous. Therefore we must use
 an alias for the joined feature type and use it to qualify the property name in the join filter.
 
-Returned Feature Schema 
------------------------
+### Returned Feature Schema 
 
 The response to a join query are features with the following structure. The feature contains all the
 selected attributes from the primary feature types, and additional attributes for each joined
@@ -146,8 +110,7 @@ The second query returns:
 Park(geom:Polygon, name:String, l:SimpleFeature, POI:SimpleFeature)
 ```
 
-Status 
-======
+## Status 
 
 This proposal is completed.
 
@@ -161,32 +124,12 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  API changed based on BEFORE / AFTER
@@ -197,18 +140,15 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes 
-===========
+## API Changes 
 
-Join 
-----
+### Join 
 
 A new
 [Join](https://github.com/jdeolive/geotools/blob/joins/modules/library/api/src/main/java/org/geotools/data/Join.java)
 class is added.
 
-Query 
------
+## Query 
 
 The `Query` class is modified with a list of `Join`.
 
@@ -222,8 +162,7 @@ public class Query {
 }
 ```
 
-QueryCapabilities 
------------------
+### QueryCapabilities 
 
 The `QueryCapabilities` class is modified with a new method `isJoiningSupports()`.
 
@@ -237,27 +176,9 @@ public class QueryCapabilities {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 *list the pages effected by this proposal*
 
 -   [gt-api query examples](http://docs.geotools.org/latest/userguide/library/opengis/filter.html)
     updated to reflect api change
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [model.png](attachments/211976301/212140085.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [types.png](attachments/211976301/212140086.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [join1.png](attachments/211976301/212140088.png) (image/png)\
-
-
-
-
-
