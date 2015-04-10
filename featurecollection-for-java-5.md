@@ -336,12 +336,8 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 GeoTools 2.5 - the follow tasks are needed right now to prevent users tripping over the Java
 for/each syntax (see: [GEOT-1922](https://osgeo-org.atlassian.net/browse/GEOT-1922) )
 
--   :white_check_mark: FeatureCollection extends ResourceCollection does
-    not extends java.util.Collection
--   :white_check_mark: Deprecate unused java.util.Collection methods left
-    in ResourceCollection; as measued by not being implemented
--   :white_check_mark: If FeatureCollection is the only implementation of
-    ResoruceCollection merge the two interfaces
--   :white_check_mark: Stop FeatureCollection extending SimpleFeature;
-    cleaning up any utility classes like FeatureState
+-   :white_check_mark: FeatureCollection extends ResourceCollection does not extends java.util.Collection
+-   :white_check_mark: Deprecate unused java.util.Collection methods left in ResourceCollection; as measued by not being implemented
+-   :white_check_mark: If FeatureCollection is the only implementation of ResoruceCollection merge the two interfaces
+-   :white_check_mark: Stop FeatureCollection extending SimpleFeature; cleaning up any utility classes like FeatureState
 

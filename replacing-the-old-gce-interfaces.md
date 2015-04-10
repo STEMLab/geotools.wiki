@@ -65,8 +65,7 @@ API
 
  A UML diagram capturing the actual version of the API can be found here below:\
 
-![](attachments/37912609/117833729.png)\
-  \
+[[attachments/replacing-old-gce-interfaces/coverage-api.png]]
 
 Relevant classes are:\
 
@@ -130,12 +129,6 @@ Relevant classes are:\
     Defines the fields (categories, measures, or values) in the range records available for each
     location in the coverage domain.
 
-     
-
-    \
-
-    </div>
-
 We still need to cope with some topics:
 
 -   How to/Where to handle Ground Control Points and management of unrectified coverage
@@ -155,17 +148,12 @@ javadoc](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/or
 ##### UML Diagrams  
 
 Here below, more detailed UML class diagrams with available methods:\
-\
- ![](attachments/37912609/117833730.png)\
-\
-\
 
-\
- ![](attachments/37912609/117833731.png)\
-\
-\
+[[attachments/replacing-old-gce-interfaces/details.png]]
 
-![](attachments/37912609/117833732.png)\
+[[attachments/replacing-old-gce-interfaces/requests.png]]
+
+[[attachments/replacing-old-gce-interfaces/range-type.png]]
 
 Out of scope 
 ------------
@@ -180,28 +168,4 @@ Documentation Changes
 
 *list the pages effected by this proposal*
 
--   [Data Module](http://docs.codehaus.org/display/GEOTOOLS/Data+Module) from the [Module
-    matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [coverage-api.PNG](attachments/37912609/117833729.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [details.PNG](attachments/37912609/117833735.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [requests.PNG](attachments/37912609/117833733.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [range-type.PNG](attachments/37912609/117833732.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [requests.PNG](attachments/37912609/117833734.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [requests.PNG](attachments/37912609/117833736.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [details.PNG](attachments/37912609/117833730.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [requests.PNG](attachments/37912609/117833731.png) (image/png)\
-
-
-
-
-
+-   [Data Module](http://docs.geotools.org/latest/userguide/library/data/index.html)
