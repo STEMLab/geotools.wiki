@@ -133,13 +133,7 @@ Documentation Changes
 =====================
 
 -   Developers Guide will need a section on adding a DataAccess api that has the right feel
--   [Data Module](http://docs.codehaus.org/display/GEOTOOLS/Data+Module) from the [Module
-    matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
--   [Upgrade to 2.5](Upgrade-to-2.5)
--   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
+-   [Data Module](http://docs.geotools.org/latest/userguide/library/data/index.html)
+-   [Upgrade to 2.5](http://docs.geotools.org/latest/userguide/welcome/upgrade.html)
+-   demo/example/
 -   [User Guide](http://docs.geotools.org/latest/userguide/)
--   [Home](http://docs.codehaus.org/display/GEOT/Home)
-
-
-
-
