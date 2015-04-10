@@ -6,8 +6,7 @@
 
 * Tagline: Next generation architecture for JDBC datastores.
 
-Description 
-===========
+## Description
 
 This proposal presents the plan to use a new set of support classes for jdbc based data stores. The
 motivation/benefits being:
@@ -26,8 +25,7 @@ from the hibernate architecture) is introduced.
 The dialect interface encapsulates all the operations specific to a particular database
 implementation.
 
-Status 
-======
+## Status 
 
 Elements of this proposal were committed to 2.6.x (and the former implementation should be slated
 for retirement in 2.7.x or 2.8.x):
@@ -41,8 +39,7 @@ for retirement in 2.7.x or 2.8.x):
 -   [Simone Giannecchini](https://github.com/simboss)
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 
-Supported Checklist 
--------------------
+## Supported Checklist 
 
 ### Module Rating 
 
@@ -67,7 +64,7 @@ Rating = 4/5
 
 ### Test Coverage 
 
-![](attachments/107347978/123895860.jpg)
+[[attachments/next-generation-jdbc-datastore/tc.jpg]]
 
 Note: This is somewhat inaccurate since it only shows the test results of the non prepared statement
 path. So in actuality test coverage is higher. But regardless it meets the requirements.
@@ -84,8 +81,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 5.  Update or provided sample code in demo
 6.  review user documentation
 
-API Changes 
------------
+## API Changes 
 
 There are no api changes from the client point of view. The dialect api is a private api for
 developers, not for users. The regular datastore api remains uncahnged.
@@ -122,21 +118,19 @@ public final class JDBCDataStore {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 Documentation for JDBC datstores will need to be updated for the new modules. Basically everything
 under:
 
 <http://docs.codehaus.org/display/GEOTDOC/11+JDBC>
 
-Module Changes 
---------------
+## Module Changes 
 
 Currently all the new code lives in the unsupported module. And all the old code remains in library
 and plugin:
 
-```java
+```
 library/
  jdbc/
 
@@ -155,7 +149,7 @@ unsupported/
 
 The following module structure is proposed:
 
-```java
+```
 library/
   jdbc/ (merged with what was unsupported/jdbc-ng/jdbc-core)
 
@@ -170,18 +164,4 @@ unsupported/
   postgis/
   oracle/
 ```
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [tc.jpg](attachments/107347978/123895860.jpg) (image/jpeg)\
-
-
-
-
 
