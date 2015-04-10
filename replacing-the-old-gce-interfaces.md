@@ -69,65 +69,17 @@ API
 
 Relevant classes are:\
 
-1.  <div class="table-wrap">
-
-    **Class/Interface**\
-
-    **Description**\
-
-    [Driver](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/Driver.java)
-
-    A driver adding the ability to work with a coverage format or service.\
-     Classes implementing this interface basically act as factory for creating connections to
-    coverage sources like files, WCS services, WMS services,  databases, etc...\
-     This class also offers basic create / delete functionality (which can be  useful for file based
-    coverage formats).\
-     Purpose of this class is to provide basic information about a certain coverage service/format
-    as well as about the parameters needed in order to connect to a source which such a
-    service/format is able to work against.\
-     Notice that as part as the roll of a "factory" interface this class makes available an
-    isAvailable() method which should check if all the needed dependencies which can be jars as well
-    as native libs or configuration files.
-
-    [CoverageAccess](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageAccess.java)
-
-    Represents a Physical storage of coverage data (that we have a connection to).\
-     Please note that this service may be remote (or otherwise slow). You are doing IO here and
-    should treat this class with respect - please do not access these methods from a display
-    thread.\
-
-    [CoverageSource](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java "CoverageSource")
-
-    Allows read-only access to a Coverage
-
-    [CoverageStore](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageStore.java)
-
-    Provides read-write access to a coverage data product
-
-    [CoverageCapabilities](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageCapabilities.java "CoverageCapabilities")\
-
-    Describes the capabilities of this
-    [CoverageSource](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java)
-
-    [CoverageRequest](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageRequest.java)
-
-    Captures the base elements of a request for a coverage source subclass.\
-     The request can be a request for reading data, a request for writing data, etc.\
-     Notice that using additional parameters and Hints a user can customize the request behavior and
-    meaning.
-
-    [CoverageReadRequest](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageReadRequest.java "CoverageReadRequest")
-
-    Captures element of a request to read data from an underlying coverage.\
-
-    [CoverageResponse](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageResponse.java)
-
-    Captures the status of the response to a coverage request.\
-
-    [RangeType](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/range/RangeType.java)
-
-    Defines the fields (categories, measures, or values) in the range records available for each
-    location in the coverage domain.
+Class/Interface | Description
+---------------:|----------------------
+[Driver](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/Driver.java) | A driver adding the ability to work with a coverage format or service. Classes implementing this interface basically act as factory for creating connections to coverage sources like files, WCS services, WMS services,  databases, etc... This class also offers basic create / delete functionality (which can be  useful for file based coverage formats). Purpose of this class is to provide basic information about a certain coverage service/format as well as about the parameters needed in order to connect to a source which such a service/format is able to work against.  Notice that as part as the roll of a "factory" interface this class makes available an isAvailable() method which should check if all the needed dependencies which can be jars as well as native libs or configuration files.
+[CoverageAccess](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageAccess.java) | Represents a Physical storage of coverage data (that we have a connection to). Please note that this service may be remote (or otherwise slow). You are doing IO here and should treat this class with respect - please do not access these methods from a display thread.
+[CoverageSource](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java) | Allows read-only access to a Coverage
+[CoverageStore](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageStore.java) | Provides read-write access to a coverage data product
+[CoverageCapabilities](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageCapabilities.java) | Describes the capabilities of this [CoverageSource](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java)
+[CoverageRequest](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageRequest.java) | Captures the base elements of a request for a coverage source subclass. The request can be a request for reading data, a request for writing data, etc. Notice that using additional parameters and Hints a user can customize the request behavior and meaning.
+[CoverageReadRequest](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageReadRequest.java) | Captures element of a request to read data from an underlying coverage.
+[CoverageResponse](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageResponse.java) | Captures the status of the response to a coverage request.
+[RangeType](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/range/RangeType.java) | Defines the fields (categories, measures, or values) in the range records available for each location in the coverage domain.
 
 We still need to cope with some topics:
 
@@ -140,10 +92,7 @@ We still need to cope with some topics:
 -   Metadata management should be improved. Actually it has been copied from old GCE API.
 
 See TBD comments on [CoverageSource
-javadoc](http://svn.osgeo.org/geotools/trunk/spike/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java).
-
-**Javadocs** are available at <ftp://ftp.geo-solutions.it> as anonymous user, under
-/incoming/javadoc/coverage-api-docs.zip
+javadoc](http://docs.geotools.org/latest/javadocs/org/geotools/coverage/io/CoverageSource.html).
 
 ##### UML Diagrams  
 
