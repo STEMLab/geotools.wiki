@@ -10,17 +10,13 @@ Alternatives to consider:
 -   [\#Alternative Use Fire and Forget Worker
     Factory](CRS-Authority-Allowing-Multiple-Users) - Acceptable
 
-Recomendation Use an ObjectPool of FactoryUsingOracleSQL 
---------------------------------------------------------
+## Recommendation Use an ObjectPool of FactoryUsingOracleSQL 
 
 Handle many users by modifying FactoryOnOracleSQL to store an ObjectPool of FactoryUsingOracleSQL
 workers. These workers would be created as needed to handle cache misses, and evicted (along with
 their connection) when their was no longer any work for them to do.
 
-
-Object Diagram
-
-![](attachments/79810/3846.jpg)
+[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-ObjectPool.jpg]]
 
 
 We can make use of the ObjectPool lifecycle methods in order to close the connection when there is
@@ -38,8 +34,7 @@ FactoryUsingOracleSQL maintains its mandate of only supporting one thread at a t
 
 The relationship between buffered and a cache miss needs to be worked out.
 
-Alternative Make FactoryUsingOracleSQL Threadsafe 
--------------------------------------------------
+## Alternative Make FactoryUsingOracleSQL Threadsafe 
 
 We can relax the synchronization check around the public create methods - allowing multiple threads
 access to the single worker factory at a time.
@@ -55,10 +50,7 @@ All other fields significant to FactoryUsingOracleSQL operation would need to be
 accessors and synchronized. Per connection information like prepaired statements could no longer be
 stored.
 
-
-Object Diagram
-
-![](attachments/79810/3845.jpg)
+[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-Threadsafe.jpg]]
 
 
 #### Pros 
@@ -76,17 +68,12 @@ more and more content.
 We would need to provide a stratagy object for the Connection/PrepairedStatement policy in order to
 allow community applications to maintain their current performance.
 
-Alternative Use Fire and Forget Worker Factory 
-----------------------------------------------
+## Alternative Use Fire and Forget Worker Factory 
 
 We could handle multiple threads by using FactoryUsingOracleSQL strictly a wrapper around a
 connection and create them **just** as needed - and throw them away after each use.
 
-
-Object Diagram
-
-![](attachments/79810/3847.jpg)
-
+[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-FireForget.jpg]]
 
 FactoryOnOracle would be responsible for using the DataSource to create a connection, creating a
 FactoryUsingOracleSQL to handle the request, and finally closing the connection.
@@ -101,23 +88,3 @@ advantage.
 
 The relationship between buffered and a cache miss needs to be worked out. Performance suffers as we
 lose the statements cache.
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [FactoryUsingOracleSQL-Threadsafe.jpg](attachments/79810/3845.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif)
-[FactoryUsingOracleSQL-ObjectPool.jpg](attachments/79810/3846.jpg) (image/jpeg)\
- ![](images/icons/bullet_blue.gif)
-[FactoryUsingOracleSQL-FireForget.jpg](attachments/79810/3847.jpg) (image/jpeg)\
-
-
-
-
-
