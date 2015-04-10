@@ -1,57 +1,21 @@
+* Contact: [fJody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3921>
 
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3921>
-Tagline:
-
-who what where when
-
-
-
-
-
-
-
--   [Description](#ResourceId-Description)
-    -   [ResourceId Proposal](#ResourceId-ResourceIdProposal)
-    -   [Code Examples](#ResourceId-CodeExamples)
-    -   [Implementation](#ResourceId-Implementation)
--   [Status](#ResourceId-Status)
--   [Tasks](#ResourceId-Tasks)
--   [Alternatives Considered](#ResourceId-AlternativesConsidered)
-    -   [Specification provided by Filter 2.0 and WFS 2.0 Resource
-        ID](#ResourceId-SpecificationprovidedbyFilter2.0andWFS2.0ResourceID)
-    -   [Original ResourceId Patch (jdeolive)](#ResourceId-OriginalResourceIdPatch(jdeolive))
-    -   [Just use FeatureId (jody)](#ResourceId-JustuseFeatureId(jody))
-    -   [Clean Data / Query Split (groldan)](#ResourceId-CleanData/QuerySplit(groldan))
-
-
-
-
-Children:
-
-
-
-
+* Tagline: who what where when
 
 References:
 
 -   OGC 09-0261r1 OpenGIS Filter 2.0 Encoding Standard
 
-Description 
-===========
+## Description 
 
 As part of the WFS 2.0 specification we are offered a greater ability to interact with revisions for
 of a Feature. This concept is captured as a **ResourceId** as part of this proposal.
 
 \***Current GeoTools FeatureId**\*
 
-![](attachments/227051928/227147997.png)
+[[attachments/resourceid/identifier.png]]
 
 The GeoTools FeatureId comes from an earlier version of these concepts as shown:
 
@@ -65,8 +29,7 @@ The GeoTools FeatureId comes from an earlier version of these concepts as shown:
 Note that **FeatureId** and **ObjectId** do not appear anywhere in the WFS 2.0 and Filter 2.0
 specifications; these concepts have been orphaned and/or renamed.
 
-ResourceId Proposal 
--------------------
+### ResourceId Proposal 
 
 This proposal maintains the clean separation of Data Model / Query Model / MetaData:
 
@@ -89,7 +52,7 @@ Metadata:
 -   You may determine the time range must be determined by hand using "FIRST", "LAST" and comparing
     the dates attached to these records
 
-![](attachments/227051928/227148009.png)
+[[attachments/resourceid/resourceid_proposal.png]]
 
 The following "syntactic sugar" methods are added to **Query** after the existing getVersion and
 setVersion:
@@ -130,8 +93,7 @@ class Query {
 }
 ```
 
-Code Examples 
--------------
+### Code Examples 
 
 Checking if version is suppported:
 
@@ -248,10 +210,9 @@ into ChangeSets:
 
 
 
-Implementation 
---------------
+### Implementation 
 
-![](attachments/227051928/227148011.png)
+[[attachments/resourceid/resourceid_impl.png]]
 
 The following is added to FilterFactory:
 
@@ -275,8 +236,7 @@ interface FilterFactory2 {
 }
 ```
 
-Status 
-======
+## Status 
 
 This proposal is under discussion; with work slated for Oct 24th.
 
@@ -293,8 +253,7 @@ Community support:
 -   groldan +1
 -   mleslie +1 (with patch)
 
-Tasks 
-=====
+## Tasks 
 
 
  
@@ -348,8 +307,7 @@ Nice to have:
 
 2.  Update PropertyDataStore tutorial
 
-Alternatives Considered 
-=======================
+## Alternatives Considered 
 
 The following options have been considered during the course of this proposal.
 
@@ -367,7 +325,8 @@ The Filter 2.0 specification defines the concept of ResourceID:
 -   Formally the WFS 2.0 specification allows you to only "select" one of Filter, ResourceID or BBox
     at a time. This restriction is lifted for the GeoTools implementation of Filter.
 
-![](attachments/227051928/227147996.jpg)\
+[[attachments/resourceid/WFS2Figure9ResouceId.jpg]]
+
  (Figure 9 - ResourceId from OGC 09-026r1 OpenGIS Filter Encoding 2.0 Encoding Standard)
 
 The Filter 2.0 standard in **7.11.1 Object identifiers** outlined a few key concepts in relation to
@@ -389,10 +348,9 @@ expectations:
 -   "TYPENAMES parameter may be omitted because each feature instance can be identified by its
     resource identifier"
 
-Original ResourceId Patch (jdeolive) 
-------------------------------------
+### Original ResourceId Patch (jdeolive) 
 
-![](attachments/227051928/227147999.png)
+[[attachments/resourceid/filter_id.PNG]]
 
 The first option is to make ResourceId a straight extension of FeatureId.
 
@@ -440,10 +398,9 @@ From ResourceIdTypeBinding parse:
 ResourceId resourceId = factory.resourceId(fid, featureVersion, previousRid, version, startTime, endTime);
 ```
 
-Just use FeatureId (jody) 
--------------------------
+### Just use FeatureId (jody) 
 
-![](attachments/227051928/227148000.png)
+[[attachments/resourceid/resourceid.png]]
 
 This option is proposed by Jody as a simplification of the current statue of play.
 
@@ -600,8 +557,7 @@ into ChangeSets:
 
 
 
-Clean Data / Query Split (groldan) 
-----------------------------------
+### Clean Data / Query Split (groldan) 
 
 Gabriel has proposed a clean split between:
 
@@ -682,35 +638,3 @@ Grabbing the history for an area::
 ```java
     // not supported by this proposal
 ```
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [WFS2Figure9ResouceId.jpg](attachments/227051928/227147996.jpg)
-(image/jpeg)\
- ![](images/icons/bullet_blue.gif) [identifier.PNG](attachments/227051928/227147998.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [identifier.PNG](attachments/227051928/227147997.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [filter\_id.PNG](attachments/227051928/227148008.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [resourceid.png](attachments/227051928/227148000.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [filter\_id.PNG](attachments/227051928/227147999.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [resourceid\_proposal.PNG](attachments/227051928/227148010.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [resourceid\_proposal.PNG](attachments/227051928/227148009.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [resourceid\_impl.PNG](attachments/227051928/227148011.png)
-(image/png)\
-
-
-
-
-
