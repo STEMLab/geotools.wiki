@@ -1,31 +1,18 @@
+* Motivation: Need better cohabitation between geophysics and photographic views
 
+* Contact:
 
-Motivation:
+* [Martin Desruisseaux](https://github.com/desruisseaux)
 
-Need better cohabitation between geophysics and photographic views
+## Description 
 
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux)
-
-Tracker:
-
-TBD
-
-
-Description 
------------
-
-Status 
-------
+## Status 
 
 This proposal is currently under construction (it was listed against 2.5.x but has no history).
 
-Tasks 
-=====
+## Tasks 
 
-API Change 
-==========
+# API Change 
 
 BEFORE 
 ------
@@ -48,7 +35,3 @@ class GridCoverage2D {
    GridCoverage2D view(ViewType);
 }
 ```
-
-
-
-

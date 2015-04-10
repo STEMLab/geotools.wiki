@@ -1,22 +1,10 @@
+* Motivation: Use of an EPSG Authority implementation in a Java EE environment
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1219>
 
-Use of an EPSG Authority implementation in a Java EE environment
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1219>
-Tagline:
-
-Publish / Find / Bind for EPSG Authority
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Publish / Find / Bind for EPSG Authority
 
 Description 
 -----------

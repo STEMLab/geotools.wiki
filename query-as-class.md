@@ -1,39 +1,8 @@
+* Motivation: *Why bother*
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3055>
 
-Motivation:
-
-*Why bother*
-
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3055>
-
-Tagline:
-
-Query vs DefaultQuery
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#QueryasClass-Description)
--   [Status](#QueryasClass-Status)
-    -   [Tasks](#QueryasClass-Tasks)
-
-
-
-
-
-
-
+* Tagline: Query vs DefaultQuery
 
 Description 
 ===========

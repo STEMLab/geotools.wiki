@@ -1,17 +1,8 @@
+* Motivation: Have flexible, production ready connection pooling for JDBC data stores
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
-
-Have flexible, production ready connection pooling for JDBC data stores
-
-Contact: [Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-[GEOT-1373](https://osgeo-org.atlassian.net/browse/GEOT-1373)
-
-Tagline:
-
+* Tracker: [GEOT-1373](https://osgeo-org.atlassian.net/browse/GEOT-1373)
 
 Description 
 -----------

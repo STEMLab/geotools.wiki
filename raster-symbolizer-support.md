@@ -1,39 +1,12 @@
+* Motivation: Improve GeoTools support for the SLD Raster Symbolizer.
 
+* Contact: [Simone Giannecchini](https://github.com/simboss), [Alessio Fabiani](https://github.com/afabiani)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-Improve GeoTools support for the SLD Raster Symbolizer.
-
-Contact:
-
-[Simone Giannecchini](https://github.com/simboss), [Alessio
-Fabiani](https://github.com/afabiani)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-
-Tagline:
-
-Refactoring the actual Raster Symbolizer architecture / Implementing the needed functionalities
-
+* Tagline: Refactoring the actual Raster Symbolizer architecture / Implementing the needed functionalities
 
 Implement RasterSymbolizer support for the GeoTools rendering system.
-
-
--   [Discussion](#RasterSymbolizersupport-Discussion)
-    -   [The Current Situation](#RasterSymbolizersupport-TheCurrentSituation)
-    -   [The Proposed Implementation](#RasterSymbolizersupport-TheProposedImplementation)
-    -   [Tests and Code Coverage ](#RasterSymbolizersupport-TestsandCodeCoverage)
-    -   [Usage](#RasterSymbolizersupport-Usage)
-        -   [Symbolizing Sea Bottom Data](#RasterSymbolizersupport-SymbolizingSeaBottomData)
-        -   [Applying SLD to DEM data](#RasterSymbolizersupport-ApplyingSLDtoDEMdata)
-        -   [An example using an input ASCII-Grid file produced by the SWAN
-            processing](#RasterSymbolizersupport-AnexampleusinganinputASCII-GridfileproducedbytheSWANprocessing)
-    -   [Final Remarks](#RasterSymbolizersupport-FinalRemarks)
--   [Status](#RasterSymbolizersupport-Status)
--   [Tasks](#RasterSymbolizersupport-Tasks)
-
 
 Discussion 
 ==========

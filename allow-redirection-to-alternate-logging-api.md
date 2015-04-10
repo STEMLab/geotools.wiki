@@ -1,19 +1,10 @@
+* Motivation: Allow redirection to alternate logging API
 
+* Contact: [Andrea Aime](https://github.com/aaime) [Martin Desruisseaux](https://github.com/desruisseaux)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1545>
 
-Allow redirection to alternate logging API
-
-Contact: [Andrea Aime](https://github.com/aaime) [Martin
-Desruisseaux](https://github.com/desruisseaux)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1545>
-Tagline:
-
-You are debugging GeoTools, in a J2EE application, do you know where your logs are?
-
+* Tagline: You are debugging GeoTools, in a J2EE application, do you know where your logs are?
 
 Description 
 -----------

@@ -1,41 +1,10 @@
+* Motivation: Stepping up from a pure 2d world to partial 3d support, the OGR,PostGIS,MapServer way
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2537>
 
-Stepping up from a pure 2d world to partial 3d support, the OGR,PostGIS,MapServer way
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2537>
-Tagline:
-
-Handling 3d data in a 2d world
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#Partial3Ddatasupport-Description)
--   [Previous discussion](#Partial3Ddatasupport-Previousdiscussion)
--   [Status](#Partial3Ddatasupport-Status)
-    -   [Tasks](#Partial3Ddatasupport-Tasks)
-    -   [API Changes](#Partial3Ddatasupport-APIChanges)
-    -   [Documentation Changes](#Partial3Ddatasupport-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: Handling 3d data in a 2d world
 
 Description 
 ===========

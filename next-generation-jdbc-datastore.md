@@ -1,46 +1,10 @@
+* Motivation: Improve quality and maintainability of jdbc data stores.
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2056>
 
-Improve quality and maintainability of jdbc data stores.
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2056>
-Tagline:
-
-Next generation architecture for JDBC datastores.
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#NextGenerationJDBCDataStore-Description)
--   [Status](#NextGenerationJDBCDataStore-Status)
-    -   [Supported Checklist](#NextGenerationJDBCDataStore-SupportedChecklist)
-        -   [Module Rating](#NextGenerationJDBCDataStore-ModuleRating)
-        -   [Test Coverage](#NextGenerationJDBCDataStore-TestCoverage)
-    -   [Tasks](#NextGenerationJDBCDataStore-Tasks)
-    -   [API Changes](#NextGenerationJDBCDataStore-APIChanges)
-        -   [BEFORE](#NextGenerationJDBCDataStore-BEFORE)
-        -   [AFTER](#NextGenerationJDBCDataStore-AFTER)
-    -   [Documentation Changes](#NextGenerationJDBCDataStore-DocumentationChanges)
-    -   [Module Changes](#NextGenerationJDBCDataStore-ModuleChanges)
-
-
-
-
-
-
-
+* Tagline: Next generation architecture for JDBC datastores.
 
 Description 
 ===========

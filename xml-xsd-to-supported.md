@@ -1,20 +1,8 @@
+* Motivation: Supporting the new xml parser
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
-
-Supporting the new xml parser
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
 Description 
 -----------

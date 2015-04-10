@@ -1,50 +1,10 @@
+* Motivation: MapLayer is doing too much
 
+* Contact: Jody Garnett, Micheal Bedward
 
-Motivation:
+* Tracker: [GEOT-3136](https://osgeo-org.atlassian.net/browse/GEOT-3136), [GEOT-3150](https://osgeo-org.atlassian.net/browse/GEOT-3150), [GEOT-3565](https://osgeo-org.atlassian.net/browse/GEOT-3565)
 
-MapLayer is doing too much
-
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-[GEOT-3136](https://osgeo-org.atlassian.net/browse/GEOT-3136)
-[GEOT-3150](https://osgeo-org.atlassian.net/browse/GEOT-3150)
-[GEOT-3565](https://osgeo-org.atlassian.net/browse/GEOT-3565)
-
-Tagline:
-
-the map is back
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Summary](#MapContextRefactor-Summary)
--   [Status](#MapContextRefactor-Status)
-    -   [Tasks](#MapContextRefactor-Tasks)
-    -   [Documentation Changes](#MapContextRefactor-DocumentationChanges)
--   [History and Motivation](#MapContextRefactor-HistoryandMotivation)
--   [Proposal](#MapContextRefactor-Proposal)
-    -   [MapLayer to Layer](#MapContextRefactor-MapLayertoLayer)
-        -   [Planning for DirectLayer](#MapContextRefactor-PlanningforDirectLayer)
-    -   [DefaultMapContext to MapContent](#MapContextRefactor-DefaultMapContexttoMapContent)
-    -   [Discussion and Ideas](#MapContextRefactor-DiscussionandIdeas)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: the map is back
 
 Summary 
 =======
@@ -330,13 +290,8 @@ Use of dispose()
 -   It should remove references to featureSource, grid coverage reader etc .. but not close them
 -   will use finalize to scream out a warning should dispose() not be called
 
-
-
-
 Attachments: 
 ------------
-
-
 
 ![](images/icons/bullet_blue.gif) [map.PNG](attachments/154468593/157024272.png) (image/png)\
  ![](images/icons/bullet_blue.gif) [mapcontext.png](attachments/154468593/154697733.png)
@@ -348,8 +303,3 @@ Attachments:
 (image/png)\
  ![](images/icons/bullet_blue.gif) [map\_layer.PNG](attachments/154468593/155058178.png)
 (image/png)\
-
-
-
-
-

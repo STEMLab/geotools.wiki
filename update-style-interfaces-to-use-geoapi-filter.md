@@ -1,37 +1,17 @@
+* Motivation: Avoid deprecated messages using Style interfaces
 
+* Contact: Jesse Eichar
 
-Motivation:
+* Tagline: Keeping stylish
 
-Avoid deprecated messages using Style interfaces
-
-Contact:
-
-Jesse Eichar
-
-Tracker:
-
- 
-
-Tagline:
-
-Keeping stylish
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-Description 
------------
+## Description 
 
 Avoid deprecated messages
 
 -   "Style" interfaces still use org.geotools.filter.Filter ..
 -   There is an existing bug report about removing all use of geotools Filter
 
-#### Status 
-
-
-
-
+## Status 
 
 This proposal is in response to an email from Jessie. We would like the uDig code to be deprecation
 free (it serves as a very valuable test of GeoTools API stability if and only if it is possible to
@@ -44,19 +24,9 @@ do everything without using deprecated code).
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 
+## API Changes 
 
-
-
-
-
-
-
-
-
-API Changes 
------------
-
-#### BEFORE 
+### BEFORE 
 
 This change effects imports; also a good chance to remove old FactoryFinder code where it is used to
 create literals etc...
@@ -75,7 +45,7 @@ interface AnchorPoint {
 }
 ```
 
-#### AFTER 
+### AFTER 
 
 
 
@@ -118,12 +88,9 @@ interface AnchorPoint {
 }
 ```
 
-#### Effected Documentation 
+## Effected Documentation 
 
 The follow documentation pages were revised:
 
--   [FilterVisitor Examples](http://docs.codehaus.org/display/GEOTDOC/FilterVisitor+Examples)
-
-
-
+-   [FilterVisitor Examples](http://docs.geotools.org/latest/userguide/library/main/collection.html)
 

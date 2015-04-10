@@ -1,21 +1,8 @@
+* Motivation: Get nightly site and javadoc builds
 
+* Contact: [Martin Desruisseaux](https://github.com/desruisseaux), [Cédric Briançon](https://github.com/cedricbr)
 
-Motivation:
-
-Get nightly site and javadoc builds
-
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
-Briançon](https://github.com/cedricbr)
-
-Tracker:
-
-[GEOT-995](https://osgeo-org.atlassian.net/browse/GEOT-995)
-
-Attachment:
-
-none
+* Tracker: [GEOT-995](https://osgeo-org.atlassian.net/browse/GEOT-995)
 
 
 Proposal Complete. 

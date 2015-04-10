@@ -1,45 +1,10 @@
+* Motivation: Styling and Query need a hint to understand xpath namespaces
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3374>
 
-Styling and Query need a hint to understand xpath namespaces
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3374>
-
-Tagline:
-
-xpath across deep waters
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#XPathNamespaceSupport-Description)
--   [Status](#XPathNamespaceSupport-Status)
-    -   [Tasks](#XPathNamespaceSupport-Tasks)
-    -   [API Changes](#XPathNamespaceSupport-APIChanges)
-        -   [FilterFactory2](#XPathNamespaceSupport-FilterFactory2)
-        -   [Query](#XPathNamespaceSupport-Query)
-        -   [PropertyName](#XPathNamespaceSupport-PropertyName)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: xpath across deep waters
 
 Description 
 ===========

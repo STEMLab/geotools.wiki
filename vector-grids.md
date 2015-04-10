@@ -1,41 +1,10 @@
+* Motivation: *Provide for easy creation of vector grids*
 
+* Contact: [Michael Bedward](https://github.com/mbedward)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3523>
 
-*Provide for easy creation of vector grids*
-
-Contact:
-
-mbedward
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3523>
-
-Tagline:
-
-Promote gt-grid module to supported
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#Vectorgrids-Description)
--   [Status](#Vectorgrids-Status)
-    -   [Tasks](#Vectorgrids-Tasks)
-    -   [API Changes](#Vectorgrids-APIChanges)
-        -   [BEFORE](#Vectorgrids-BEFORE)
-        -   [AFTER](#Vectorgrids-AFTER)
-    -   [Documentation Changes](#Vectorgrids-DocumentationChanges)
-
-
-
-
-
+* Tagline: Promote gt-grid module to supported
 
 Description 
 ===========

@@ -1,44 +1,10 @@
+* Motivation: The refractions svn server has been under attack
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-The refractions svn server has been under attack
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-
-Tagline:
-
-is the server up?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#MovetoanotherServer-Description)
-    -   [Volunteers Needed!](#MovetoanotherServer-VolunteersNeeded!)
--   [Status](#MovetoanotherServer-Status)
-    -   [Tasks](#MovetoanotherServer-Tasks)
-    -   [API Changes](#MovetoanotherServer-APIChanges)
-        -   [BEFORE](#MovetoanotherServer-BEFORE)
-        -   [AFTER](#MovetoanotherServer-AFTER)
-    -   [Documentation Changes](#MovetoanotherServer-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: is the server up?
 
 Description 
 ===========

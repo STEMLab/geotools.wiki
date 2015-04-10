@@ -1,101 +1,28 @@
+* Motivation: Support GetGMLObject operation of WFS 1.1
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-Support GetGMLObject operation of WFS 1.1
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-#### Status 
-
-
-
-
+## Status 
 
 This proposal is closed and has been implemented.
 
-Voting has not started yet:
-
-
- 
-
 Vote
 
-Alternative 1
+* [Andrea Aime](https://github.com/aaime)
 
-Alternative 2
+*  [Ian Turton](https://github.com/ianturton)
 
-[Andrea Aime](https://github.com/aaime)
+* [Justin Deoliveira](https://github.com/jdeolive) +1 (Alternative 1)
 
+* [Jody Garnett](https://github.com/jodygarnett) +1 (Alternative 1)
  
+* [Martin Desruisseaux](https://github.com/desruisseaux)
 
- 
+* [Simone Giannecchini](https://github.com/simboss)
 
- 
-
-[Ian Turton](https://github.com/ianturton)
-
- 
-
- 
-
- 
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-+1
-
-:white_check_mark:
-
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-+1
-
-:white_check_mark:
-
- 
-
-[Martin Desruisseaux](https://github.com/desruisseaux)
-
- 
-
- 
-
- 
-
-[Simone Giannecchini](https://github.com/simboss)
-
- 
-
- 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-Description 
------------
+## Description 
 
 WFS 1.1 comes with the addition of a new operation called **GetGmlObject**. This is relatively
 simple in nature. Given the identifier of a "GML object" (be it a Feature or a Geometry) return that
@@ -150,8 +77,7 @@ explained in greater detail in the following sections. The first alternative req
 api extension which will provide additional datastore api for querying specifically for an object.
 The second alternative requires is implemented entirely with existing api and hints.
 
-Proposal 
---------
+## Proposal 
 
 ### Alternative 1: Extending the DataStore API 
 
@@ -344,8 +270,7 @@ to this is to use "user data" for the data store to report back the type of the 
   }
 ```
 
-API Changes 
------------
+## API Changes 
 
 ### Alternative 1 
 
@@ -354,7 +279,4 @@ Addition of the `GmlObjectAware` interface above.
 ### Alternative 2 
 
 Addition of the `GML_OBJECT_ID` hint.
-
-
-
 

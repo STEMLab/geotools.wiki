@@ -1,47 +1,10 @@
+* Motivation: *The current api is a mess*
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1922> for GeoTools 2.5.x tasks
 
-*The current api is a mess*
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1922> for GeoTools 2.5.x tasks
-
-Tagline:
-
-Cleaning up data store / feature access api
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Description)
-    -   [The Problem](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-TheProblem)
-        -   [API Confusion](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-APIConfusion)
-        -   [Duplication](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Duplication)
-        -   [Implementation
-            Complexity](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-ImplementationComplexity)
-    -   [The Solution](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-TheSolution)
-        -   [Status](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Status)
--   [Tasks](#FocusFeatureSourcearoundFeatureReaderandFeatureWriter-Tasks)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Cleaning up data store / feature access api
 
 Description 
 -----------

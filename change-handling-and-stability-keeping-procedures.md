@@ -1,22 +1,10 @@
+* Motivation: make trunk hacking more controlled
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1078>
 
-make trunk hacking more controlled
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1078>
-Tagline:
-
-Keep trunk stabled like an elephant
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Keep trunk stabled like an elephant
 
 Description 
 -----------

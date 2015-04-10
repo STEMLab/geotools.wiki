@@ -1,40 +1,10 @@
+* Motivation: User confusion about what unsupported means
 
+* Contact: mbedward
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-User confusion about what unsupported means
-
-Contact:
-
-mbedward
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-split up unsupported
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#Splitupunsupportedmodules-Description)
--   [Status](#Splitupunsupportedmodules-Status)
-    -   [Tasks](#Splitupunsupportedmodules-Tasks)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: split up unsupported
 
 Description 
 ===========

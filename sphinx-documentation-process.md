@@ -1,47 +1,10 @@
+* Motivation: *Finalize sphinx documentation practice*
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3114>
 
-*Finalize sphinx documentation practice*
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3114>
-
-Tagline:
-
-Sphinx documentation process
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#SphinxDocumentationProcess-Description)
-    -   [Doc Organization](#SphinxDocumentationProcess-DocOrganization)
-    -   [Doc Generation](#SphinxDocumentationProcess-DocGeneration)
-    -   [Doc Assembly](#SphinxDocumentationProcess-DocAssembly)
-    -   [Doc Continuous Build](#SphinxDocumentationProcess-DocContinuousBuild)
--   [Status](#SphinxDocumentationProcess-Status)
-    -   [Tasks](#SphinxDocumentationProcess-Tasks)
-    -   [API Changes](#SphinxDocumentationProcess-APIChanges)
-    -   [Documentation Changes](#SphinxDocumentationProcess-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Sphinx documentation process
 
 Description 
 ===========

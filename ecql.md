@@ -1,37 +1,10 @@
+* Motivation: CQL is limitied to its specification; we need a text format for filter and expression
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett) [Mauricio Pazos](https://github.com/mauricio.pazos)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1666>
 
-CQL is limitied to its specification; we need a text format for filter and expression
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett) [Mauricio
-Pazos](https://github.com/mauricio.pazos)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1666>
-
-Tagline:
-
-We need a text format for filter and expression
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-**Contents:**
-
-
--   [Description](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Description)
--   [Status](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Status)
--   [Tasks](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Tasks)
--   [Debate](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Debate)
--   [API Changes](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-APIChanges)
-    -   [Facade Class](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-FacadeClass)
--   [Documentation Changes](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-DocumentationChanges)
--   [Resources](#ExtentionofCQLtomatchabilitiesofFilter(ECQL)-Resources)
-
+* Tagline: We need a text format for filter and expression
 
 Description 
 -----------

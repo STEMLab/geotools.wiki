@@ -1,21 +1,10 @@
+* Motivation: *Insert features using existing FIDs*
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3120>
 
-*Insert features using existing FIDs*
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3120>
-
-Tagline:
-
-Insert using existing FIDs
-
+* Tagline: Insert using existing FIDs
 
 Description 
 ===========

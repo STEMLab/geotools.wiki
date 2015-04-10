@@ -1,22 +1,10 @@
+* Motivation: GeoTools codebas has some strange dependencies (main depends on coverage??) as well as some old unused code floating aroundl
 
+* Contact: [Simone Giannecchini](https://github.com/simboss)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1148>
 
-GeoTools codebas has some strange dependencies (main depends on coverage??) as well as some old
-unused code floating aroundl
-
-Contact:
-
-[Simone Giannecchini](https://github.com/simboss)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1148>
-
-Tagline:
-
-a good main is hard to find
-
+* Tagline: a good main is hard to find
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 

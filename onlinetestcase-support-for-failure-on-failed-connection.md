@@ -1,44 +1,10 @@
+* Motivation: *Some people like their unit tests to fail on failure*
 
+* Contact: [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2320>
 
-*Some people like their unit tests to fail on failure*
-
-Contact:
-
-[Ben Caradoc-Davies](https://github.com/bencaradocdavies)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2320>
-
-Tagline:
-
-OnlineTestCase support for failure on failed connection
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#OnlineTestCasesupportforfailureonfailedconnection-Description)
--   [Discussion](#OnlineTestCasesupportforfailureonfailedconnection-Discussion)
--   [Status](#OnlineTestCasesupportforfailureonfailedconnection-Status)
-    -   [Tasks](#OnlineTestCasesupportforfailureonfailedconnection-Tasks)
-    -   [Implementation
-        Changes](#OnlineTestCasesupportforfailureonfailedconnection-ImplementationChanges)
-    -   [Documentation
-        Changes](#OnlineTestCasesupportforfailureonfailedconnection-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: OnlineTestCase support for failure on failed connection
 
 Description 
 ===========

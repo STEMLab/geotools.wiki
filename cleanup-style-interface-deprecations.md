@@ -1,46 +1,10 @@
+* Motivation: A previous withdrawn proposal introduced geoapi symbology encoding 1.1 interfaces to geotools.
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tagline: Clean up deprecations in style interfaces
 
-A previous withdrawn proposal introduced geoapi symbology encoding 1.1 interfaces to geotools.
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tagline:
-
-Clean up deprecations in style interfaces
-
-Jira:
-
-[GEOT-2468](https://osgeo-org.atlassian.net/browse/GEOT-2468) used to report progress
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#CleanupStyleInterfaceDeprecations-Description)
--   [Status](#CleanupStyleInterfaceDeprecations-Status)
-    -   [Tasks](#CleanupStyleInterfaceDeprecations-Tasks)
-    -   [API Changes](#CleanupStyleInterfaceDeprecations-APIChanges)
-        -   [Current GeoTools 2.5
-            Interface](#CleanupStyleInterfaceDeprecations-CurrentGeoTools2.5Interface)
-        -   [AFTER GeoTools 2.5 Change](#CleanupStyleInterfaceDeprecations-AFTERGeoTools2.5Change)
-        -   [AFTER: Final GeoAPI 2.6
-            interface](#CleanupStyleInterfaceDeprecations-AFTER:FinalGeoAPI2.6interface)
-    -   [Documentation Changes](#CleanupStyleInterfaceDeprecations-DocumentationChanges)
-
-
-
-
-
-
-
+* Jira: [GEOT-2468](https://osgeo-org.atlassian.net/browse/GEOT-2468) used to report progress
 
 Description 
 ===========

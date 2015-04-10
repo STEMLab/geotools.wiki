@@ -1,6 +1,4 @@
-
-
-Motivation:
+* Motivation:
 
 Add a close method to DataStore API
 

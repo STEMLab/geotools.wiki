@@ -1,32 +1,10 @@
+* Motivation: There is a need for an extensible API to query the datastore about what it can do (and adding a delete method in the process)
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-There is a need for an extensible API to query the datastore about what it can do (and adding a
-delete method in the process)
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-
-Tagline:
-
-Datastore capabilities
-
-
-
--   [Description](#DatastoreCapabilitiesAPI-Description)
--   [Status](#DatastoreCapabilitiesAPI-Status)
-    -   [Tasks](#DatastoreCapabilitiesAPI-Tasks)
-    -   [API Changes](#DatastoreCapabilitiesAPI-APIChanges)
-        -   [BEFORE](#DatastoreCapabilitiesAPI-BEFORE)
-        -   [AFTER](#DatastoreCapabilitiesAPI-AFTER)
-    -   [Documentation Changes](#DatastoreCapabilitiesAPI-DocumentationChanges)
-
+* Tagline: Datastore capabilities
 
 Description 
 ===========

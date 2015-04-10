@@ -1,22 +1,10 @@
+* Motivation: Be consistent about parsing.
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1200>
 
-Be consistent about parsing.
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1200>
-Tagline:
-
-lexify this (bad object pun)
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: lexify this (bad object pun)
 
 Description 
 -----------

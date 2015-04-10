@@ -1,47 +1,10 @@
+* Motivation: *Temporal filter support based on FES 2.0 spec*
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2367>
 
-*Temporal filter support based on FES 2.0 spec*
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2367>
-Tagline:
-
-Temporal filter support based on FES 2.0 spec
-
-
-
-
-
-
-
--   [Description](#TemporalFilters-Description)
--   [Status](#TemporalFilters-Status)
--   [Tasks](#TemporalFilters-Tasks)
-    -   [Roll gt-temporal into gt-main](#TemporalFilters-Rollgt-temporalintogt-main)
-    -   [Add temporal filter interfaces to
-        gt-opengis](#TemporalFilters-Addtemporalfilterinterfacestogt-opengis)
-    -   [Implement filter interfaces in
-        gt-main](#TemporalFilters-Implementfilterinterfacesingt-main)
-    -   [Update FilterVisitor implementations](#TemporalFilters-UpdateFilterVisitorimplementations)
--   [API Changes](#TemporalFilters-APIChanges)
-    -   [FilterVisitor](#TemporalFilters-FilterVisitor)
-    -   [Documentation Changes](#TemporalFilters-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Temporal filter support based on FES 2.0 spec
 
 Description 
 ===========

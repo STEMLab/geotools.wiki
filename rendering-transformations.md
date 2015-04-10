@@ -1,23 +1,10 @@
+* Motivation: Transform the entire dataset before rendering it to achieve both fun and profit
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3392>
 
-Transform the entire dataset before rendering it to achieve both fun and profit
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3392>
-
-Tagline:
-
-Because transforming datasets is more powerful than transforming just geometries
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Because transforming datasets is more powerful than transforming just geometries
 
 Description 
 ===========

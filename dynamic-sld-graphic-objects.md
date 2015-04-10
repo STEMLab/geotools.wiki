@@ -1,37 +1,10 @@
+* Motivation: SLD 1.0 and SE 1.1 do not address a range of common symbolization needs. We need ways to extend the SLD Mark and ExternalGraphic capabilities in a pluggable way
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1819>
 
-SLD 1.0 and SE 1.1 do not address a range of common symbolization needs. We need ways to extend the
-SLD Mark and ExternalGraphic capabilities in a pluggable way
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1819>
-
-Tagline:
-
-Programmatically extending SLD Graphic capabilities
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
--   [Description](#DynamicSLDGraphicobjects-Description)
-    -   [Symbol naming](#DynamicSLDGraphicobjects-Symbolnaming)
-    -   [An SLD example](#DynamicSLDGraphicobjects-AnSLDexample)
-    -   [Proposal MarkFactory interfaces](#DynamicSLDGraphicobjects-ProposalMarkFactoryinterfaces)
-        -   [API](#DynamicSLDGraphicobjects-API)
-    -   [Original Suggestion](#DynamicSLDGraphicobjects-OriginalSuggestion)
--   [Set of factories being developed](#DynamicSLDGraphicobjects-Setoffactoriesbeingdeveloped)
--   [Status](#DynamicSLDGraphicobjects-Status)
--   [Tasks](#DynamicSLDGraphicobjects-Tasks)
--   [Documentation Changes](#DynamicSLDGraphicobjects-DocumentationChanges)
-
+* Tagline: Programmatically extending SLD Graphic capabilities
 
 Description 
 ===========

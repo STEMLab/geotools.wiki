@@ -1,20 +1,10 @@
+* Motivation:  
 
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
- 
-
-Contact:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-Use commons logging across the board
-
+* Tagline: Use commons logging across the board
 
 This page represents a counter proposal to [Allow redirection to alternate logging
 API](Allow-redirection-to-alternate-logging-API).
@@ -29,10 +19,6 @@ commons-logging API; which allows\
 
 #### Status 
 
-
-
-
-
 This proposal is under construction.
 
 Voting has not started yet:
@@ -43,16 +29,6 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
-
-
-
-
-
-
-
-
-
-
 
 ## Tasks 
 

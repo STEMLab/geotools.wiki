@@ -1,46 +1,9 @@
+* Motivation: OSGeo graduation
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett) Adrian
+Custer
 
-Motivation:
-
-OSGeo graduation
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett) [Adrian
-Custer](https://github.com/acuster)
-
-Tagline:
-
-The last step for OSGeo graduation
-
-
-
--   [Description](#GraduatefromOSGeo-Description)
-    -   [2008](#GraduatefromOSGeo-2008)
-    -   [2007](#GraduatefromOSGeo-2007)
-    -   [2006](#GraduatefromOSGeo-2006)
--   [Status](#GraduatefromOSGeo-Status)
--   [Tasks](#GraduatefromOSGeo-Tasks)
-    -   [Get a Contributors Agreement and Sign
-        it](#GraduatefromOSGeo-GetaContributorsAgreementandSignit)
-    -   [Update Headers](#GraduatefromOSGeo-UpdateHeaders)
-    -   [Out of Scope - Update License](#GraduatefromOSGeo-OutofScope-UpdateLicense)
--   [API Changes](#GraduatefromOSGeo-APIChanges)
-    -   [Updating a Normal Header](#GraduatefromOSGeo-UpdatingaNormalHeader)
-        -   [BEFORE](#GraduatefromOSGeo-BEFORE)
-        -   [AFTER](#GraduatefromOSGeo-AFTER)
-    -   [Updating an Empty Header](#GraduatefromOSGeo-UpdatinganEmptyHeader)
-        -   [BEFORE](#GraduatefromOSGeo-BEFORE.1)
-        -   [AFTER](#GraduatefromOSGeo-AFTER.1)
-    -   [Updating Something Odd](#GraduatefromOSGeo-UpdatingSomethingOdd)
-        -   [BEFORE](#GraduatefromOSGeo-BEFORE.2)
-        -   [AFTER](#GraduatefromOSGeo-AFTER.2)
--   [Documentation Changes](#GraduatefromOSGeo-DocumentationChanges)
-
-
-
-
-
+* Tagline: The last step for OSGeo graduation
 
 Resources:
 
@@ -51,8 +14,6 @@ Resources:
 -   <http://docs.codehaus.org/display/GEOTOOLS/2007/10/22/IRC+Logs+October+22nd>
 -   <http://docs.codehaus.org/display/GEOTOOLS/2007/10/15/IRC+Logs+Breakout+on+Iccubation>
 
-
-
 Content:
 
 -   [Committer Contact Letter Draft](Committer-Contact-Letter-Draft)
@@ -61,10 +22,6 @@ Content:
 -   [GeoTools Provenance Review](GeoTools-Provenance-Review)
 -   [Proposal to assign our copyright to
     OSGeo](Proposal-to-assign-our-copyright-to-OSGeo)
-
-
-
-
 
 Description 
 ===========

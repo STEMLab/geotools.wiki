@@ -1,22 +1,10 @@
+* Motivation: Allow result objects customization and general query behaviour settings
 
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1291>
 
-Allow result objects customization and general query behaviour settings
-
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1291>
-Tagline:
-
-Query,Hint,Generalization,Fetch
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+( Tagline: Query,Hint,Generalization,Fetch
 
 Motivation 
 ----------

@@ -1,38 +1,10 @@
+* Motivation: Case insensitive search need to be improved to take advantage of store implementations
 
+* Contact: [Mauricio Pazos](https://github.com/mauricio.pazos)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2359>
 
-Case insensitive search need to be improved to take advantage of store implementations
-
-Contact:
-
-[Mauricio Pazos](https://github.com/mauricio.pazos)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2359>
-Tagline:
-
-improving the search conditions
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#NewILIKEstatement-Description)
--   [Status](#NewILIKEstatement-Status)
-    -   [Tasks](#NewILIKEstatement-Tasks)
-
-
-
-
-
-
-
+* Tagline: improving the search conditions
 
 Description 
 ===========

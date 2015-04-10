@@ -1,22 +1,10 @@
+* Motivation: Make use of FilterCapabilitiesImpl
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1637>
 
-Make use of FilterCapabilitiesImpl
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1637>
-Tagline:
-
-what filters are available?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: what filters are available?
 
 Motivation 
 ----------

@@ -1,43 +1,10 @@
+* Motivation: Ben noticed that our use of Name was inconsistent, we need to fix that up.
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-Ben noticed that our use of Name was inconsistent, we need to fix that up.
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-a rose by any other name? type or instance
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#FeatureCollectionDescriptorforFeatureMembers-Description)
--   [Status](#FeatureCollectionDescriptorforFeatureMembers-Status)
-    -   [Tasks](#FeatureCollectionDescriptorforFeatureMembers-Tasks)
-    -   [API Changes](#FeatureCollectionDescriptorforFeatureMembers-APIChanges)
-        -   [Data Access](#FeatureCollectionDescriptorforFeatureMembers-DataAccess)
-        -   [FeatureSource](#FeatureCollectionDescriptorforFeatureMembers-FeatureSource)
-        -   [FeatureCollection](#FeatureCollectionDescriptorforFeatureMembers-FeatureCollection)
-    -   [Documentation Changes](#FeatureCollectionDescriptorforFeatureMembers-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: a rose by any other name? type or instance
 
 Description 
 ===========

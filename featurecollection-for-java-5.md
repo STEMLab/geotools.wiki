@@ -1,6 +1,4 @@
-
-
-Motivation: To come up with a better api for FeatureCollection
+* Motivation: To come up with a better api for FeatureCollection
 
 Contact: [Justin Deoliveira](https://github.com/jdeolive)
 

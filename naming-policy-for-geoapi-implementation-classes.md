@@ -1,21 +1,6 @@
+* Motivation: Make GeoAPI implementation class names consistent
 
-
-Motivation:
-
-Make GeoAPI implementation class names consistent
-
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux)
-
-Tracker:
-
- 
-
-Tagline:
-
- 
-
+* Contact: [Martin Desruisseaux](https://github.com/desruisseaux)
 
 Implementation of GeoAPI classes have different naming pattern in different modules. In the
 referencing module, they are prefixed with `Default` or `Abstract`. In the metadata module, they are

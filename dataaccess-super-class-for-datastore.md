@@ -1,23 +1,10 @@
+* Motivation: DataStore allows access to SimpleFeature, we need to access Feature as well
 
+* Contact: [Gabriel Roldán](https://github.com/groldan), [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1701>
 
-DataStore allows access to SimpleFeature, we need to access Feature as well
-
-Contact:
-
-[Gabriel Roldán](https://github.com/groldan), [Jody
-Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1701>
-Tagline:
-
-:green_heart: introduce `org.opengis.geoapi.Feature`
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Introduce `org.opengis.geoapi.Feature`
 
 Description 
 -----------

@@ -1,22 +1,10 @@
+* Motivation: Map metadata from ISO-19139 to existing classes
 
-
-Motivation:
-
-Map metadata from ISO-19139 to existing classes
-
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
+* Contact: [Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
 Briançon](https://github.com/cedricbr)
 
-Tracker:
 
-TBD
-
-Attachment:
-
-[jaxb-metadata.xml](attachments/65732610/75038727.xml) (example of marshalled XML)
-
+* Attachment: [jaxb-metadata.xml](attachments/jaxb-annotations/jaxb-metadata.xml) (text/xml)
 
 Description 
 -----------
@@ -227,18 +215,3 @@ public class CitationImpl extends MetadataEntity implements Citation {
 ...
 }
 ```
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [jaxb-metadata.xml](attachments/65732610/75038727.xml) (text/xml)\
-
-
-
-
-

@@ -1,34 +1,8 @@
+* Motivation: *Upgrading styles for more functionalities*
 
+* Contact: Johann Sorel
 
-Motivation:
-
-*Upgrading styles for more functionalities*
-
-Contact:
-
-[Johann Sorel](https://github.com/eclesia)
-
-Tagline:
-
-Style Upgrade
-
-
-
--   [Description](#UpgradingstyleswithGeoAPIInterfaces-Description)
--   [API](#UpgradingstyleswithGeoAPIInterfaces-API)
-    -   [Style Creation](#UpgradingstyleswithGeoAPIInterfaces-StyleCreation)
-    -   [Integration with existing
-        Interfaces](#UpgradingstyleswithGeoAPIInterfaces-IntegrationwithexistingInterfaces)
-    -   [Direct Collection Use](#UpgradingstyleswithGeoAPIInterfaces-DirectCollectionUse)
-    -   [Listeners for Mutable
-        Classes](#UpgradingstyleswithGeoAPIInterfaces-ListenersforMutableClasses)
-    -   [New Methods for
-        FeatureTypeStyle](#UpgradingstyleswithGeoAPIInterfaces-NewMethodsforFeatureTypeStyle)
-    -   [New Methods for Symbolizer](#UpgradingstyleswithGeoAPIInterfaces-NewMethodsforSymbolizer)
-    -   [API Change for ColorMap](#UpgradingstyleswithGeoAPIInterfaces-APIChangeforColorMap)
--   [Status](#UpgradingstyleswithGeoAPIInterfaces-Status)
--   [Tasks](#UpgradingstyleswithGeoAPIInterfaces-Tasks)
-
+* Tagline: Style Upgrade
 
 Description 
 ===========

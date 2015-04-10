@@ -1,36 +1,8 @@
+* Motivation: The change process is working; and has removed the need for weekly meetings
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
-
-The change process is working; and has removed the need for weekly meetings
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tagline:
-
-what time was the meeting again?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#RetireIRCMeetings-Description)
--   [Status](#RetireIRCMeetings-Status)
-    -   [Tasks](#RetireIRCMeetings-Tasks)
-    -   [Documentation Changes](#RetireIRCMeetings-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: what time was the meeting again?
 
 Description 
 ===========

@@ -1,28 +1,8 @@
+* Motivation: Complete the schema management API with a remove schema call
 
+* Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
-Motivation:
-
-Complete the schema management API with a remove schema call
-
-Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
-
-Tracker:
-
-
-Error rendering macro 'jira' : Unable to locate JIRA server for this macro. It may be due to
-Application Link configuration.
-
-
-Tagline:
-
-We add, we update... we don't remove?
-
-
-
--   [Description](#Addabilitytoremovefeaturetypes-Description)
--   [Status](#Addabilitytoremovefeaturetypes-Status)
-    -   [Tasks](#Addabilitytoremovefeaturetypes-Tasks)
-
+* Tagline: We add, we update... we don't remove?
 
 Description 
 ===========

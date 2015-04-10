@@ -1,32 +1,10 @@
+* Motivation: Allow efficient paged access to features
 
+* Contact: [Gabriel Roldán](https://github.com/groldan)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1794>
 
-Allow efficient paged access to features
-
-Contact:
-
-[Gabriel Roldán](https://github.com/groldan)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1794>
-
-Tagline:
-
-Access a million of features... one page at a time and efficiently too...
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
--   [Motivation](#FeaturepagingandQuerycapabilities-Motivation)
--   [Requirements](#FeaturepagingandQuerycapabilities-Requirements)
--   [API Changes](#FeaturepagingandQuerycapabilities-APIChanges)
-    -   [Status](#FeaturepagingandQuerycapabilities-Status)
--   [Tasks](#FeaturepagingandQuerycapabilities-Tasks)
--   [Documentation Changes](#FeaturepagingandQuerycapabilities-DocumentationChanges)
-
+* Tagline: Access a million of features... one page at a time and efficiently too...
 
 Motivation 
 ----------

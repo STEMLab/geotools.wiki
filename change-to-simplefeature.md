@@ -1,25 +1,10 @@
+* Motivation: We are tired of working with flat features.
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett), [Justin Deoliveira](https://github.com/jdeolive), [Gabriel Roldán](https://github.com/groldan)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1191>
 
-We are tired of working with flat features.
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett), [Justin
-Deoliveira](https://github.com/jdeolive), [Gabriel
-Roldán](https://github.com/groldan)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1191>
-
-Tagline:
-
-Expected refactoring, performed during the FOSS4G code sprint
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Expected refactoring, performed during the FOSS4G code sprint
 
 Description 
 -----------

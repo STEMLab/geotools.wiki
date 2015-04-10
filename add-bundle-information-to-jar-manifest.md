@@ -1,40 +1,10 @@
+* Motivation: Geotools shall be usable in OSGi environments, particularly in Eclipse applications like uDig\
 
+* Contact: Harald Wellmann
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2105>
 
-Geotools shall be usable in OSGi environments, particularly in Eclipse applications like uDig\
-
-Contact: Harald Wellmann
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2105>
-
-Tagline:
-
-OSGi deployment is hampered by many jars
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#Addbundleinformationtojarmanifest-Description)
--   [Status](#Addbundleinformationtojarmanifest-Status)
-    -   [Tasks](#Addbundleinformationtojarmanifest-Tasks)
-    -   [POM  Changes](#Addbundleinformationtojarmanifest-POMChanges)
-    -   [API Changes](#Addbundleinformationtojarmanifest-APIChanges)
-    -   [Documentation Changes](#Addbundleinformationtojarmanifest-DocumentationChanges)
-
-
-
-
-
-
-
+* Tagline: OSGi deployment is hampered by many jars
 
 Description 
 ===========

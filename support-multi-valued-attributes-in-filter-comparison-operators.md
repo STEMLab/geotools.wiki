@@ -1,54 +1,10 @@
+* Motivation: X-path expressions can return multiple values. Comparison operators on values (`=`, `<`, `>`, etc) and geometries (overlaps, intersects, etc...) in the filters currently do not handle multiple values as input.
 
+* Contact: [Niels Charlier](https://github.com/username)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3576>
 
-X-path expressions can return multiple values. Comparison operators on values (=, \<, \>, etc) and
-geometries (overlaps, intersects, etc...) in the filters currently do not handle multiple values as
-input.\
-
-Contact:
-
-[Niels Charlier](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3576>
-
-Tagline:
-
-filter x-path
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#SupportMulti-ValuedAttributesinFilterComparisonOperators-Description)
-    -   [Plan](#SupportMulti-ValuedAttributesinFilterComparisonOperators-Plan)
-        -   [MatchAction](#SupportMulti-ValuedAttributesinFilterComparisonOperators-MatchAction)
-        -   [Update Filter with getMatchAction()
-            methods](#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterwithgetMatchAction()methods)
-        -   [Update
-            FilterFactory](#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterFactory)
-        -   [Update Filter
-            implementations](#SupportMulti-ValuedAttributesinFilterComparisonOperators-UpdateFilterimplementations)
--   [Status](#SupportMulti-ValuedAttributesinFilterComparisonOperators-Status)
-    -   [Tasks](#SupportMulti-ValuedAttributesinFilterComparisonOperators-Tasks)
-    -   [API Changes](#SupportMulti-ValuedAttributesinFilterComparisonOperators-APIChanges)
-        -   [FilterFactory](#SupportMulti-ValuedAttributesinFilterComparisonOperators-FilterFactory)
-        -   [Filters](#SupportMulti-ValuedAttributesinFilterComparisonOperators-Filters)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: filter x-path
 
 Description 
 ===========

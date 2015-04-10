@@ -1,31 +1,10 @@
+* Motivation: JSR-108 has been replaced
 
+* Contact: [Martin Desruisseaux](https://github.com/desruisseaux)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1266>
 
-JSR-108 has been replaced
-
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1266>
-
-Tagline:
-
-JSR-275 is ready
-
-
-
--   [Description](#SwitchfromJSR-108toJSR-275forUnits-Description)
-    -   [Status](#SwitchfromJSR-108toJSR-275forUnits-Status)
--   [Tasks](#SwitchfromJSR-108toJSR-275forUnits-Tasks)
--   [API Changes](#SwitchfromJSR-108toJSR-275forUnits-APIChanges)
-    -   [BEFORE](#SwitchfromJSR-108toJSR-275forUnits-BEFORE)
-    -   [AFTER](#SwitchfromJSR-108toJSR-275forUnits-AFTER)
--   [Documentation Changes](#SwitchfromJSR-108toJSR-275forUnits-DocumentationChanges)
-
+* Tagline: JSR-275 is ready
 
 Description 
 ===========

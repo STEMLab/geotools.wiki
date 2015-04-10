@@ -1,41 +1,10 @@
+* Motivation: Removing a seldom used method from the core API
 
+* Contact: mbedward
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3063>
 
-Removing a seldom used method from the core API
-
-Contact:
-
-mbedward
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3063>
-Tagline:
-
-Remove DataStore.getView method
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#RemoveDataStoregetViewmethod-Description)
-    -   [API Changes](#RemoveDataStoregetViewmethod-APIChanges)
--   [Status](#RemoveDataStoregetViewmethod-Status)
-    -   [Tasks](#RemoveDataStoregetViewmethod-Tasks)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Remove DataStore.getView method
 
 Description 
 ===========

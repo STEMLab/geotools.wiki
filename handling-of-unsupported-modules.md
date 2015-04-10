@@ -1,49 +1,11 @@
+* Motivation: Clarity of purpose
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1953>
+Build Change, <https://osgeo-org.atlassian.net/browse/GEOT-1955> Developers Guide Change
 
-Motivation:
+* Tagline: got code?
 
-Clarity of purpose
-
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1953>
-Build Change\
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1955>
-Developers Guide Change
-
-Tagline:
-
-got code?
-
-
-The introduction of unsupported modules has been a great success; now that we are nearing the
-release of GeoTools 2.5.0 we need to sort out a few build issues; and nail down exactly how to make
-modules supported.
-
-
-
-
-
-
--   [Description](#HandlingofUnsupportedModules-Description)
--   [Status](#HandlingofUnsupportedModules-Status)
-    -   [Tasks](#HandlingofUnsupportedModules-Tasks)
-    -   [API Changes](#HandlingofUnsupportedModules-APIChanges)
-        -   [BEFORE](#HandlingofUnsupportedModules-BEFORE)
-        -   [AFTER](#HandlingofUnsupportedModules-AFTER)
-    -   [Documentation Changes](#HandlingofUnsupportedModules-DocumentationChanges)
-
-
-
-
-
-
-
+* Background: The introduction of unsupported modules has been a great success; now that we are nearing the release of GeoTools 2.5.0 we need to sort out a few build issues; and nail down exactly how to make modules supported.
 
 Description 
 ===========

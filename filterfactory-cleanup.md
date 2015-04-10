@@ -1,39 +1,10 @@
+* Motivation: FilterFactory2 causes some confusion
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Issue: <https://osgeo-org.atlassian.net/browse/GEOT-3056>
 
-FilterFactory2 causes some confusion
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Issue:
-<https://osgeo-org.atlassian.net/browse/GEOT-3056>
-Tagline:
-
-Pull up methods from FilterFactory2
-
-
-
-
-
-
-
--   [Description](#FilterFactorycleanup-Description)
--   [Status](#FilterFactorycleanup-Status)
-    -   [Tasks](#FilterFactorycleanup-Tasks)
-    -   [API Changes](#FilterFactorycleanup-APIChanges)
-    -   [Documentation Changes](#FilterFactorycleanup-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Pull up methods from FilterFactory2
 
 Description 
 ===========

@@ -1,42 +1,6 @@
+* Motivation: *being sick of deprecated and/or duplicated classes*
 
-
-Motivation:
-
-*being sick of deprecated and/or duplicated classes*
-
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2481>
-
-Tagline:
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Description)
--   [Status](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Status)
-    -   [Tasks](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-Tasks)
-    -   [API Changes](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-APIChanges)
-        -   [BEFORE](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-BEFORE)
-        -   [AFTER](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-AFTER)
-    -   [Documentation
-        Changes](#GridEnvelopesubclassesreplacingdeprecatedGridRangesubclasses-DocumentationChanges)
-
-
-
-
-
-
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2481>
 
 Description 
 ===========
@@ -122,13 +86,9 @@ final GridRange2D originalGridRange2D = new GridRange2D(actualDim);
 final int w = originalGridRange2D.getLength(0);
 final int maxx = originalGridRange2D.getUpper(0);
 final Rectangle rect = (Rectangle)originalGridRange2D.clone();
-
- 
 ```
 
 ### AFTER 
-
-\
 
 ```java
 import org.geotools.coverage.grid.GeneralGridEnvelope;
@@ -145,12 +105,6 @@ final int w = originalGridRange2D.getSpan(0);
 final int maxx = originalGridRange2D.getHigh(0)+1;
 final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 ```
-
-\
-\
-\
-\
-\
 
 Documentation Changes 
 ---------------------

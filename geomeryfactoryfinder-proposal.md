@@ -1,22 +1,8 @@
+* Motivation: Introduce GeometryFactoryFinder and GeometryBuilder API
 
+* Contact: Graham Davis
 
-Motivation:
-
-Introduce GeometryFactoryFinder and GeometryBuilder API
-
-Contact:
-
-[Graham Davis](https://github.com/gdavis)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-Do you know where your geometry is?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Do you know where your geometry is?
 
 Description 
 -----------
@@ -39,10 +25,6 @@ such, it will not break or disrupt other modules on trunk.
 
 #### Status 
 
-
-
-
-
 GeometryFactoryFinder and GeometryBuilder are available on trunk, we need to ask for a vote and
 accept any remaining feedback.
 
@@ -54,10 +36,6 @@ Voting is open:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
-
-
-
-
 
 API Changes 
 -----------
@@ -109,16 +87,15 @@ DirectPosition here = build.createPosition( 48.44, -123.37 );
 Point point = build.createPoint(here);
 Point point2 = build.createPoint( 48.44, -123.37 );
 ```
-
 Documentation Changes 
 ---------------------
 
 Website:
 
--   Update [Home](Home) with new "library plugin" section
--   Updated [Module matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
--   Updated [geometry status](http://docs.codehaus.org/display/GEOTOOLS/Geometry) page
--   Updated [Geometry Plugin](http://docs.codehaus.org/display/GEOTDOC/Geometry+Plugin) guide
+-   Update *Home* with new "library plugin" section
+-   Updated *Module matrix* page
+-   Updated *geometry status* page
+-   Updated *Geometry Plugin*  guide
 
 
 

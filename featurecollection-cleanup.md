@@ -1,58 +1,10 @@
+* Motivation: FeatureCollection is not a java.util.Collection
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett),[Michael Bedward](https://github.com/mbedward),[Andrea Aime](https://github.com/aaime)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4181>
 
-FeatureCollection is not a java.util.Collection
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett),[Michael
-Bedward](https://github.com/mbedward),[Andrea
-Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4181>
-
-Tagline:
-
-remove methods that assume in-memory model
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [History and Motivation](#FeatureCollectioncleanup-HistoryandMotivation)
--   [Bring back FeatureResult](#FeatureCollectioncleanup-BringbackFeatureResult)
-    -   [Remove the CollectionListener](#FeatureCollectioncleanup-RemovetheCollectionListener)
-    -   [DefaultFeatureCollection](#FeatureCollectioncleanup-DefaultFeatureCollection)
-    -   [Remove Iterator Methods](#FeatureCollectioncleanup-RemoveIteratorMethods)
-    -   [Remove Collection Methods](#FeatureCollectioncleanup-RemoveCollectionMethods)
-    -   [getSchema and getDescriptor()](#FeatureCollectioncleanup-getSchemaandgetDescriptor())
-    -   [FeatureCollection](#FeatureCollectioncleanup-FeatureCollection)
-    -   [DataUtilities ](#FeatureCollectioncleanup-DataUtilities)
-    -   [FeatureCollection
-        Implementations](#FeatureCollectioncleanup-FeatureCollectionImplementations)
--   [Status](#FeatureCollectioncleanup-Status)
-    -   [Tasks](#FeatureCollectioncleanup-Tasks)
-    -   [Documentation Changes](#FeatureCollectioncleanup-DocumentationChanges)
-    -   [Upgrade Instructions](#FeatureCollectioncleanup-UpgradeInstructions)
-        -   [FeatureCollection Add](#FeatureCollectioncleanup-FeatureCollectionAdd)
-        -   [FeatureCollection Iterator](#FeatureCollectioncleanup-FeatureCollectionIterator)
-        -   [FeatureCollection close method](#FeatureCollectioncleanup-FeatureCollectionclosemethod)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: remove methods that assume in-memory model
 
 History and Motivation 
 ======================
@@ -96,15 +48,13 @@ else not being responsible we can safely remove these since no client code could
 being sent an event.
 
 
-
-<span style="text-decoration: line-through;">addListener(CollectionListener)</span>\
+```xml
+<span style="text-decoration: line-through;">addListener(CollectionListener)</span>
 <span style="text-decoration: line-through;">removeListener(CollectionListener)</span>
+```
 
-
-
-Note: These listeners have been deprecated as part of  [Clean up
-FeatureEvents](http://docs.codehaus.org/display/GEOTOOLS/Clean+up+FeatureEvents) since this proposal
-was written.
+Note: These listeners have been deprecated as part of  [[Clean up
+FeatureEvents]] since this proposal was written.
 
 DefaultFeatureCollection 
 ------------------------

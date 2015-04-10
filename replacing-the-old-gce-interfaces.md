@@ -1,22 +1,11 @@
+* Motivation: The Grid Coverage Exchange specification is dead; we need a replacement along the lines of DataStore
 
-
-Motivation:
-
-The Grid Coverage Exchange specification is dead; we need a replacement along the lines of DataStore
-
-Contact:
-
-[Simone Giannecchini](https://github.com/simboss), [Jody
+* Contact: [Simone Giannecchini](https://github.com/simboss), [Jody
 Garnett](https://github.com/jodygarnett)
 
-Tracker:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-
-Tagline:
-
-GCE is dead, lets move on
-
+* Tagline: GCE is dead, lets move on
 
 This page describes the work that is being carried out in order to replace the actual GCE API with a
 new one. For the moment it just tries to capture what people are doing as well as the various

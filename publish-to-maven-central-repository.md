@@ -1,42 +1,10 @@
+* Motivation: User list confusion over the number of geotools repositories available during a web search
 
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-PENDING>
 
-User list confusion over the number of geotools repositories available during a web search
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-PENDING>
-Tagline:
-
-repo where art thou?
-
-
-
-
-
-
-
--   [Description](#PublishtoMavenCentralRepository-Description)
--   [Status](#PublishtoMavenCentralRepository-Status)
-    -   [Tasks](#PublishtoMavenCentralRepository-Tasks)
-    -   [API Changes](#PublishtoMavenCentralRepository-APIChanges)
-        -   [BEFORE](#PublishtoMavenCentralRepository-BEFORE)
-        -   [AFTER](#PublishtoMavenCentralRepository-AFTER)
-    -   [Documentation Changes](#PublishtoMavenCentralRepository-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: repo where art thou?
 
 Description 
 ===========

@@ -1,29 +1,18 @@
+* Motivation: Fix the "URN factory not found" bug
 
+* Contact: [Martin Desruisseaux](https://github.com/desruisseaux)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1659>
 
-Fix the "URN factory not found" bug
-
-Contact:
-
-[Martin Desruisseaux](https://github.com/desruisseaux)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1659>
-
-
+Proposal
+========
 
 This proposal has been withdrawn
-
-<span class="aui-icon icon-problem">Icon</span>
 
 Implementation was attempted and we realized that it leads to confusion. It was not always obvious
 which `ReferencingFactoryFinder` instance should be used, `STRICT` or `DEFAULT`. The risk for
 greater confusion on user side was high. We selected an other approach which preserve backward
 compatibility, at the cost of being less explicit and more "magic".
-
-
 
 Description 
 -----------

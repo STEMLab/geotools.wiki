@@ -1,44 +1,11 @@
+* Motivation: Try out Csv2Shp tutorial with someone new, now try it with someone new to Java
 
+* Contact: [full name](https://github.com/username)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3051>
 
-Try out Csv2Shp tutorial with someone new, now try it with someone new to Java
-
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3051>
-
-Tagline:
-
-\<SimpleFeatureType,SimpleFeature\>\>
-
-
-I have had enough of generics being used in the core experience of new users; it makes the code
+* Tagline: I have had enough of generics being used in the core experience of new users; it makes the code
 complicated.
-
-
-
-
-
-
--   [Description](#CleanupGenericsfromDataStore-Description)
-    -   [The Mess](#CleanupGenericsfromDataStore-TheMess)
-    -   [Introduce SimpleFeatureSource](#CleanupGenericsfromDataStore-IntroduceSimpleFeatureSource)
-    -   [Introduce
-        SimpleFeatureCollection](#CleanupGenericsfromDataStore-IntroduceSimpleFeatureCollection)
--   [Status](#CleanupGenericsfromDataStore-Status)
-    -   [Tasks](#CleanupGenericsfromDataStore-Tasks)
-
-
-
-
-
-
-
 
 Description 
 ===========
@@ -53,8 +20,7 @@ The Mess
 
 Current relationship:
 
-
-
+```java
     public interface DataAccess<T,F> {
       ...
       FeatureSource<T,F> getFeatureSource(Name)
@@ -63,8 +29,7 @@ Current relationship:
     public interface DataStore extends DataAccess<SimpleFeatureType, SimpleFeature> {
       ...
     }
-
-
+```
 
 Win? Well DataStore is "clean" and did not require more detail, but ... the **basic** example for
 geotools now looks like this:
@@ -213,8 +178,5 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
     -   SimpleFeatureStore may wish to have modifyFeature methods that take a String rather then
         AttributeDescriptor or Name
 
-2.  Update documentation examples/workbooks
-
-
-
+2.  :negative_squared_cross_mark: Update documentation examples/workbooks
 

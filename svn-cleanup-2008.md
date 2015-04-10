@@ -1,17 +1,8 @@
+* Motivation: Cleanup SVN repository
 
+* Contact: [Adrian Custer](https://github.com/acuster)
 
-Motivation:
-
-Cleanup SVN repository
-
-Contact:
-
-[Adrian Custer](https://github.com/acuster)
-
-Tagline:
-
-SVN CLEANUP
-
+* Tagline: SVN CLEANUP
 
 This proposal is now complete! 
 ==============================

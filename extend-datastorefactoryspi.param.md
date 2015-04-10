@@ -1,36 +1,10 @@
+* Motivation: Allow client code to query more DataStore parameter metadata
 
+* Contact: [Gabriel Roldán](https://github.com/groldan)
 
-Motivation:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1850>
 
-Allow client code to query more DataStore parameter metadata
-
-Contact:
-
-[Gabriel Roldán](https://github.com/groldan)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1850>
-
-Tagline:
-
-DataStore parameter isPassword? isUser?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
--   [Motivation](#ExtendDataStoreFactorySpi.Param-Motivation)
--   [Scope](#ExtendDataStoreFactorySpi.Param-Scope)
-    -   [Status](#ExtendDataStoreFactorySpi.Param-Status)
-    -   [Discussion](#ExtendDataStoreFactorySpi.Param-Discussion)
-    -   [Proposal](#ExtendDataStoreFactorySpi.Param-Proposal)
--   [API Changes](#ExtendDataStoreFactorySpi.Param-APIChanges)
-    -   [BEFORE](#ExtendDataStoreFactorySpi.Param-BEFORE)
-    -   [AFTER](#ExtendDataStoreFactorySpi.Param-AFTER)
--   [Documentation Changes](#ExtendDataStoreFactorySpi.Param-DocumentationChanges)
-    -   [Tasks](#ExtendDataStoreFactorySpi.Param-Tasks)
-
+* Tagline: DataStore parameter isPassword? isUser?
 
 Motivation 
 ==========
