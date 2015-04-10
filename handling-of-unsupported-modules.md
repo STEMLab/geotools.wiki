@@ -10,10 +10,10 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1953>
+<https://osgeo-org.atlassian.net/browse/GEOT-1953>
 Build Change\
 
-<http://jira.codehaus.org/browse/GEOT-1955>
+<https://osgeo-org.atlassian.net/browse/GEOT-1955>
 Developers Guide Change
 
 Tagline:

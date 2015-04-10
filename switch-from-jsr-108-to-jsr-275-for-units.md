@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1266>
+<https://osgeo-org.atlassian.net/browse/GEOT-1266>
 
 Tagline:
 

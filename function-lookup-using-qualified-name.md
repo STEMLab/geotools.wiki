@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3871>
+<https://osgeo-org.atlassian.net/browse/GEOT-3871>
 Tagline:
 
 a function by any other name
@@ -93,7 +93,7 @@ volunteer needed
 
 
 1.  :white_check_mark: Add **Name** to the FunctionFactory interface as
-    shown in BEFORE / AFTER ([GEOT-3871](http://jira.codehaus.org/browse/GEOT-3871))
+    shown in BEFORE / AFTER ([GEOT-3871](https://osgeo-org.atlassian.net/browse/GEOT-3871))
 2.  Update the docs to show an example of looking up a function using a **Name**
 3.  Update the **Update** instructions showing people an example of how to update their
     **FunctionFactory**

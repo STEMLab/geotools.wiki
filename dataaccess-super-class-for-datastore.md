@@ -11,7 +11,7 @@ Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1701>
+<https://osgeo-org.atlassian.net/browse/GEOT-1701>
 Tagline:
 
 :green_heart: introduce `org.opengis.geoapi.Feature`

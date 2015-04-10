@@ -9,7 +9,7 @@ Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1545>
+<https://osgeo-org.atlassian.net/browse/GEOT-1545>
 Tagline:
 
 You are debugging GeoTools, in a J2EE application, do you know where your logs are?

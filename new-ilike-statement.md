@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2359>
+<https://osgeo-org.atlassian.net/browse/GEOT-2359>
 Tagline:
 
 improving the search conditions
@@ -79,9 +79,9 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 1.  :white_check_mark: PropertyIsLike.isMatchingCase() method available
 2.  :white_check_mark: Update default implementation LikeFilterImpl
 3.  :white_check_mark: Update the CQL or ECQL
-    parser: [GEOT-2359](http://jira.codehaus.org/browse/GEOT-2359)
+    parser: [GEOT-2359](https://osgeo-org.atlassian.net/browse/GEOT-2359)
 4.  :warning: Change the SQL
-    Encoders: [GEOT-2426](http://jira.codehaus.org/browse/GEOT-2426)
+    Encoders: [GEOT-2426](https://osgeo-org.atlassian.net/browse/GEOT-2426)
 5.  :white_check_mark: Update the user guide example
 
 Technical debt:

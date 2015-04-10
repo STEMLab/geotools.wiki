@@ -36,7 +36,7 @@ Summary
 -   All headers in the library were assigned to the "GeoTools PMC" - an entity with no legal
     existence. We arranged to transfer copyright to the OSGeo foundation.
 -   Remaining issues can be found in our issue tracker under [GeoTools License
-    Issues](http://jira.codehaus.org/browse/GEOT/component/13395). The majority of these [known
+    Issues](https://osgeo-org.atlassian.net/browse/GEOT/component/13395). The majority of these [known
     issues](GeoTools-Provenance-Review) concern checking where test case data
     originated from.
 
@@ -78,7 +78,7 @@ to Jira issues raised during the review.
 
 The following issues apply to all modules:
 
--   <http://jira.codehaus.org/browse/GEOT-1907>
+-   <https://osgeo-org.atlassian.net/browse/GEOT-1907>
 
 See further below for the status of the various JIRA tasks which have been filed. Several of them
 have already been closed.
@@ -87,58 +87,58 @@ have already been closed.
 
 -   [API](http://maven.geotools.fr/reports/modules/library/api/review.html).
 -   [Coverage](http://maven.geotools.fr/reports/modules/library/coverage/review.html).
-    [GEOT-1874](http://jira.codehaus.org/browse/GEOT-1874)
+    [GEOT-1874](https://osgeo-org.atlassian.net/browse/GEOT-1874)
 -   [CQL](http://maven.geotools.fr/reports/modules/library/cql/review.html).
 -   [Data](http://maven.geotools.fr/reports/modules/library/data/review.html).
 -   [JDBC](http://maven.geotools.fr/reports/modules/library/jdbc/review.html).
 -   [Legacy](http://maven.geotools.fr/reports/modules/library/legacy/review.html).
 -   [Main](http://maven.geotools.fr/reports/modules/library/main/review.html).
-    [GEOT-1881](http://jira.codehaus.org/browse/GEOT-1881)
+    [GEOT-1881](https://osgeo-org.atlassian.net/browse/GEOT-1881)
 -   [Metadata](http://maven.geotools.fr/reports/modules/library/metadata/review.html).
-    [GEOT-1875](http://jira.codehaus.org/browse/GEOT-1875)
+    [GEOT-1875](https://osgeo-org.atlassian.net/browse/GEOT-1875)
 -   [Referencing](http://maven.geotools.fr/reports/modules/library/referencing/review.html).
 -   [Render](http://maven.geotools.fr/reports/modules/library/render/review.html).
-    [GEOT-1876](http://jira.codehaus.org/browse/GEOT-1876)
+    [GEOT-1876](https://osgeo-org.atlassian.net/browse/GEOT-1876)
 -   [Sample-data](http://maven.geotools.fr/reports/modules/library/sample-data/review.html).
-    [GEOT-1898](http://jira.codehaus.org/browse/GEOT-1898)
+    [GEOT-1898](https://osgeo-org.atlassian.net/browse/GEOT-1898)
 -   [XML](http://maven.geotools.fr/reports/modules/library/xml/review.html).
-    [GEOT-1877](http://jira.codehaus.org/browse/GEOT-1877)
+    [GEOT-1877](https://osgeo-org.atlassian.net/browse/GEOT-1877)
 
 ### Plugin modules 
 
 -   [Arcgrid](http://maven.geotools.fr/reports/modules/plugin/arcgrid/review.html).
 -   [Arcsde](http://maven.geotools.fr/reports/modules/plugin/arcsde/review.html).
-    [GEOT-939](http://jira.codehaus.org/browse/GEOT-939)
-    [GEOT-1878](http://jira.codehaus.org/browse/GEOT-1878)
+    [GEOT-939](https://osgeo-org.atlassian.net/browse/GEOT-939)
+    [GEOT-1878](https://osgeo-org.atlassian.net/browse/GEOT-1878)
 -   [Db2](http://maven.geotools.fr/reports/modules/plugin/db2/review.html).
-    [GEOT-1880](http://jira.codehaus.org/browse/GEOT-1880)
-    [GEOT-1879](http://jira.codehaus.org/browse/GEOT-1879)
+    [GEOT-1880](https://osgeo-org.atlassian.net/browse/GEOT-1880)
+    [GEOT-1879](https://osgeo-org.atlassian.net/browse/GEOT-1879)
 -   [Epsg-access](http://maven.geotools.fr/reports/modules/plugin/epsg-access/review.html).
 -   [Epsg-extension](http://maven.geotools.fr/reports/modules/plugin/epsg-extension/review.html).
-    [GEOT-1882](http://jira.codehaus.org/browse/GEOT-1882)
+    [GEOT-1882](https://osgeo-org.atlassian.net/browse/GEOT-1882)
 -   [Epsg-hsql](http://maven.geotools.fr/reports/modules/plugin/epsg-hsql/review.html).
 -   [Epsg-postgresql](http://maven.geotools.fr/reports/modules/plugin/epsg-postgresql/review.html).
 -   [Epsg-wkt](http://maven.geotools.fr/reports/modules/plugin/epsg-wkt/review.html).
-    [GEOT-1883](http://jira.codehaus.org/browse/GEOT-1883)
+    [GEOT-1883](https://osgeo-org.atlassian.net/browse/GEOT-1883)
 -   [Geotiff](http://maven.geotools.fr/reports/modules/plugin/geotiff/review.html).
-    [GEOT-1908](http://jira.codehaus.org/browse/GEOT-1908)
+    [GEOT-1908](https://osgeo-org.atlassian.net/browse/GEOT-1908)
 -   [Gtopo30](http://maven.geotools.fr/reports/modules/plugin/gtopo30/review.html).
 -   [Image](http://maven.geotools.fr/reports/modules/plugin/image/review.html).
-    [GEOT-1886](http://jira.codehaus.org/browse/GEOT-1886)
+    [GEOT-1886](https://osgeo-org.atlassian.net/browse/GEOT-1886)
 -   [Imagemosaic](http://maven.geotools.fr/reports/modules/plugin/imagemosaic/review.html). - test
     data origins unknown
 -   [Imagepyramid](http://maven.geotools.fr/reports/modules/plugin/imagepyramid/review.html).
-    [GEOT-1887](http://jira.codehaus.org/browse/GEOT-1887)
+    [GEOT-1887](https://osgeo-org.atlassian.net/browse/GEOT-1887)
 -   [Property](http://maven.geotools.fr/reports/modules/plugin/property/review.html).
 -   [Postgis](http://maven.geotools.fr/reports/modules/plugin/postgis/review.html).
 -   [Referencing3D](http://maven.geotools.fr/reports/modules/plugin/referencing3D/review.html).
 -   [Shapefile](http://maven.geotools.fr/reports/modules/plugin/shapefile/review.html).
-    [GEOT-1889](http://jira.codehaus.org/browse/GEOT-1889)
-    [GEOT-1888](http://jira.codehaus.org/browse/GEOT-1888)
+    [GEOT-1889](https://osgeo-org.atlassian.net/browse/GEOT-1889)
+    [GEOT-1888](https://osgeo-org.atlassian.net/browse/GEOT-1888)
 -   [WFS](http://maven.geotools.fr/reports/modules/plugin/wfs/review.html).
-    [GEOT-1890](http://jira.codehaus.org/browse/GEOT-1890)
+    [GEOT-1890](https://osgeo-org.atlassian.net/browse/GEOT-1890)
 -   [WMS](http://maven.geotools.fr/reports/modules/plugin/wms/review.html).
-    [GEOT-1891](http://jira.codehaus.org/browse/GEOT-1891)
+    [GEOT-1891](https://osgeo-org.atlassian.net/browse/GEOT-1891)
 
 ### Extension modules 
 
@@ -147,14 +147,14 @@ around the abstractions captured by the core library.
 
 -   [Brewer](http://maven.geotools.fr/reports/modules/extension/brewer/review.html). mixed license
 -   [Graph](http://maven.geotools.fr/reports/modules/extension/graph/review.html).
-    [GEOT-1892](http://jira.codehaus.org/browse/GEOT-1892)
+    [GEOT-1892](https://osgeo-org.atlassian.net/browse/GEOT-1892)
 -   [Openoffice](http://maven.geotools.fr/reports/modules/extension/openoffice/review.html).
 -   [Shapefile-renderer](http://maven.geotools.fr/reports/modules/extension/shapefile-renderer/review.html).
-    [GEOT-1893](http://jira.codehaus.org/browse/GEOT-1893)
+    [GEOT-1893](https://osgeo-org.atlassian.net/browse/GEOT-1893)
 -   [Validation](http://maven.geotools.fr/reports/modules/extension/validation/review.html).
-    [GEOT-1894](http://jira.codehaus.org/browse/GEOT-1894)
+    [GEOT-1894](https://osgeo-org.atlassian.net/browse/GEOT-1894)
 -   [Widgets-swing](http://maven.geotools.fr/reports/modules/extension/widgets-swing/review.html).
--   XSD (review pending) [GEOT-1910](http://jira.codehaus.org/browse/GEOT-1910)
+-   XSD (review pending) [GEOT-1910](https://osgeo-org.atlassian.net/browse/GEOT-1910)
 
 ### Demo modules 
 
@@ -178,7 +178,7 @@ unsupported modules that have completed a provenance review can be distributed f
 
 -   [Caching](http://maven.geotools.fr/reports/modules/unsupported/caching/review.html).
 -   [Community-schemas](http://maven.geotools.fr/reports/modules/unsupported/community-schemas/review.html).
-    [GEOT-1902](http://jira.codehaus.org/browse/GEOT-1902)
+    [GEOT-1902](https://osgeo-org.atlassian.net/browse/GEOT-1902)
 -   [Coverageio](http://maven.geotools.fr/reports/modules/unsupported/coverageio/review.html).
 -   [Coverageio-hdf](http://maven.geotools.fr/reports/modules/unsupported/coverageio-hdf/review.html).
 -   [Coverageio-netcdf](http://maven.geotools.fr/reports/modules/unsupported/coverageio-netcdf/review.html).
@@ -189,39 +189,39 @@ unsupported modules that have completed a provenance review can be distributed f
 -   [Example](http://maven.geotools.fr/reports/modules/unsupported/example/review.html).
 -   [Geomedia](http://maven.geotools.fr/reports/modules/unsupported/geomedia/review.html).
 -   [Geometry](http://maven.geotools.fr/reports/modules/unsupported/geometry/review.html).
-    [GEOT-1895](http://jira.codehaus.org/browse/GEOT-1895)
+    [GEOT-1895](https://osgeo-org.atlassian.net/browse/GEOT-1895)
 -   [Geometryless](http://maven.geotools.fr/reports/modules/unsupported/geometryless/review.html).
 -   [GML](http://maven.geotools.fr/reports/modules/unsupported/gml/review.html).
 -   [GML3](http://maven.geotools.fr/reports/modules/unsupported/gml3/review.html).
 -   [GO](http://maven.geotools.fr/reports/modules/unsupported/go/review.html).
 -   [GPX](http://maven.geotools.fr/reports/modules/unsupported/gpx/review.html).
--   H2 (review pending) [GEOT-1911](http://jira.codehaus.org/browse/GEOT-1911)
+-   H2 (review pending) [GEOT-1911](https://osgeo-org.atlassian.net/browse/GEOT-1911)
 -   [HSQL](http://maven.geotools.fr/reports/modules/unsupported/hsql/review.html).
-    [GEOT-1903](http://jira.codehaus.org/browse/GEOT-1903)
+    [GEOT-1903](https://osgeo-org.atlassian.net/browse/GEOT-1903)
 -   [Imageio-ext-gdal](http://maven.geotools.fr/reports/modules/unsupported/imageio-ext-gdal/review.html).
-    [GEOT-1906](http://jira.codehaus.org/browse/GEOT-1906)
--   Imagemosaic-jdbc (review pending) [GEOT-1912](http://jira.codehaus.org/browse/GEOT-1912)
+    [GEOT-1906](https://osgeo-org.atlassian.net/browse/GEOT-1906)
+-   Imagemosaic-jdbc (review pending) [GEOT-1912](https://osgeo-org.atlassian.net/browse/GEOT-1912)
 -   [JTS wrapper](http://maven.geotools.fr/reports/modules/unsupported/jts-wrapper/review.html).
-    [GEOT-1899](http://jira.codehaus.org/browse/GEOT-1899)
+    [GEOT-1899](https://osgeo-org.atlassian.net/browse/GEOT-1899)
 -   [Mappane](http://maven.geotools.fr/reports/modules/unsupported/mappane/review.html).
-    [GEOT-1904](http://jira.codehaus.org/browse/GEOT-1904)
+    [GEOT-1904](https://osgeo-org.atlassian.net/browse/GEOT-1904)
 -   [Mif](http://maven.geotools.fr/reports/modules/unsupported/mif/review.html).
 -   [MrSid](http://maven.geotools.fr/reports/modules/unsupported/mrsid/review.html).
 -   [MYSQL](http://maven.geotools.fr/reports/modules/unsupported/mysql/review.html).
--   Notifying-collections (review pending) GEOT-1913http://jira.codehaus.org/browse/GEOT-1913
+-   Notifying-collections (review pending) GEOT-1913https://osgeo-org.atlassian.net/browse/GEOT-1913
 -   [OGC](http://maven.geotools.fr/reports/modules/unsupported/ogc/review.html).
 -   [OGR](http://maven.geotools.fr/reports/modules/unsupported/ogr/review.html).
 -   [Oracle-spatial](http://maven.geotools.fr/reports/modules/unsupported/oracle-spatial/review.html).
-    [GEOT-1905](http://jira.codehaus.org/browse/GEOT-1905)
+    [GEOT-1905](https://osgeo-org.atlassian.net/browse/GEOT-1905)
 -   [Postgis-versioned](http://maven.geotools.fr/reports/modules/unsupported/postgis-versioned/review.html).
--   Process (review pending) [GEOT-1914](http://jira.codehaus.org/browse/GEOT-1914)
+-   Process (review pending) [GEOT-1914](https://osgeo-org.atlassian.net/browse/GEOT-1914)
 -   [Repositiory](http://maven.geotools.fr/reports/modules/unsupported/repository/review.html).
--   SQL-datastore (review pending) [GEOT-1915](http://jira.codehaus.org/browse/GEOT-1915).
+-   SQL-datastore (review pending) [GEOT-1915](https://osgeo-org.atlassian.net/browse/GEOT-1915).
 -   [Temopral](http://maven.geotools.fr/reports/modules/unsupported/temporal/review.html).
 -   [Tiger](http://maven.geotools.fr/reports/modules/unsupported/tiger/review.html).
 -   [Tile](http://maven.geotools.fr/reports/modules/unsupported/tile/review.html).
 -   [VPF](http://maven.geotools.fr/reports/modules/unsupported/vpf/review.html).
-    [GEOT-1900](http://jira.codehaus.org/browse/GEOT-1900)
+    [GEOT-1900](https://osgeo-org.atlassian.net/browse/GEOT-1900)
 -   [Widgets-swing-pending](http://maven.geotools.fr/reports/modules/unsupported/widgets-swing-pending/review.html).
 -   [WPS](http://maven.geotools.fr/reports/modules/unsupported/wps/review.html).
 -   [XML-gpx](http://maven.geotools.fr/reports/modules/unsupported/xml-gpx/review.html).
@@ -245,12 +245,12 @@ Experiments and Summer of Code projects sometimes take place in an experimental 
 
 We are not intersted in distributing this code; but we have found a couple issues anyways:
 
--   <http://jira.codehaus.org/browse/GEOT-1897>
+-   <https://osgeo-org.atlassian.net/browse/GEOT-1897>
 
 Known Issues 
 ============
 
-The main issue tracking the rest is: [JIRA GEOT-1873](http://jira.codehaus.org/browse/GEOT-1873),
+The main issue tracking the rest is: [JIRA GEOT-1873](https://osgeo-org.atlassian.net/browse/GEOT-1873),
 these are all shown below.
 
 All issues should have been filed under the [admin

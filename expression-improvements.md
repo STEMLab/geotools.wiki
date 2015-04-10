@@ -26,7 +26,7 @@ Requirements:
 
 Gabriel has mentioned in email a Jakarta Commons package suitable for handling the String
 constants.\
- See <http://jira.codehaus.org/browse/GEOT-602> for more background.
+ See <https://osgeo-org.atlassian.net/browse/GEOT-602> for more background.
 
 Acceptance Tests 
 ----------------
@@ -299,7 +299,7 @@ expecting a real value out of evaualte( Object ), breaking out another method is
 To pull this off, expressions will now behave lazily, holding onto just a String, which can be a
 simple value, or something more complicated like an xml fragement.
 
-As described in <http://jira.codehaus.org/browse/GEOT-602>, break out an extension point.
+As described in <https://osgeo-org.atlassian.net/browse/GEOT-602>, break out an extension point.
 
 Cannot recommend the use of a String internally, Style objects like Stroke often use both "\#FFFFFF"
 and Color.WHITE in time critical code). Since this approach is similar, I would recommend simply

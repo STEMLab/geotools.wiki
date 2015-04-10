@@ -6,7 +6,7 @@ AndreaAime
 
 Tracker:
 
-[GEOT-4444](http://jira.codehaus.org/browse/GEOT-4444)
+[GEOT-4444](https://osgeo-org.atlassian.net/browse/GEOT-4444)
 Tagline:
 
 Clean up shapefile store implementation

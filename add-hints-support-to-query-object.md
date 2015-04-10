@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1291>
+<https://osgeo-org.atlassian.net/browse/GEOT-1291>
 Tagline:
 
 Query,Hint,Generalization,Fetch

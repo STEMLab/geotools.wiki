@@ -12,7 +12,7 @@ Roldán](https://github.com/groldan)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1191>
+<https://osgeo-org.atlassian.net/browse/GEOT-1191>
 
 Tagline:
 

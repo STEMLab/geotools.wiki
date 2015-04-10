@@ -4,7 +4,7 @@ Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-4424>
+<https://osgeo-org.atlassian.net/browse/GEOT-4424>
 Tagline:
 
 GridCoverageReader API

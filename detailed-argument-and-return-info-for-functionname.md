@@ -2,7 +2,7 @@
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3569>
+<https://osgeo-org.atlassian.net/browse/GEOT-3569>
 Tagline:
 
 Modifying FunctionName to support detailed info about argument/return parameters.

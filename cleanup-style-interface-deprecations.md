@@ -14,7 +14,7 @@ Clean up deprecations in style interfaces
 
 Jira:
 
-[GEOT-2468](http://jira.codehaus.org/browse/GEOT-2468) used to report progress
+[GEOT-2468](https://osgeo-org.atlassian.net/browse/GEOT-2468) used to report progress
 
 
 This page represents the **current** plan; for discussion please check the tracker link above.

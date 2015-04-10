@@ -10,7 +10,7 @@ mbedward
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3523>
+<https://osgeo-org.atlassian.net/browse/GEOT-3523>
 
 Tagline:
 

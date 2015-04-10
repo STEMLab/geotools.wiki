@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2376>
+<https://osgeo-org.atlassian.net/browse/GEOT-2376>
 
 Tagline:
 
@@ -35,7 +35,7 @@ This page represents the **current** plan; for discussion please check the track
 Description 
 ===========
 
-I have a bug assigned to me, [GEOT-2376](http://jira.codehaus.org/browse/GEOT-2376) covering what
+I have a bug assigned to me, [GEOT-2376](https://osgeo-org.atlassian.net/browse/GEOT-2376) covering what
 appears to be a mistake early on when defining FeatureStore. The modifyFeature methods both take an
 AttributeDescriptor, rather then a Name.
 
@@ -115,7 +115,7 @@ Proposal accepted; applied to trunk:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  Apply patch from <http://jira.codehaus.org/browse/GEOT-2376> to trunk
+1.  Apply patch from <https://osgeo-org.atlassian.net/browse/GEOT-2376> to trunk
     -   May wish to update SimpleFeatureStore with modifyFeature( String name, Object value, Filter
         filter ) and modifyFeatures( String name[], Object value[], Filter filter )
 

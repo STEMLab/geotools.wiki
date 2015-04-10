@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3120>
+<https://osgeo-org.atlassian.net/browse/GEOT-3120>
 
 Tagline:
 
@@ -83,7 +83,7 @@ pubilc class Hints {
 Implementation wise the JDBC data stores and the property data store will be modified to support the
 `USE_EXISTING_FID` hint.
 
-[GEOT-3120](http://jira.codehaus.org/browse/GEOT-3120) contains a full working patch to implement
+[GEOT-3120](https://osgeo-org.atlassian.net/browse/GEOT-3120) contains a full working patch to implement
 the above.
 
 Status 

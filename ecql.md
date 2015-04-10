@@ -11,7 +11,7 @@ Pazos](https://github.com/mauricio.pazos)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1666>
+<https://osgeo-org.atlassian.net/browse/GEOT-1666>
 
 Tagline:
 

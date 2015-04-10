@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3921>
+<https://osgeo-org.atlassian.net/browse/GEOT-3921>
 Tagline:
 
 who what where when
@@ -330,7 +330,7 @@ volunteer needed
     -   :white_check_mark: Review Patch (thanks mleslie)
 
 3.  :white_check_mark: Evaluation impact on downstream code
-4.  :white_check_mark: <http://jira.codehaus.org/browse/GEOT-3921>
+4.  :white_check_mark: <https://osgeo-org.atlassian.net/browse/GEOT-3921>
     -   :white_check_mark: Review impact on GeoServer WFS2 work
     -   :white_check_mark: Review impact on GeoGit project
 

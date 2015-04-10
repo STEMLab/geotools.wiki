@@ -11,7 +11,7 @@ Briançon](https://github.com/cedricbr)
 
 Tracker:
 
-[GEOT-995](http://jira.codehaus.org/browse/GEOT-995)
+[GEOT-995](https://osgeo-org.atlassian.net/browse/GEOT-995)
 
 Attachment:
 

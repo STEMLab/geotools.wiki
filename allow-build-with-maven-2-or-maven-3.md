@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-[GEOT-3615](http://jira.codehaus.org/browse/GEOT-3615)
+[GEOT-3615](https://osgeo-org.atlassian.net/browse/GEOT-3615)
 
 Tagline:
 
@@ -83,7 +83,7 @@ volunteer needed
     -   :white_check_mark: CB: Review patch
     -   :white_check_mark: BD: Review and update patch
     -   :white_check_mark: JG: Applied patch to trunk - see
-        [GEOT-3615](http://jira.codehaus.org/browse/GEOT-3615)
+        [GEOT-3615](https://osgeo-org.atlassian.net/browse/GEOT-3615)
 
 2.  :white_check_mark: Update the developers guide:
     -   Install (Mostly update links and examples)

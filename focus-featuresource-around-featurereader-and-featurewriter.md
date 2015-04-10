@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1922> for GeoTools 2.5.x tasks
+<https://osgeo-org.atlassian.net/browse/GEOT-1922> for GeoTools 2.5.x tasks
 
 Tagline:
 
@@ -176,7 +176,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 GeoTools 2.5
 
 -   :white_check_mark: feature collection is no longer a Java Collection
--   :white_check_mark: <http://jira.codehaus.org/browse/GEOT-1922>
+-   :white_check_mark: <https://osgeo-org.atlassian.net/browse/GEOT-1922>
 
 GeoTools 2.7.x
 

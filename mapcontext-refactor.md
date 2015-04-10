@@ -10,9 +10,9 @@ Contact:
 
 Tracker:
 
-[GEOT-3136](http://jira.codehaus.org/browse/GEOT-3136)
+[GEOT-3136](https://osgeo-org.atlassian.net/browse/GEOT-3136)
 [GEOT-3150](https://osgeo-org.atlassian.net/browse/GEOT-3150)
-[GEOT-3565](http://jira.codehaus.org/browse/GEOT-3565)
+[GEOT-3565](https://osgeo-org.atlassian.net/browse/GEOT-3565)
 
 Tagline:
 
@@ -121,7 +121,7 @@ Initial refactoring:
     -   :white_check_mark: Change MapContext into a class extending
         MapContent
 
--   :white_check_mark: <http://jira.codehaus.org/browse/GEOT-3136>
+-   :white_check_mark: <https://osgeo-org.atlassian.net/browse/GEOT-3136>
 
 Related activities:
 
@@ -130,7 +130,7 @@ Related activities:
     -   :white_check_mark: Waiting on screen map patch
     -   :white_check_mark: <https://osgeo-org.atlassian.net/browse/GEOT-3150>
         (duplicated)
-    -   <http://jira.codehaus.org/browse/GEOT-3565> (patch from mbedward)
+    -   <https://osgeo-org.atlassian.net/browse/GEOT-3565> (patch from mbedward)
     -   Change GTRender interface to expect MapContent (and MapViewport?)
     -   Update implementation to use layers() list; it is a CopyOnWriteArray so it is safe
     -   Delegate to DirectLayer implementation

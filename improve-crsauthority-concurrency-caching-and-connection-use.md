@@ -2,7 +2,7 @@ Motivation: Allow concurrent access to a CRS authority with caching support
 
 Contact: [Jody Garnett](https://github.com/jodygarnett), Cory Horner
 
-Tracker: <http://jira.codehaus.org/browse/GEOT-1286>
+Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1286>
 
 Tagline: Got CRS?
 
@@ -209,7 +209,7 @@ Design Changes
 --------------
 
 We are documenting this as a refactoring with BEFORE and AFTER pictures. For design alternatives
-please review the comments of [GEOT-1286](http://jira.codehaus.org/browse/GEOT-1286)
+please review the comments of [GEOT-1286](https://osgeo-org.atlassian.net/browse/GEOT-1286)
 
 ### BEFORE 
 

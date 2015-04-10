@@ -6,7 +6,7 @@ Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1922>
+<https://osgeo-org.atlassian.net/browse/GEOT-1922>
 \
  Additional tasks needed
 
@@ -372,7 +372,7 @@ creating an iterator and calculating manually.
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 GeoTools 2.5 - the follow tasks are needed right now to prevent users tripping over the Java
-for/each syntax (see: [GEOT-1922](http://jira.codehaus.org/browse/GEOT-1922) )
+for/each syntax (see: [GEOT-1922](https://osgeo-org.atlassian.net/browse/GEOT-1922) )
 
 -   :white_check_mark: FeatureCollection extends ResourceCollection does
     not extends java.util.Collection

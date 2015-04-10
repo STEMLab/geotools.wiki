@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2537>
+<https://osgeo-org.atlassian.net/browse/GEOT-2537>
 Tagline:
 
 Handling 3d data in a 2d world

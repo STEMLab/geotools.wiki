@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3770>
+<https://osgeo-org.atlassian.net/browse/GEOT-3770>
 
 Tagline:
 

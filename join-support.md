@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3657>
+<https://osgeo-org.atlassian.net/browse/GEOT-3657>
 Tagline:
 
 Adding joins to query api

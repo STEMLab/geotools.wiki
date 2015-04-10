@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1219>
+<https://osgeo-org.atlassian.net/browse/GEOT-1219>
 Tagline:
 
 Publish / Find / Bind for EPSG Authority

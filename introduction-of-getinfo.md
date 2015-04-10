@@ -7,7 +7,7 @@ Sorel](https://github.com/eclesia)
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1657>
+<https://osgeo-org.atlassian.net/browse/GEOT-1657>
 Tagline:
 
 What is this? No really...

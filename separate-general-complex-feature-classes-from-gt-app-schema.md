@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-[GEOT-4344](http://jira.codehaus.org/browse/GEOT-4344)
+[GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344)
 Tagline:
 
  
@@ -121,7 +121,7 @@ volunteer needed
 2.  :white_check_mark: NC: refactor app-schema to use the gt-complex module
     and the new featuretyperegistry
 3.  :white_check_mark: NC: Pull request
-    for [GEOT-4344](http://jira.codehaus.org/browse/GEOT-4344) \
+    for [GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344) \
     -   <https://github.com/geotools/geotools/pull/88> complex model refactoring
 
 4.  NC: review the geotools documentation and update

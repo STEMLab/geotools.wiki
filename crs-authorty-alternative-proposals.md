@@ -1,5 +1,5 @@
 
-The issue (<http://jira.codehaus.org/browse/GEOT-1286>) is supposed to be used to track
+The issue (<https://osgeo-org.atlassian.net/browse/GEOT-1286>) is supposed to be used to track
 alternatives - but since it does not let me do pictures here we are.
 
 -   [\#Worker Pool](CRS-Authorty-Alternative-Proposals) -

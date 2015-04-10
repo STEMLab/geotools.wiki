@@ -8,7 +8,7 @@ Contact: Harald Wellmann
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2105>
+<https://osgeo-org.atlassian.net/browse/GEOT-2105>
 
 Tagline:
 

@@ -8,7 +8,7 @@ Contact: Adam Brown
 
 Tracker:
 
-[ComplexFeature Parsing & Building Support](http://jira.codehaus.org/browse/GEOT-4147)
+[ComplexFeature Parsing & Building Support](https://osgeo-org.atlassian.net/browse/GEOT-4147)
 Tagline:
 
 complex features FTW

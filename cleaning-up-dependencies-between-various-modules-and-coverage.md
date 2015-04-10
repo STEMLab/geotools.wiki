@@ -11,7 +11,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1148>
+<https://osgeo-org.atlassian.net/browse/GEOT-1148>
 
 Tagline:
 

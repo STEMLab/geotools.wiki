@@ -7,7 +7,7 @@ Contact:
 Tracker:
 
 <https://osgeo-org.atlassian.net/browse/GEOT-3364>\
- <http://jira.codehaus.org/browse/GEOT-3375>
+ <https://osgeo-org.atlassian.net/browse/GEOT-3375>
 
 
 
@@ -100,7 +100,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
     -   Use of ReferencedEnvelope depends on the CRS utility class preventing this
 
 3.  Remove "deprecations" that were notes of future geoapi plans
-    -   <http://jira.codehaus.org/browse/GEOT-3375>
+    -   <https://osgeo-org.atlassian.net/browse/GEOT-3375>
 
 
 

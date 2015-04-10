@@ -8,7 +8,7 @@ Contact: [Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
-[GEOT-1373](http://jira.codehaus.org/browse/GEOT-1373)
+[GEOT-1373](https://osgeo-org.atlassian.net/browse/GEOT-1373)
 
 Tagline:
 

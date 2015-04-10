@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3051>
+<https://osgeo-org.atlassian.net/browse/GEOT-3051>
 
 Tagline:
 
@@ -136,7 +136,7 @@ client code. Some of the implementation code does have to change; but if they ar
 implementations the above patch takes care of it.
 
 There is small patch for just the change up to this point:
-<http://jira.codehaus.org/browse/GEOT-3051> patch simplefeaturesource.patch
+<https://osgeo-org.atlassian.net/browse/GEOT-3051> patch simplefeaturesource.patch
 
 Introduce SimpleFeatureCollection 
 ---------------------------------

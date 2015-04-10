@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2056>
+<https://osgeo-org.atlassian.net/browse/GEOT-2056>
 Tagline:
 
 Next generation architecture for JDBC datastores.

@@ -10,7 +10,7 @@ mbedward
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3063>
+<https://osgeo-org.atlassian.net/browse/GEOT-3063>
 Tagline:
 
 Remove DataStore.getView method
@@ -95,7 +95,7 @@ Voting was:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  Apply patch from <http://jira.codehaus.org/browse/GEOT-3063> to trunk
+1.  Apply patch from <https://osgeo-org.atlassian.net/browse/GEOT-3063> to trunk
     :white_check_mark:
 
 

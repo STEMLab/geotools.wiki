@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-3055>
+<https://osgeo-org.atlassian.net/browse/GEOT-3055>
 
 Tagline:
 
@@ -84,7 +84,7 @@ We are done and the patch has been applied to 2.7.x!
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  Apply patch from <http://jira.codehaus.org/browse/GEOT-3055>
+1.  Apply patch from <https://osgeo-org.atlassian.net/browse/GEOT-3055>
 2.  Update example code
 
 

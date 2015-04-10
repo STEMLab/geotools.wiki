@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-2367>
+<https://osgeo-org.atlassian.net/browse/GEOT-2367>
 Tagline:
 
 Temporal filter support based on FES 2.0 spec

@@ -4,7 +4,7 @@ Contact: [Andrea Aime](https://github.com/aaime
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-4958>
+<https://osgeo-org.atlassian.net/browse/GEOT-4958>
 Tagline:
 
 Compositing and blending

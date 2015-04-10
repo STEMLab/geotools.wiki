@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-PENDING>
+<https://osgeo-org.atlassian.net/browse/GEOT-PENDING>
 Tagline:
 
 repo where art thou?

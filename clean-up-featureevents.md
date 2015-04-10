@@ -4,7 +4,7 @@
 
 * Contact: jeichar
 
-* Tracker: <http://jira.codehaus.org/browse/GEOT-1607>
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1607>
 
 * Tagline: What changed where
 

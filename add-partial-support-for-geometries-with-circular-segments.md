@@ -4,7 +4,7 @@ Contact: [Andrea Aime](https://github.com/aaime
 
 Tracker:
 
-[GEOT-4827](http://jira.codehaus.org/browse/GEOT-4827)
+[GEOT-4827](https://osgeo-org.atlassian.net/browse/GEOT-4827)
 Tagline:
 
 Curves

@@ -10,7 +10,7 @@ Contact:
 
 Tracker:
 
-<http://jira.codehaus.org/browse/GEOT-1637>
+<https://osgeo-org.atlassian.net/browse/GEOT-1637>
 Tagline:
 
 what filters are available?
