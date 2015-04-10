@@ -14,8 +14,7 @@ alternatives - but since it does not let me do pictures here we are.
 
 The star above indicates the current proposal.
 
-Worker DAO Pool 
-===============
+# Worker DAO Pool 
 
 -   Threads: [CRS Authority Allowing Multiple Users\#Recomendation Use an ObjectPool of
     FactoryUsingOracleSQL](CRS-Authority-Allowing-Multiple-Users#CRSAuthorityAllowingMultipleUsers-RecomendationUseanObjectPoolofFactoryUsingOracleSQL)
@@ -24,7 +23,7 @@ Worker DAO Pool
 -   Connection: Use ObjectPool lifecycle methods to close connection, tune ObjectPool within limits
     of provided DataSource
 
-![](attachments/79813/3848.png)
+[[attachments/crs-authority-alternative-proposals/RuntimeOverviewDAO.png]]
 
 Pros:
 
@@ -104,8 +103,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Worker Pool 
-===========
+# Worker Pool 
 
 Threads: Use ObjectPool to manage multiple workers\
  Cache: Isolate cache into seperate object, and inject into workers so they can perform their own
@@ -113,7 +111,7 @@ cache check\
  Connection: Use ObjectPool lifecycle methods to close connection, tune ObjectPool within limts of
 provided DataSource
 
-![](attachments/79813/3856.png)
+[[attachments/crs-authority-alternative-proposals/RuntimeOverview.png]]
 
 #### Question: How will 2 threads would know that the same object is under construction? 
 
@@ -160,14 +158,13 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Fire and Forget 
-===============
+# Fire and Forget 
 
 -   Threads: Create a FactoryUsingOracleSQL as needed in a "Fire and Forget" manner
 -   Cache: Workers can keep a back pointer, and call the parent to check the cache
 -   Connection: Workers must limit connection use to just the duration of the executeStatement
 
-![](attachments/79813/3860.png)
+[[attachments/crs-authority-alternative-proposals/RuntimeOverviewFireAndForget.png]]
 
 Pros:
 
@@ -210,30 +207,9 @@ DataSource provided by the application container so we are in a bit of a conflic
 manage them ourselves in an ObjectPool - and the DataSource keeps them alive even longer we get the
 best of both worlds.
 
-Just do It 
-----------
+## Just do It 
 
 -   Threads: Create a Collection of Workers and manage it ourselves, keeping track of the Thread so
     we recursively use the same worker
 -   Cache: Workers can keep a back pointer, and call the parent to check the cache
 -   Connection: Choose a connection policy strategy object based on a new Hint
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [RuntimeOverviewDAO.png](attachments/79813/3848.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79813/3857.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79813/3858.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverview.png](attachments/79813/3856.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [RuntimeOverviewFireAndForget.png](attachments/79813/3860.png)
-(image/png)\
-
-
-
-
-
