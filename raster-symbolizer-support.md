@@ -8,8 +8,7 @@
 
 Implement RasterSymbolizer support for the GeoTools rendering system.
 
-Discussion 
-==========
+# Discussion 
 
 **RasterSymbolizer** defines a set of rules on how the client can instruct the renderer to create a
 portrayal of raster data. It introduces a set of operations that a rendering engine can perform
@@ -17,14 +16,13 @@ consequently on raster data, like band selection, recolor, contrast enhancement 
 1.1](http://www.opengeospatial.org/standards/symbol) and [SLD
 1.0](http://portal.opengeospatial.org/files/?artifact_id=1188) 1.0 for reference).
 
-The Current Situation 
----------------------
+## The Current Situation 
 
 The actual GeoTools SLD Raster Symbolizer implementation is rather poor and takes in account a very
 limited set of operations. Currently, the Raster Symbolizer functionalities are provided basically
 by the RasterSymbolizerSupport class represented in the diagram below.
 
-![](attachments/73302189/73400333.png)
+[[attachments/raster-symbolizer-support/RasterSymbolizerSupport.png]]
 
 The RasterSymbolizerSupport class has basically one method (recolorCoverage()) which extracts the
 color-map  from the provided SLD's RasterSymbolizer element and tries to create a new set of
@@ -32,8 +30,7 @@ Categories for the Coverage. Obviously, this approach only takes into account 
 operation, also the result is not guaranted for all the cases, due to the fact that an input
 coverage may have no categories at all hence the recolorCoverage method may fail.
 
-The Proposed Implementation 
----------------------------
+## The Proposed Implementation 
 
 We describe here the approach we have followed to improve support for the RasterSymbolizer.
 
@@ -65,12 +62,12 @@ The benefits are:
 The diagrams below provides an overview of the proposed infrastructure for supporting piecewise
 transformation on raster values (click to enlarge diagram).
 
-![](attachments/73302189/79462411.png)
+[[attachments/raster-symbolizer-support/piecewise.png]]
 
-\
- Here below the UML class diagram for the classes responsible for implementing SLD 1.0
-rastersymbolizer (click to enlarge diagram). \
- ![](attachments/73302189/79462414.png)
+Here below the UML class diagram for the classes responsible for implementing SLD 1.0
+rastersymbolizer (click to enlarge diagram).
+
+[[attachments/raster-symbolizer-support/gridcoverage.png]]
 
 Depending on the type of the CoveerageProcessingNode, it can be nested at different levels and
 invoked at different steps of the processing chain. The structure of the proposed API allows a
@@ -83,19 +80,17 @@ categories, like for instance No-Data, but also prepares the image layout of the
 into account the original sample model of the raster, which usually cannot be directly represented
 as an image.\
 
-Note that [javadoc](attachments/73302189/79462425.zip)s  for this work are attached.
+Note that [javadoc](attachments/raster-symbolizer-support/apidocs.zip)s for this work are attached.
 
-Tests and Code Coverage  
-------------------------
+## Tests and Code Coverage  
 
 As shown by the picture below particular care has been put on testing the provided capabilities.
 However, given the extensive refactor that this work has been undergoing lately to incorporate
 suggestions from the community we cannot guarantee to be 100% bug free (click to enlarge diagram). 
 
-![](attachments/73302189/79462421.png)
+[[attachments/raster-symbolizer-support/coverage.png]]
 
-Usage 
------
+## Usage 
 
 From the user point of view, the Raster Symbolizer intervention support is fully transparent since
 it is hidden within the GridCoverageRender. Let's show some example how usage.
@@ -168,14 +163,13 @@ Here below the results of the code above with an input sonar image at which a
 Enhancement has been applied
 
 
-Original Image
+Original Image 
+
+[[attachments/raster-symbolizer-support/hs.png]]
 
 Symbolized Image
 
-![](attachments/73302189/73400348.png)
-
-![](attachments/73302189/73400349.png)
-
+[[attachments/raster-symbolizer-support/output.png]]
 
 ### Applying SLD to DEM data 
 
@@ -232,19 +226,17 @@ http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd?" version="1.0.0"
 </StyledLayerDescriptor>
 ```
 
-
 *Original Image*
+
+[[attachments/raster-symbolizer-support/smalldem.png]]
 
 *Gray Channel*
 
+[[attachments/raster-symbolizer-support/smalldem_gray.png]]
+
 *Symbolized Gray Channel*
 
-![](attachments/73302189/73400350.png)
-
-![](attachments/73302189/73400351.png)
-
-![](attachments/73302189/73400352.png)
-
+[[attachments/raster-symbolizer-support/smalldem_graych_recolored.png]]
 
 ### An example using an input ASCII-Grid file produced by the SWAN processing 
 
@@ -301,8 +293,9 @@ Portrayal using an SLD with no Color Map, Gray Channel selection and Histogram C
 </StyledLayerDescriptor>
 ```
 
-Sample output:\
- ![](attachments/73302189/73400356.png)
+Sample output:
+
+[[attachments/raster-symbolizer-support/SWAN_Gray_npCMAP_CH.png]]
 
 Portrayal using an& SLD with Color Map and Gray Channel selection
 
@@ -355,17 +348,17 @@ Portrayal using an& SLD with Color Map and Gray Channel selection
 </StyledLayerDescriptor>
 ```
 
-Sample output:\
- ![](attachments/73302189/73400357.png)
+Sample output:
 
-Final Remarks 
--------------
+[[attachments/raster-symbolizer-support/SWAN_Gray_CMAP.png]]
+
+## Final Remarks
 
 The proposed approach should be backward compatible, since it does not require any kind of intrusive
 intervent to the GridCoverageRenderer since it completely replace the old RasterSymbolizerSupport
 class.The diagram depicted at the beginning of the document will change as shown below
 
-![](attachments/73302189/73400332.png)
+[[attachments/raster-symbolizer-support/RasterSymbolizerHelper.png]]
 
 Status 
 ======
@@ -389,27 +382,9 @@ Voting has not started yet:
 Tasks 
 =====
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 1.  Do a quick check to make sure the classes mentioned in the proposal\
      are non public 
@@ -417,48 +392,3 @@ volunteer needed
 3.  :negative_squared_cross_mark: Porting of the RS stuff on GeoTools 2.4.x
 4.  Porting of the RS stuff on GeoTools trunk
 5.  Copy the examples on this page over ot the user guide
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [RasterSymbolizerHelper.png](attachments/73302189/73400332.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [RasterSymbolizerSupport.png](attachments/73302189/73400333.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [hs.png](attachments/73302189/73400348.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [output.png](attachments/73302189/73400349.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [smalldem.png](attachments/73302189/73400350.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [smalldem\_gray.png](attachments/73302189/73400351.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif)
-[smalldem\_graych\_recolored.png](attachments/73302189/73400352.png) (image/x-png)\
- ![](images/icons/bullet_blue.gif) [RS Test Code Coverage.png](attachments/73302189/73400353.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [SWAN\_Gray\_npCMAP\_noCH.png](attachments/73302189/73400355.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [SWAN\_Gray\_npCMAP\_CH.png](attachments/73302189/73400356.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [SWAN\_Gray\_CMAP.png](attachments/73302189/73400357.png)
-(image/x-png)\
- ![](images/icons/bullet_blue.gif) [piecewise.png](attachments/73302189/79462412.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [piecewise.png](attachments/73302189/79462413.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [piecewise.png](attachments/73302189/79462411.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [gridcoverage.png](attachments/73302189/79462429.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [coverage.png](attachments/73302189/79462421.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [apidocs.zip](attachments/73302189/79462430.zip)
-(application/zip)\
- ![](images/icons/bullet_blue.gif) [gridcoverage.png](attachments/73302189/79462414.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [apidocs.zip](attachments/73302189/79462425.zip)
-(application/zip)\
-
-
-
-
-
