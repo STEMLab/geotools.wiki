@@ -78,7 +78,7 @@ In order to improve the raster classification using categories, a new RasterCla
 is proposed. This class inspects the raster classifing the raw values and range of values into
 categories, like for instance No-Data, but also prepares the image layout of the portrayal taking
 into account the original sample model of the raster, which usually cannot be directly represented
-as an image.\
+as an image.
 
 Note that [javadoc](attachments/raster-symbolizer-support/apidocs.zip)s for this work are attached.
 
@@ -103,7 +103,7 @@ through parsing of an SLD file.
 ```java
 // ////////////////////////////////////////////////////////////////////
 //
-// Test #1: \[SLD\]
+// Test #1: [SLD]
 // - Opacity: 1.0
 // - ChannelSelection: Gray {Contrast Enh: Histogram}
 //
@@ -114,11 +114,11 @@ StyledLayerDescriptor sld = stylereader.parseSLD();
 // the RasterSymbolizer Helper
 SubchainStyleVisitorCoverageProcessingAdapter rsh_SLD = new RasterSymbolizerHelper(gc, null);
 // build the RasterSymbolizer
-final UserLayer nl = (UserLayer) sld.getStyledLayers()\[0\];
-final Style style = nl.getUserStyles()\[0\];
-final FeatureTypeStyle fts = style.getFeatureTypeStyles()\[0\];
-final Rule rule = fts.getRules()\[0\];
-final RasterSymbolizer rs_1 = (RasterSymbolizer) rule.getSymbolizers()\[0\];
+final UserLayer nl = (UserLayer) sld.getStyledLayers()[0];
+final Style style = nl.getUserStyles()[0];
+final FeatureTypeStyle fts = style.getFeatureTypeStyles()[0];
+final Rule rule = fts.getRules()[0];
+final RasterSymbolizer rs_1 = (RasterSymbolizer) rule.getSymbolizers()[0];
 // visit the RasterSymbolizer
 rsh_SLD.visit(rs_1).show();
 ```
@@ -128,7 +128,7 @@ StyleBuilder can also be used to manually build the Raster Symboliser element, s
 ```java
 // ////////////////////////////////////////////////////////////////////
 //
-// Test #1: \[StyleBuilder\]
+// Test #1: [StyleBuilder]
 // - Opacity: 1.0
 // - ChannelSelection: Gray {Contrast Enh: Histogram}
 //
@@ -248,7 +248,7 @@ NROWS 144
 XLLCENTER 8.118000030517578
 YLLCENTER 43.191001892089844
 CELLSIZE 0.008999999478566561
-NODATA_VALUE \-9.0
+NODATA_VALUE -9.0
 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 ...
 ...
 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 -9.0 0.36357998847961426 0.45179998874664307 0.5112000107765198 ...
@@ -374,9 +374,6 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Martin Desruisseaux](https://github.com/desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
-
-<!-- -->
-
 -   Chris Holmes
 
 Tasks 
@@ -386,8 +383,7 @@ Tasks
 ------------|--------------------|------------|-------------------------|-------------------------------|
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
-1.  Do a quick check to make sure the classes mentioned in the proposal\
-     are non public 
+1.  Do a quick check to make sure the classes mentioned in the proposal are non public 
 2.  :white_check_mark:  Implement the Raster Symbolizer support
 3.  :negative_squared_cross_mark: Porting of the RS stuff on GeoTools 2.4.x
 4.  Porting of the RS stuff on GeoTools trunk
