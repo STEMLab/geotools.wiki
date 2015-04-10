@@ -61,16 +61,12 @@ The API changes needed are minimal and respect the current interfaces and behavi
 strategy is to pull up the common methods from DataStore to a superclass and parametrize as per the
 Feature and FeatureType flavor they use.
 
-Attachments: 
-------------
-
-[[attachments/dataaccess-super-class-for-datastore/DataStore_after.gif]]
-
-[[attachments/dataaccess-super-class-for-datastore/featurelocking.gif]]
-
-[[attachments/dataaccess-super-class-for-datastore/featurestore.gif]]
-
-[[attachments/dataaccess-super-class-for-datastore/featuresource.gif]]
+Class | Diagram
+------|--------
+DataStore | [[attachments/dataaccess-super-class-for-datastore/DataStore_after.gif]]
+FeatureSource | [[attachments/dataaccess-super-class-for-datastore/featuresource.gif]]
+FeatureStore | [[attachments/dataaccess-super-class-for-datastore/featurestore.gif]]
+FeatureLocking | [[attachments/dataaccess-super-class-for-datastore/featurelocking.gif]]
 
 BEFORE 
 ------
