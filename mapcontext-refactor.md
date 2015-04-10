@@ -6,8 +6,7 @@
 
 * Tagline: the map is back
 
-Summary 
-=======
+## Summary 
 
 MapContext and MapLayer have really grown over time - and in some cases have diverged from their
 actual use.
@@ -35,8 +34,9 @@ Over the course of the proposal MapContext and DefaultMapContext were also re-fa
 This proposal does not break any existing API; it provides a safe migration path forward (and like
 the Query proposal) makes use of classes directly for a simplified experience.
 
-Status 
-======
+[[attachments/mapcontext-refactor/class_diagram.png]]
+
+## Status 
 
 This proposal is ready for voting; initial commit targeted for Sunday June 12th.
 
@@ -97,13 +97,11 @@ Related activities:
 -   :warning: Update gt-swing code to take advantage of new
     classes
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 -   Target for sphinx documentation
 
-History and Motivation 
-======================
+## History and Motivation 
 
 The MapContext (and MapLayer) classes are the last on [Jody
 Garnett](https://github.com/jodygarnett)'s top-to-bottom QA run for GeoTools 3.0. I am not
@@ -182,13 +180,11 @@ Notes:
 -   The OSGeo Foundation **standards** list is coming up with OWS Context conventions for more then
     just OGC services (WMS-C, Google Maps etc...)
 
-Proposal 
-========
+## Proposal 
 
 So the proposal is pretty straight forward; a one two punch.
 
-MapLayer to Layer 
------------------
+### MapLayer to Layer 
 
 Here is a plan to tame map layer; while not breaking any existing client code:
 
@@ -201,7 +197,7 @@ Here is a plan to tame map layer; while not breaking any existing client code:
 -   Change MapLayer over to a class; and make it a pure data object with equals and hashcode based
     on the internal Layer
 
-![](attachments/154468593/155058178.png)
+[[attachments/mapcontext-refactor/map_layer.png]]
 
 Note the class MapLayer gained the following method:
 
@@ -232,8 +228,7 @@ Notes:
 2.  Other concrete Layers
     -   TileSet layers (provided by WMS-C or WMTS etc...)
 
-DefaultMapContext to MapContent 
--------------------------------
+### DefaultMapContext to MapContent 
 
 Not a lot of thought needed on this one; the Interface/Class has grown over time and can be cut
 back:
@@ -245,13 +240,12 @@ back:
 -   Set up MapContent \<|-- MapContext \<|-- DefaultMapContext
 -   Isolate "viewport code" into a MapViewport class
 
-![](attachments/154468593/154697732.png)
+[[attachments/mapcontext-refactor/map.png]]
 
 I would like to move to an abstract class here; I can make DefaultMapContext extend it so that there
 is no code breakage.
 
-Discussion and Ideas 
---------------------
+### Discussion and Ideas 
 
 Andrea had a number of ideas, but I could not keep track of them all:
 
@@ -289,17 +283,3 @@ Use of dispose()
 -   We need dispose to clean up the listeners (see above)
 -   It should remove references to featureSource, grid coverage reader etc .. but not close them
 -   will use finalize to scream out a warning should dispose() not be called
-
-Attachments: 
-------------
-
-![](images/icons/bullet_blue.gif) [map.PNG](attachments/154468593/157024272.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [mapcontext.png](attachments/154468593/154697733.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [map\_layer.PNG](attachments/154468593/157024273.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [map.PNG](attachments/154468593/154697732.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [map\_layer.PNG](attachments/154468593/157024274.png)
-(image/png)\
- ![](images/icons/bullet_blue.gif) [map\_layer.PNG](attachments/154468593/155058178.png)
-(image/png)\
