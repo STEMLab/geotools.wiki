@@ -6,8 +6,7 @@
 
 * Tagline: Cleaning up data store / feature access api
 
-Description 
------------
+## Description 
 
 ### The Problem 
 
@@ -38,7 +37,7 @@ decorator is implemented, it is implemented up to 3 times. To add to the mess a 
 have been created to go back and forth between the 3 types of iterator. The following diagram
 illustrates:
 
-![](attachments/65208355/66486273.png)
+[[attachments/focus-featuresource-around-featurereader-and-featurewriter/duplication.png]]
 
 #### Implementation Complexity 
 
@@ -50,7 +49,7 @@ of these drivers could be saved.
 Data store implementors having to implement `FeatureCollection` is something that has been a
 disaster. The following diagram illustrates:
 
-![](attachments/65208355/66486274.gif)
+[[attachments/focus-featuresource-around-featurereader-and-featurewriter/featureCollection.gif]]
 
 ### The Solution 
 
@@ -135,7 +134,6 @@ Voting has not started yet:
 ------------|--------------------|------------|-------------------------|-------------------------------|
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
-
 GeoTools 2.5
 
 -   :white_check_mark: feature collection is no longer a Java Collection
@@ -146,20 +144,4 @@ GeoTools 2.7.x
 -   Review the FeatureCollection implementation in H2 datastore that completly delegates to
     FeatureSource
 -   Copy the FeatureSource implementation from H2 into data store modules one at a time
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [duplication.png](attachments/65208355/66486273.png) (image/png)\
- ![](images/icons/bullet_blue.gif) [featureCollection.gif](attachments/65208355/66486274.gif)
-(image/gif)\
-
-
-
-
 
