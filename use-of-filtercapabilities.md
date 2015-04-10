@@ -6,8 +6,7 @@
 
 * Tagline: what filters are available?
 
-Motivation 
-----------
+## Motivation 
 
 Some parts of migrating to opengis Filter are done; this is one aspect of the move that has not yet
 been addressed.
@@ -31,19 +30,11 @@ been addressed.
 
 For reference:
 
+* [FilterCapabilities](http://www.geoapi.org/snapshot/pending/org/opengis/filter/capability/FilterCapabilities.html) - GeoAPI Javadocs.
 
-+----------------------------------------------------+----------------------------------------------------+
-| [FilterCapabilities](http://geoapi.sourceforge.net | GeoAPI Javadocs                                    |
-| /snapshot/javadoc/org/opengis/filter/capability/Fi |                                                    |
-| lterCapabilities.html)                             |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| [filterCapabilitiesExample.xml](attachments/398458 | Example filter capabilities XML file               |
-| 90/40599554.xml)                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
+* [filterCapabilitiesExample.xml](attachments/use-of-filtercapabilities/filterCapabilitiesExample.xml) - Example filter capabilities XML file.
 
-
-Description 
------------
+## Description 
 
 The proposal is to have a **Capabilities** wrapper / builder around a opengis **FilterCapabilities**
 data structure. This proposal only covers creating the utility class; hooking this up to FilterToSQL
@@ -287,26 +278,7 @@ class FunctionFinder {
    Functions getFunctions();
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 -   Create a Page for FilterCapabilities
 -   Create a Page for FilterToSQL
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [filterCapabilitiesExample.xml](attachments/39845890/40599555.xml)
-(text/xml)\
- ![](images/icons/bullet_blue.gif)
-[filterCapabilitiesExample.xml](attachments/39845890/40599554.xml) (text/xml)\
-
-
-
-
-
