@@ -4,10 +4,8 @@ Motivation:
 
 Allow redirection to alternate logging API
 
-Contact:
-
-[Andrea Aime](http://docs.codehaus.org/display/~aaime) [Martin
-Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+Contact: [Andrea Aime](https://github.com/aaime) [Martin
+Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 
@@ -92,52 +90,32 @@ This proposal is ready for discussion.
 
 Voting:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) -1 [Alternative Use Commons
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) -1 [Alternative Use Commons
     Logging](Alternative-Use-Commons-Logging)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 GeoTools 2.5 and 2.4:
 
 -   :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) [Andrea
-    Aime](http://docs.codehaus.org/display/~aaime) Create Loggers and Log4jLogger
+    Desruisseaux](https://github.com/desruisseaux) [Andrea
+    Aime](https://github.com/aaime) Create Loggers and Log4jLogger
 -   :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) [Andrea
-    Aime](http://docs.codehaus.org/display/~aaime) | API changed based on BEFORE / AFTER
+    Desruisseaux](https://github.com/desruisseaux) [Andrea
+    Aime](https://github.com/aaime) | API changed based on BEFORE / AFTER
 -   :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Deprecate `CommonLogger` and
+    Desruisseaux](https://github.com/desruisseaux) Deprecate `CommonLogger` and
     Logging methods associated to it!
 -   :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Update developers guide
+    Desruisseaux](https://github.com/desruisseaux) Update developers guide
 
 API Changes 
 -----------

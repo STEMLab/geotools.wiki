@@ -6,7 +6,7 @@ JSR-108 has been replaced
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 
@@ -49,11 +49,11 @@ The work has been completed.
 
 Voting results:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks 

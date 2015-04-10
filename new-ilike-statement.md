@@ -6,7 +6,7 @@ Case insensitive search need to be improved to take advantage of store implement
 
 Contact:
 
-[Mauricio Pazos](http://docs.codehaus.org/display/~mauricio.pazos)
+[Mauricio Pazos](https://github.com/mauricio.pazos)
 
 Tracker:
 
@@ -64,36 +64,16 @@ Status
 
 This work has completed, voting results were not recorded:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  :white_check_mark: PropertyIsLike.isMatchingCase() method available

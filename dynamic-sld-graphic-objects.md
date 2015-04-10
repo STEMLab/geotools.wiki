@@ -7,7 +7,7 @@ SLD Mark and ExternalGraphic capabilities in a pluggable way
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -298,11 +298,11 @@ This proposal has been accepted; the work is done except for the documentation.
 
 Voting has completed:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1 (from email)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) (pending - see email)
 
 Tasks 
@@ -351,7 +351,7 @@ Documentation Changes
 
 *list the pages effected by this proposal*
 
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home): add a sample page showing how to build
+-   [User Guide](http://docs.geotools.org/latest/userguide/): add a sample page showing how to build
     your won MarkFactory or ExternalSymbolizerFactory, and a sample user doc showing how to drive
     the factories developed so far
 

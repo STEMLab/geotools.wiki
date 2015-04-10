@@ -37,17 +37,16 @@ This proposal is in response to an email from Jessie. We would like the uDig cod
 free (it serves as a very valuable test of GeoTools API stability if and only if it is possible to
 do everything without using deprecated code).
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
--   [Chris Holmes](http://docs.codehaus.org/display/~cholmes) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Chris Holmes](https://github.com/cholmes) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 

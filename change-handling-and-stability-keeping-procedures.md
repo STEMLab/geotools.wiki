@@ -6,7 +6,7 @@ make trunk hacking more controlled
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -96,20 +96,19 @@ on the mailing list to PMC satisfaction before being undertaken. 
 
 
 This proposal has been approved by the PMC:\
- +1 [Chris Holmes](http://docs.codehaus.org/display/~cholmes)\
- +1 [Ian Turton](http://docs.codehaus.org/display/~ianturton)\
+ +1 [Chris Holmes](https://github.com/cholmes)\
+ +1 [Ian Turton](https://github.com/ianturton)\
  +1 [Jody Garnett](https://github.com/jodygarnett)\
- +1 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)\
+ +1 [Justin Deoliveira](https://github.com/jdeolive)\
  +1 [Simone Giannecchini](https://github.com/simboss)
 
 Community Support:\
- +1 [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net)
+ +1 [Jesse Eichar](https://github.com/jeichar@refractions.net)
 
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 
@@ -199,19 +198,19 @@ Full Continuous Build
 
 :white_check_mark:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Ask for volunteer hardware
 
 :white_check_mark:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Set up continuum for simple install
 
 :warning:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Set up continuum to deploy to repository
 
@@ -257,7 +256,7 @@ Milestone 3
 
 Publish Project Procedure
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
  
 

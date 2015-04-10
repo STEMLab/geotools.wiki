@@ -6,7 +6,7 @@ Need better cohabitation between geophysics and photographic views
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 

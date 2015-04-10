@@ -2,7 +2,7 @@
 
 Contact:
 
-[Niels](http://docs.codehaus.org/display/~username) Charlier
+[Niels](https://github.com/username) Charlier
 
 Tracker:
 
@@ -79,11 +79,11 @@ Status
 
 Voting has started:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
+-   [Andrea Aime](https://github.com/aaime): +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr):
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton):
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive):
+-   [Ian Turton](https://github.com/ianturton):
+-   [Justin Deoliveira](https://github.com/jdeolive):
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
@@ -304,7 +304,7 @@ against
 
 10\. ReferencedEnvelope fails when provided a 3D CRS
 
--   :white_check_mark: JG: [GEOT-4325](https://jira.codehaus.org/browse/GEOT-4325) Introduce
+-   :white_check_mark: JG: [GEOT-4325](https://osgeo-org.atlassian.net/browse/GEOT-4325) Introduce
     factory method ReferencedEnvelope.create
 
 11\. FeatureCollection getBounds() implementations fail when provided a 3D CRS
@@ -312,7 +312,7 @@ against
 -   :white_check_mark: JG: Fix PropertyDataStore so we have a working
     example
 -   :white_check_mark: JG:
-    [GEOT-4331](https://jira.codehaus.org/browse/GEOT-4331) Fix OracleDataStore (customer funded)
+    [GEOT-4331](https://osgeo-org.atlassian.net/browse/GEOT-4331) Fix OracleDataStore (customer funded)
 
 
 

@@ -6,7 +6,7 @@ Cleanup SVN repository
 
 Contact:
 
-[Adrian Custer](http://docs.codehaus.org/display/~acuster)
+[Adrian Custer](https://github.com/acuster)
 
 Tagline:
 

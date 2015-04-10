@@ -85,12 +85,12 @@ Discussed on the email list and in a weekly IRC meeting ( [2007/03/19/IRC Meetin
 
 Votes are currently being collected:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Chris Holmes](http://docs.codehaus.org/display/~cholmes)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Chris Holmes](https://github.com/cholmes)
 -   Ian Turton
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   Martin Desruisseaux
--   [Richard Gould](http://docs.codehaus.org/display/~rgould) +1
+-   [Richard Gould](https://github.com/rgould) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 It would be nice to have this approved this week so the work can be in the release\
@@ -99,8 +99,7 @@ It would be nice to have this approved this week so the work can be in the relea
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 
@@ -152,29 +151,9 @@ File description
 
 
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 A target release is also provided for each milestone.

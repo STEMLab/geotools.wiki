@@ -6,7 +6,7 @@ Allow result objects customization and general query behaviour settings
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -44,11 +44,11 @@ Status
 
 Voting status:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
 Discarded alternatives 
@@ -170,35 +170,13 @@ Issue Tracker:
 
 -   check related issues to see of problems are affected
 
-Tasks 
------
+## Tasks 
 
-The scope of this proposal is just to have the hints infrastructure ready for 2.4.0 release, so that
-uses of it can developed freely during the 2.4 time frame without requiring further API breaks.\
- So the tasks cover just the implementation, fixing the broken interface implementors, and
-documentation.
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 A target release is also provided for each milestone.
 
@@ -211,13 +189,13 @@ Milestone 1
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Update Query and FeatureSource/FeatureCollection interfaces
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Hunt for broken implementations in both GT2 and GeoServer and fix them
 
@@ -229,7 +207,7 @@ Hunt for broken implementations in uDig and fix them
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Create a test implementation. Maybe have PropertyDataStore use a specific GeometryFactory?
 

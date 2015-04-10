@@ -6,7 +6,7 @@ Support GetGMLObject operation of WFS 1.1
 
 Contact:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Tracker:
 
@@ -35,7 +35,7 @@ Alternative 1
 
 Alternative 2
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
  
 
@@ -43,7 +43,7 @@ Alternative 2
 
  
 
-[Ian Turton](http://docs.codehaus.org/display/~ianturton)
+[Ian Turton](https://github.com/ianturton)
 
  
 
@@ -51,7 +51,7 @@ Alternative 2
 
  
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 +1
 
@@ -67,7 +67,7 @@ Alternative 2
 
  
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
  
 
@@ -87,8 +87,7 @@ Alternative 2
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 

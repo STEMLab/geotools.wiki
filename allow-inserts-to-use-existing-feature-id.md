@@ -6,7 +6,7 @@ Motivation:
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -93,13 +93,13 @@ This proposal has been implemented
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1 (current OSGeo representative)
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Usage example 

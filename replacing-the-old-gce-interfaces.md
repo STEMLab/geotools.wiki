@@ -7,7 +7,7 @@ The Grid Coverage Exchange specification is dead; we need a replacement along th
 Contact:
 
 [Simone Giannecchini](https://github.com/simboss), [Jody
-Garnett](http://docs.codehaus.org/display/~jive)
+Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -47,39 +47,21 @@ well as some helper can be found under the spike directory of GeoTools trunk.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  Define interface based from the WCS specification

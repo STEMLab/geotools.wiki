@@ -3,9 +3,8 @@
 Motivation:
 *Add support for ComplexFeatures. GeoTools should be able to parse a complex WFS response and
 construct a set of Feature objects from it.*
-Contact:
 
-[Adam Brown](http://docs.codehaus.org/display/~adambrown)
+Contact: Adam Brown
 
 Tracker:
 
@@ -129,11 +128,11 @@ Status
 
 Voting has started:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime):
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
+-   [Andrea Aime](https://github.com/aaime):
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr):
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton):
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive):
+-   [Ian Turton](https://github.com/ianturton):
+-   [Justin Deoliveira](https://github.com/jdeolive):
 -   [Jody Garnett](https://github.com/jodygarnett):
 -   [Simone Giannecchini](https://github.com/simboss):
 

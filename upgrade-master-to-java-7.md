@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-4762>
+<https://osgeo-org.atlassian.net/browse/GEOT-4762>
 Tagline:
 
 upgrade master to java 7
@@ -23,11 +23,11 @@ This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
@@ -38,7 +38,7 @@ Tasks
     instructions](http://docs.geotools.org/latest/userguide/build/install/index.html)
 2.  Fix Java 7 Build issues
     1.  **justin:** [GEOT-4761 - Create Spatialite DataStore with Java
-        7](https://jira.codehaus.org/browse/GEOT-4761)
+        7](https://osgeo-org.atlassian.net/browse/GEOT-4761)
     2.  volunteer: Rendering failure reported against Open JDK 7 (works with Oracle JDK 7 )
 
 3.  <span style="line-height: 1.4285715;">**justin**: Setup linux build box </span>with:

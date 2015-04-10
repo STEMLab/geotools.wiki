@@ -6,7 +6,7 @@ Allow client code to query more DataStore parameter metadata
 
 Contact:
 
-[Gabriel Roldán](http://docs.codehaus.org/display/~groldan)
+[Gabriel Roldán](https://github.com/groldan)
 
 Tracker:
 
@@ -59,11 +59,11 @@ Proposal has been positively voted and is being implemented
 
 Voting status:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
 Discussion 
@@ -181,29 +181,9 @@ User Guide and User Manual:
 -   No special additions may be needed to the user guide other than mentioning how to get to the
     well known `Param` metadata fields, such as `isPassword()`
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 

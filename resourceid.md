@@ -2,7 +2,7 @@
 
 Contact:
 
-[full name](http://docs.codehaus.org/display/~username)
+[full name](https://github.com/username)
 
 Tracker:
 
@@ -280,11 +280,11 @@ Status
 
 This proposal is under discussion; with work slated for Oct 24th.
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
+-   [Andrea Aime](https://github.com/aaime) +0
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +0
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
@@ -341,7 +341,7 @@ Nice to have:
 
 1.  :warning: Update PropertyDataStore reference
     implementation
-    -   <https://jira.codehaus.org/browse/GEOT-3939>
+    -   <https://osgeo-org.atlassian.net/browse/GEOT-3939>
     -   Update QueryCapabilities
     -   Update FeatureId parsing / generation
     -   Update resource id matching code

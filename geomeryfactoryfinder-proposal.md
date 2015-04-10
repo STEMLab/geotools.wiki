@@ -6,7 +6,7 @@ Introduce GeometryFactoryFinder and GeometryBuilder API
 
 Contact:
 
-[Graham Davis](http://docs.codehaus.org/display/~gdavis)
+[Graham Davis](https://github.com/gdavis)
 
 Tracker:
 
@@ -48,11 +48,11 @@ accept any remaining feedback.
 
 Voting is open:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
 

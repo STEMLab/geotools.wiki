@@ -34,7 +34,7 @@ SVN
 
 -   :white_check_mark: Simone Giannecchini (simboss)
 -   :white_check_mark: Alessio Fabiani (afabiani)
--   :white_check_mark: Daniele Romagnoli (danieler)
+-   :white_check_mark: [Daniele Romagnoli](https://github.com/dromagnoli)
 
 :no_entry: Google
 

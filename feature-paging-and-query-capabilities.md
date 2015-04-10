@@ -6,7 +6,7 @@ Allow efficient paged access to features
 
 Contact:
 
-[Gabriel Roldán](http://docs.codehaus.org/display/~groldan)
+[Gabriel Roldán](https://github.com/groldan)
 
 Tracker:
 
@@ -223,39 +223,20 @@ This proposal has been voted on and is being implemented
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 Documentation Changes 
@@ -264,7 +245,7 @@ Documentation Changes
 -   Developers Guide will need a section on handling QueryCapabilities and Query.offset
 -   [Data Module](http://docs.codehaus.org/display/GEOTOOLS/Data+Module) from the [Module
     matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix)
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
+-   [User Guide](http://docs.geotools.org/latest/userguide/)
 
 
 

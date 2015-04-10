@@ -6,8 +6,8 @@ Map metadata from ISO-19139 to existing classes
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux), [Cédric
-Briançon](http://docs.codehaus.org/display/~cedricbr)
+[Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
+Briançon](https://github.com/cedricbr)
 
 Tracker:
 
@@ -112,16 +112,16 @@ Status
 This proposal was voted on; added to the 2.5.x series - and then withdrawn due to build issues with
 Java 5 vs Java 6.
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) (waiting for email vote)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) (waiting for email vote)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
--   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
+-   [Gabriel Roldán](https://github.com/groldan) +1
 
 Tasks 
 =====
@@ -148,7 +148,7 @@ lack mandate/funds/time
 volunteer needed
 
 
-[Cédric Briançon](http://docs.codehaus.org/display/~cedricbr) will be doing the following work:
+[Cédric Briançon](https://github.com/cedricbr) will be doing the following work:
 
 1.  :white_check_mark: Add a `build/maven` (or `build/mock`, or other name
     to be determined) module for allowing Java 5 users to get annotation erased.

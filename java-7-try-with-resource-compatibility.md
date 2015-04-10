@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-4191>
+<https://osgeo-org.atlassian.net/browse/GEOT-4191>
 Tagline:
 
 try-with-resource
@@ -52,11 +52,11 @@ Status
 
 This proposal is shaping up, ask question on the email list or vote below:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 

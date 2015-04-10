@@ -23,6 +23,18 @@ subsystem in a highly threaded environment with thousands of users some shortcom
     implementation making use of an EPSG Database, we need to ensure that supporting multiple
     threads does not result in Connections being leaked from the `java.sql.DataSource` provided.
 
+CRS Authority at Runtime
+
+[[attachments/improve-crsauthority/CRSAuthorityAtRuntime.png]]
+
+Concurrency Object
+
+[[attachments/improve-crsauthority/concurrency-object.jpg]]
+
+Concurrency Class
+
+[[attachments/improve-crsauthority/concurrency-class.jpg]]
+
 #### Status 
 
 This proposal has been accepted; implemented and is waiting the attentions of the Module Maintainer
@@ -30,11 +42,11 @@ for referencing. We are currently running **two** implementations of the various
 
 This proposal has been approved!
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Initial feedback has resulted in the request to combine the "Concurrency and Cache" issue with the
@@ -78,61 +90,61 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 2.4-M4:
 
 1.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Rename CRSAuthortyFactory classes for clarity
+    Garnett](https://github.com/jodygarnett) Rename CRSAuthortyFactory classes for clarity
 2.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) Isolate ObjectCache
+    Horner](https://github.com/chorner) Isolate ObjectCache
 3.  :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review ObjectCache API
+    Desruisseaux](https://github.com/desruisseaux) Review ObjectCache API
 4.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Review and
+    Garnett](https://github.com/jodygarnett) Review and
     [document](http://docs.codehaus.org/display/GEOTDOC/ObjectCache) ObjectCache
 5.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) Create DefaultObject Cache and stress test
+    Horner](https://github.com/chorner) Create DefaultObject Cache and stress test
 6.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Break BufferedAuthorityFactory into three
+    Garnett](https://github.com/jodygarnett) Break BufferedAuthorityFactory into three
     parts; one for each responsibility
 
 2.4-RC0:
 
 1.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Create WeakObject and FixedObjectCache for
+    Garnett](https://github.com/jodygarnett) Create WeakObject and FixedObjectCache for
     stress testing
 2.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) AbstractCachedAuthorityFactory - inject
+    Horner](https://github.com/chorner) AbstractCachedAuthorityFactory - inject
     ObjectCache into worker
 3.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) AbstractCachedAuthorityMediator - provide
+    Horner](https://github.com/chorner) AbstractCachedAuthorityMediator - provide
     Hints to control Object Pool
 4.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Set up OracleDialectEpsgFactory lifecycle for
+    Garnett](https://github.com/jodygarnett) Set up OracleDialectEpsgFactory lifecycle for
     Connection use
 5.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Using HsqlDialectEpsgMediator - confirm
+    Garnett](https://github.com/jodygarnett) Using HsqlDialectEpsgMediator - confirm
     ObjectPool can manage a single worker
 6.  :white_check_mark: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Finish renaming the EpsgFactory classes for
+    Garnett](https://github.com/jodygarnett) Finish renaming the EpsgFactory classes for
     clarity
 7.  :white_check_mark: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review and update Naming in
+    Desruisseaux](https://github.com/desruisseaux) Review and update Naming in
     response to Implementation
 8.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) Provided a test to Break ObjectCache memory
+    Horner](https://github.com/chorner) Provided a test to Break ObjectCache memory
     limit
 9.  :white_check_mark: [Cory
-    Horner](http://docs.codehaus.org/display/~chorner) Use WeakReferences to keep withing memory
+    Horner](https://github.com/chorner) Use WeakReferences to keep withing memory
     limit
 
 2.4-RC1:
 
 1.  :no_entry: [Martin
-    Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) Review HSQL implementation and
+    Desruisseaux](https://github.com/desruisseaux) Review HSQL implementation and
     deprecate old approach
 2.  :no_entry: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Complete documentation
+    Garnett](https://github.com/jodygarnett) Complete documentation
 3.  :no_entry: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Stress test epsg-oracle module
+    Garnett](https://github.com/jodygarnett) Stress test epsg-oracle module
 4.  :no_entry: [Jody
-    Garnett](http://docs.codehaus.org/display/~jive) Bring oracle-epsg up to supported status |
+    Garnett](https://github.com/jodygarnett) Bring oracle-epsg up to supported status |
 
 API Changes 
 -----------
@@ -376,8 +388,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Arrive at a compromise for J2EE applications (where a worker can free it's connection the moment
     it is no longer in constant use)
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 Update Module matrix pages
 
@@ -396,42 +407,3 @@ Issue Tracker:
 
 -   check related issues to see of problems are affected
 
-Attachments: 
-------------
-
-````
-[concurrency-object.jpg](attachments/improve-crsauthority/3825.jpg)
-[concurrency-class.jpg](attachments/improve-crsauthority/3826.jpg)
-[RuntimeOverview.png](attachments/improve-crsauthority/3840.png)
-[CRSAuthorityAtRuntime.png](attachments/improve-crsauthority/3841.png)
-[[attachments/improve-crsauthority/FactoryUsingOracleCascade.png]]
-[RuntimeOverview.png](attachments/improve-crsauthority/3842.png) 
-[CRSAuthorityAtRuntime.png](attachments/improve-crsauthority/3837.png)
-
-[RuntimeOverview.png](attachments/improve-crsauthority/3859.png) 
-[RuntimeOverview.png](attachments/improve-crsauthority/3869.png) 
-
-[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3868.png)
-
-[ReferencingOrigional.png](attachments/improve-crsauthority/3867.png)
-[ReferencingOrigional.png](attachments/improve-crsauthority/3875.png)
-
-[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3876.png)
-[RuntimeOverview.png](attachments/improve-crsauthority/3873.png) 
-[RuntimeOverview.png](attachments/improve-crsauthority/3899.png) 
-[ReferencingOrigional.png](attachments/improve-crsauthority/ReferencingOrigional.png)
-[RuntimeOverviewOrigional.png](attachments/improve-crsauthority/3877.png)
-[[attachments/improve-crsauthority/RuntimeOverviewOrigional.png]]
-
-[ThreadedOracleEPSGAuthorityCascade.png](attachments/improve-crsauthority/3904.png) 
-[ThreadedOracleEPSGAuthorityConcurrent.png](attachments/improve-crsauthority/3903.png) 
-[RuntimeOverview.png](attachments/improve-crsauthority/3902.png)
-[[attachments/improve-crsauthority/RuntimeOverview.png]]
-[ReferencingWorker.png](attachments/improve-crsauthority/3901.png)
-[ReferencingWorker.png](attachments/improve-crsauthority/3900.png) 
-[ReferencingWorker.png](attachments/improve-crsauthority/3874.png) 
-[ReferencingWorker.png](attachments/improve-crsauthority/ReferencingWorker.png)
-
-[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityConcurrent.png]]
-[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityCascade.png]]
-````

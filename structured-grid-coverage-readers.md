@@ -1,12 +1,11 @@
 
 
-Contact:
-
-Andrea Aime, Daniele Romagnoli
+Contact: [Andrea Aime](https://github.com/aaime, [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-4501>
+<https://osgeo-org.atlassian.net/browse/GEOT-4501>
+
 Tagline:
 
 Structured grid coverages, multidimensional rasters
@@ -144,11 +143,11 @@ This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 

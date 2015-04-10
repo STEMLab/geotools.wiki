@@ -1,25 +1,16 @@
+# Clean up Feature Events
 
+* Motivation: We need feature events to draw changes as they occur, and keep caches in sync.
 
-Motivation:
+* Contact: jeichar
 
-We need feature events to draw changes as they occur, and keep caches in sync.
+* Tracker: <http://jira.codehaus.org/browse/GEOT-1607>
 
-Contact:
-
-[\~jeichar](#)
-
-Tracker:
-
-<http://jira.codehaus.org/browse/GEOT-1607>
-Tagline:
-
-What changed where
-
+* Tagline: What changed where
 
 This page represents the **current** plan; for discussion please check the tracker link above.
 
-Problem 
--------
+## Problem 
 
 **FeatureEvents** have long been something missed in the GeoTools library; the uDig project has
 hacked a few DataStores into submission way back in GeoTools 2.2. Now that we have updated to
@@ -67,22 +58,17 @@ Distractions, Observations and Complaints:
 -   GR: DataStore.getFeatureWriter(...) is quite missplaced, if should ever have to exist, it should
     be part of the FeatureStore interface
 
-Solution 
---------
+## Solution 
 
 -   For the listener (ie uDig or a cache implementation) the FeatureEvent will capture a Filter and
     optional bounds. This is more efficient than an array of SimpleFeature (which would prove fatal
     if we ever did it). We will provide a NullObject for the bounding box that represents everything
     (to prevent client code from continuing to do null checks) on bounds.
 
-<!-- -->
-
 -   For the data store implementor we will make the FeatureEventImpl object a lot smarter; it will
     have methods for addFeature( SimpleFeature ) so that you no longer have to manage
     ReferenceEnvelope madness yourself. You can either make these events and fire them on every
     change; or go through your loop and build up an event to fire at the end.
-
-<!-- -->
 
 -   For the data store implementor we will make the FeatureEventImpl do whatever is needed for your
     "commit" cycle; as long as the event is keeping a Filter we should be able to handle the case
@@ -91,22 +77,15 @@ Solution
     encapsulations. This change is limited to the `FeatureListenerManager` class and may get better
     over time; we don't need to get it perfect right off to have a benifit.
 
-<!-- -->
-
 -   For the data store implementor we will ask them to fire an event on FeatureWriter.close();
     rather than next() or write(). They can create a FeatureEvent at the start of their
     FeatureWriter and add to it as they iterate.
-
-<!-- -->
 
 -   For the data store implementor we will ask for a single event for each add / remove /
     modifyFeatures FeatureStore call (most do this already).
 
 Status 
 ------
-
-
-
 
 
 The window for feedback on this proposal has closed, the proposal has been accepted by default.
@@ -119,54 +98,24 @@ observation that only one of the changes is significant to client code:
 
 Voting is open:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
+-   [Andrea Aime](https://github.com/aaime) +0
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +0
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
--   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
+-   [Gabriel Roldán](https://github.com/groldan) +1
 
+## Tasks 
 
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
-
-
-
-
-
-
-Tasks 
------
-
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  :white_check_mark: Deprecate CollectionListener / CollectionEvent -
@@ -376,10 +325,6 @@ public class FeatureIdImpl implements FeatureId {
 }
 ```
 
-```java
- 
-```
-
 Documentation Changes 
 ---------------------
 
@@ -387,9 +332,4 @@ There has been little documentation thus far around the behaviour of events duri
 that sense our work is easy.
 
 -   [Upgrade to 2.5](Upgrade-to-2.5) - Capture the BEFORE / AFTER section
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home) - add a page for feature events
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home) - update the datastore tutorial
-
-
-
-
+-   [User Guide](http://docs.geotools.org/latest/userguide/) - add a page for feature events, update the datastore tutorial

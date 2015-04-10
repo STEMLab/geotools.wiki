@@ -489,7 +489,7 @@ Is FeatureType an AttributeType?
  The relationship between FeatureType (not present in your diagram), ListAttributeType and
 FeatureAttributeType leads me to think that FeatureType may better be served extending
 AttributeType.\
- [Chris Holmes](http://docs.codehaus.org/display/~cholmes)\
+ [Chris Holmes](https://github.com/cholmes)\
  We've actually talked about doing that every single time we've even thought about redoing the
 Feature stuff, and always decided against it.\
  IanS has many good arguments on why this is a bad thing, in the archives. It comes down to putting

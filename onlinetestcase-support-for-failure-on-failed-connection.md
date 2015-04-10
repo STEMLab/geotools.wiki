@@ -6,7 +6,7 @@ Motivation:
 
 Contact:
 
-[Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+[Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 
 Tracker:
 
@@ -77,15 +77,19 @@ This proposal has been accepted. The implementation is complete.
 
 Voting was:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime): +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett): +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
+## Tasks 
+
+
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 -   :white_check_mark: Update implementation (patch attached to Jira issue
     above).

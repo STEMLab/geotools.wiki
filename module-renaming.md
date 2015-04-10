@@ -6,8 +6,8 @@ Get nightly site and javadoc builds
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux), [Cédric
-Briançon](http://docs.codehaus.org/display/~cedricbr)
+[Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
+Briançon](https://github.com/cedricbr)
 
 Tracker:
 

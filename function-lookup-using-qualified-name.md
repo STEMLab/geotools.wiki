@@ -2,7 +2,7 @@
 
 Contact:
 
-[full name](http://docs.codehaus.org/display/~username)
+[full name](https://github.com/username)
 
 Tracker:
 
@@ -56,11 +56,11 @@ Support](Join-Support) proposal.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 

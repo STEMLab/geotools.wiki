@@ -6,7 +6,7 @@ Motivation:
 
 Contact:
 
-[Johann Sorel](http://docs.codehaus.org/display/~eclesia)
+[Johann Sorel](https://github.com/eclesia)
 
 Tagline:
 
@@ -403,23 +403,23 @@ other changes.
 Status 
 ======
 
-This proposal was started by [Johann Sorel](http://docs.codehaus.org/display/~eclesia) but never
+This proposal was started by [Johann Sorel](https://github.com/eclesia) but never
 completed; please see [Cleanup Style Interface
 Deprecations](Cleanup-Style-Interface-Deprecations) for a plan to clean up after this
 incomplete work.
 
 Voting on this proposal:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
 
--   [Johann Sorel](http://docs.codehaus.org/display/~eclesia) +1
+-   [Johann Sorel](https://github.com/eclesia) +1
 
 Tasks 
 =====

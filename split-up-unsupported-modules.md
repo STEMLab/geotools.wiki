@@ -101,38 +101,18 @@ This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) (current OSGeo representative)
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
+-   [Michael Bedward](https://github.com/mbedward)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  Review the categories and the modules under them

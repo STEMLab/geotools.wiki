@@ -13,7 +13,7 @@ The following work has been started:
 The proposal is presented at the top. Below is the stream of discussion during development of the
 proposal.
 
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
+-   [User Guide](http://docs.geotools.org/latest/userguide/)
 
  The Proposal 
 =============

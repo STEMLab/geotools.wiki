@@ -6,7 +6,7 @@ Motivation:
 
 Contact:
 
-[full name](http://docs.codehaus.org/display/~username)
+[full name](https://github.com/username)
 
 Tracker:
 
@@ -73,40 +73,21 @@ This proposal is ready the work has been done.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive): +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  API changed based on BEFORE / AFTER

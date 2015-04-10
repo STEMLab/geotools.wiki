@@ -1,6 +1,6 @@
 
-[Michael Bedward](http://docs.codehaus.org/display/~mbedward) and [Jody
-Garnett](http://docs.codehaus.org/display/~jive) are putting on a GeoTools tutorial at FOSS4G 2009;
+[Michael Bedward](https://github.com/mbedward) and [Jody
+Garnett](https://github.com/jodygarnett) are putting on a GeoTools tutorial at FOSS4G 2009;
 this is a checklist of the tutorial content and progress made.
 
 
@@ -15,8 +15,8 @@ this is a checklist of the tutorial content and progress made.
 :white_check_mark: done :negative_squared_cross_mark:
 needs testing :no_entry: stuck
 
-To help out please email [Michael Bedward](http://docs.codehaus.org/display/~mbedward) or [Jody
-Garnett](http://docs.codehaus.org/display/~jive) and we can send you a draft of one of the tutorials
+To help out please email [Michael Bedward](https://github.com/mbedward) or [Jody
+Garnett](https://github.com/jodygarnett) and we can send you a draft of one of the tutorials
 to test. We would really love feedback on the document and on the API for style / MapContext /
 JMapPane.
 

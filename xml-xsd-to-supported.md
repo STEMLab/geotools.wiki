@@ -6,7 +6,7 @@ Supporting the new xml parser
 
 Contact:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Tracker:
 
@@ -23,23 +23,15 @@ Moving the new xml parser from unsupported to supported. All the xml modules mee
 criteria for supported modules:
 
 
-:white_check_mark:
-
-Visibility
+:white_check_mark: Visibility
 
 Used extensively as part of wfs 1.1 support for GeoServer
 
-:white_check_mark:
+:white_check_mark: IP Check
 
-IP Check
+:white_check_mark: Test Coverage
 
-:white_check_mark:
-
-Test Coverage
-
-:white_check_mark:
-
-User Documentation
+:white_check_mark: User Documentation
 
 [GEOTDOC:05 XML Parsing and
 Encoding](/pages/createpage.action?spaceKey=GEOTOOLS&title=XML+Parsing+and+Encoding&linkCreation=true&fromPageId=3867207)
@@ -58,75 +50,16 @@ proposed moves are:
 
 #### Status 
 
-
-
-
-
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
-
-
-
-
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
-
-
-
-
-
-
-#### Resources 
-
-
-
-
-
-
-
- 
-[File](/display/GEOTOOLS/XML-XSD+To+Supported?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/XML-XSD+To+Supported?sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-
-
 
 
 Tasks 

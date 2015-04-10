@@ -7,7 +7,7 @@ delete method in the process)
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -91,41 +91,22 @@ This proposal is under construction.
 
 Voting has started:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  API changed based on BEFORE / AFTER

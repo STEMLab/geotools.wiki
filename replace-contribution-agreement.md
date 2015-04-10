@@ -7,7 +7,7 @@ Jody Garnett
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-4381> Replace Contribution Agreement
+<https://osgeo-org.atlassian.net/browse/GEOT-4381> Replace Contribution Agreement
 Tagline:
 
 contemplating contrubution
@@ -470,11 +470,11 @@ Status
 
 PMC support:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr) 
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 

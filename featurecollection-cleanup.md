@@ -7,12 +7,12 @@ FeatureCollection is not a java.util.Collection
 Contact:
 
 [Jody Garnett](https://github.com/jodygarnett),[Michael
-Bedward](http://docs.codehaus.org/display/~mbedward),[Andrea
-Aime](http://docs.codehaus.org/display/~aaime)
+Bedward](https://github.com/mbedward),[Andrea
+Aime](https://github.com/aaime)
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-4181>
+<https://osgeo-org.atlassian.net/browse/GEOT-4181>
 
 Tagline:
 
@@ -253,7 +253,7 @@ Points raised during discussion:
 -   isEmpty() earns its keep; size() == 0 is not a replacement as you need to count the whole set
 -   with that in mind containsAll falls into the same idea; how to prevent a multi pass operation
 -   accepts earns its keep for [Jody Garnett](https://github.com/jodygarnett),\
-    [Andrea Aime](http://docs.codehaus.org/display/~aaime) wants the javadocs cleaned up so it is
+    [Andrea Aime](https://github.com/aaime) wants the javadocs cleaned up so it is
     obvious that the feature being visited is a Flyweight (ie the same object with just the values
     changing inside each time)
 -   Minimal baseline: minimum that is functional (if we want more we need to justify it):
@@ -352,17 +352,21 @@ revolution is on going and will not be televised.
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
+-   [Andrea Aime](https://github.com/aaime) +0
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
+-   [Michael Bedward](https://github.com/mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
------
+## Tasks 
+
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
+
 
 1.  :white_check_mark: JG: Deprecate methods for 8.0 release\
     -   :white_check_mark: FeatureCollection Deprecate Collection methods

@@ -1,8 +1,6 @@
 
 
-Contact:
-
-[Daniele Romagnoli](http://docs.codehaus.org/display/~dany111)
+Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Tracker:
 

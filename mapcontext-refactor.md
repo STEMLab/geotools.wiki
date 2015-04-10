@@ -6,12 +6,12 @@ MapLayer is doing too much
 
 Contact:
 
-[full name](http://docs.codehaus.org/display/~username)
+[full name](https://github.com/username)
 
 Tracker:
 
 [GEOT-3136](http://jira.codehaus.org/browse/GEOT-3136)
-[GEOT-3150](https://jira.codehaus.org/browse/GEOT-3150)
+[GEOT-3150](https://osgeo-org.atlassian.net/browse/GEOT-3150)
 [GEOT-3565](http://jira.codehaus.org/browse/GEOT-3565)
 
 Tagline:
@@ -82,38 +82,18 @@ This proposal is ready for voting; initial commit targeted for Sunday June 12th.
 
 Voting has not started yet:
 
--   +1 [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   +1 [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   +1 [Andrea Aime](https://github.com/aaime)
+-   +1 [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   +0 [Christian Mueller](https://github.com/mcrmcr)
--   +1 [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   +0 [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   +1 [Ian Turton](https://github.com/ianturton)
+-   +0 [Justin Deoliveira](https://github.com/jdeolive)
 -   +1 [Jody Garnett](https://github.com/jodygarnett) +1
--   +1 [Michael Bedward](http://docs.codehaus.org/display/~mbedward)
+-   +1 [Michael Bedward](https://github.com/mbedward)
 -   +0 [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 Initial refactoring:
@@ -148,7 +128,7 @@ Related activities:
 -   :warning: Update internals of GTRenderer implementations
     to take advantage of new classes
     -   :white_check_mark: Waiting on screen map patch
-    -   :white_check_mark: <https://jira.codehaus.org/browse/GEOT-3150>
+    -   :white_check_mark: <https://osgeo-org.atlassian.net/browse/GEOT-3150>
         (duplicated)
     -   <http://jira.codehaus.org/browse/GEOT-3565> (patch from mbedward)
     -   Change GTRender interface to expect MapContent (and MapViewport?)
@@ -166,7 +146,7 @@ History and Motivation
 ======================
 
 The MapContext (and MapLayer) classes are the last on [Jody
-Garnett](http://docs.codehaus.org/display/~jive)'s top-to-bottom QA run for GeoTools 3.0. I am not
+Garnett](https://github.com/jodygarnett)'s top-to-bottom QA run for GeoTools 3.0. I am not
 quite sure of the history and motivation behind these classes; I suspect they were created by James
 in his early work on the SLD specification, or perhaps Martin in his working a "Lite" Java renderer.
 Oh wait it says Cameron Shorter (gasp!)

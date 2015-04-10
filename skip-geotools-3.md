@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-3500>
+<https://osgeo-org.atlassian.net/browse/GEOT-3500>
 
 Tagline:
 
@@ -230,42 +230,22 @@ This proposal has been approved for [8.x](8.x).
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1 (wanted doc changes above)
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1 (wanted doc changes above)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
+-   [Michael Bedward](https://github.com/mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community feedback:
 
 -   Joachim Van der Auwera +1
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  :white_check_mark: Change to 8-SNAPSHOT

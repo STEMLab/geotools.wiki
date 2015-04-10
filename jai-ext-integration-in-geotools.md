@@ -2,8 +2,7 @@
 
 Contact:
 
-[Nicola Lagomarsini](http://docs.codehaus.org/display/~n-lagomarsini), [Daniele
-Romagnoli](http://docs.codehaus.org/display/~dany111)
+[Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Tracker:
 
@@ -102,11 +101,11 @@ Status
 
 Voting has not started yet:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 

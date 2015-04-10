@@ -6,7 +6,7 @@ Improve quality and maintainability of jdbc data stores.
 
 Contact:
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 Tracker:
 
@@ -68,14 +68,14 @@ Status
 Elements of this proposal were committed to 2.6.x (and the former implementation should be slated
 for retirement in 2.7.x or 2.8.x):
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Christian Mueller](https://github.com/mcrmcr)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 
 Supported Checklist 
 -------------------
@@ -108,29 +108,9 @@ Rating = 4/5
 Note: This is somewhat inaccurate since it only shows the test results of the non prepared statement
 path. So in actuality test coverage is higher. But regardless it meets the requirements.
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  API changed based on BEFORE / AFTER :white_check_mark:

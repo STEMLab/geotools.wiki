@@ -94,19 +94,19 @@ OSGeo
 
 Codehaus
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 +1
 
 +0
 
-[Ian Turton](http://docs.codehaus.org/display/~ianturton)
+[Ian Turton](https://github.com/ianturton)
 
 +1
 
 0
 
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+[Justin Deoliveira](https://github.com/jdeolive)
 
 +1
 
@@ -118,7 +118,7 @@ Codehaus
 
 +1
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
 +0
 
@@ -134,37 +134,18 @@ Codehaus
 With this in mind the proposal is accepted with OSGEo hardware as the intended location for the
 move.
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 Moving svn repository to OSGeo:
 
-1.  Email [Paul Ramsey](http://docs.codehaus.org/display/~pramsey) (who will apparently handle
+1.  Email [Paul Ramsey](https://github.com/pramsey) (who will apparently handle
     things?)
 2.  Sign up developer list to OSGeo
 3.  Confirm with checkout
@@ -180,9 +161,9 @@ Moving maven repository:
 Updating the docs and communicating the change:
 
 1.  Update the user guide links (mostly for sample code) [Michael
-    Bedward](http://docs.codehaus.org/display/~mbedward) can help with this
+    Bedward](https://github.com/mbedward) can help with this
 2.  Update the developers guide svn checkout instructions [Michael
-    Bedward](http://docs.codehaus.org/display/~mbedward) can help with this
+    Bedward](https://github.com/mbedward) can help with this
 3.  Update GeoServer and uDig builds (they can actually do that at anytime when they are ready)
 
 API Changes 

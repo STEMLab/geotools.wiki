@@ -52,18 +52,18 @@ Status
 
 Voting has started:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1 (jody is assuming this based on email)
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
+-   [Andrea Aime](https://github.com/aaime) +1 (jody is assuming this based on email)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1 (nice work)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton](https://github.com/ianturton) +1 (nice work)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks 
 -----
 
-Move gt-grid module to extension.
+#. :white_check_mark: Move gt-grid module to extension.
 
 API Changes 
 -----------

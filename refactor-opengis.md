@@ -6,7 +6,7 @@ Contact:
 
 Tracker:
 
-<https://jira.codehaus.org/browse/GEOT-3364>\
+<https://osgeo-org.atlassian.net/browse/GEOT-3364>\
  <http://jira.codehaus.org/browse/GEOT-3375>
 
 
@@ -74,38 +74,18 @@ Status
 
 This proposal has been updated in response to email discussion and is ready for voting:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +0
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +0
+-   [Michael Bedward](https://github.com/mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  JG: Review and apply associated patch (ie creating a new gt-geoapi module; and changing the

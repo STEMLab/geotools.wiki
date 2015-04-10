@@ -6,7 +6,7 @@ Clarity of purpose
 
 Contact:
 
-[full name](http://docs.codehaus.org/display/~username)
+[full name](https://github.com/username)
 
 Tracker:
 
@@ -76,11 +76,11 @@ Status
 
 We would like to close up this issue in a timely fashion for the 2.5.0 release:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Discussion
@@ -88,33 +88,13 @@ Discussion
 -   <http://docs.codehaus.org/display/GEOTOOLS/2008/08/18/>
 -   <http://docs.codehaus.org/display/GEOTOOLS/2008/08/11/>
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 1.  :white_check_mark: API changed based on BEFORE / AFTER patch is waiting
     to be applied, this is required to make 2.5.0 ready for release

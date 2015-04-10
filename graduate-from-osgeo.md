@@ -7,7 +7,7 @@ OSGeo graduation
 Contact:
 
 [Jody Garnett](https://github.com/jodygarnett) [Adrian
-Custer](http://docs.codehaus.org/display/~acuster)
+Custer](https://github.com/acuster)
 
 Tagline:
 
@@ -128,19 +128,19 @@ OSGeo" 0 is "I don't care" -1 is "no way josé" " as can be seen in [the IRC
 logs](http://docs.codehaus.org/display/GEOTOOLS/2008/01/21/). That show of hands resulted in the
 following:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
 Community support:
 
--   [Adrian Custer](http://docs.codehaus.org/display/~acuster) +1
+-   [Adrian Custer](https://github.com/acuster) +1
 -   Eclisa
--   [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net) +0
--   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
+-   [Jesse Eichar](https://github.com/jeichar@refractions.net) +0
+-   [Gabriel Roldán](https://github.com/groldan) +1
 
 Also, Chris Holmes had indicated that The Open Planning Project would be willing to sign such an
 agreement and Paul Ramsey had indicated that Refractions Research, Inc. would as well. So the
@@ -151,7 +151,7 @@ the agreement or not, with several people suggesting that would be a good idea.
 
 After email discussion, [Jody Garnett](https://github.com/jodygarnett) went ahead with the
 assumption; we are no longer accepting new contributors until the sign and send in the contributors
-agreement. [Adrian Custer](http://docs.codehaus.org/display/~acuster) was kind enough to update the
+agreement. [Adrian Custer](https://github.com/acuster) was kind enough to update the
 developers guide
 
 Tasks 

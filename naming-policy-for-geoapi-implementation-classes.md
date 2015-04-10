@@ -6,7 +6,7 @@ Make GeoAPI implementation class names consistent
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 
@@ -91,17 +91,17 @@ rather than arbitrary `Coverage`. This is okay and don't need to be forced into 
 
 Voting is open:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
 
--   [Cédric Briançon](http://docs.codehaus.org/display/~cedricbr) +1
--   [Johann Sorel](http://docs.codehaus.org/display/~eclesia) +1
+-   [Cédric Briançon](https://github.com/cedricbr) +1
+-   [Johann Sorel](https://github.com/eclesia) +1
 
 
 

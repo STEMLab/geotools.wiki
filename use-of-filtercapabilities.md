@@ -101,37 +101,17 @@ capabilities2.addType( Capabilities.LIKE );    // Capabiities.LIKE is now Proper
 
 This proposal has been accepted as the voting period has now ended.
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
+-   [Andrea Aime](https://github.com/aaime) +0
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +0
 -   [Jody Garnett](https://github.com/jodygarnett) 0 (as a consequence of starting without
     the voting process)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  :white_check_mark: Write a Capabilities wrapper around
@@ -205,7 +185,7 @@ public interface PropertyIsNull extends Filter {
 }
 ```
 
-[Adrian Custer](http://docs.codehaus.org/display/~acuster) asked about the difference here:
+[Adrian Custer](https://github.com/acuster) asked about the difference here:
 
 -   "PropertyIsNull" is from filter.xsd from which we get our Fitler interfaces
 -   "NullCheck" is from filterCapabilities.xsd from which we get our Operators (describing what

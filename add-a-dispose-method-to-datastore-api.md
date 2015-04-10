@@ -6,7 +6,7 @@ Add a close method to DataStore API
 
 Contact:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -29,67 +29,43 @@ This proposal is ready for discussion.
 
 Voting:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +0
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +0
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
------
+ ## Tasks 
 
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
-
-
- 
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 2.4.0-RC1
 
- 
-
- 
-
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 API changed based on BEFORE / AFTER
 
  
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Provide an emtpy stub in datastore base classes so that most implementations aren't influenced by
 the change
 
  
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Update JDBC data stores so that they close their connection pool
 
  
 
-[Saul Farber](http://docs.codehaus.org/display/~saul.farber)
+[Saul Farber](https://github.com/saul.farber)
 
 Update ArcSDE data store so that it closes its own connection pool
 
@@ -101,19 +77,19 @@ Update ArcSDE data store so that it closes its own connection pool
 
  
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Forward port above changes
 
  
 
-[Saul Farber](http://docs.codehaus.org/display/~saul.farber)
+[Saul Farber](https://github.com/saul.farber)
 
 Forward port ArcSDE changes
 
  
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Update demos/example and user guide
 

@@ -4,9 +4,7 @@ Motivation:
 
 Have flexible, production ready connection pooling for JDBC data stores
 
-Contact:
-
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+Contact: [Andrea Aime](https://github.com/aaime)
 
 Tracker:
 
@@ -116,11 +114,11 @@ And here is a sample usage in a unit test:
 
 This propsal is ready for discussion and vote.
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +1
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
 On the 2.4-ds branch the basic interfaces and implementations are shelled out, and Postgis, Postgis
@@ -130,8 +128,7 @@ passing)
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 
@@ -183,29 +180,9 @@ File description
 
 
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 A target release is also provided for each milestone.
@@ -219,26 +196,26 @@ Milestone 1
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Prototype out DataSourceFactorySPI
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Prototype out Unwrapper
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle,
 MySql)
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Switch DB2 to DataSource and the old factories to DBCP
 
@@ -251,7 +228,7 @@ out of the build, it's unmantained afaik)
 
 :white_check_mark:
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Create new "advanced" factories that use the DataSource parameter
 
@@ -269,13 +246,13 @@ Outline JDBC Guide
 
  
 
-[Andrea Aime](http://docs.codehaus.org/display/~aaime)
+[Andrea Aime](https://github.com/aaime)
 
 Provide unwrapper implementation documentation for JDBC Guide
 
  
 
-[Gabriel Roldán](http://docs.codehaus.org/display/~groldan)
+[Gabriel Roldán](https://github.com/groldan)
 
 Example JNDI DataSource setup for Tomcat, JBoss, etc...
 

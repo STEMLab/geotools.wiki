@@ -34,7 +34,7 @@ what is needed):
 
 #### What we can Give Up 
 
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): FeatureCollection extends
+-   [Justin Deoliveira](https://github.com/jdeolive): FeatureCollection extends
     Collection\<Feature\> and associated size(), addAll(), removeAll() etc... methods
 -   [Jody Garnett](https://github.com/jodygarnett): FeatureVisitor
 -   [Jody Garnett](https://github.com/jodygarnett): The idea of using FeatureCollection
@@ -42,7 +42,7 @@ what is needed):
     please treat this as a last resort!
 -   [Jody Garnett](https://github.com/jodygarnett): size(), getCount()
 -   [Jody Garnett](https://github.com/jodygarnett): FeatureList
--   [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net): FeatureCollection
+-   [Jesse Eichar](https://github.com/jeichar@refractions.net): FeatureCollection
     events
 -   [Jody Garnett](https://github.com/jodygarnett): Use of FeatureCollection as the result
     of feaureSource.getFeatures() (if we really cannot handle the overhead of implementing Feature
@@ -53,7 +53,7 @@ what is needed):
 
 -   [Jody Garnett](https://github.com/jodygarnett): FeatureCollection extends Feature, and
     associated getBounds()
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime): Safty - we must not risk leaking
+-   [Andrea Aime](https://github.com/aaime): Safty - we must not risk leaking
     resources (ie connections and io streams)
 -   [Jody Garnett](https://github.com/jodygarnett): uDig and GeoServer
 -   [Jody Garnett](https://github.com/jodygarnett): short code examples (we cannot depend on
@@ -92,7 +92,7 @@ Short term:
 Long term:
 
 -   We need to make sure FeatureCollection does not extend Collection\<Feature\>, [Andrea
-    Aime](http://docs.codehaus.org/display/~aaime) "want the bug to be obvious in the code you're
+    Aime](https://github.com/aaime) "want the bug to be obvious in the code you're
     writing"
 -   We want the api to be easy for people to learn, "Having the same methods as Collections will
     make it easier"

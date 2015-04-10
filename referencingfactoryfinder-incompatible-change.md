@@ -6,7 +6,7 @@ Fix the "URN factory not found" bug
 
 Contact:
 
-[Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+[Martin Desruisseaux](https://github.com/desruisseaux)
 
 Tracker:
 
@@ -68,12 +68,12 @@ Status
 
 This proposal is currently underconstruction:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime)
--   [Chris Holmes](http://docs.codehaus.org/display/~cholmes)
+-   [Andrea Aime](https://github.com/aaime)
+-   [Chris Holmes](https://github.com/cholmes)
 -   Ian Turton
 -   [Jody Garnett](https://github.com/jodygarnett)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
--   [Richard Gould](http://docs.codehaus.org/display/~rgould)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
+-   [Richard Gould](https://github.com/rgould)
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks 

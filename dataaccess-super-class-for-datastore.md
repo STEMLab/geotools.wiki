@@ -6,8 +6,8 @@ DataStore allows access to SimpleFeature, we need to access Feature as well
 
 Contact:
 
-[Gabriel Roldán](http://docs.codehaus.org/display/~groldan), [Jody
-Garnett](http://docs.codehaus.org/display/~jive)
+[Gabriel Roldán](https://github.com/groldan), [Jody
+Garnett](https://github.com/jodygarnett)
 
 Tracker:
 
@@ -44,37 +44,21 @@ approach \#1(Generics + DataStore superclass), see [Dry Run at
 DataAccess+Story](/pages/createpage.action?spaceKey=GEOTOOLS&title=Dry+Run+at+DataAccess%2BStory&linkCreation=true&fromPageId=65208332)
 for a summary.
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) 0
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +1
+-   [Andrea Aime](https://github.com/aaime) 0
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
------
+## Tasks 
 
+*This section is used to make sure your proposal is complete (did you remember documentation?) and
+has enough paid or volunteer time lined up to be a success*
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 1.  :white_check_mark: Introduce DataAccess level classes
 2.  :white_check_mark: Allow DataStore level classes to extend; patching up
@@ -160,7 +144,7 @@ Documentation Changes
     matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
 -   [Upgrade to 2.5](Upgrade-to-2.5)
 -   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
+-   [User Guide](http://docs.geotools.org/latest/userguide/)
 -   [Home](http://docs.codehaus.org/display/GEOT/Home)
 
 

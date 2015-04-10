@@ -7,7 +7,7 @@ CQL is limitied to its specification; we need a text format for filter and expre
 Contact:
 
 [Jody Garnett](https://github.com/jodygarnett) [Mauricio
-Pazos](http://docs.codehaus.org/display/~mauricio.pazos)
+Pazos](https://github.com/mauricio.pazos)
 
 Tracker:
 
@@ -49,49 +49,20 @@ Status
 
 Voting in progress:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) (+1)
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) (+1)
+-   [Andrea Aime](https://github.com/aaime) (+1)
+-   [Ian Turton](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive) (+1)
 -   [Jody Garnett](https://github.com/jodygarnett) (+1)
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux)
+-   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) (+1)
 
-Tasks 
------
+## Tasks 
 
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
+*This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
-
-
-status
-
-description
-
-Release
-
-:white_check_mark:
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 Define the BNF for TXT based on the CQL origional (see [TXT Language
 Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis))
@@ -250,7 +221,7 @@ Documentation Changes
 
 -   [CQL Parser](http://docs.codehaus.org/display/GEOTOOLS/CQL+Parser) from the [Module
     matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
+-   [User Guide](http://docs.geotools.org/latest/userguide/)
 -   [TXT Language Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis)
 
 Resources 

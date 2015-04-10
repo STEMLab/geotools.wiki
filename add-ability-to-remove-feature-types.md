@@ -4,9 +4,7 @@ Motivation:
 
 Complete the schema management API with a remove schema call
 
-Contact:
-
-[D](http://docs.codehaus.org/display/~username)aniele Romagnoli
+Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Tracker:
 
@@ -79,42 +77,23 @@ Status
 
 This proposal was approved, but has been on hold waiting funding:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton +1](http://docs.codehaus.org/display/~ianturton)
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+-   [Ian Turton +1](https://github.com/ianturton)
+-   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](http://docs.codehaus.org/display/~mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
------
+## Tasks 
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 1.  DataStore API changed based on Description\
     1.  :white_check_mark:Update Interfaces
@@ -131,7 +110,7 @@ volunteer needed
 4.  Implement Shapefile DataStore
     1.  :warning: Implementation will need to remove
         associated sidecar files
-    2.  <https://jira.codehaus.org/browse/GEOT-4613>
+    2.  <https://osgeo-org.atlassian.net/browse/GEOT-4613>
 
 5.  Implement DirectoryDataStore
     1.  :warning:Implementation will need to delegate to

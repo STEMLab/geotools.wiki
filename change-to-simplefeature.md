@@ -7,8 +7,8 @@ We are tired of working with flat features.
 Contact:
 
 [Jody Garnett](https://github.com/jodygarnett), [Justin
-Deoliveira](http://docs.codehaus.org/display/~jdeolive), [Gabriel
-Roldán](http://docs.codehaus.org/display/~groldan)
+Deoliveira](https://github.com/jdeolive), [Gabriel
+Roldán](https://github.com/groldan)
 
 Tracker:
 
@@ -45,8 +45,7 @@ This proposal was part of the FOSS4G code sprint; it was mostly approved as part
 
 
 
-<span class="error">dynamictasklist: task list macros declared inside wiki-markup macros are not
-supported</span>
+
 
 
 
@@ -72,29 +71,9 @@ If you would like to be confused:
 
 
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 #### The Strict Plan 

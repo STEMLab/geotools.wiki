@@ -1,12 +1,8 @@
 
 
-Motivation:
+Motivation: To come up with a better api for FeatureCollection
 
-To come up with a better api for FeatureCollection
-
-Contact:
-
-[Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive)
+Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
 Tracker:
 
@@ -60,7 +56,7 @@ People have tried to implement an abstract base implementation of feature collec
 more or less been a failed attempt and now we are left with three different hierarchies of feature
 collections. The following is the class diagram:
 
-![](attachments/7995461/21528577.gif)
+![](attachments/featurecollection-for-java-5/21528577.gif)
 
 Not very appealing. To add insult to injury it gets worse. FeatureCollection was come up with to
 replace FeatureReader and FeatureWriter. The motivation was the following:
@@ -331,7 +327,7 @@ can cleanly with a deprecation cycle.
 Part of this proposal is cleaning up the internal api. As stated above the internal api for feature
 collections is a mess. Ideally, we would like to transform the class diagram shown above into this:
 
-![](attachments/7995461/22249473.gif)
+![](attachments/featurecollection-for-java-5/22249473.gif)
 
 Unfortunately getting to the above picture is where most breakages occur. All of the implementations
 of FeatureCollection in geotools will have to be modified to fit into this picture. Also, this is
@@ -369,8 +365,11 @@ All the rest of the operations are performed in terms of iterators. Even for `si
 `getBounds()`, default implementation might even be implemented by the base class which fall back on
 creating an iterator and calculating manually.
 
-Tasks 
------
+## Tasks 
+
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 GeoTools 2.5 - the follow tasks are needed right now to prevent users tripping over the Java
 for/each syntax (see: [GEOT-1922](http://jira.codehaus.org/browse/GEOT-1922) )
@@ -392,9 +391,9 @@ Attachments:
 
 
 
-![](images/icons/bullet_blue.gif) [featureCollection.gif](attachments/7995461/21528577.gif)
+![](images/icons/bullet_blue.gif) [featureCollection.gif](attachments/featurecollection-for-java-5/21528577.gif)
 (image/gif)\
- ![](images/icons/bullet_blue.gif) [featureCollection2.gif](attachments/7995461/22249473.gif)
+ ![](images/icons/bullet_blue.gif) [featureCollection2.gif](attachments/featurecollection-for-java-5/22249473.gif)
 (image/gif)\
 
 

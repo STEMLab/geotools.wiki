@@ -2,7 +2,7 @@
 
 Contact:
 
-[Cliff Broadbent](http://docs.codehaus.org/display/~djseverin)
+[Cliff Broadbent](https://github.com/djseverin)
 
 Tracker:
 
@@ -45,11 +45,11 @@ Status
 
 Voting has started, the activity has been scheduled after the change to Java 6:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime): +0
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
+-   [Andrea Aime](https://github.com/aaime): +0
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr): +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton): +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive): +1
+-   [Ian Turton](https://github.com/ianturton): +0
+-   [Justin Deoliveira](https://github.com/jdeolive): +1
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss): +0
 

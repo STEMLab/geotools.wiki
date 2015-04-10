@@ -130,11 +130,11 @@ Status
 
 This proposal is in up for review:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime):
--   [Ben Caradoc-Davies](http://docs.codehaus.org/display/~bencaradocdavies): +1
+-   [Andrea Aime](https://github.com/aaime):
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr):
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton):
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive):
+-   [Ian Turton](https://github.com/ianturton):
+-   [Justin Deoliveira](https://github.com/jdeolive):
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
@@ -143,8 +143,7 @@ Contributor support:
 -   Martin Desruisseaux
 -   add your name here
 
-Tasks 
------
+## Tasks 
 
 1.  Determine what assurances the Apache Foundation needs in order to proceed\
     -   Compose a letter of understanding, allowing the apache foundation to relicense a subset of

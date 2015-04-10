@@ -3,7 +3,7 @@
 Contact:
 
 [Jody Garnett](https://github.com/jodygarnett), [Johann
-Sorel](http://docs.codehaus.org/display/~eclesia)
+Sorel](https://github.com/eclesia)
 
 Tracker:
 
@@ -269,42 +269,22 @@ Status
 
 This proposal has been accepted:
 
--   [Andrea Aime](http://docs.codehaus.org/display/~aaime) +1
--   [Ian Turton](http://docs.codehaus.org/display/~ianturton) +0
--   [Justin Deoliveira](http://docs.codehaus.org/display/~jdeolive) +0
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +0
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Martin Desruisseaux](http://docs.codehaus.org/display/~desruisseaux) +1 with comments (see
+-   [Martin Desruisseaux](https://github.com/desruisseaux) +1 with comments (see
     below)
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community support:
 
--   [Gabriel Roldán](http://docs.codehaus.org/display/~groldan) +1
--   [Jesse Eichar](http://docs.codehaus.org/display/~jeichar@refractions.net) +1
+-   [Gabriel Roldán](https://github.com/groldan) +1
+-   [Jesse Eichar](https://github.com/jeichar@refractions.net) +1
 
-Tasks 
------
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
+            | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
+------------|--------------------|------------|-------------------------|-------------------------------|
+no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
 1.  :white_check_mark: Move catalog stuff out of the way to an
@@ -428,7 +408,7 @@ Documentation Changes
 *list the pages effected by this proposal*
 
 -   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
--   [Home](http://docs.codehaus.org/display/GEOTDOC/Home)
+-   [User Guide](http://docs.geotools.org/latest/userguide/)
 
 
 
