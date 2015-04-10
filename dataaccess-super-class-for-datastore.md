@@ -6,8 +6,7 @@
 
 * Tagline: Introduce `org.opengis.geoapi.Feature`
 
-Description 
------------
+# Description 
 
 This proposal:
 
@@ -61,6 +60,17 @@ API Changes
 The API changes needed are minimal and respect the current interfaces and behaviour. The general
 strategy is to pull up the common methods from DataStore to a superclass and parametrize as per the
 Feature and FeatureType flavor they use.
+
+Attachments: 
+------------
+
+[[attachments/dataaccess-super-class-for-datastore/DataStore_after.gif]]
+
+[[attachments/dataaccess-super-class-for-datastore/featurelocking.gif]]
+
+[[attachments/dataaccess-super-class-for-datastore/featurestore.gif]]
+
+[[attachments/dataaccess-super-class-for-datastore/featuresource.gif]]
 
 BEFORE 
 ------
@@ -133,28 +143,6 @@ Documentation Changes
 -   <https://github.com/geotools/geotools/tree/master/gt/demo/example/>
 -   [User Guide](http://docs.geotools.org/latest/userguide/)
 -   [Home](http://docs.codehaus.org/display/GEOT/Home)
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [featurelocking.gif](attachments/65208332/66715649.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [featurestore.gif](attachments/65208332/65372168.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [featuresource.gif](attachments/65208332/65896450.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [DataStore\_after.gif](attachments/65208332/65896449.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [featuresource.gif](attachments/65208332/65372169.gif)
-(image/gif)\
- ![](images/icons/bullet_blue.gif) [featurelocking.gif](attachments/65208332/65372167.gif)
-(image/gif)\
-
 
 
 
