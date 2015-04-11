@@ -1,9 +1,17 @@
 Welcome to the GeoTools wiki used for collaboration by the development team.
 
-Content:
+Development:
 
 * [[Proposals]] - change proposals
+
+Content:
+
+* [[About]]
+* [[Articles]]
+* [[Development]]
 * [[Linking to SVN]]
+
+[[attachments/home/osgeo-project.png]]
 
 ## Wiki Tips and Instructions
 
