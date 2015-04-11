@@ -6,8 +6,7 @@
 
 * Tagline: Keep trunk stabled like an elephant
 
-Description 
------------
+## Description 
 
 This proposal working on trunk more controlled and managed:
 
@@ -36,8 +35,6 @@ Significant change to the Geotools API must be subjected to the following proced
 -   a jira issue pointing at the wiki page shall be created in a dedicated jira module. The issue
     will be used to:
     -   discuss the proposal (everyone instersted in the change shall subscribe to the issue)
-
-<!-- -->
 
 -   -   voting by PMC members
 
@@ -75,187 +72,49 @@ people hacking on trunk shall be concerned with their own work, not with trying 
 errors.
 
 If a change is applied that extensive build break is foreseen, it shall be discussed and organised
-on the mailing list to PMC satisfaction before being undertaken. 
+on the mailing list to PMC satisfaction before being undertaken. 
 
 #### Status 
 
+This proposal has been approved by the PMC:
 
+* +1 [Chris Holmes](https://github.com/cholmes)
+* +1 [Ian Turton](https://github.com/ianturton)
+* +1 [Jody Garnett](https://github.com/jodygarnett)
+* +1 [Justin Deoliveira](https://github.com/jdeolive)
+* +1 [Simone Giannecchini](https://github.com/simboss)
 
+Community Support:
 
-
-This proposal has been approved by the PMC:\
- +1 [Chris Holmes](https://github.com/cholmes)\
- +1 [Ian Turton](https://github.com/ianturton)\
- +1 [Jody Garnett](https://github.com/jodygarnett)\
- +1 [Justin Deoliveira](https://github.com/jdeolive)\
- +1 [Simone Giannecchini](https://github.com/simboss)
-
-Community Support:\
- +1 [Jesse Eichar](https://github.com/jeichar@refractions.net)
-
-
-
-
-
-
-
-
-
+* +1 [Jesse Eichar](https://github.com/jeichar@refractions.net)
 
 
 #### Resources 
 
-
-
-
-
-
-
- 
-[File](/display/GEOTOOLS/Change+handling+and+stability+keeping+procedures?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/Change+handling+and+stability+keeping+procedures?sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-[Proposals](Proposals)
-
-
-
-
+* [Proposals](Proposals)
 
 Tasks / Mandate 
 ---------------
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
-
 A target release is also provided for each milestone.
 
+ Milestone 1 | 2.4.M0 | Full Continuous Build
+-------------|--------|--------------
+:white_check_mark: | [Justin Deoliveira](https://github.com/jdeolive) | Ask for volunteer hardware
+:white_check_mark: | [Justin Deoliveira](https://github.com/jdeolive) | Set up continuum for simple install
+:warning: | [Justin Deoliveira](https://github.com/jdeolive) | Set up continuum to deploy to repository
+:negative_squared_cross_mark: |   | Update project procedures for continuum
 
-Milestone 1
+Milestone 2 | 2.4.M0 | Test Project Procedure
+-------------|--------|--------------
+:white_check_mark: | [Jody Garnett](https://github.com/jodygarnett) | Update developers guide, and tag procedure changes "pending"
+:white_check_mark: | [Jody Garnett](https://github.com/jodygarnett) | Create wiki template for new proposals
+:warning: | [Jody Garnett](https://github.com/jodygarnett) | Test procedure (and template) on a sample proposal
+:negative_squared_cross_mark: |  | Adjust process based on feedback
 
-2.4.M0
-
-Full Continuous Build
-
-:white_check_mark:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Ask for volunteer hardware
-
-:white_check_mark:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Set up continuum for simple install
-
-:warning:
-
-[Justin Deoliveira](https://github.com/jdeolive)
-
-Set up continuum to deploy to repository
-
-:negative_squared_cross_mark:
-
- 
-
-Update project procedures for continuum
-
-Milestone 2
-
-2.4.M0
-
-Test Project Procedure
-
-:white_check_mark:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Update developers guide, and tag procedure changes "pending"
-
-:white_check_mark:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Create wiki template for new proposals
-
-:warning:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Test procedure (and template) on a sample proposal
-
-:negative_squared_cross_mark:
-
- 
-
-Adjust process based on feedback
-
-Milestone 3
-
-2.4.0
-
-Publish Project Procedure
-
-[Andrea Aime](https://github.com/aaime)
-
- 
-
-Review modified developers guide and remove "pending" tags
-
-:negative_squared_cross_mark:
-
- 
-
-Included modified developers guide in 2.4.0 release
-
+Milestone 3 | 2.4.0 | Publish Project Procedure
+|   | [Andrea Aime](https://github.com/aaime) | Review modified developers guide and remove "pending" tags
+| :negative_squared_cross_mark: |  | Included modified developers guide in 2.4.0 release
 
 API Changes 
 -----------
