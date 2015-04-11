@@ -1,4 +1,4 @@
-* Contact: [Andrea Aime](https://github.com/aaime
+* Contact: [Andrea Aime](https://github.com/aaime)
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4958>
 
@@ -45,7 +45,6 @@ applied by the rendering engine.
 
 
 The [blending](http://www.w3.org/TR/compositing-1/#blending) operations that will be supported are the following:
-
 
 -   multiply
 
@@ -227,3 +226,5 @@ Documentation Changes
 ---------------------
 
 *I cannot find documentation pages talking about styling? There is just a very basic tutorial*
+
+* JG: Update [Style](http://docs.geotools.org/latest/userguide/library/render/style.html) docs to mention vendor options
