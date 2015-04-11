@@ -29,7 +29,7 @@ needed to support this unwrapping process (which, before java 6, is connection p
 dependent).
 
 More information and discussion can be found [on the associated research
-page](http://docs.codehaus.org/display/GEOTOOLS/J2EE+and+Connection+Pools).
+page](http://old.geotools.org/J2EE-and-Connection-Pools_73174.html).
 
 ### Overall Design 
 
@@ -99,10 +99,6 @@ And here is a sample usage in a unit test:
 
 #### Status 
 
-
-
-
-
 This propsal is ready for discussion and vote.
 
 -   [Andrea Aime](https://github.com/aaime) +1
@@ -117,59 +113,7 @@ versioned, H2 and Oracle datastores have been migrated to use DataSource (all th
 passing)
 
 
-
-
-
-
-
-
-
-
-
-#### Resources 
-
-
-
-
-
-
-
- 
-[File](/display/GEOTOOLS/Connection+pool+subsystem+upgrade?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/Connection+pool+subsystem+upgrade?sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-
-
-
+### Tasks
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
 ------------|--------------------|------------|-------------------------|-------------------------------|
@@ -178,78 +122,20 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 A target release is also provided for each milestone.
 
+*  Milestone 1: 2.4-M4
 
-Milestone 1
+# :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out DataSourceFactorySPI
+# :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out Unwrapper
+# :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle, MySql)
+# :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch DB2 to DataSource and the old factories to DBCP
+#  Switch GeoMedia to DataSource and the old factories to DBCP (this may just lead GeoMedia datastore out of the build, it's unmantained afaik)
+# :white_check_mark: [Andrea Aime](https://github.com/aaime) Create new "advanced" factories that use the DataSource parameter
+# [Jody Garnett](https://github.com/jodygarnett) update use documentation
+# [Jody Garnett](https://github.com/jodygarnett) Outline JDBC Guide
+# [Andrea Aime](https://github.com/aaime) Provide unwrapper implementation documentation for JDBC Guide
+# [Gabriel Roldán](https://github.com/groldan) Example JNDI DataSource setup for Tomcat, JBoss, etc...
 
-2.4-M4
-
- 
-
-:white_check_mark:
-
-[Andrea Aime](https://github.com/aaime)
-
-Prototype out DataSourceFactorySPI
-
-:white_check_mark:
-
-[Andrea Aime](https://github.com/aaime)
-
-Prototype out Unwrapper
-
-:white_check_mark:
-
-[Andrea Aime](https://github.com/aaime)
-
-Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle,
-MySql)
-
-:white_check_mark:
-
-[Andrea Aime](https://github.com/aaime)
-
-Switch DB2 to DataSource and the old factories to DBCP
-
- 
-
-?
-
-Switch GeoMedia to DataSource and the old factories to DBCP (this may just lead GeoMedia datastore
-out of the build, it's unmantained afaik)
-
-:white_check_mark:
-
-[Andrea Aime](https://github.com/aaime)
-
-Create new "advanced" factories that use the DataSource parameter
-
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-update use documentation
-
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Outline JDBC Guide
-
- 
-
-[Andrea Aime](https://github.com/aaime)
-
-Provide unwrapper implementation documentation for JDBC Guide
-
- 
-
-[Gabriel Roldán](https://github.com/groldan)
-
-Example JNDI DataSource setup for Tomcat, JBoss, etc...
-
-
-API Changes 
------------
+### API Changes 
 
 Old public API users won't notice any change, since the old JDBC factories will be kept in place. If
 you created a JDBC datastore by setting up a map of parameters, and then used either DataStoreFinder
@@ -258,7 +144,6 @@ or the JDBC datastore factory directly, you should not have any trouble.
 Old users that did access the JDBC factories directly will unfortunately be broken, since the
 `ConnectionPool` parameter will be replaced by a `DataSource` one. Here is a comparisong between old
 and new code:
-
 
 
 **Old code**
@@ -312,12 +197,10 @@ Website:
 
 User Guide:
 
--   [01 Use of DataSource](/pages/createpage.action?spaceKey=GEOTDOC&title=01+Use+of+DataSource)
+-   User Guide [JDBCDataStore](http://docs.geotools.org/latest/userguide/library/jdbc/datastore.html)
 -   Update examples to reflect changes to JDBC data stores
--   JDBC Guide - we need to create a section showing how to implement an unwrapper (for those
-    working on a new application container we have not met yet)
--   JDBC Guide - we need a section showing how to configure DataSource stuff for Tomcat, JBoss,
-    etc...
+-   JDBC Guide - we need to create a section showing how to implement an unwrapper (for those working on a new application container we have not met yet)
+-   JDBC Guide - we need a section showing how to configure DataSource stuff for Tomcat, JBoss, etc...
 
 Issue Tracker:
 
