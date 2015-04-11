@@ -10,7 +10,7 @@ Description
 ===========
 
 The unsupported gt-grid module contains classes to create vector grids (aka lattices) as described
-in the user guide page (now [here](http://docs.geotools.org/latest/userguide/extension/grid.html)).
+in the user guide page (now [here](http://docs.geotools.org/latest/userguide/extension/grid.html)).
 The module has good test coverage (92% line, 75% branch), passes a findbugs check and has been used
 for some time in GeoServer and elsewhere.
 
@@ -21,13 +21,13 @@ Status
 
 Voting has started:
 
--   [Andrea Aime](https://github.com/aaime) +1 (jody is assuming this based on email)
--   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
--   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](https://github.com/ianturton) +1 (nice work)
+-   [Andrea Aime](https://github.com/aaime) +1 (jody is assuming this based on email)
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
+-   [Ian Turton](https://github.com/ianturton) +1 (nice work)
 -   [Justin Deoliveira](https://github.com/jdeolive)
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Simone Giannecchini](https://github.com/simboss) +0
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks 
 -----
@@ -47,7 +47,7 @@ Documentation Changes
 None. [A page](http://docs.geotools.org/latest/userguide/extension/grid.html) describing the module
 and giving use examples has been in the user guide for some time.
 
- 
+ 
 
 
 

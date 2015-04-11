@@ -1,16 +1,8 @@
-* Motivation:
+* Motivation: Add a close method to DataStore API
 
-Add a close method to DataStore API
+* Contact: [Andrea Aime](https://github.com/aaime)
 
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-1520>
-Tagline:
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1520>
 
 Description 
 -----------
@@ -48,44 +40,44 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 API changed based on BEFORE / AFTER
 
- 
+ 
 
 [Andrea Aime](https://github.com/aaime)
 
 Provide an emtpy stub in datastore base classes so that most implementations aren't influenced by
 the change
 
- 
+ 
 
 [Andrea Aime](https://github.com/aaime)
 
 Update JDBC data stores so that they close their connection pool
 
- 
+ 
 
 [Saul Farber](https://github.com/saul.farber)
 
 Update ArcSDE data store so that it closes its own connection pool
 
- 
+ 
 
 2.5.0-M1
 
- 
+ 
 
- 
+ 
 
 [Andrea Aime](https://github.com/aaime)
 
 Forward port above changes
 
- 
+ 
 
 [Saul Farber](https://github.com/saul.farber)
 
 Forward port ArcSDE changes
 
- 
+ 
 
 [Andrea Aime](https://github.com/aaime)
 

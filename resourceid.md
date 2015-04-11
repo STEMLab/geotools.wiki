@@ -1,4 +1,4 @@
-* Contact: [fJody Garnett](https://github.com/jodygarnett)
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3921>
 
@@ -256,25 +256,6 @@ Community support:
 ## Tasks 
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: Review options with community
@@ -311,8 +292,7 @@ Nice to have:
 
 The following options have been considered during the course of this proposal.
 
-Specification provided by Filter 2.0 and WFS 2.0 Resource ID 
-------------------------------------------------------------
+### Specification provided by Filter 2.0 and WFS 2.0 Resource ID 
 
 **Filter 2.0**
 

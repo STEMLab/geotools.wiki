@@ -1,44 +1,12 @@
+* Contact: [Niels Charlier](https://github.com/NielsCharlier)
 
+* Tracker: [GEOS-5148](http://jira.codehaus.org/browse/GEOS-5148)
 
-Contact:
-
-[Niels](https://github.com/username) Charlier
-
-Tracker:
-
-[GEOS-5148](http://jira.codehaus.org/browse/GEOS-5148)
-Tagline:
-
-bbox 3d 
-
-
-
-
-
-
-
--   [Description](#Supportforthree-dimensionalenvelopesandboundingboxfilters-Description)
--   [Status](#Supportforthree-dimensionalenvelopesandboundingboxfilters-Status)
--   [Tasks](#Supportforthree-dimensionalenvelopesandboundingboxfilters-Tasks)
--   [API Changes](#Supportforthree-dimensionalenvelopesandboundingboxfilters-APIChanges)
-    -   [Filter](#Supportforthree-dimensionalenvelopesandboundingboxfilters-Filter)
-    -   [Documentation
-        Changes](#Supportforthree-dimensionalenvelopesandboundingboxfilters-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: bbox 3d 
 
 Description 
 ===========
 
-
-<div>
 
 The goal is to enable a geoserver WFS request with a 3D bounding box so that we receive only
 geometries not disjoint with that 3D bounding box.\
@@ -94,242 +62,149 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
 
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
-
-<div>
 
 \
-1. Update ReferencedEnvelope hierarchy  
+1. Update ReferencedEnvelope hierarchy  
 
 
-<div>
-
-     - :white_check_mark:NC: Define ReferencedEnvelope3D and a
+     - :white_check_mark:NC: Define ReferencedEnvelope3D and a
 BoundingBox3D interface
 
 
-<div>
-
-     - :white_check_mark:NC: Update ReferencedEnvelope.reference method to
+     - :white_check_mark:NC: Update ReferencedEnvelope.reference method to
 appropriately cast
 
 
-<div>
-
-     - :white_check_mark:NC: Test cases for the above
+     - :white_check_mark:NC: Test cases for the above
 
 
-<div>
+      -:white_check_mark:NC: pull request / patch
 
-      -:white_check_mark:NC: pull request / patch
-
-
-<div>
 
 2\. Update BBox filter interface\
-     - :white_check_mark:NC: Add BBox.getBounds() and javadocs, the
+     - :white_check_mark:NC: Add BBox.getBounds() and javadocs, the
 deprecated methods can refer to bbox.getBounds() above
 
 
-<div>
-
-     - :white_check_mark:NC: Update FilterFactory2 if needed (it works as a
+     - :white_check_mark:NC: Update FilterFactory2 if needed (it works as a
 literal expression, but javadocs may need a note)
 
 
-<div>
+     - :white_check_mark:NC: pull request / patch
 
-     - :white_check_mark:NC: pull request / patch
-
-
-<div>
 
 3\. Initial Filter support
 
 
-<div>
-
-    - :white_check_mark: NC: initially implement as a "post" filter
+    - :white_check_mark: NC: initially implement as a "post" filter
 
 
-<div>
-
-    - :white_check_mark: NC: test on property datastore (ie
+    - :white_check_mark: NC: test on property datastore (ie
 AbstractDataStore base class)
 
 
-<div>
-
-   -  :warning:  test on property-ng datastore (ie.
-ContentDataStore base class) 
+   -  :warning:  test on property-ng datastore (ie.
+ContentDataStore base class) 
 
 
-<div>
+    - :white_check_mark: NC: test on postgis and oracle
 
-    - :white_check_mark: NC: test on postgis and oracle
-
-
-<div>
 
 4\. Update documentation - before tagging in others so there are working examples
 
 
-<div>
-
-     - :white_check_mark: JG: review javadocs
+     - :white_check_mark: JG: review javadocs
 
 
-<div>
-
-     - :white_check_mark: NC: [gt-main filter
-examples](http://docs.geotools.org/latest/userguide/library/opengis/filter.html) - prep code example
+     - :white_check_mark: NC: [gt-main filter
+examples](http://docs.geotools.org/latest/userguide/library/opengis/filter.html) - prep code example
 or update existing example
 
 
-<div>
-
-     - :white_check_mark: NC: [gt-opengis filter
-api](http://docs.geotools.org/latest/userguide/library/opengis/filter.html) update ObjectAID diagram
+     - :white_check_mark: NC: [gt-opengis filter
+api](http://docs.geotools.org/latest/userguide/library/opengis/filter.html) update ObjectAID diagram
 and describe the new class\
 5. XML Encoding / Decoding
 
 
-<div>
-
-     - ? Update Filter 2 bindings
+     - ? Update Filter 2 bindings
 
 
-<div>
-
-     - :white_check_mark: Update Filter 1.1 bindings
+     - :white_check_mark: Update Filter 1.1 bindings
 
 
-<div>
-
-     - ? Update Filter 1.0 bindings
+     - ? Update Filter 1.0 bindings
 
 
-<div>
-
-     - :white_check_mark: WFS POST/GET request Encoding\
-     - :white_check_mark: BCD: Ensure OGC Standard supports n-dimensional
+     - :white_check_mark: WFS POST/GET request Encoding\
+     - :white_check_mark: BCD: Ensure OGC Standard supports n-dimensional
 bounding boxes
 
-
-<div>
 
 6\. Pull request
 
 
-<div>
-
-    - :white_check_mark: submit pull request
+    - :white_check_mark: submit pull request
 
 
-<div>
+    - :white_check_mark: AA :review
 
-    - :white_check_mark: AA :review
-
-
-<div>
 
 7\. Update and test downstream applications
 
 
-<div>
-
-   - :white_check_mark: NC: GeoServer patch 
+   - :white_check_mark: NC: GeoServer patch 
 
 
-<div>
-
-   - JG: uDig Patch
+   - JG: uDig Patch
 
 
-<div>
-
-<div>
-
-8\. :warning: Support SQL encoding of 3D Bounding Boxes
+8\. :warning: Support SQL encoding of 3D Bounding Boxes
 
 
-<div>
-
-    - split the 3D bbox filter into two. PRE: reduce to a 2D bbox to take advantage of spatial
+    - split the 3D bbox filter into two. PRE: reduce to a 2D bbox to take advantage of spatial
 index. POST: Client side check of the Z values
 
 
-<div>
-
-    - proof of concepts using jdbc-hsql
+    - proof of concepts using jdbc-hsql
 
 
-<div>
+    - roll out to remaining implementations: jdbc-postgis, jdbc-oracle etc...
 
-    - roll out to remaining implementations: jdbc-postgis, jdbc-oracle etc...
-
-
-<div>
 
 9\. QA Run to confirm existing datastore implementations do not fail when provided a 3D BBox to test
 against
 
 
-<div>
-
--   :no_entry: provide a sample test using shapefile
--   :no_entry: cut and paste the test in for shapefile-ng, wfs and
+-   :no_entry: provide a sample test using shapefile
+-   :no_entry: cut and paste the test in for shapefile-ng, wfs and
     so on
--   :white_check_mark: JG: sample property file provided, with tests,
+-   :white_check_mark: JG: sample property file provided, with tests,
     showed several problems
 
 10\. ReferencedEnvelope fails when provided a 3D CRS
 
--   :white_check_mark: JG: [GEOT-4325](https://osgeo-org.atlassian.net/browse/GEOT-4325) Introduce
-    factory method ReferencedEnvelope.create
+-   :white_check_mark: JG: [GEOT-4325](https://osgeo-org.atlassian.net/browse/GEOT-4325) Introduce
+    factory method ReferencedEnvelope.create
 
 11\. FeatureCollection getBounds() implementations fail when provided a 3D CRS
 
--   :white_check_mark: JG: Fix PropertyDataStore so we have a working
+-   :white_check_mark: JG: Fix PropertyDataStore so we have a working
     example
--   :white_check_mark: JG:
-    [GEOT-4331](https://osgeo-org.atlassian.net/browse/GEOT-4331) Fix OracleDataStore (customer funded)
+-   :white_check_mark: JG:
+    [GEOT-4331](https://osgeo-org.atlassian.net/browse/GEOT-4331) Fix OracleDataStore (customer funded)
 
 
 
-<div>
-
-12. Finish and cleanup
+12. Finish and cleanup
 
 
-<div>
-
-   - NC: revise based on integration with downstream applications (usually just javadocs, or the
+   - NC: revise based on integration with downstream applications (usually just javadocs, or the
 occasional bug report)
 
 
-<div>
-
-   - NC: Close the jira, news announcement, possible milestone release (depending on what you need
+   - NC: Close the jira, news announcement, possible milestone release (depending on what you need
 for your deadline)
 
 
@@ -354,15 +229,15 @@ There will be the following new classes in main
 
 The FIlterFactory interfaces will be extended with the following methods:
 
--   BBOX3D  bbox(String propertyName, BoundingBox3D bbox);
--   BBOX3D  bbox( Expression geometry, BoundingBox3D bbox);
--   BBOX3D  bbox( Expression geometry, BoundingBox3D bbox, MatchAction matchAction);
+-   BBOX3D  bbox(String propertyName, BoundingBox3D bbox);
+-   BBOX3D  bbox( Expression geometry, BoundingBox3D bbox);
+-   BBOX3D  bbox( Expression geometry, BoundingBox3D bbox, MatchAction matchAction);
 
 Furthermore, the implementation of the existing bbox( ..., BoundingBox bbox) methods will be
 extended to automatically call the 3D methods if the supplied BoundingBox is in fact a
 BoundingBox3D.
 
- 
+ 
 
 The existence of BBOX3D filter has implications for FilterVisitors. Although the APi does not
 change, the visitor method bbox must support BBOX3D if it wants to regenerate the filter without
@@ -388,7 +263,7 @@ boolean result = filter.eval(geom);
 
 
 BBOX otherFilter = ...
-BBOX filter = filterfac.bbox(propertyName, otherfilter.getMinX(), ... , srs); 
+BBOX filter = filterfac.bbox(propertyName, otherfilter.getMinX(), ... , srs); 
 ```
 
 AFTER:

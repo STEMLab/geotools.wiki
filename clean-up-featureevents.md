@@ -118,15 +118,15 @@ Community support:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  :white_check_mark: Deprecate CollectionListener / CollectionEvent -
+1.  :white_check_mark: Deprecate CollectionListener / CollectionEvent -
     asking people to listen to the FeatureSource instead
-2.  :white_check_mark: Introduce RefernecedEnvelope.EVERYTHING
-3.  :white_check_mark: Add Filter to FeatureEvent
-4.  :white_check_mark: Add Filter and Bounds "building" methods to
+2.  :white_check_mark: Introduce RefernecedEnvelope.EVERYTHING
+3.  :white_check_mark: Add Filter to FeatureEvent
+4.  :white_check_mark: Add Filter and Bounds "building" methods to
     FeatureEvent( update: Implemented as BatchFeatureEvent)
-5.  :white_check_mark: Update the DataStore Tutorial section on
+5.  :white_check_mark: Update the DataStore Tutorial section on
     FeatureEvents based on the ArcSDE experience
-6.  :warning: Provide an example of using a listening with
+6.  :warning: Provide an example of using a listening with
     FeatureEvents in the user guide
 
 API Changes 

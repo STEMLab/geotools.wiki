@@ -225,8 +225,6 @@ interface RandomAccessFeatureCollection extends FeatureCollection {
 }
 ```
 
-<span id="FeatureCollectionforJava5-contains" class="confluence-anchor-link"></span>
-
 ### contains() 
 
 The proposed FeatureCollection interface above does not include the `contains` method. A case could
@@ -236,8 +234,6 @@ load the feature from storage by fid and then do the equals comparison.
 ```java
 boolean contains( SimpleFeature feature );
 ```
-
-<span id="FeatureCollectionforJava5-backwardCompatibility" class="confluence-anchor-link"></span>
 
 ## Backward Compatibility 
 

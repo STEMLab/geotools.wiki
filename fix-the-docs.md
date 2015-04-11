@@ -1,7 +1,7 @@
 
 This page documents steps taken to improve our GeoTools documentation for **users** (aka those
 programmers who use geotools as a library). This page was started in April 2006 around the 2.2.RC2
-version of Geotools. 
+version of Geotools. 
 
 The following work has been started:
 
@@ -15,17 +15,17 @@ proposal.
 
 -   [User Guide](http://docs.geotools.org/latest/userguide/)
 
- The Proposal 
+ The Proposal 
 =============
 
- A "Programmer's Manual" will be created, similar to the "Developer's Manual," but focused on users
+ A "Programmer's Manual" will be created, similar to the "Developer's Manual," but focused on users
 of the Geotools library rather than those improving the library itself.
 
 Outline: 
 --------
 
 1.  Welcome
-2.  Getting Started  (From nothing to a map display in three, hot beverages)
+2.  Getting Started  (From nothing to a map display in three, hot beverages)
     1.  Starting from a command line with Maven
     2.  Starting with the eclipse IDE
 
@@ -33,7 +33,7 @@ Outline:
     1.  The conceptual model
     2.  Terminology and links to standards
 
-4.  Tutorials:     ( Each is compact, a page of text and a crude code tutorial---a single main()
+4.  Tutorials:     ( Each is compact, a page of text and a crude code tutorial---a single main()
     method )
     1.  Geometry Tutorial (using JTS)
     2.  Geometric Transformation Tutorial ( Projection / CRS )
@@ -65,11 +65,9 @@ Focus:
 ------
 
 The idea of this documentation project is to make a minimum amount of work for maintenance while
-giving users a solid start into the codebase. 
+giving users a solid start into the codebase. 
 
-<span style="color: rgb(204,0,0);">This proposal does demand of the project that it make a
-commitment to keeping the tutorials in functioning order by updating the tutorials when the Geotools
-library changes.</span>
+This proposal does demand of the project that it make a commitment to keeping the tutorials in functioning order by updating the tutorials when the Geotools library changes.
 
 Discussion 
 ==========

@@ -1,38 +1,4 @@
-
-
-Contact: [Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
-
-Tracker:
-
- 
-Tagline:
-
- 
-
-
-
-
-
-
-
--   [Description](#ViewsManagementremoval-Description)
-    -   [Implementation](#ViewsManagementremoval-Implementation)
--   [Status](#ViewsManagementremoval-Status)
--   [Tasks](#ViewsManagementremoval-Tasks)
--   [API Changes](#ViewsManagementremoval-APIChanges)
-    -   [Category](#ViewsManagementremoval-Category)
-    -   [SampleDimension](#ViewsManagementremoval-SampleDimension)
-    -   [GridSampleDimension](#ViewsManagementremoval-GridSampleDimension)
-    -   [Calculator2D](#ViewsManagementremoval-Calculator2D)
-    -   [ViewType](#ViewsManagementremoval-ViewType)
-    -   [GridCoverage2D](#ViewsManagementremoval-GridCoverage2D)
-    -   [CoverageUtilities](#ViewsManagementremoval-CoverageUtilities)
--   [Documentation Changes](#ViewsManagementremoval-DocumentationChanges)
-
-
-
-
-
+* Contact: [Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
 
 Description 
 ===========
@@ -44,7 +10,7 @@ through the powerful SLD capabilities.
 
 This machinery introduces several complexities in the code, unneeded pre-processing steps to compute
 different views of the same data and so on. For this reason we aim to remove the
-**ViewsManager** related classes and deprecate the public methods involving *sampleToGeophysic*
+**ViewsManager** related classes and deprecate the public methods involving *sampleToGeophysic*
 transformation, different views management and automatic scaling capabilities.
 
 We will always deal with data values as they are stored in the underlying dataset: packed, native,
@@ -53,8 +19,8 @@ photographic, geophysics concepts will no be supported anymore.
 Implementation 
 --------------
 
-These modifications involve for the major part the **gt-coverage** module and, specifically, the
-classes which are mostly changed in this proposals are: 
+These modifications involve for the major part the **gt-coverage** module and, specifically, the
+classes which are mostly changed in this proposals are: 
 
 -   **Category**
 -   **GridSampleDimension**
@@ -66,15 +32,14 @@ classes which are mostly changed in this proposals are: 
 
 The changes affecting these classes will be described in the following paragraphs.
 
-Generally speaking, our procedure is to remove the already deprecated *Views-management *methods and
-to deprecate old methods, asking for their removal in the next release version.<span
-style="line-height: 1.4285715;"> </span>
+Generally speaking, our procedure is to remove the already deprecated *Views-management *methods and
+to deprecate old methods, asking for their removal in the next release version. 
 
-<span style="line-height: 1.4285715;">Package-private and hidden classes which are no more needed
-will be removed, since their change will not affect the public APIs.</span>
+Package-private and hidden classes which are no more needed
+will be removed, since their change will not affect the public APIs.
 
 It also should be pointed out that, since the *getSampleToGeophysics* method is not part of the OGC
-specification, it will be deprecated from the **SampleDimension** interface.
+specification, it will be deprecated from the **SampleDimension** interface.
 
 Status 
 ======
@@ -84,7 +49,7 @@ Voting has not started yet:
 -   [Andrea Aime](https://github.com/aaime)
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](https://github.com/ianturton) +1
+-   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
@@ -96,32 +61,13 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER :white_check_mark:
-2.  Remove Views Management code from GeoTools project :white_check_mark:
-3.  Deprecate methods from GeoTools project :white_check_mark:
-4.  Update the existing methods :white_check_mark:
-5.  Update Views Management Tests :white_check_mark:
+1.  API changed based on BEFORE / AFTER :white_check_mark:
+2.  Remove Views Management code from GeoTools project :white_check_mark:
+3.  Deprecate methods from GeoTools project :white_check_mark:
+4.  Update the existing methods :white_check_mark:
+5.  Update Views Management Tests :white_check_mark:
 6.  Remove Views related documentation
 
 API Changes 
@@ -164,12 +110,12 @@ private Category(final CharSequence name,
                      final int[]        ARGB,
                      final NumberRange  range,
                      MathTransform1D sampleToGeophysics) throws IllegalArgumentException{...}
- 
+ 
 public MathTransform1D getSampleToGeophysics() {...}
 
- 
+ 
 public Category rescale(final MathTransform1D sampleToGeophysics) {...}
- 
+ 
 public Category geophysics(final boolean geo) {...}
 ```
 
@@ -180,7 +126,7 @@ private Category(final CharSequence name,
                     final int[]        ARGB,
                     final Number       sample,
                     final boolean isQuantitative){...}
- 
+ 
 @Deprecated
 public Category(final CharSequence name,
                      final Color[]      colors,
@@ -195,24 +141,24 @@ public Category(final CharSequence name,
                      final NumberRange sampleValueRange,
                      final double      scale,
                      final double      offset) throws IllegalArgumentException{...}
- 
+ 
 @Deprecated
 public Category(final CharSequence name,
                      final Color[]     colors,
                      final NumberRange sampleValueRange,
                      final NumberRange geophysicsValueRange) throws IllegalArgumentException{...}
- 
+ 
 @Deprecated
 public Category(final CharSequence name,
                      final Color[]     colors,
                      final NumberRange sampleValueRange,
                      final MathTransform1D sampleToGeophysics) throws IllegalArgumentException{...}
- 
+ 
 private Category(final CharSequence name,
                      final int[]        ARGB,
                      final NumberRange  range,
                      final boolean isQuantitative) throws IllegalArgumentException{...}
- 
+ 
 /**
  * Constructs a qualitative or quantitative category for sample value {@code sample}.
  */
@@ -253,7 +199,7 @@ public Category(final CharSequence name,
                     final Color[]     colors,
                     final NumberRange sampleValueRange,
                     final boolean isQuantitative) throws IllegalArgumentException{...}
- 
+ 
 @Deprecated
 public MathTransform1D getSampleToGeophysics() {...}
 
@@ -282,7 +228,7 @@ BEFORE:
 
 ```java
 private GridSampleDimension(final CharSequence description, final CategoryList list) {...}
- 
+ 
 public MathTransform1D getSampleToGeophysics() {...}
 
 public GridSampleDimension geophysics(final boolean geo) {...}
@@ -294,9 +240,9 @@ AFTER:
 
 ```java
 private GridSampleDimension(final CharSequence description, final CategoryList list, double scale, double offset) {...}
- 
+ 
 public GridSampleDimension(String description, Category[] categories, double scale, double offset) {...}
- 
+ 
 @Deprecated
 public MathTransform1D getSampleToGeophysics() {...}
 
@@ -343,12 +289,12 @@ AFTER:
 ```java
 @Deprecated
 public GridCoverage2D view(final ViewType type) {...}
- 
+ 
 @Deprecated
 public synchronized Set<ViewType> getViewTypes() {...}
 ```
 
- 
+ 
 
 CoverageUtilities 
 -----------------
@@ -381,14 +327,14 @@ public static ViewType preferredViewForOperation(final GridCoverage2D coverage, 
 public static ViewType preferredViewAfterOperation(final GridCoverage2D coverage) {...}
 ```
 
- 
+ 
 
 Documentation Changes 
 =====================
 
 *list the pages effected by this proposal*
 
--   [gt-coverage](http://docs.geotools.org/latest/userguide/library/coverage/grid.html) Documentation
+-   [gt-coverage](http://docs.geotools.org/latest/userguide/library/coverage/grid.html) Documentation
     page
 
 

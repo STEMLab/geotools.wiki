@@ -1,39 +1,6 @@
+* Contact: [Walter Deane](https://github.com/walterdeane)
 
-
-Contact:
-
-[Walter Deane](https://github.com/walterdeane)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3770>
-
-Tagline:
-
-
-
-
-
-
-
--   [Description](#FeatureVersioninginterfaceapi-Description)
--   [Status](#FeatureVersioninginterfaceapi-Status)
--   [Tasks](#FeatureVersioninginterfaceapi-Tasks)
--   [API Changes](#FeatureVersioninginterfaceapi-APIChanges)
-    -   [FeatureSourceVersioning](#FeatureVersioninginterfaceapi-FeatureSourceVersioning)
-    -   [FeatureVersioning](#FeatureVersioninginterfaceapi-FeatureVersioning)
-    -   [FeatureDiffReader](#FeatureVersioninginterfaceapi-FeatureDiffReader)
-    -   [FeatureDiff](#FeatureVersioninginterfaceapi-FeatureDiff)
-    -   [Documentation Changes](#FeatureVersioninginterfaceapi-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3770>
 
 Description 
 ===========
@@ -65,25 +32,6 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  API changed based on BEFORE / AFTER
@@ -109,9 +57,9 @@ import org.geotools.feature.FeatureCollection;
 import org.geotools.feature.FeatureSource;
 import org.opengis.filter.Filter;
 public interface FeatureSourceVersioning <T extends FeatureType, F extends Feature> extends FeatureSource<T, F>{
-    public FeatureCollection getLog(String fromVersion, String toVersion, Filter filter, String[] userIds, int maxRows) throws IOException;
-    public FeatureDiffReader getDifferences(String fromVersion, String toVersion, Filter filter, String[] userIds) throws IOException;
-    public String getVersion() throws IOException, UnsupportedOperationException;
+    public FeatureCollection getLog(String fromVersion, String toVersion, Filter filter, String[] userIds, int maxRows) throws IOException;
+    public FeatureDiffReader getDifferences(String fromVersion, String toVersion, Filter filter, String[] userIds) throws IOException;
+    public String getVersion() throws IOException, UnsupportedOperationException;
 }
 ```
 
@@ -124,8 +72,8 @@ NEW
 package org.geotools.data;
 import java.io.IOException;
 import org.opengis.filter.Filter;
-public interface FeatureVersioning <T extends FeatureType, F extends Feature>  extends FeatureLocking<T, F>, FeatureSourceVersioning<T, F>{
-    public void rollback(String toVersion, Filter filter, String[] users) throws IOException;
+public interface FeatureVersioning <T extends FeatureType, F extends Feature>  extends FeatureLocking<T, F>, FeatureSourceVersioning<T, F>{
+    public void rollback(String toVersion, Filter filter, String[] users) throws IOException;
 }
 ```
 
@@ -140,12 +88,12 @@ import java.io.IOException;
 import java.util.NoSuchElementException;
 import org.opengis.feature.FeatureType;
 public interface FeatureDiffReader {
-    public String getFromVersion();
-    public String getToVersion();
-    public FeatureType getSchema();
-    public FeatureDiff next() throws IOException, NoSuchElementException;
-    public boolean hasNext() throws IOException;
-    public void close() throws IOException;
+    public String getFromVersion();
+    public String getToVersion();
+    public FeatureType getSchema();
+    public FeatureDiff next() throws IOException, NoSuchElementException;
+    public boolean hasNext() throws IOException;
+    public void close() throws IOException;
 }
 ```
 
@@ -159,10 +107,10 @@ package org.geotools.data;
 import java.util.List;
 import org.opengis.feature.Feature;
 public interface FeatureDiff {
-    public String getID();
-    public String getMessage();
-    public Feature getFeature();
-    public Feature getOldFeature();
+    public String getID();
+    public String getMessage();
+    public Feature getFeature();
+    public Feature getOldFeature();
 }
 ```
 

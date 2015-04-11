@@ -12,107 +12,107 @@ core
 
 defines interfaces
 
- 
+ 
 
 default core
 
 default Factories/implementations
 
- 
+ 
 
 cts-coordtrans
 
 coordinate transformation
 
- 
+ 
 
 filter
 
 filter support
 
- 
+ 
 
 data
 
 shared code for DataStore writing
 
- 
+ 
 
 data.jdbc
 
 Shared code for Database access
 
- 
+ 
 
 gcs-coverage
 
 Grid coverage (rasters)
 
- 
+ 
 
 gmldatasource
 
 gml parsers and data source wrapper
 
- 
+ 
 
 lite-rendering
 
 stateless map renderer (staticrenderer?)
 
- 
+ 
 
 renderer
 
 statefull map renderer (dynamicrenderer?)
 
- 
+ 
 
 sldstyling
 
- 
+ 
 
- 
+ 
 
 opengis
 
 Legacy OpenGIS interfaces (to be removed after the merge)
 
- 
+ 
 
 opengis-css
 
 To be removed after the merge
 
- 
+ 
 
 resources
 
- 
+ 
 
- 
+ 
 
 science
 
 Contains algorithm found in environmental science
 
- 
+ 
 
 gui
 
- 
+ 
 
- 
+ 
 
 map
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 plugin
 
@@ -168,11 +168,11 @@ tiger
 
 [Tiger](http://www.census.gov/geo/www/tiger) datastore access
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 extra
 

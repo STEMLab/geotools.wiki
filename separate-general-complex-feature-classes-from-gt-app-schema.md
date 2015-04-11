@@ -1,37 +1,6 @@
+* Contact: [Niels Charlier](https://github.com/NielsCharlier)
 
-
-Contact:
-
-[Niels](https://github.com/username) Charlier
-
-Tracker:
-
-[GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344)
-Tagline:
-
- 
-
-
-
-
-
-
-
--   [Description](#Separategeneralcomplexfeatureclassesfromgt-app-schema-Description)
--   [Status](#Separategeneralcomplexfeatureclassesfromgt-app-schema-Status)
--   [Tasks](#Separategeneralcomplexfeatureclassesfromgt-app-schema-Tasks)
--   [API Changes](#Separategeneralcomplexfeatureclassesfromgt-app-schema-APIChanges)
-    -   [Documentation
-        Changes](#Separategeneralcomplexfeatureclassesfromgt-app-schema-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tracker: [GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344)
 
 Description 
 ===========
@@ -83,7 +52,7 @@ This proposal is currently being voted on:
 -   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](https://github.com/ianturton) +1
+-   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive)
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
@@ -95,34 +64,15 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
-1.  :white_check_mark: NC: move/copy all the classes (specified above) into
+1.  :white_check_mark: NC: move/copy all the classes (specified above) into
     new module 'gt-complex'
-2.  :white_check_mark: NC: refactor app-schema to use the gt-complex module
+2.  :white_check_mark: NC: refactor app-schema to use the gt-complex module
     and the new featuretyperegistry
-3.  :white_check_mark: NC: Pull request
-    for [GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344) \
-    -   <https://github.com/geotools/geotools/pull/88> complex model refactoring
+3.  :white_check_mark: NC: Pull request
+    for [GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344) \
+    -   <https://github.com/geotools/geotools/pull/88> complex model refactoring
 
 4.  NC: review the geotools documentation and update
     -   upgrade instructions for 9.x will need to mention this new dependency

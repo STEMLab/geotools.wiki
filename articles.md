@@ -21,8 +21,7 @@ This page is for miscellaneous GIS and spatial topics:
 -   [Licenses Investigation](http://docs.codehaus.org/display/GEOTOOLS/Licenses+Investigation)
 -   [Objects, Interfaces and
     Factories](http://docs.codehaus.org/display/GEOTOOLS/Objects%2C+Interfaces+and+Factories)
--   [Pain Free GeoTools](http://docs.codehaus.org/display/GEOTOOLS/Pain+Free+GeoTools) — <span
-    class="smalltext">use Builders and Utility classes to make geotools easy</span>
+-   [Pain Free GeoTools](http://docs.codehaus.org/display/GEOTOOLS/Pain+Free+GeoTools) — use Builders and Utility classes to make geotools easy
 -   [Running Cruise Control as a Windows
     Service](http://docs.codehaus.org/display/GEOTOOLS/Running+Cruise+Control+as+a+Windows+Service)
 -   [Stable Branch Example](http://docs.codehaus.org/display/GEOTOOLS/Stable+Branch+Example)

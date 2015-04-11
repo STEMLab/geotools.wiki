@@ -1,10 +1,4 @@
-
-
-
-
-
-About <span style="color: green;">**Geo**</span><span style="">**Tools**</span> 
--------------------------------------------------------------------------------
+## About *GeoTools*
 
 -   GeoTools is run by the Project Management Committee (PMC) (a group of volunteers who have made
     significant contributions to the project.)
@@ -47,11 +41,4 @@ See [this page](Graduate-from-OSGeo) for more information.
 -   [Geotools CIA](http://cia.navi.cx/stats/project/geotools)
 -   [Maven Repository](http://download.osgeo.org/webdav/geotools/)
 -   Modules - down
-
-
-
-
-
-
-
 

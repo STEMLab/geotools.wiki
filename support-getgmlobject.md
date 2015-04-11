@@ -17,7 +17,7 @@ Vote
 * [Justin Deoliveira](https://github.com/jdeolive) +1 (Alternative 1)
 
 * [Jody Garnett](https://github.com/jodygarnett) +1 (Alternative 1)
- 
+ 
 * [Martin Desruisseaux](https://github.com/desruisseaux)
 
 * [Simone Giannecchini](https://github.com/simboss)

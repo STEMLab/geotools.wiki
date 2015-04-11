@@ -4,7 +4,7 @@ do things.
 
 1.  Change function implementations to be package visible; so test cases and factory instances can
     still work with them
-2.  Any function that **requires** interaction is probably broken; many of the collection functions
+2.  Any function that **requires** interaction is probably broken; many of the collection functions
     are broken in this manner
 
 Update 2014: We are in position to act on this one due to use of FunctionName fully describing

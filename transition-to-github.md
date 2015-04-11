@@ -1,39 +1,11 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: [GEOT-4156 Transition to GitHub](https://osgeo-org.atlassian.net/browse/GEOT-4156)
 
-Contact:
+* Tagline: git ready
 
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-[GEOT-4156 Transition to GitHub](https://osgeo-org.atlassian.net/browse/GEOT-4156)
-Tagline:
-
-git ready
-
-
-
-
-
-
-
--   [Description](#TransitiontoGitHub-Description)
--   [Status](#TransitiontoGitHub-Status)
--   [Tasks](#TransitiontoGitHub-Tasks)
-
-
-
-
-Children:
-
-
-
-
-
-<span class="Apple-style-span"
-style="color: rgb(51,51,51);font-size: 13.0px;line-height: 17.0px;font-weight: normal;">As per
-our [blog post on the
-topic](http://geotoolsnews.blogspot.com.au/2012/01/geotools-considering-switch-to-git.html):</span>
+As per our [blog post on the
+topic](http://geotoolsnews.blogspot.com.au/2012/01/geotools-considering-switch-to-git.html):
 
 > Hi all,\
 > the GeoTools developers have been working, so far, with Subversion as the main version control
@@ -49,21 +21,21 @@ topic](http://geotoolsnews.blogspot.com.au/2012/01/geotools-considering-switch-t
 >
 > [click here to go to the poll](http://t.co/ZN8sBrFB)
 
- 
+ 
 
 The results of this poll were:
 
 ![](download/temp/chart8161247054777652173.png)\
 
 Support
- 
- I'd prefer you to keep on using SVN
+ 
+ I'd prefer you to keep on using SVN
 17
 It's the same to me
 14
 I'd like Mecurial better
 6
- I'd like Bazaar better
+ I'd like Bazaar better
 0
 Switching to Git is Great
 64
@@ -75,7 +47,7 @@ Description
 ===========
 
 This is not a suggestion to move to git - it is a proposal to move to github:\
-\* uDig found that using <http://gitorious.org/> worked out well - but still failed due to lack of
+\* uDig found that using <http://gitorious.org/> worked out well - but still failed due to lack of
 documentation. Indeed most advice on using git comes from the github docs; stack exchange where
 github is always used as an example.\
 \* The ease of use of the "fork me" / "pull request" workflow provides the critical glue to allow an
@@ -88,20 +60,18 @@ There are three more hesitations which have now been resolved:
 
 1\) The active developers needed to be comfortable with the use of git. This has now taken place.\
 2) We needed a good story to tell for windows developers. With the release of the
-<http://windows.github.com/> we now have a sensible suggestion.\
+<http://windows.github.com/> we now have a sensible suggestion.\
 3) GeoTools 8
 
 Additional discussion and support on the email list:
 
 -   [Git Migration another step in the right
-    direction](http://sourceforge.net/mailarchive/forum.php?thread_name=CAEwWEk0ViEROSfoExUUau3UwXwNVMMrfi7w8W7eUb2AkVd76Eg%40mail.gmail.com&forum_name=geotools-devel) 
+    direction](http://sourceforge.net/mailarchive/forum.php?thread_name=CAEwWEk0ViEROSfoExUUau3UwXwNVMMrfi7w8W7eUb2AkVd76Eg%40mail.gmail.com&forum_name=geotools-devel) 
 
 Checklist form justin:
 
-<div>
-
 -   a quick primer for people with sample commands for common tasks
--   a list of git does and donts, ie don't rebase on a public branch, etc... 
+-   a list of git does and donts, ie don't rebase on a public branch, etc... 
 -   line endings figured out re Bens comment
 -   a way to get git revision info from the build... we currently have an svn plugin that does this
     but no git equivalent, there is a plugin but it turned out to be pretty flaky so we ditched it
@@ -131,72 +101,53 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  JD: Update the documentation for checkout and build (can use the uDig docs as a good starting
     point for this)\
-    -   [:white_check_mark: Source
-        Code](http://docs.geotools.org/latest/userguide/advanced/build/source.html) Try out the docs
+    -   [:white_check_mark: Source
+        Code](http://docs.geotools.org/latest/userguide/advanced/build/source.html) Try out the docs
         using the official github fork
-    -   :white_check_mark: [Using
-        Git](http://docs.geotools.org/latest/userguide/advanced/build/git.html) Do we need the Fork
+    -   :white_check_mark: [Using
+        Git](http://docs.geotools.org/latest/userguide/advanced/build/git.html) Do we need the Fork
         me instructions here? With a link to developers guide?
 
-2.  JD: :white_check_mark: Update the developers guide with a note about
+2.  JD: :white_check_mark: Update the developers guide with a note about
     pull requests; and any other requirements:\
-    -   :white_check_mark: a quick [Working with
-        Git](http://docs.geotools.org/latest/developer/procedures/git.html) primer for people with
+    -   :white_check_mark: a quick [Working with
+        Git](http://docs.geotools.org/latest/developer/procedures/git.html) primer for people with
         sample commands for common tasks
-    -   [:white_check_mark: Working on a stable
-        branch](http://docs.geotools.org/latest/developer/procedures/stable.html) a list of git does
-        and donts, ie don't rebase on a public branch, etc... 
+    -   [:white_check_mark: Working on a stable
+        branch](http://docs.geotools.org/latest/developer/procedures/stable.html) a list of git does
+        and donts, ie don't rebase on a public branch, etc... 
     -   line endings figured out re Bens comment
-    -   [:no_entry: Comitters](http://docs.geotools.org/latest/developer/roles/commit.html) -
+    -   [:no_entry: Comitters](http://docs.geotools.org/latest/developer/roles/commit.html) -
         update with instructions for commit access
-    -   [:no_entry: Creating your own
+    -   [:no_entry: Creating your own
         Module](http://docs.geotools.org/latest/developer/procedures/create.html)
-    -   [:no_entry: Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) (change
+    -   [:no_entry: Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) (change
         to How to take part)
 
-3.  JD: :white_check_mark: Update the build procedure:\
+3.  JD: :white_check_mark: Update the build procedure:\
     -   Maven: a way to get git revision info from the build...
     -   Hudson: update the scripts to pull from git
 
-4.  JD: Transition the repository - **July 1st Weekend** \
-    -   :white_check_mark: Contact github about the size of the repository;
+4.  JD: Transition the repository - **July 1st Weekend** \
+    -   :white_check_mark: Contact github about the size of the repository;
         uDig experience shows this will be fine - but it is good to ask.
     -   Set up a GeoTools organisation (PSC members as group owners), with a group for commiter
-    -   :white_check_mark: Do westart from the official github
-        fork? **YES** (If we need to grab anything else we will do so on request)
-    -   :warning: Make the old repository read
-        only <http://trac.osgeo.org/osgeo/ticket/913>
+    -   :white_check_mark: Do westart from the official github
+        fork? **YES** (If we need to grab anything else we will do so on request)
+    -   :warning: Make the old repository read
+        only <http://trac.osgeo.org/osgeo/ticket/913>
     -   Turn on github
 
-5.  JD: :white_check_mark: Transition comitters\
+5.  JD: :white_check_mark: Transition comitters\
     -   Grab the comitter list from OSGeo servers; send out an email asking for github IDs
     -   Create GeoTools PSC and GeoTools Committers Groups (uDig organisation is an example here)
     -   Add github IDs as appropriate
 
-6.  JD: :white_check_mark: Transition the build machinery\
+6.  JD: :white_check_mark: Transition the build machinery\
     -   hudson configuration
     -   release scripts
 

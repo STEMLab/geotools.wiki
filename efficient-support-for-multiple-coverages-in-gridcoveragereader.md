@@ -1,46 +1,10 @@
+* Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4424>
 
-Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
+* Tagline: GridCoverageReader API
 
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4424>
-Tagline:
-
-GridCoverageReader API
-
-
-
-
-
-
-
--   [Description](#EfficientsupportformultiplecoveragesinGridCoverageReader-Description)
-    -   [An outlook into the
-        future](#EfficientsupportformultiplecoveragesinGridCoverageReader-Anoutlookintothefuture)
--   [Status](#EfficientsupportformultiplecoveragesinGridCoverageReader-Status)
--   [Tasks](#EfficientsupportformultiplecoveragesinGridCoverageReader-Tasks)
-    -   [GridCoverageReader](#EfficientsupportformultiplecoveragesinGridCoverageReader-GridCoverageReader)
-    -   [GridCoverage2DReader (new interface extending
-        GridCoverageReader)](#EfficientsupportformultiplecoveragesinGridCoverageReader-GridCoverage2DReader(newinterfaceextendingGridCoverageReader))
--   [Default implementation
-    changes](#EfficientsupportformultiplecoveragesinGridCoverageReader-Defaultimplementationchanges)
-    -   [AbstractGridCoverage2DReader](#EfficientsupportformultiplecoveragesinGridCoverageReader-AbstractGridCoverage2DReader)
-    -   [Code Examples](#EfficientsupportformultiplecoveragesinGridCoverageReader-CodeExamples)
--   [Documentation
-    Changes](#EfficientsupportformultiplecoveragesinGridCoverageReader-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
-
-Description 
-===========
+## Description 
 
 The current implementation status of the GridCoveargeReader normally associates a single reader with
 a single coverage (e.g., TIFF, GTOPO30, and so on). The intention of this proposal is to break the
@@ -49,26 +13,19 @@ order to properly deal with sources storing multiple coverages with different st
 features (e.g., not mosaics, which can deal with multiple coverages having some degree of
 uniformity).
 
-The current ***GridCoverageReader*** interface already allows to expose multiple coverages, but in
-an inefficient and thread unsafe way, as it is intended to *<span
-style="color: rgb(0,0,0);text-decoration: none;">read GridCoverages from the input stream in a
-sequential order</span><span style="color: rgb(0,0,0);text-decoration: none;">  </span>*<span
-style="font-size: 10.0pt;line-height: 13.0pt;">In order to access different coverages, once the
+The current ***GridCoverageReader*** interface already allows to expose multiple coverages, but in
+an inefficient and thread unsafe way, as it is intended to *read GridCoverages from the input stream in a sequential order *In order to access different coverages, once the
 reader is open, one needs to check if more coverages are available by checking
-</span>*hasMoreGridCoverages*<span style="font-size: 10.0pt;line-height: 13.0pt;"> and then
-</span>*skip*<span style="font-size: 10.0pt;line-height: 13.0pt;"> to the desired coverage, and get
-the name of current coverage through the </span>*getCurrentSubname*<span
-style="font-size: 10.0pt;line-height: 13.0pt;"> method.  Thus, there are two issues:</span>
+*hasMoreGridCoverages* and then
+*skip* to the desired coverage, and get
+the name of current coverage through the *getCurrentSubname* method.  Thus, there are two issues:
 
 -   Need to open a new reader for each different coverage read, which is rather inefficient as
     normally the opening of a reader requires parsing the raster data header, or gathering network
-    or database connections, something that is better done only once instead<span
-    style="font-size: 10.0pt;line-height: 13.0pt;"> </span>
+    or database connections, something that is better done only once insteadstyle="font-size: 10.0pt;line-height: 13.0pt;"> 
 -   Need to linearly scan the contents of the reader to reach the desired coverage, with no form of
     random access, hampering the usage of the current API in storages that contain a large amount of
     coverages
-
-<div>
 
 The idea is to deprecate this methods in favor of methods which allow explicitly specifying the
 coverage to be accessed, thus allowing random access to the various coverages and their descriptive
@@ -78,21 +35,18 @@ extra parameter will be added to allow clients selection of a specific coverage 
 reader.
 
 
-<div>
-
 Finally, a simple observation of the code using reader will show that nowadays pretty much all code
 casts reader to AbstractGridCoverage2DReader in order to gain access to more meta information about
 coverages, in particular the grid coverage locacation and grid structure. In order to promote
 programming against interfaces a **new GridCoverage2DReader interface** will be created sporting the
-same common methods AbstractGridCoverage2DReader provides, along with variants that take the
+same common methods AbstractGridCoverage2DReader provides, along with variants that take the
 coverage name as a parameter.
 
 
-<span style="color: rgb(0,0,0);font-size: 1.4em;font-weight: bold;line-height: normal;">Additional
-notes on base implementation changes:</span>
+Additional notes on base implementation changes:
 
 Base class implementing ***GridCoverageReader*** is **AbstractGridCoverage2DReader**. The
-implementation of **AbstractGridCoverage2DReader **will be changed so that implementors of the
+implementation of **AbstractGridCoverage2DReader **will be changed so that implementors of the
 current API won't be affected by the change, but allowing new multi-coverage readers to get full
 benefit from the new API
 
@@ -107,52 +61,25 @@ on the DataAccess paradigm, as well as the WCS protocol, which allows for
     having to deal with lists of strings
 -   a single coverageAccess to deal with multiple underlying coverage sources
 
-<div>
-
 The idea is that bridges will be built so that implementations using the new coverage API can be
 wrapped in the GridCoverage2DReader one, and that similarly old implementations can be wrapped into
 the new one, allowing for a period of transition between the two programming styles.
 
-
-Status 
-======
+## Status 
 
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
 -   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](https://github.com/ianturton)
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Simone Giannecchini](https://github.com/simboss) è1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) è1
 
-Tasks 
-=====
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+## Tasks 
 
 1.  AA: API changed based on BEFORE / AFTER\
     -   GridCoverageReader
@@ -162,12 +89,10 @@ volunteer needed
 2.  AA: Update code to use the new interface instead of casting to AbstractGridCoverage2DReader
     (there will be a similar follow up in GeoServer)
 3.  JG: Update documentation to use the new interface
-    -   Fix examples to use interface (rather than cast to <span
-        style="color: rgb(0,0,0);">AbstractGridCoverage2DReader)</span> 
+    -   Fix examples to use interface (rather than cast to     style="color: rgb(0,0,0);">AbstractGridCoverage2DReader) 
     -   Make up an example on how to access more than one coverage
 
-GridCoverageReader 
-------------------
+### GridCoverageReader 
 
 BEFORE:
 
@@ -183,7 +108,7 @@ public interface GridCoverageReader {
   boolean hasMoreGridCoverages() throws IOException;
   void skip() throws IOException;
   String[] listSubNames() throws IOException;
- }
+ }
 ```
 
 AFTER:
@@ -367,8 +292,7 @@ public interface GridCoverageReader {
 }
 ```
 
-GridCoverage2DReader (new interface extending GridCoverageReader) 
------------------------------------------------------------------
+### GridCoverage2DReader (new interface extending GridCoverageReader) 
 
 ```java
 public interface GridCoverage2DReader extends GridCoverageReader {
@@ -620,11 +544,9 @@ public interface GridCoverage2DReader extends GridCoverageReader {
 }
 ```
 
-Default implementation changes 
-==============================
+## Default implementation changes 
 
-AbstractGridCoverage2DReader 
-----------------------------
+### AbstractGridCoverage2DReader 
 
 BEFORE:
 
@@ -640,7 +562,7 @@ public int getGridCoverageCount() {
 public final GeneralEnvelope getOriginalEnvelope() {
     ...
     return originalEnvelope;
- }
+ }
 
 public final GridEnvelope getOriginalGridRange() {
     ...
@@ -661,7 +583,7 @@ public String getMetadataValue(final String name) {
     ...
     return metadataValue;
 }
-  
+  
 ```
 
 AFTER:
@@ -688,12 +610,12 @@ public final GeneralEnvelope getOriginalEnvelope() {
     } else { 
         // Backward compatibility
         ...
-        return originalEnvelope;
+        return originalEnvelope;
     }
 }
- 
+ 
 /**
- * Get the envelope of the specified coverage 
+ * Get the envelope of the specified coverage 
  */
 public final GeneralEnvelope getOriginalEnvelope(final String coverageName) {
     ...
@@ -768,8 +690,7 @@ public String[] getMetadataValue(final String coverageName, final String name) {
 }
 ```
 
-Code Examples 
--------------
+### Code Examples 
 
 BEFORE:
 
@@ -782,13 +703,13 @@ public void testSingleCoverageReader() {
     // Getting the coverage's properties
     final GeneralEnvelope envelope = reader.getOriginalEnvelope();
     final GridEnvelope gridRange = reader.getOriginalGridRange();    
-    ...
+    ...
 
     // reading the coverage
-    GridCoverage2D coverage = (GridCoverage2D) reader.read(null);
+    GridCoverage2D coverage = (GridCoverage2D) reader.read(null);
     ...
 }
- 
+ 
 ```
 
 AFTER:
@@ -798,29 +719,28 @@ AFTER:
 public void testMultipleCoverageReader() {
     ...
     AbstractGridCoverageReader reader = ...; // Creating a reader
-    String[] coverageNames = reader.getGridCoverageNames();
+    String[] coverageNames = reader.getGridCoverageNames();
     // At this point, coverageNames may contain, as an instance, "pressure,temperature,humidity"
 
     String requestedCoverageName = coverageNames[1]; // e..g, "temperature"
 
     // Getting selected coverage properties    
-    final GeneralEnvelope envelope = reader.getOriginalEnvelope(requestedCoverageName );
+    final GeneralEnvelope envelope = reader.getOriginalEnvelope(requestedCoverageName );
     final GridEnvelope gridRange = reader.getOriginalGridRange(requestedCoverageName );  
-    ...
+    ...
     ...
  
     // Reading that coverage
-    GridCoverage2D coverage = (GridCoverage2D) reader.read(requestedCoverageName , null);
+    GridCoverage2D coverage = (GridCoverage2D) reader.read(requestedCoverageName , null);
     ...
 }
 ```
 
-Documentation Changes 
-=====================
+## Documentation Changes 
 
 *list the pages effected by this proposal*
 
--   [Module Matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
+-  User Guide [grid coverage](http://docs.geotools.org/latest/userguide/library/opengis/coverage.html) page
 
 
 

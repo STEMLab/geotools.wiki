@@ -1,3 +1,5 @@
+# Extention of CQL to match abilities of Filter (ECQL)
+
 * Motivation: CQL is limitied to its specification; we need a text format for filter and expression
 
 * Contact: [Jody Garnett](https://github.com/jodygarnett) [Mauricio Pazos](https://github.com/mauricio.pazos)
@@ -6,8 +8,7 @@
 
 * Tagline: We need a text format for filter and expression
 
-Description 
------------
+## Description 
 
 The CQL format has a couple of limitations we need to break free of:
 
@@ -17,8 +18,7 @@ The CQL format has a couple of limitations we need to break free of:
 This proposal will create a new query language (called TXT) that looks like CQL but offers support
 for the above two ideas. We would call it WKT but since we are making up is is not yet known.
 
-Status 
-------
+## Status 
 
 Voting in progress:
 
@@ -40,66 +40,24 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 Define the BNF for TXT based on the CQL origional (see [TXT Language
 Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis))
 
-2.6.0
+1. :white_check_mark: Code refactoring in CQLCopiler class to separate the generated parser from filter builder logic
 
-:white_check_mark:
+2. :white_check_mark: Create a TXT facade class that is method compatible with CQL
 
-Code refactoring in CQLCopiler class to separate the generated parser from filter builder logic
+3. :white_check_mark: Develop **ID predicate**
 
-2.6.0
+4. :white_check_mark: Develop **Comparison predicate**
 
-:white_check_mark:
+5.  :white_check_mark: Develop **Between predicate**
 
-Create a TXT facade class that is method compatible with CQL
+6. :white_check_mark: Develop **Null predicate**
 
-2.6.0
+7. :white_check_mark: Develop **IN
+predicate**
 
-:white_check_mark:
+8. :white_check_mark: Develop **LIKE Text Pattern predicate**
 
-[Develop **ID
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-IdPredicate)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **Comparison
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Comparisons)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **Between
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Between)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **Null
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-Null)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **IN
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-INpredicate)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **LIKE Text Pattern
-predicate**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-LIKETextPattern)
-
-2.6.0
-
-:white_check_mark:
-
-[Develop **Spatial Predicate
-Functions**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-SpatialPredicatesFunctions)
+9.  :white_check_mark: Develop **Spatial Predicate Functions**
 
 2.6.0
 
@@ -115,7 +73,7 @@ Replace TXT by ECQL (src and docs).
 
 2.6.0
 
- 
+ 
 
 [Develop **Spatial Relation
 Predicates**](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis#TXTLanguageAnalysis-SpatialRelationPredicate)
@@ -196,55 +154,3 @@ Documentation Changes
     matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page
 -   [User Guide](http://docs.geotools.org/latest/userguide/)
 -   [TXT Language Analysis](http://docs.codehaus.org/display/GEOTOOLS/TXT+Language+Analysis)
-
-Resources 
----------
-
-
-
-
-
-
-
- 
-[File](/pages/viewpage.action?pageId=117899407&sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/pages/viewpage.action?pageId=117899407&sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-Children:
-
-
-
-
-
-
-
-

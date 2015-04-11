@@ -69,8 +69,6 @@ The GeoTools AttributeType interface, which is the superinterface for all the di
 types of attributes, has an initial attempt of supporting restrictions, or facets, by using a Filter
 to express the restriction, and convenient methods for expressing multiplicity and nillability:
 
-
-
 **AttributeType.java**
 
 ```java
@@ -454,8 +452,7 @@ may be wrong with some of them:\
 One of the main goals of the "complex schema" support project is that the GeoTools FeatureType API
 becomes expressive enough as to seamlessly represent a GML3 schema. That is, one with complex
 features.\
- Complex features are those that <span
-style="text-decoration: underline;">have complex properties.\
+ Complex features are those that have complex properties.
  Complex properties may be as complex as any [XML Schema complex type
 definition](http://www.w3.org/TR/xmlschema-1/#Complex_Type_Definitions)\
  A complex property may be complex by its own, or
@@ -1197,8 +1194,7 @@ current situation:
         name of its feature association attribute name (like for replacing featureMember by
         riverMember)
 
- Object Identity 
---------------------------------------------------------------------------------------------------
+### Object Identity 
 
 From GML 3.1.1 spec, page 23: (paragraph numbers are mine)
 
@@ -1885,8 +1881,7 @@ Comments: same as above
 ### [totalDigits](http://www.w3.org/TR/xmlschema-2/#rf-totalDigits)
 
 controls the maximum number of values in the - value space- of datatypes - derived- from decimal, by
-restricting it to numbers that are expressible as `i × 10^``n` <span
-style="text-decoration: line-through;">where i and n are integers such that
+restricting it to numbers that are expressible as `i × 10^``n` where i and n are integers such that
 `|i| < 10^totalDigits` and
 `0 <= n <= totalDigits`. The value of totalDigits -
 must be a positiveInteger.
@@ -1909,10 +1904,7 @@ Comments:  :warning: no matching filter construct. :bulb: a new function express
 
 controls the size of the minimum difference between values in the - value space- of datatypes -
 derived- from decimal, by restricting the - value space- to numbers that are expressible as
-`i × 10^``n` where `i` <span
-style="text-decoration: line-through;">and `n` <span
-style="text-decoration: line-through;">are integers and `0 <= n <= fractionDigits`<span
-style="text-decoration: line-through;">. The value of fractionDigits - must be a
+`i × 10^``n` where `i` and `n` are integers and `0 <= n <= fractionDigits`. The value of fractionDigits - must be a
 nonNegativeInteger.
 
 
@@ -2074,7 +2066,6 @@ gml:MultiCurvePropertyType  | geometryAggregates.xsd     | only MultiLineString 
 gml:MultiSurfacePropertyType| geometryAggregates.xsd     | MultiPolygon and MultiSurface allowed as value; MultiSurface can use only linear (sub)geometries
 gml:LinearRingPropertyType  | geometryBasic2d.xsd        | This was missing in GML- 2 and has justifiably been added to GML- 3
 gml:RingPropertyType        | geometryPrimitives.xsd     | only LinearRing or Ring with LineStrings can appear as value
-
 
 That's good, we already handle most of them.
 

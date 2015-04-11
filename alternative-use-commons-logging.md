@@ -1,4 +1,4 @@
-* Motivation:  
+* Motivation:  
 
 * Contact: [Justin Deoliveira](https://github.com/jdeolive)
 

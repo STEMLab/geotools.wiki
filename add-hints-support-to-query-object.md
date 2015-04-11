@@ -129,14 +129,7 @@ public void exampleMethodFeatureSource source, Filter filter){
 Documentation Changes 
 ---------------------
 
-
-Warning
-
-<span class="aui-icon icon-warning">Icon</span>
-
-Tp be filled in when a final design is approved
-
-
+:warning: To be filled in when a final design is approved
 
 Website:
 
@@ -173,7 +166,7 @@ Milestone 1
 
 2.4-RC0
 
- 
+ 
 
 :white_check_mark:
 
@@ -187,7 +180,7 @@ Update Query and FeatureSource/FeatureCollection interfaces
 
 Hunt for broken implementations in both GT2 and GeoServer and fix them
 
- 
+ 
 
 [Jody Garnett](https://github.com/jodygarnett)/Jesse Eichar?
 
@@ -199,9 +192,9 @@ Hunt for broken implementations in uDig and fix them
 
 Create a test implementation. Maybe have PropertyDataStore use a specific GeometryFactory?
 
- 
+ 
 
- 
+ 
 
 Update documentation
 

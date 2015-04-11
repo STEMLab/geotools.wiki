@@ -12,7 +12,7 @@ Description
 Nowadays, the CQL module does not implement the ILIKE statement. The CQL specification only talks
 about the LIKE statement so it is case-sensitive. Moreover, the GeoTool infrastructure (datastore,
 sql encoders, etc) saves this limitations with the case insensitive functions which allow to
-lowercase/uppercase an expression.  
+lowercase/uppercase an expression.  
 
 toLowerCase(myAttribute) LIKE 'blah%'
 
@@ -48,13 +48,13 @@ This work has completed, voting results were not recorded:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  :white_check_mark: PropertyIsLike.isMatchingCase() method available
-2.  :white_check_mark: Update default implementation LikeFilterImpl
-3.  :white_check_mark: Update the CQL or ECQL
-    parser: [GEOT-2359](https://osgeo-org.atlassian.net/browse/GEOT-2359)
-4.  :warning: Change the SQL
-    Encoders: [GEOT-2426](https://osgeo-org.atlassian.net/browse/GEOT-2426)
-5.  :white_check_mark: Update the user guide example
+1.  :white_check_mark: PropertyIsLike.isMatchingCase() method available
+2.  :white_check_mark: Update default implementation LikeFilterImpl
+3.  :white_check_mark: Update the CQL or ECQL
+    parser: [GEOT-2359](https://osgeo-org.atlassian.net/browse/GEOT-2359)
+4.  :warning: Change the SQL
+    Encoders: [GEOT-2426](https://osgeo-org.atlassian.net/browse/GEOT-2426)
+5.  :white_check_mark: Update the user guide example
 
 Technical debt:
 

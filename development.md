@@ -1,6 +1,6 @@
 Welcome to GeoTools Development - this page gathers up the work of the development community:
 
--   Formal [[Proposals]] being planned, currently [inflight](Inflight), or [withdrawn](Withdrawn)
+-   Formal [[Proposals]] being planned, currently [inflight](Inflight), or [withdrawn](Withdrawn)
 -   Completed features (organized by release) along with appropriate any design notes
 -   Finally [Technical Debt](Technical-Debt) capturing tasks that ran out of budget before being completed
 
@@ -26,13 +26,13 @@ Contents:
 
 Taking part in GeoTools Development:
 
--   The procedures used by the GeoTools Development community are captured in our [developers
-    guide](http://docs.geotools.org/latest/developer/) which represents a good place to start if you
+-   The procedures used by the GeoTools Development community are captured in our [developers
+    guide](http://docs.geotools.org/latest/developer/) which represents a good place to start if you
     are new to working on the GeoTools library itself.
--   If you would just like to use the GeoTools library please consult our [user
+-   If you would just like to use the GeoTools library please consult our [user
     guide](http://docs.geotools.org/latest/userguide/)
--   If you would like a scratch pad for wild new ideas visit our [[RnD]] page. Reader beware!
--   We would like to [thank](http://docs.codehaus.org/display/GEOTOOLS/Thanks) all the
+-   If you would like a scratch pad for wild new ideas visit our [[RnD]] page. Reader beware!
+-   We would like to [thank](http://docs.codehaus.org/display/GEOTOOLS/Thanks) all the
     organizations that support this project by providing facilities.
 
 Attachments

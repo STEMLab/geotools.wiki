@@ -42,25 +42,6 @@ This section is used to make sure your proposal is complete (did you remember do
 has enough paid or volunteer time lined up to be a success.
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  Fix the dependency in GeoAPI, and deploy a new jar

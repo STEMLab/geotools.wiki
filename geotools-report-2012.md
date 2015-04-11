@@ -2,7 +2,7 @@
 GeoTools 
 --------
 
-Contact name: **Jody Garnett**
+Contact name: **Jody Garnett**
 
 ### Key Accomplishments 
 
@@ -11,14 +11,14 @@ Contact name: **Jody Garnett**
     -   First major release after a 1.5 year drought
     -   Amazing release with Java 6, join support, temporal filters, detailed function descriptions
 -   A total of 10 GeoTools releases made over the course of the year
--   The project has switched to a predictable time-boxed release model featuring: six month release
-    cycle and stable release issued each month.\
+-   The project has switched to a predictable time-boxed release model featuring: six month release
+    cycle and stable release issued each month.\
     -   Extensive build infrastructure improvements with automated release scripts to help us meet
         this aggressive goal
 -   Extensive FeatureCollection cleanup and Quality Assurance run slated to land for the next major
     release
 
-### Areas for Improvement  
+### Areas for Improvement  
 
 -   Attract participation from downstream projects
 -   Coordinate with downstream projects around release testing

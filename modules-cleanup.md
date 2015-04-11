@@ -116,7 +116,7 @@ build/maven/xmlcodegen
 
 jdeolive
 
- 
+ 
 
 build/scm/cleanup
 
@@ -173,13 +173,13 @@ modules/extension/brewer
 
 iant
 
- 
+ 
 
 modules/extension/graph
 
 jdeolive,jgarnett
 
- 
+ 
 
 modules/extension/openoffice
 
@@ -212,61 +212,61 @@ modules/extension/xsd
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-core
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-filter
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-gml2
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-gml3
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-kml
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-ows
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-sld
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-wfs
 
 jdeolive
 
- 
+ 
 
 modules/extension/xsd/xsd-wps
 
 jdeolive
 
- 
+ 
 
 modules/library/api
 
@@ -285,13 +285,13 @@ modules/library/cql
 
 mpazos
 
- 
+ 
 
 modules/library/data
 
 jdeolive,jgarnett
 
- 
+ 
 
 modules/library/jdbc
 
@@ -304,7 +304,7 @@ modules/library/legacy
 
 jgarnett
 
- 
+ 
 
 modules/library/main
 
@@ -313,7 +313,7 @@ jgarnett
 aa: I can co-maintain this one\
  sg: I can help, but I guess we need jody as well
 
- 
+ 
 
 modules/library/metadata
 
@@ -332,7 +332,7 @@ modules/library/render
 
 aaime
 
- 
+ 
 
 modules/library/sample-data
 
@@ -360,13 +360,13 @@ modules/plugin/arcsde/datastore
 
 groldan
 
- 
+ 
 
 modules/plugin/arcsde/sde-dummy
 
 groldan
 
- 
+ 
 
 modules/plugin/db2
 
@@ -415,13 +415,13 @@ modules/plugin/geotiff
 
 simboss
 
- 
+ 
 
 modules/plugin/gtopo30
 
 simboss
 
- 
+ 
 
 modules/plugin/imageio-ext-gdal
 
@@ -433,25 +433,25 @@ modules/plugin/imagemosaic-jdbc
 
 mcrmcr
 
- 
+ 
 
 modules/plugin/imagemosaic
 
 simboss
 
- 
+ 
 
 modules/plugin/image
 
 simboss
 
- 
+ 
 
 modules/plugin/imagepyramid
 
 simboss
 
- 
+ 
 
 modules/plugin/postgis
 
@@ -464,7 +464,7 @@ modules/plugin/property
 
 jgarnett
 
- 
+ 
 
 modules/plugin/referencing3D
 
@@ -476,7 +476,7 @@ modules/plugin/shapefile
 
 aaime
 
- 
+ 
 
 modules/plugin/wfs
 
@@ -496,19 +496,19 @@ modules/unsupported/app-schema/app-schema
 
 bencaradocdavies
 
- 
+ 
 
 modules/unsupported/app-schema/jdbc-regfunc
 
 bencaradocdavies
 
- 
+ 
 
 modules/unsupported/app-schema/sample-data-access
 
 bencaradocdavies
 
- 
+ 
 
 modules/unsupported/caching
 
@@ -521,7 +521,7 @@ modules/unsupported/charts
 
 aaime
 
- 
+ 
 
 modules/unsupported/coverageio-hdf
 
@@ -539,19 +539,19 @@ modules/unsupported/coverageio
 
 none
 
-aa: anyone wants to salvage the coverageio module family?  sg: I can try to help out here
+aa: anyone wants to salvage the coverageio module family?  sg: I can try to help out here
 
 modules/unsupported/coveragetools
 
 simboss
 
- 
+ 
 
 modules/unsupported/directory
 
 aaime
 
- 
+ 
 
 modules/unsupported/edigeo/pom.xml
 
@@ -593,7 +593,7 @@ modules/unsupported/gml3
 
 jdeolive
 
- 
+ 
 
 modules/unsupported/gml
 
@@ -623,43 +623,43 @@ modules/unsupported/jdbc-ng/jdbc-core
 
 jdeolive
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-db2
 
 mcrmcr
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-h2
 
 jdeolive
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-mysql
 
 jdeolive
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-oracle
 
 aaime
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-postgis
 
 aaime
 
- 
+ 
 
 modules/unsupported/jdbc-ng/jdbc-spatialite
 
 jdeolive
 
- 
+ 
 
 modules/unsupported/jts-wrapper
 
@@ -758,13 +758,13 @@ modules/unsupported/postgis-versioned
 
 aaime
 
- 
+ 
 
 modules/unsupported/process
 
 gdavis
 
- 
+ 
 
 modules/unsupported/repository
 

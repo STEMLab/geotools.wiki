@@ -1,6 +1,6 @@
 
 1.  Remove assumption of style from
-    -   :white_check_mark: Style Implementation
+    -   :white_check_mark: Style Implementation
     -   SAX Parser
     -   DOM Parser
     -   XDO Parser

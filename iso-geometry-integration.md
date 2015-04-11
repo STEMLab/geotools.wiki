@@ -1,11 +1,11 @@
 
-Check out the bottom of [ISO Geometry
-Research](http://docs.codehaus.org/display/GEOTOOLS/ISO+Geometry+Research) for the details ...
+Check out the bottom of [ISO Geometry
+Research](http://docs.codehaus.org/display/GEOTOOLS/ISO+Geometry+Research) for the details ...
 
 1.  Add a converter from ISO Geometry classes to Java Shape\
     (and then stand back and watch renderer do its magic)
 2.  Review the spatial function code and make sure it delegates to the ISO Geometry class as needed
-3.  Set up a `GeometryFactory`interface
+3.  Set up a `GeometryFactory`interface
     -   JTSGeometryFactory will produce JTS Geometry objects
     -   ISOGeometryFactory will produce ISO Geometry objects
 

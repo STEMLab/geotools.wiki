@@ -14,16 +14,15 @@ been addressed.
 -   opengis **FilterCapabilities** does not have any knowledge of **Filter** interfaces; it is
     slightly higher level in places (reporting back concepts like hasSimpleArithmatic) and slightly
     lower level in others (reporting back what kind of geometry operands are supported)
--   Our SQL generation code uses a deprecated <span
-    style="text-decoration: line-through;">FilterCapabilities</span> data structure built around a
-    mask of deprecated <span style="text-decoration: line-through;">FilterTypes</span> constants.
+-   Our SQL generation code uses a deprecated FilterCapabilities data structure built around a
+    mask of deprecated FilterTypes constants.
 -   We have an **FilterCapabilitiesImpl** for the opengis **FilterCapabilities** data structure; but
     it is not used yet
 -   There is no sane way to map between the names used by **FilterCapabilities** Operation entries
     (like "NullCheck") and GeoAPI Filter interfaces such as **PropertyIsNull**)
 -   opengis **Function** does not report on the number of parameters; that is the responsibility of
     the filter capabilities data structure **FunctionName**. Code is currently downcasting to the
-    deprecated <span style="text-decoration: line-through;">FunctionExpression</span> in order to
+    deprecated FunctionExpression in order to
     get at this information.
 -   opengis **FilterCapabilities** tracks function name and argument count; but gives no indication
     what the arguments are for.
@@ -42,8 +41,7 @@ is another matter.
 
 The idea is to easily switch back and forth between operator names and Filter interface classes
 (since the mapping is too scary for anyone to remember). As long as we need this class we can make
-the methods line up with the old <span
-style="text-decoration: line-through;">FilterCapabilities</span> class (to help people migrate).
+the methods line up with the old FilterCapabilities class (to help people migrate).
 
 ```java
 Capabilities capabilities = new Capabilities( filterCapabilities );
@@ -68,8 +66,7 @@ capabilities2.addAll( Capabilities.LOGICAL ); // Capabilities.LOGICAL is a Filte
 
 #### OUT OF SCOPE 
 
-Above we are defining some methods and classes constants to match the old <span
-style="text-decoration: line-through;">FilterCapabilities</span> class, we could go even further
+Above we are defining some methods and classes constants to match the old FilterCapabilities class, we could go even further
 make everything method and field compatible but that would waste our time:
 
 ```java
@@ -94,8 +91,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 
 1.  :white_check_mark: Write a Capabilities wrapper around
-    FilterCapabilties data structure to perform tests in a method compatible way with the old <span
-    style="text-decoration: line-through;">FilterCapabilities</span> class
+    FilterCapabilties data structure to perform tests in a method compatible way with the old style="text-decoration: line-through;">FilterCapabilities class
 2.  :white_check_mark: Make FilterCapabilitiesImpl data structure mutable
     so Capabilities wrapper can build it up as needed
 3.  :white_check_mark: Add static NAME fields to the GeoAPI interfaces we
@@ -116,8 +112,7 @@ API Changes
 
 Create a Capabilities wrapper around FilterCapabilities capturing the mapping from Filter interfaces
 to Operation.getName().\
- Where possible make this method comptible with the old <span
-style="text-decoration: line-through;">FilterCapabilities</span> class.
+ Where possible make this method comptible with the old FilterCapabilities class.
 
 ```java
 import org.opengis.filter.capabilities.FilterCapabilties;

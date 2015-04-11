@@ -62,7 +62,7 @@ This proposal was approved, but has been on hold waiting funding:
 -   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton +1](https://github.com/ianturton)
 -   [Justin Deoliveira](https://github.com/jdeolive)
--   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
@@ -77,18 +77,18 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 1.  DataStore API changed based on Description\
     1.  :white_check_mark:Update Interfaces
-    2.  :white_check_mark:Unsupported Operation for ContentDataStore and
+    2.  :white_check_mark:Unsupported Operation for ContentDataStore and
         AbstractDataStore
 
 2.  Implement for JDBCDataStore
-    1.  :white_check_mark: Implement using drop table
+    1.  :white_check_mark: Implement using drop table
     2.  :warning:Individual Dialects may need additional
         hooks to allow for spatial index maintenance, geometry columns and so on
-    3.  [:white_check_mark: https://github.com/geotools/geotools/pull/308](https://github.com/geotools/geotools/pull/308)
+    3.  [:white_check_mark: https://github.com/geotools/geotools/pull/308](https://github.com/geotools/geotools/pull/308)
 
 3.  :warning:User Guide - datastore code example
 4.  Implement Shapefile DataStore
-    1.  :warning: Implementation will need to remove
+    1.  :warning: Implementation will need to remove
         associated sidecar files
     2.  <https://osgeo-org.atlassian.net/browse/GEOT-4613>
 
@@ -96,7 +96,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
     1.  :warning:Implementation will need to delegate to
         FileDataStore (and may require API change)
 
-6.  :warning: Implement PropertyDataStore
+6.  :warning: Implement PropertyDataStore
 7.  :warning:Backport JDBCDataStore implementation to stable
     series
 

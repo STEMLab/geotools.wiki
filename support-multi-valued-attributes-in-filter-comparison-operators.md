@@ -138,25 +138,25 @@ public boolean evaluate(Object feature) {
   }
 
   Collection<Object> leftValues = object1 instanceof Collection ? (Collection<Object>) object1
-                : Collections.singletonList(object1);
+                : Collections.singletonList(object1);
   Collection<Object> rightValues = object2 instanceof Collection ? (Collection<Object>) object2
-                : Collections.singletonList(object2);
+                : Collections.singletonList(object2);
 
   int count = 0;
 
   for (Object value1 : leftValues) {
-     for (Object value2 : rightValues) {
-        boolean temp = evaluateInternal(value1, value2)) {
+     for (Object value2 : rightValues) {
+        boolean temp = evaluateInternal(value1, value2)) {
         if (temp) {
           count++;
         }
-       
+       
         switch (matchAction){
          case ONE: if (count > 1) return false; break;
          case ALL: if (!temp) return false; break;
          case ANY: if (temp) return true; break;
         }
-    }
+    }
   }
 
    switch (matchAction){
@@ -188,14 +188,14 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 
 1.  :white_check_mark: NC: Modify filter implementation to work with
-    default "ANY" implementation  + add unit tests for new behaviour
+    default "ANY" implementation  + add unit tests for new behaviour
 2.  :white_check_mark: NC: Check for any effects on other modules like
     gt-render
 3.  :white_check_mark: NC: Update Filter interface to retrieve
     "matchAction" property (default: MatchAction.ANY)
 4.  :white_check_mark: NC: Update Filter implementation to deal with
     MatchAction.ALL and MatchAction.ANY properties for MatchAction.
-5.  :white_check_mark: NC: Update Filter factories  to create filters with
+5.  :white_check_mark: NC: Update Filter factories  to create filters with
     customised "matchAction" properties
 6.  JD: Update XML parser to parse the 'matchAction' property.
 7.  :negative_squared_cross_mark:: Review user documentation for changes

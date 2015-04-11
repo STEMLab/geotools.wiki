@@ -1,46 +1,16 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4191>
 
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4191>
-Tagline:
-
-try-with-resource
-
-
-
-
-
-
-
--   [Description](#Java7try-with-resourcecompatibility-Description)
--   [Status](#Java7try-with-resourcecompatibility-Status)
--   [Tasks](#Java7try-with-resourcecompatibility-Tasks)
--   [API Changes](#Java7try-with-resourcecompatibility-APIChanges)
-    -   [FeatureIterator](#Java7try-with-resourcecompatibility-FeatureIterator)
-    -   [FeatureReader](#Java7try-with-resourcecompatibility-FeatureReader)
-    -   [FeatureWriter](#Java7try-with-resourcecompatibility-FeatureWriter)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: try-with-resource
 
 Description 
 ===========
 
-<span style="color: rgb(0,0,0);">Reading the Java 7 planned try-with-resource syntax I am convinced
-that supporting the Closable interface is necessary change for GeoTools 9.x.</span>
+Reading the Java 7 planned try-with-resource syntax I am convinced
+that supporting the Closable interface is necessary change for GeoTools 9.x.
 
-Reading:<span style="color: rgb(0,0,0);"> </span>
+Reading: 
 
 -   [The try-with-resources Statement (Java
     Tutorials)](http://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
@@ -52,60 +22,41 @@ Status
 
 This proposal is shaping up, ask question on the email list or vote below:
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton](https://github.com/ianturton) +1
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks 
 =====
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
-1.  :white_check_mark: Coordinate API Change (above patches should be
+1.  :white_check_mark: Coordinate API Change (above patches should be
     tested / applied together)
 2.  Implement Closable\
-    -   :white_check_mark: FeatureIterator
-    -   :white_check_mark: FeatureReader
-    -   :white_check_mark: FeatureWriter
+    -   :white_check_mark: FeatureIterator
+    -   :white_check_mark: FeatureReader
+    -   :white_check_mark: FeatureWriter
 
-3.  :white_check_mark: A lot of this work got rolled into the
+3.  :white_check_mark: A lot of this work got rolled into the
     FeatureCollection clean up
 4.  Warn / Patch downstream applications (Combined with FeatureCollection cleanup)\
-    1.  :white_check_mark: Patch for GeoServer
-    2.  :warning: Patch for uDig (patch ready held up waiting
+    1.  :white_check_mark: Patch for GeoServer
+    2.  :warning: Patch for uDig (patch ready held up waiting
         for 1.3.3 release)
 
 5.  Check the code examples in user guide\
-    -   [:white_check_mark: Feature
-        Collection](http://docs.geotools.org/latest/userguide/library/main/collection.html) try-with-resource
+    -   [:white_check_mark: Feature
+        Collection](http://docs.geotools.org/latest/userguide/library/main/collection.html) try-with-resource
         code example
-    -   [:white_check_mark: Geometry CRS
+    -   [:white_check_mark: Geometry CRS
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/geometry/geometrycrs.html)
-    -   [:white_check_mark: Query
+    -   [:white_check_mark: Query
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/filter/query.html)
 
 API Changes 

@@ -3,7 +3,6 @@
 * Contact: [Martin Desruisseaux](https://github.com/desruisseaux), [Cédric
 Briançon](https://github.com/cedricbr)
 
-
 * Attachment: [jaxb-metadata.xml](attachments/jaxb-annotations/jaxb-metadata.xml) (text/xml)
 
 Description 
@@ -115,25 +114,6 @@ Tasks
 =====
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 [Cédric Briançon](https://github.com/cedricbr) will be doing the following work:

@@ -1,82 +1,27 @@
+* Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
 
-
-Contact: [Daniele Romagnoli](https://github.com/dromagnoli)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4640>
-Tagline:
-
- 
-
-
-
-
-
-
-
--   [Description](#AdddeletesupportonStructuredGridCoverage2DReader-Description)
-    -   [Implementation
-        changes](#AdddeletesupportonStructuredGridCoverage2DReader-Implementationchanges)
--   [Status](#AdddeletesupportonStructuredGridCoverage2DReader-Status)
--   [Tasks](#AdddeletesupportonStructuredGridCoverage2DReader-Tasks)
--   [API Changes](#AdddeletesupportonStructuredGridCoverage2DReader-APIChanges)
-    -   [StructuredGridCoverage2DReader](#AdddeletesupportonStructuredGridCoverage2DReader-StructuredGridCoverage2DReader)
-    -   [FileSetManager](#AdddeletesupportonStructuredGridCoverage2DReader-FileSetManager)
-    -   [Usage Examples](#AdddeletesupportonStructuredGridCoverage2DReader-UsageExamples)
-    -   [Documentation
-        Changes](#AdddeletesupportonStructuredGridCoverage2DReader-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4640>
 
 Description 
 ===========
 
-<div>
-
-<div>
-
-<div>
-
-This proposal aims on adding the capability to do a cleanup/<span class="il">delete</span> of a
+This proposal aims on adding the capability to do a cleanup delete of a
 coverageStore/GridCoverageReader.
 
-
-<div>
 
 Some readers/stores like the imageMosaic one, deal with a set of ancillary files and create a set of
 new files as well when configured.
 
-
-<div>
 
 Right now there is no way to fully purge a store/reader. The user have to manually delete all the
 granules, the auxiliary files as well as to remove the records from the database/feature store if
 any (as in the imageMosaic case).
 
 
-<div>
+A delete method will allow to do all these cleanup through a simple method invokation. The Reader, which is the only one which has full knowledge of the data structure, will
+do that cleanup operation by also potentially delegating some jobs to the underlying readers
 
-A delete method will allow to do all these cleanup through a simple method invokation. The <span
-class="il">Reader</span>, which is the only one which has full knowledge of the data structure, will
-do that cleanup operation by also potentially delegating some jobs to the underlying <span
-class="il">readers</span>
-
-
-
-
-<div>
-
-As an instance, an ImageMosaic made of NetCDFs, will delegate some cleanup to the underlying NetCDF
-<span class="il">readers</span> (which implements the StructuredGridCoverage2DReader too) to <span
-class="il">delete</span> hidden files and purge quick access DBs.
+As an instance, an ImageMosaic made of NetCDFs, will delegate some cleanup to the underlying NetCDF readers (which implements the StructuredGridCoverage2DReader too) to delete hidden files and purge quick access DBs.
 
 
 Implementation changes 
@@ -108,28 +53,6 @@ Tasks
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
 
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
-
 1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Remove deprecated code from GeoTools project :white_check_mark:
 3.  Implement it on imageMosaic and test it against H2 :white_check_mark:
@@ -146,7 +69,7 @@ BEFORE:
 ```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
     ...
-    boolean removeCoverage(String coverageName) throws IOException, UnsupportedOperationException;
+    boolean removeCoverage(String coverageName) throws IOException, UnsupportedOperationException;
     ...    
 }
 ```
@@ -171,7 +94,7 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
      * The deleteData parameter specifies whether data should be deleted too or not.
      */
     void delete(boolean deleteData) throws IOException;
-    ...    
+    ...    
 }
 ```
 

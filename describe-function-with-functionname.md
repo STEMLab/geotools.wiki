@@ -1,37 +1,8 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3519>
 
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3519>
-
-Tagline:
-
-describe a function
-
-
-
-
-
-
-
--   [Description](#DescribeFunctionwithFunctionName-Description)
--   [Status](#DescribeFunctionwithFunctionName-Status)
-    -   [Tasks](#DescribeFunctionwithFunctionName-Tasks)
-    -   [Function API Change](#DescribeFunctionwithFunctionName-FunctionAPIChange)
-    -   [Documentation Changes](#DescribeFunctionwithFunctionName-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: describe a function
 
 Description 
 ===========
@@ -67,7 +38,7 @@ Voting has not started yet:
 -   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](https://github.com/mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |

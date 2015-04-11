@@ -1,62 +1,52 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
+
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4762>
+
+* Tagline: upgrade master to java 7
 
 
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4762>
-Tagline:
-
-upgrade master to java 7
-
-
-<span style="font-size: 24.0px;line-height: 1.25;">Description</span>
+## Description
 
 It is time to upgrade to Java 7 (since Java 6 is no longer receiving security updates).
 
-Status 
-======
+## Status 
 
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
--   [Christian Mueller](https://github.com/mcrmcr) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](https://github.com/ianturton)
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks 
 
-1.  <span style="line-height: 1.4285715;">**jody:** Upgrade the user guide </span>[build
+1.  **jody:** Upgrade the user guide [build
     instructions](http://docs.geotools.org/latest/userguide/build/install/index.html)
 2.  Fix Java 7 Build issues
-    1.  **justin:** [GEOT-4761 - Create Spatialite DataStore with Java
+    1.  **justin:** [GEOT-4761 - Create Spatialite DataStore with Java
         7](https://osgeo-org.atlassian.net/browse/GEOT-4761)
     2.  volunteer: Rendering failure reported against Open JDK 7 (works with Oracle JDK 7 )
 
-3.  <span style="line-height: 1.4285715;">**justin**: Setup linux build box </span>with:
-    1.  <span style="line-height: 1.4285715;">master building against OpenJDK 7</span>
-    2.  <span style="line-height: 1.4285715;">:white_check_mark: stable and
-        maintenance using Oracle Java 6</span>
+3.  **justin**: Setup linux build box with:
+    1.  master building against OpenJDK 7
+    2.  :white_check_mark: stable and
+        maintenance using Oracle Java 6
 
-4.  <span style="line-height: 1.4285715;">**aaime**: Upgrade windows build box</span>
-    1.  <span style="line-height: 1.4285715;">master building against with Oracle JDK 7</span>
-    2.  <span style="line-height: 1.4285715;">:white_check_mark: stable and
-        maintenance using Oracle Java 6</span>
+4.  **aaime**: Upgrade windows build box
+    1.  master building against with Oracle JDK 7
+    2.  :white_check_mark: stable and
+        maintenance using Oracle Java 6
 
-<span style="line-height: 1.5;">Documentation Changes</span> 
-------------------------------------------------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 
--   [Install Build Tools](http://docs.geotools.org/latest/userguide/build/install/index.html) 
+-   [Install Build Tools](http://docs.geotools.org/latest/userguide/build/install/index.html) 
 
 
 

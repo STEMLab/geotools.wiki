@@ -257,7 +257,7 @@ Voting has not started yet:
 -   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](https://github.com/mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
 ## API Changes 

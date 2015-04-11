@@ -78,7 +78,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-POM  Changes 
+POM  Changes 
 ------------
 
 1.  Identify an OSGi compliant Maven artifact for each external dependency of Geotools.

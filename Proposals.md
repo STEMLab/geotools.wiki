@@ -28,8 +28,7 @@ Recently modified proposals are first:
 
 The following approved proposals are considered [Inflight](Inflight):
 
--   [Datastore Capabilities API](Datastore-Capabilities-API) — <span
-    class="smalltext">Datastore capabilities</span>
+-   [Datastore Capabilities API](Datastore-Capabilities-API) — Datastore capabilities
 
 Completed
 =========
@@ -37,117 +36,102 @@ Completed
 
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 
-## [13.x](13.x) (Master) 
+## [13.x](13.x) (Master) 
 
--   [Color blending and compositing](Color-blending-and-compositing) — <span
-    class="smalltext">Compositing and blending</span>
+-   [Color blending and compositing](Color-blending-and-compositing) — Compositing and blending
 
-## [12.x](12.x) (Stable) 
+## [12.x](12.x) (Stable) 
 
 -   [Add partial support for geometries with circular
-    segments](Add-partial-support-for-geometries-with-circular-segments) — <span
-    class="smalltext">Curves</span>
+    segments](Add-partial-support-for-geometries-with-circular-segments) — Curves
 -   [Remove Assumption of
     org.geotools.filter.Filter](Remove-Assumption-of-org.geotools.filter.Filter)
--   [Upgrade master to Java 7](Upgrade-master-to-Java-7) — <span
-    class="smalltext">upgrade master to java 7</span>
+-   [Upgrade master to Java 7](Upgrade-master-to-Java-7) — upgrade master to java 7
 
-## [11.x](11.x) (Maintenance) 
+## [11.x](11.x) (Maintenance) 
 
 ## [10.x](10.x) 
 
 -   [Efficient support for multiple coverages in
     GridCoverageReader](Efficient-support-for-multiple-coverages-in-GridCoverageReader)
-    — <span class="smalltext">GridCoverageReader API</span>
+    — GridCoverageReader API
 -   [Extended Release Schedule](Extended-Release-Schedule)
--   [Migrate shapefile to shapefile-ng](Migrate-shapefile-to-shapefile-ng) — <span
-    class="smalltext">Clean up shapefile store implementation</span>
--   [Structured grid coverage readers](Structured-grid-coverage-readers) — <span
-    class="smalltext">Structured grid coverages, multidimensional rasters</span>
+-   [Migrate shapefile to shapefile-ng](Migrate-shapefile-to-shapefile-ng) — Clean up shapefile store implementation
+-   [Structured grid coverage readers](Structured-grid-coverage-readers) — Structured grid coverages, multidimensional rasters
 
-## [9.x](9.x)  
+## [9.x](9.x)  
 
--   [FeatureCollection cleanup](FeatureCollection-cleanup) — <span
-    class="smalltext">remove methods that assume in-memory model</span>
+-   [FeatureCollection cleanup](FeatureCollection-cleanup) — remove methods that assume in-memory model
 -   [Java 7 try-with-resource compatibility](Java-7-try-with-resource-compatibility)
-    — <span class="smalltext">try-with-resource</span>
--   [Partial 3D data support](Partial-3D-data-support) — <span
-    class="smalltext">Handling 3d data in a 2d world</span>
--   [Replace Contribution Agreement](Replace-Contribution-Agreement) — <span
-    class="smalltext">contemplating contrubution</span>
+    — try-with-resource
+-   [Partial 3D data support](Partial-3D-data-support) — Handling 3d data in a 2d world
+-   [Replace Contribution Agreement](Replace-Contribution-Agreement) — contemplating contrubution
 -   [Separate general complex feature classes from
     gt-app-schema](Separate-general-complex-feature-classes-from-gt-app-schema) —
-    <span class="smalltext"> </span>
+     
 -   [Support for three-dimensional envelopes and bounding box
     filters](Support-for-three-dimensional-envelopes-and-bounding-box-filters) —
-    <span class="smalltext"> </span>
--   [Timed Release](Timed-Release) — <span class="smalltext">is it time?</span>
+     
+-   [Timed Release](Timed-Release) — is it time?
 -   [Vector grids](Vector-grids)
 
 ## [8.x](8.x) 
 
 -   [Allow build with Maven 2 or Maven 3](Allow-build-with-Maven-2-or-Maven-3)
--   [Clean up FeatureEvents](Clean-up-FeatureEvents) — <span class="smalltext">What
-    changed where</span>
+-   [Clean up FeatureEvents](Clean-up-FeatureEvents) — What
+    changed where
 -   [Describe Function with FunctionName](Describe-Function-with-FunctionName) —
-    <span class="smalltext">describe a function</span>
+    describe a function
 -   [Detailed Argument and Return Info for
-    FunctionName](Detailed-Argument-and-Return-Info-for-FunctionName) — <span
-    class="smalltext">Modifying FunctionName to support detailed info about argument/return
-    parameters.</span>
+    FunctionName](Detailed-Argument-and-Return-Info-for-FunctionName) — Modifying FunctionName to support detailed info about argument/return
+    parameters.
 -   [Function lookup using qualified Name](Function-lookup-using-qualified-Name) —
-    <span class="smalltext">a function by any other name</span>
--   [Introduction of getInfo](Introduction-of-getInfo) — <span class="smalltext">What
-    is this? No really...</span>
--   [Java 6](Java-6) — <span class="smalltext">I can haz 6?</span>
--   [Join Support](Join-Support) — <span class="smalltext">Adding joins to query
-    api</span>
--   [MapContext Refactor](MapContext-Refactor) — <span class="smalltext">the map is
-    back</span>
--   [New ILIKE statement](New-ILIKE-statement) — <span class="smalltext">improving
-    the search conditions</span>
--   [ResourceId](ResourceId) — <span class="smalltext">who what where when</span>
--   [Skip GeoTools 3](Skip-GeoTools-3) — <span class="smalltext">GeoTools
-    8-SNAPSHOT</span>
--   [Sphinx Documentation Process](Sphinx-Documentation-Process) — <span
-    class="smalltext">Sphinx documentation process</span>
+    a function by any other name
+-   [Introduction of getInfo](Introduction-of-getInfo) — What
+    is this? No really...
+-   [Java 6](Java-6) — I can haz 6?
+-   [Join Support](Join-Support) — Adding joins to query
+    api
+-   [MapContext Refactor](MapContext-Refactor) — the map is
+    back
+-   [New ILIKE statement](New-ILIKE-statement) — improving
+    the search conditions
+-   [ResourceId](ResourceId) — who what where when
+-   [Skip GeoTools 3](Skip-GeoTools-3) — GeoTools
+    8-SNAPSHOT
+-   [Sphinx Documentation Process](Sphinx-Documentation-Process) — Sphinx documentation process
 -   [Support Multi-Valued Attributes in Filter Comparison
     Operators](Support-Multi-Valued-Attributes-in-Filter-Comparison-Operators) —
-    <span class="smalltext">filter x-path</span>
--   [Temporal Filters](Temporal-Filters) — <span class="smalltext">Temporal filter
-    support based on FES 2.0 spec</span>
--   [Transition to GitHub](Transition-to-GitHub) — <span class="smalltext">git
-    ready</span>
+    filter x-path
+-   [Temporal Filters](Temporal-Filters) — Temporal filter
+    support based on FES 2.0 spec
+-   [Transition to GitHub](Transition-to-GitHub) — git
+    ready
 -   [Upgrade to 8.0](Upgrade-to-8.0)
 
 ## [2.7.x](2.7.x) 
 
 -   [Upgrade to 2.7](Upgrade-to-2.7)
--   [Clean up Generics from DataStore](Clean-up-Generics-from-DataStore) — <span
-    class="smalltext">\></span>
--   [FeatureStore modifyFeature by Name](FeatureStore-modifyFeature-by-Name) — <span
-    class="smalltext">modifyFeatures(Name,Value,Filter)</span>
--   [Query as Class](Query-as-Class) — <span class="smalltext">Query vs
-    DefaultQuery</span>
--   [Remove DataStore getView method](Remove-DataStore-getView-method) — <span
-    class="smalltext">Remove DataStore.getView method</span>
+-   [Clean up Generics from DataStore](Clean-up-Generics-from-DataStore) — \>
+-   [FeatureStore modifyFeature by Name](FeatureStore-modifyFeature-by-Name) — modifyFeatures(Name,Value,Filter)
+-   [Query as Class](Query-as-Class) — Query vs
+    DefaultQuery
+-   [Remove DataStore getView method](Remove-DataStore-getView-method) — Remove DataStore.getView method
 -   [Allow inserts to use existing feature
-    ID](Allow-inserts-to-use-existing-feature-ID) — <span class="smalltext">Insert
-    using existing FIDs</span>
--   [XPath NamespaceSupport](XPath-NamespaceSupport) — <span class="smalltext">xpath
-    across deep waters</span>
+    ID](Allow-inserts-to-use-existing-feature-ID) — Insert
+    using existing FIDs
+-   [XPath NamespaceSupport](XPath-NamespaceSupport) — xpath
+    across deep waters
 -   [Refactor OpenGIS](Refactor-OpenGIS)
--   [Rendering transformations](Rendering-transformations) — <span
-    class="smalltext">Because transforming datasets is more powerful than transforming just
-    geometries</span>
+-   [Rendering transformations](Rendering-transformations) — Because transforming datasets is more powerful than transforming just
+    geometries
 
 ## [2.6.x](2.6.x) 
 
--   [Next Generation JDBC DataStore](Next-Generation-JDBC-DataStore) — <span
-    class="smalltext">Next generation architecture for JDBC datastores.</span>
+-   [Next Generation JDBC DataStore](Next-Generation-JDBC-DataStore) — Next generation architecture for JDBC datastores.
 -   [Feature paging and Query capabilities](Feature-paging-and-Query-capabilities) —
-    <span class="smalltext">Access a million of features... one page at a time and efficiently
-    too...</span>
+    Access a million of features... one page at a time and efficiently
+    too...
 -   [Charting with dynamic symbolizers](Charting-with-dynamic-symbolizers)
 -   [GeoSpatial for Java Tutorial](GeoSpatial-for-Java-Tutorial)
 -   [GridEnvelope subclasses replacing deprecated GridRange
@@ -155,75 +139,63 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Modules cleanup](Modules-cleanup)
 -   [Upgrade to 2.6](Upgrade-to-2.6)
 -   [Cleanup Style Interface Deprecations](Cleanup-Style-Interface-Deprecations) —
-    <span class="smalltext">Clean up deprecations in style interfaces</span>
--   [Extention of CQL to match abilities of Filter (ECQL)](117899407.html) — <span
-    class="smalltext">We need a text format for filter and expression</span>
--   [Retire IRC Meetings](Retire-IRC-Meetings) — <span class="smalltext">what time
-    was the meeting again?</span>
--   [Move to another Server](Move-to-another-Server) — <span class="smalltext">is the
-    server up?</span>
+    Clean up deprecations in style interfaces
+-   [Extention of CQL to match abilities of Filter (ECQL)](117899407.html) — We need a text format for filter and expression
+-   [Retire IRC Meetings](Retire-IRC-Meetings) — what time
+    was the meeting again?
+-   [Move to another Server](Move-to-another-Server) — is the
+    server up?
 -   [OnlineTestCase support for failure on failed
-    connection](OnlineTestCase-support-for-failure-on-failed-connection) — <span
-    class="smalltext">OnlineTestCase support for failure on failed connection</span>
--   [Extend DataStoreFactorySpi.Param](Extend-DataStoreFactorySpi.Param) — <span
-    class="smalltext">DataStore parameter isPassword? isUser?</span>
+    connection](OnlineTestCase-support-for-failure-on-failed-connection) — OnlineTestCase support for failure on failed connection
+-   [Extend DataStoreFactorySpi.Param](Extend-DataStoreFactorySpi.Param) — DataStore parameter isPassword? isUser?
 
 ## [2.5.x](2.5.x) 
 
 -   [FeatureCollection for Java 5](FeatureCollection-for-Java-5)
--   [Graduate from OSGeo](Graduate-from-OSGeo) — <span class="smalltext">The last step
-    for OSGeo graduation</span>
--   [Change to SimpleFeature](Change-to-SimpleFeature) — <span class="smalltext">Expected
-    refactoring, performed during the FOSS4G code sprint</span>
--   [Handling of Unsupported Modules](Handling-of-Unsupported-Modules) — <span
-    class="smalltext">got code?</span>
+-   [Graduate from OSGeo](Graduate-from-OSGeo) — The last step
+    for OSGeo graduation
+-   [Change to SimpleFeature](Change-to-SimpleFeature) — Expected
+    refactoring, performed during the FOSS4G code sprint
+-   [Handling of Unsupported Modules](Handling-of-Unsupported-Modules) — got code?
 -   [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore) —
-    <span class="smalltext">introduce org.opengis.geoapi.Feature</span>
--   [GeomeryFactoryFinder Proposal](GeomeryFactoryFinder-Proposal) — <span
-    class="smalltext">Do you know where your geometry is?</span>
+    introduce org.opengis.geoapi.Feature
+-   [GeomeryFactoryFinder Proposal](GeomeryFactoryFinder-Proposal) — Do you know where your geometry is?
 -   [Module renaming](Module-renaming)
 -   [Support GetGMLObject](Support-GetGMLObject)
--   [Svn Cleanup 2008](Svn-Cleanup-2008) — <span class="smalltext">SVN CLEANUP</span>
+-   [Svn Cleanup 2008](Svn-Cleanup-2008) — SVN CLEANUP
 -   [Switch from JSR-108 to JSR-275 for
-    Units](Switch-from-JSR-108-to-JSR-275-for-Units) — <span class="smalltext">JSR-275
-    is ready</span>
+    Units](Switch-from-JSR-108-to-JSR-275-for-Units) — JSR-275
+    is ready
 -   [Upgrade to 2.5](Upgrade-to-2.5)
--   [Use of FilterCapabilities](Use-of-FilterCapabilities) — <span
-    class="smalltext">what filters are available?</span>
--   [Raster Symbolizer support](Raster-Symbolizer-support) — <span
-    class="smalltext">Refactoring the actual Raster Symbolizer architecture / Implementing the
-    needed functionalities</span>
--   [Dynamic SLD Graphic objects](Dynamic-SLD-Graphic-objects) — <span
-    class="smalltext">Programmatically extending SLD Graphic capabilities</span>
+-   [Use of FilterCapabilities](Use-of-FilterCapabilities) — what filters are available?
+-   [Raster Symbolizer support](Raster-Symbolizer-support) — Refactoring the actual Raster Symbolizer architecture / Implementing the
+    needed functionalities
+-   [Dynamic SLD Graphic objects](Dynamic-SLD-Graphic-objects) — Programmatically extending SLD Graphic capabilities
 
 ## [2.4.x](2.4.x) 
 
 -   [Add a dispose method to DataStore API](Add-a-dispose-method-to-DataStore-API)
--   [Add hints support to Query object](Add-hints-support-to-Query-object) — <span
-    class="smalltext">Query,Hint,Generalization,Fetch</span>
+-   [Add hints support to Query object](Add-hints-support-to-Query-object) — Query,Hint,Generalization,Fetch
 -   [Allow redirection to alternate logging
-    API](Allow-redirection-to-alternate-logging-API) — <span class="smalltext">You are
-    debugging GeoTools, in a J2EE application, do you know where your logs are?</span>
+    API](Allow-redirection-to-alternate-logging-API) — You are
+    debugging GeoTools, in a J2EE application, do you know where your logs are?
 -   [Catalog Improvements](Catalog-Improvements)
 -   [Change handling and stability keeping
-    procedures](Change-handling-and-stability-keeping-procedures) — <span
-    class="smalltext">Keep trunk stabled like an elephant</span>
+    procedures](Change-handling-and-stability-keeping-procedures) — Keep trunk stabled like an elephant
 -   [Cleaning up dependencies between various modules and
     coverage](Cleaning-up-dependencies-between-various-modules-and-coverage)
 -   [Connection pool subsystem upgrade](Connection-pool-subsystem-upgrade)
--   [DataSource Hint for EPSG](DataSource-Hint-for-EPSG) — <span
-    class="smalltext">Publish / Find / Bind for EPSG Authority</span>
+-   [DataSource Hint for EPSG](DataSource-Hint-for-EPSG) — Publish / Find / Bind for EPSG Authority
 -   [Expression Improvements](Expression-Improvements)
--   [Fix the Docs](Fix-the-Docs) — <span class="smalltext">documentation for users</span>
+-   [Fix the Docs](Fix-the-Docs) — documentation for users
 -   [Provide Parsers in a consistent fashion](Provide-Parsers-in-a-consistent-fashion) —
-    <span class="smalltext">lexify this (bad object pun)</span>
+    lexify this (bad object pun)
 -   [ReferencingFactoryFinder incompatible
     change](ReferencingFactoryFinder-incompatible-change)
 -   [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
 -   [Tile Server Client](Tile-Server-Client)
 -   [Update Style Interfaces to use GeoAPI
-    Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter) — <span
-    class="smalltext">Keeping stylish</span>
+    Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter) — Keeping stylish
 -   [Upgrade to 2.4](Upgrade-to-2.4)
 -   [XML-XSD To Supported](XML-XSD-To-Supported)
 
@@ -236,19 +208,19 @@ Proposals that have been approved and completed are listed under the release in 
 
 ## [2.2.x](2.2.x) 
 
--   [CatalogAPI](CatalogAPI) — <span class="smalltext">manage your datastores</span>
--   [Color Brewer](Color-Brewer) — <span class="smalltext">ideas from
-    http://colorbrewer.org/ http://colorbrewer.org/ and producing SLD styles</span>
--   [Events for Styles](Events-for-Styles) — <span class="smalltext">track changes that
-    are made to objects in a style</span>
--   [FeatureType Survey](FeatureType-Survey) — <span class="smalltext">take a FeatureType
-    instance and construct a to more meaningful GML schema</span>
--   [FeatureVisitor](FeatureVisitor) — <span class="smalltext">extension for making
-    summary calculations</span>
--   [Random Data Access](Random-Data-Access) — <span class="smalltext">when dealing with
-    large data sets</span>
--   [Tasks for 2.2.0 release](Tasks-for-2.2.0-release) — <span class="smalltext">required
-    before 2.2.0 release</span>
+-   [CatalogAPI](CatalogAPI) — manage your datastores
+-   [Color Brewer](Color-Brewer) — ideas from
+    http://colorbrewer.org/ http://colorbrewer.org/ and producing SLD styles
+-   [Events for Styles](Events-for-Styles) — track changes that
+    are made to objects in a style
+-   [FeatureType Survey](FeatureType-Survey) — take a FeatureType
+    instance and construct a to more meaningful GML schema
+-   [FeatureVisitor](FeatureVisitor) — extension for making
+    summary calculations
+-   [Random Data Access](Random-Data-Access) — when dealing with
+    large data sets
+-   [Tasks for 2.2.0 release](Tasks-for-2.2.0-release) — required
+    before 2.2.0 release
 -   [Upgrade to 2.2](Upgrade-to-2.2)
 
 Withdrawn
@@ -256,30 +228,25 @@ Withdrawn
 
 -   [Improve support of RGB coverages](Improve-support-of-RGB-coverages)
 -   [Upgrading styles with GeoAPI Interfaces](Upgrading-styles-with-GeoAPI-Interfaces)
-    — <span class="smalltext">Style Upgrade</span>
+    — Style Upgrade
 -   [Focus FeatureSource around FeatureReader and
-    FeatureWriter](Focus-FeatureSource-around-FeatureReader-and-FeatureWriter) — <span
-    class="smalltext">Cleaning up data store / feature access api</span>
+    FeatureWriter](Focus-FeatureSource-around-FeatureReader-and-FeatureWriter) — Cleaning up data store / feature access api
 -   [JAXB annotations](JAXB-annotations)
 -   [Naming policy for GeoAPI implementation
     classes](Naming-policy-for-GeoAPI-implementation-classes)
 -   [FeatureVersioning interface api](FeatureVersioning-interface-api)
 -   [Improve CRSAuthority Concurrency Caching and Connection
-    Use](Improve-CRSAuthority-Concurrency-Caching-and-Connection-Use) — <span
-    class="smalltext">Got CRS?</span>
+    Use](Improve-CRSAuthority-Concurrency-Caching-and-Connection-Use) — Got CRS?
 -   [Add ability to remove feature types](Add-ability-to-remove-feature-types) —
-    <span class="smalltext">We add, we update... we don't remove?</span>
+    We add, we update... we don't remove?
 -   [Publish to Maven Central Repository](Publish-to-Maven-Central-Repository) —
-    <span class="smalltext">repo where art thou?</span>
+    repo where art thou?
 -   [FeatureCollection Descriptor for
-    FeatureMembers](FeatureCollection-Descriptor-for-FeatureMembers) — <span
-    class="smalltext">a rose by any other name? type or instance</span>
+    FeatureMembers](FeatureCollection-Descriptor-for-FeatureMembers) — a rose by any other name? type or instance
 -   [Add bundle information to jar manifest](Add-bundle-information-to-jar-manifest)
-    — <span class="smalltext">OSGi deployment is hampered by many jars</span>
--   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — <span
-    class="smalltext">GCE is dead, lets move on</span>
--   [Split up unsupported modules](Split-up-unsupported-modules) — <span
-    class="smalltext">split up unsupported</span>
+    — OSGi deployment is hampered by many jars
+-   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — GCE is dead, lets move on
+-   [Split up unsupported modules](Split-up-unsupported-modules) — split up unsupported
 -   [Dual License Request](Dual-License-Request)
 
 

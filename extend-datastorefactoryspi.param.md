@@ -162,9 +162,9 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 
 +----------------------------------------------------+----------------------------------------------------+
-| Extend the Param class in 2.4.x and trunk          |                                                    |
+| Extend the Param class in 2.4.x and trunk          |                                                    |
 +----------------------------------------------------+----------------------------------------------------+
-| Update all supported DataStore implementations     |                                                    |
+| Update all supported DataStore implementations     |                                                    |
 | that use passwords to create their Parameter       |                                                    |
 | object with isPassword() == true                   |                                                    |
 +----------------------------------------------------+----------------------------------------------------+

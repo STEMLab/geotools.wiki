@@ -1,37 +1,8 @@
+* Contact: [Andrea Aime](https://github.com/aaime)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3654>
 
-Contact:
-
-[Andrea Aime](https://github.com/aaime)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3654>
-
-Tagline:
-
-I can haz 6?
-
-
-
-
-
-
-
--   [Description](#Java6-Description)
--   [Status](#Java6-Status)
--   [Tasks](#Java6-Tasks)
-    -   [Java 5 Volunteers](#Java6-Java5Volunteers)
--   [Community Feedback](#Java6-CommunityFeedback)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: I can haz 6?
 
 Description 
 ===========
@@ -57,7 +28,7 @@ Voting is underway:
 -   [Andrea Aime](https://github.com/aaime): +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies): +1
 -   [Christian Mueller](https://github.com/mcrmcr): +1
--   [Ian Turton](https://github.com/ianturton) +1
+-   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive): +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
@@ -66,25 +37,6 @@ Tasks
 =====
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: aa: check build in Java 6 an apply eventual patches

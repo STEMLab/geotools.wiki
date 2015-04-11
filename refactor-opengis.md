@@ -1,33 +1,6 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3364>\
- <https://osgeo-org.atlassian.net/browse/GEOT-3375>
-
-
-
-
-
-
-
--   [Description](#RefactorOpenGIS-Description)
-    -   [Discussion](#RefactorOpenGIS-Discussion)
--   [Status](#RefactorOpenGIS-Status)
-    -   [Tasks](#RefactorOpenGIS-Tasks)
-
-
-
-
-Children:
-
-
-
-
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3364>, <https://osgeo-org.atlassian.net/browse/GEOT-3375>
 
 Description 
 ===========

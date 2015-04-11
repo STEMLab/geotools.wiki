@@ -96,7 +96,7 @@ Voting is open:
 -   [Ian Turton](https://github.com/ianturton) +0
 -   [Justin Deoliveira](https://github.com/jdeolive) +0.5
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](https://github.com/mbedward) +0
+-   [Michael Bedward](https://github.com/mbedward) +0
 -   [Simone Giannecchini](https://github.com/simboss)
 
 ## Tasks 

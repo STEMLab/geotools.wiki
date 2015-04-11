@@ -40,15 +40,15 @@ tests or guidelines when choosing between alternatives.
 
 #### Jesse Eichar 
 
--   Service and GeoResource is lazy loading.  IE obtaining a reference to them will not block.
--   There must be a method to obtain error and warning messages.  Such as misconfigurations,
+-   Service and GeoResource is lazy loading.  IE obtaining a reference to them will not block.
+-   There must be a method to obtain error and warning messages.  Such as misconfigurations,
     sub-optimal configurations or broken connections/missing files
--   There must be events when the connection to resources change and when cached values change.  The
+-   There must be events when the connection to resources change and when cached values change.  The
     events must provide enough information to accurately determine what has changed
--   The burden of a contributor must be minimalized.  IE there should not be an unreasonable number
+-   The burden of a contributor must be minimalized.  IE there should not be an unreasonable number
     of classes that they must implement.
--   There must be a way to handle session properties.  As a use-case consider what happens when a
-    client is operating on a FeatureStore within a transaction.  There must be a way to query the
+-   There must be a way to handle session properties.  As a use-case consider what happens when a
+    client is operating on a FeatureStore within a transaction.  There must be a way to query the
     GeoResource for the bounds and have it return the correct bounds considering the transaction.
 
 #### Jody Garnett 

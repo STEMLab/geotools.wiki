@@ -1,37 +1,8 @@
+* Contact: [Justin Deoliveira](https://github.com/jdeolive)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3569>
 
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3569>
-Tagline:
-
-Modifying FunctionName to support detailed info about argument/return parameters.
-
-
-
-
-
-
-
--   [Description](#DetailedArgumentandReturnInfoforFunctionName-Description)
--   [Status](#DetailedArgumentandReturnInfoforFunctionName-Status)
--   [Tasks](#DetailedArgumentandReturnInfoforFunctionName-Tasks)
--   [API Changes](#DetailedArgumentandReturnInfoforFunctionName-APIChanges)
-    -   [FunctionName](#DetailedArgumentandReturnInfoforFunctionName-FunctionName)
-    -   [FilterFactory2](#DetailedArgumentandReturnInfoforFunctionName-FilterFactory2)
--   [Existing Functions](#DetailedArgumentandReturnInfoforFunctionName-ExistingFunctions)
--   [Variable Arguments](#DetailedArgumentandReturnInfoforFunctionName-VariableArguments)
-    -   [Sanity check - Existing Variable Length
-        Functions](#DetailedArgumentandReturnInfoforFunctionName-Sanitycheck-ExistingVariableLengthFunctions)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Modifying FunctionName to support detailed info about argument/return parameters.
 
 Description 
 ===========
@@ -74,34 +45,15 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
-1.  :white_check_mark: API changed based on BEFORE / AFTER
-2.  :white_check_mark: Update default implementation
-3.  :white_check_mark: Update the user guide
-4.  :white_check_mark: Update the existing function implementations
+1.  :white_check_mark: API changed based on BEFORE / AFTER
+2.  :white_check_mark: Update default implementation
+3.  :white_check_mark: Update the user guide
+4.  :white_check_mark: Update the existing function implementations
 
--   [GEOT-3569](https://osgeo-org.atlassian.net/browse/GEOT-3569) Add detailed information about Function
-    arguments and return type to FunctionName  
+-   [GEOT-3569](https://osgeo-org.atlassian.net/browse/GEOT-3569) Add detailed information about Function
+    arguments and return type to FunctionName  
 
 API Changes 
 ===========
@@ -283,7 +235,7 @@ Interpolate represents a worst case senario where repeating pairs are required a
 ```
 
 
-<span class="aui-icon icon-success">Icon</span>
+:information_source:
 
 If you are interested the above interpolate function can be used as in this CQL example (to repalce
 a lot of code you often use Rules for):

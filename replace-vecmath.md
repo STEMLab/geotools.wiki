@@ -1,5 +1,5 @@
 
-The vecmath jar was originally shipped as part of the java extensions for Java 3D. It is a pretty
+The vecmath jar was originally shipped as part of the java extensions for Java 3D. It is a pretty
 good library - that we use for matrix calculations in the gt-referencing module.
 
 We are using the older version here on the 1.3.2 tag:
@@ -16,17 +16,17 @@ With upgrading no longer an option there is a wide range of options:
 
 -   <http://jscience.org/>
 -   <https://code.google.com/p/efficient-java-matrix-library/>
--   <https://code.google.com/p/gwt-vecmath/> \<-- perhaps a drop in replacement
+-   <https://code.google.com/p/gwt-vecmath/> \<-- perhaps a drop in replacement
 -   [JAMA](http://math.nist.gov/javanumerics/jama/)
 -   [COLT](http://acs.lbl.gov/~hoschek/colt/)
--   <http://mikiobraun.github.io/jblas/> \<-- seems to be fast
+-   <http://mikiobraun.github.io/jblas/> \<-- seems to be fast
 -   [Apache commons math](http://commons.apache.org/math/)
--   <span style="color: rgb(0,0,0);">[Efficient Java Matrix
+-   [Efficient Java Matrix
     Library](https://code.google.com/p/efficient-java-matrix-library/) (EJML) \<-- recommended on
-    email list</span>
+    email list
 
-There is some stack exchange discussion on [performance of java matrix
-libraries ](http://stackoverflow.com/questions/529457/performance-of-java-matrix-math-libraries)which
+There is some stack exchange discussion on [performance of java matrix
+libraries ](http://stackoverflow.com/questions/529457/performance-of-java-matrix-math-libraries)which
 was inconclusive.
 
 
@@ -35,12 +35,11 @@ was inconclusive.
 
 
 
-There is an official fork here <https://java.net/projects/vecmath>. <span
-style="line-height: 1.4285715;">Unfortunately it is has migrated (like the JRE) to using a GPL
-license making it unsuitable for use in GeoTools.</span>
+There is an official fork here <https://java.net/projects/vecmath>. Unfortunately it is has migrated (like the JRE) to using a GPL
+license making it unsuitable for use in GeoTools.
 
-<span style="line-height: 1.4285715;"> </span><span style="line-height: 1.4285715;">See the use of
-LICENSE.txt on svn trunk:</span>
+ See the use of
+LICENSE.txt on svn trunk:
 
 -   [LICENSE.txt](https://java.net/projects/vecmath/sources/svn/content/trunk/LICENSE.txt?rev=144)
 

@@ -33,11 +33,7 @@ How can we be consistent:
     -   org.geotools.geometry.xml.gml2 - geometry bindings for latest GML2
     -   org.geotools.geometry.xml.gml3 - geometry bindings for latest GML3
 
-
-
 **package names for the gory details**
-
-
 
 Of the format org.geotools.SUBJECT.PARSER.SPECIFICATION:
 
@@ -51,20 +47,11 @@ Please note this is for the gory details **only**; your users should not have to
 from these packages. You may be stuck making some of the content public (especially for XML
 callbacks) - but none of your example/user code should be forced into an import.
 
-
-
-
-<span class="aui-icon icon-problem">Icon</span>
-
-Module breakdown of xml binding plugins is not in scope - we would need a seperate proposal.
+:warning: Module breakdown of xml binding plugins is not in scope - we would need a seperate proposal.
 
 
 
 #### Status 
-
-
-
-
 
 Voting in process - closes April 2nd.
 
@@ -81,63 +68,10 @@ Votes are currently being collected:
 -   [Richard Gould](https://github.com/rgould) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-It would be nice to have this approved this week so the work can be in the release\
- this month.
+It would be nice to have this approved this week so the work can be in the release  this month.
 
 
-
-
-
-
-
-
-
-
-
-#### Resources 
-
-
-
-
-
-
-
- 
-[File](/display/GEOTOOLS/Provide+Parsers+in+a+consistent+fashion?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/Provide+Parsers+in+a+consistent+fashion?sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-
-
-
+## Tasks
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
 ------------|--------------------|------------|-------------------------|-------------------------------|
@@ -151,33 +85,33 @@ Milestone 1
 
 2.4-M1
 
- 
+ 
 
- 
+ 
 
 :white_check_mark:
 
 Move cql to library
 
- 
+ 
 
 :white_check_mark:
 
 Added org.geotools.geometry.WKTParser
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 :white_check_mark:
 
 test and release
 
- 
+ 
 
 :white_check_mark:
 
@@ -187,35 +121,35 @@ Milestone 2
 
 2.5-M1
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 test and release
 
- 
+ 
 
- 
+ 
 
 update documentation
 
@@ -223,17 +157,17 @@ Milestone 3
 
 2.5.0
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 verify user documentation
 
- 
+ 
 
- 
+ 
 
 include in release
 

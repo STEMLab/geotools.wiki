@@ -1,41 +1,8 @@
+* Contact: [Andrea Aime](https://github.com/aaime, [Daniele Romagnoli](https://github.com/dromagnoli)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4501>
 
-Contact: [Andrea Aime](https://github.com/aaime, [Daniele Romagnoli](https://github.com/dromagnoli)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4501>
-
-Tagline:
-
-Structured grid coverages, multidimensional rasters
-
-
-
-
-
-
-
--   [Description](#Structuredgridcoveragereaders-Description)
-    -   [Exposing structure](#Structuredgridcoveragereaders-Exposingstructure)
-    -   [Allowing granule
-        addition/removal](#Structuredgridcoveragereaders-Allowinggranuleaddition/removal)
-    -   [Implementation](#Structuredgridcoveragereaders-Implementation)
--   [Tasks](#Structuredgridcoveragereaders-Tasks)
--   [API Changes](#Structuredgridcoveragereaders-APIChanges)
-    -   [StructuredCoverageGridReader](#Structuredgridcoveragereaders-StructuredCoverageGridReader)
-    -   [GranuleSource](#Structuredgridcoveragereaders-GranuleSource)
-    -   [GranuleStore](#Structuredgridcoveragereaders-GranuleStore)
--   [Documentation changes](#Structuredgridcoveragereaders-Documentationchanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Structured grid coverages, multidimensional rasters
 
 Description 
 ===========
@@ -52,8 +19,6 @@ raster data (referred to as "granules") which:
 -   can have other custom dimensions associated
 -   is associated to a number of attributes that allow for general feature selection
 
-<div>
-
 All of the above is unfortunately mostly opaque to the caller, besides some level of access to
 dimensions provided via the metadata strings, which is suboptimal in several ways, first and
 foremost because all the available data has to be coerced into a in memory string representation,
@@ -61,8 +26,6 @@ which has to be parsed on the other side. Also, the choice of dimensions made by
 somehow arbitrary, and the user of the reader might want to use other time/elevation attributes
 without having to re-configure the reader.
 
-
-<div>
 
 The current image mosaic is not the only example of "structured" readers, NetCDF data sources,
 PostGIS rasters and other in database rasters are another example where variables and dimensions
@@ -75,28 +38,20 @@ it).
 
 #### Allowing granule addition/removal 
 
-<div>
-
 Very often these structured readers need to be modified in terms of the granules they contain by:
 
-
-<div>
 
 -   adding new granules
 -   removing existing granules
 
-<div>
-
 A simple and typical case is keeping a moving time window of data, e.g., the last month of satellite
-observations for a certain atmospheric gas. In order to support these cases we propose interfaces
+observations for a certain atmospheric gas. In order to support these cases we propose interfaces
 mimicking the vector data source, GranuleSource and GranuleStore, that allow access and modification
 of the granules internals. A structured reader might be read only, in which case it can only return
 a GranuleSource, or be writable, in which case a GranuleStore is returned instead.
 FeatureSource/FeatureStore have not been used directly to keep the work needed to implement a
 structured reader to a minimum (their interface is significantly larger).
 
-
-<div>
 
 In order to allow each reader to acquire extra data the way it prefers a "**harvest**" operation has
 been added that works against the file system, and allows each reader to add data into its backend
@@ -105,8 +60,6 @@ files being harvested internally, a database oriented tool like PostGIS raster c
 files and copy them into its internal storage.
 
 
-
-<div>
 
 Implementors of the harvest operation will have to consider the case of harvesting from another
 structured data source, for example, a image mosaic could with NetCDF files, which have in turn
@@ -119,12 +72,8 @@ the bits and pieces are split among various source NetCDF files.
 
 #### Implementation 
 
-<div>
-
 Implementation wise the proposal will come with two implementations:
 
-
-<div>
 
 -   ImageMosaic being improved to expose its internal structure. This one will be writable, allowing
     for harvesting and granule removal
@@ -133,64 +82,41 @@ Implementation wise the proposal will come with two implementations:
     constructed.
 
 
-<div>
-
-<span
-style="color: rgb(0,0,0);font-size: 1.8em;font-weight: bold;line-height: normal;">Status</span>
-
+## Status
 
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
--   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](https://github.com/ianturton) +0
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Simone Giannecchini](https://github.com/simboss) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +0
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
- 
+ 
 
 Tasks 
 =====
 
- 
+ 
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
--   :white_check_mark: Allow granule based readers to expose inner
+-   :white_check_mark: Allow granule based readers to expose inner
     structure
--   :white_check_mark: StructuredGridCoverageReader for ImageMosaic
--   :white_check_mark: StructuredGridCoverageReader for NetCDF
+-   :white_check_mark: StructuredGridCoverageReader for ImageMosaic
+-   :white_check_mark: StructuredGridCoverageReader for NetCDF
 -   Documentation update\
-    -   <http://docs.geotools.org/latest/userguide/library/coverage/grid.html> (add StructuredGridCoverageReader
+    -   <http://docs.geotools.org/latest/userguide/library/coverage/grid.html> (add StructuredGridCoverageReader
         example)
-    -   <http://docs.geotools.org/latest/userguide/library/coverage/mosaic.html> (code example)
+    -   <http://docs.geotools.org/latest/userguide/library/coverage/mosaic.html> (code example)
     -   NetCDF page with code example
 
 API Changes 
@@ -199,9 +125,9 @@ API Changes
 StructuredCoverageGridReader 
 ----------------------------
 
- 
+ 
 
-<span style="font-size: 10.0pt;line-height: 13.0pt;">AFTER:</span>
+AFTER:
 
 ```java
 public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
@@ -251,8 +177,8 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
      * (coverageName might be null, if there is only one supported coverage)
      */
     List<DimensionDescriptor> getDimensionDescriptors(String coverageName) throws IOException;
- }
- 
+ }
+ 
 /**
  * Information about one of the sources that have been processed by
  * {@link StructuredGridCoverage2DReader#harvest(String, Object, org.geotools.factory.Hints)},
@@ -315,15 +241,15 @@ public interface DimensionDescriptor {
     * @return
     */
    String getEndAttribute();
-}  
+}  
 ```
 
 GranuleSource 
 -------------
 
- 
+ 
 
-<span>AFTER:</span>
+AFTER:
 
 ```java
 public interface GranuleSource {
@@ -365,7 +291,7 @@ public interface GranuleSource {
      * @throws IOException
      */
     public void dispose() throws IOException;
-} 
+} 
 ```
 
 GranuleStore 
@@ -449,12 +375,8 @@ public interface GranuleStore extends GranuleSource {
 Documentation changes 
 =====================
 
-<div>
-
 The interfaces are purely additive, so no existing documentation requires to be changed.
 
-
-<div>
 
 Some examples of dealing with a structured grid coverage reader could be extracted from the
 mosaic/netcdf reader unit tests.

@@ -14,7 +14,7 @@ change but it was just done overnight, see
 
 Now the result is that all the modules/plugins/projects using the GridRange sublcasses woke up and
 found out that they were using a deprecated class, this means that all the coverage plugins, as well
-as GeoServer code was injected with even more deprecation warnings. In this proposal I  am going to
+as GeoServer code was injected with even more deprecation warnings. In this proposal I  am going to
 assume that we still try to follow GeoApi but the fact mentioned above clearly demands some thinking
 over the role of GeoApi and how it evolves outside our control. On the other side the goal of this
 proposal is to remove the deprecated classes from GeoTools trunk and fix all the errors that will
@@ -78,7 +78,7 @@ final Rectangle actualDim = new Rectangle(0, 0, hrWidth, hrHeight);
 final GeneralGridRange originalGridRange = new GeneralGridRange(actualDim);
 final int w = originalGridRange.getLength(0);
 final int maxx = originalGridRange.getUpper(0);
- 
+ 
 ...
 import org.geotools.coverage.grid.GridRange2D;
 final Rectangle actualDim = new Rectangle(0, 0, hrWidth, hrHeight);

@@ -1,35 +1,9 @@
-
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett) [Andrea
+* Contact: [Jody Garnett](https://github.com/jodygarnett) [Andrea
 Aime](https://github.com/aaime)
 
-Tracker:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4182>
 
-<https://osgeo-org.atlassian.net/browse/GEOT-4182>
-Tagline:
-
-is it time?
-
-
-
-
-
-
-
--   [Description](#TimedRelease-Description)
--   [Status](#TimedRelease-Status)
--   [Tasks](#TimedRelease-Tasks)
-
-
-
-
-Children:
-
-
-
-
+Tagline: is it time?
 
 Description 
 ===========
@@ -48,8 +22,8 @@ This proposal requires:
 -   significant automation (to reduce the time taken to prepare a release)
 -   resource commitment from participating organisation
 
-This proposal is made in conjunction with [GSIP 77 - Time boxed release
-model](http://geoserver.org/display/GEOS/GSIP+77+-+Time+boxed+release+model) - review this page for
+This proposal is made in conjunction with [GSIP 77 - Time boxed release
+model](http://geoserver.org/display/GEOS/GSIP+77+-+Time+boxed+release+model) - review this page for
 more details including proposed release schedule
 
 -   -   stable: monthly release, available for bug fixes,new features that do not change API or
@@ -68,21 +42,21 @@ Status
 
 This proposal has the support of:
 
--   [Andrea Aime](https://github.com/aaime) +1
--   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
--   [Christian Mueller](https://github.com/mcrmcr) +1
--   [Ian Turton](https://github.com/ianturton) +1
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Simone Giannecchini](https://github.com/simboss) +0
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Tasks 
 =====
 
- 
+ 
 
 
- 
+ 
 no progress
 
 :white_check_mark:
@@ -102,7 +76,7 @@ lack mandate/funds/time
 volunteer needed
 
 
-1.  :white_check_mark: JD: Automation for release process
+1.  :white_check_mark: JD: Automation for release process
 2.  JG: Updated developers guide\
     -   Release - new procedure page documenting the release cycle
     -   [How to Cut a release](http://docs.geotools.org/latest/developer/procedures/release.html) -
@@ -111,7 +85,7 @@ volunteer needed
         updated to reflect release cycle restrictions
     -   [GeoTools change
         proposal](http://docs.geotools.org/latest/developer/procedures/proposal.html) - update to
-        note the restrictions placed on proposals during the release cycle 
+        note the restrictions placed on proposals during the release cycle 
     -   [Working on a stable
         branch](http://docs.geotools.org/latest/developer/procedures/stable.html)
     -   [Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) - or how to take

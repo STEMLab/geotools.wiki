@@ -1,37 +1,8 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3871>
 
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3871>
-Tagline:
-
-a function by any other name
-
-
-
-
-
-
-
--   [Description](#FunctionlookupusingqualifiedName-Description)
--   [Status](#FunctionlookupusingqualifiedName-Status)
--   [Tasks](#FunctionlookupusingqualifiedName-Tasks)
--   [API Changes](#FunctionlookupusingqualifiedName-APIChanges)
-    -   [Filter](#FunctionlookupusingqualifiedName-Filter)
-    -   [Documentation Changes](#FunctionlookupusingqualifiedName-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: a function by any other name
 
 Description 
 ===========
@@ -71,25 +42,6 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: Add **Name** to the FunctionFactory interface as

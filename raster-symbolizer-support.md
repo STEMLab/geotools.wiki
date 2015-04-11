@@ -11,23 +11,23 @@ Implement RasterSymbolizer support for the GeoTools rendering system.
 # Discussion 
 
 **RasterSymbolizer** defines a set of rules on how the client can instruct the renderer to create a
-portrayal of raster data. It introduces a set of operations that a rendering engine can perform
+portrayal of raster data. It introduces a set of operations that a rendering engine can perform
 consequently on raster data, like band selection, recolor, contrast enhancement and so on (see [SE
 1.1](http://www.opengeospatial.org/standards/symbol) and [SLD
-1.0](http://portal.opengeospatial.org/files/?artifact_id=1188) 1.0 for reference).
+1.0](http://portal.opengeospatial.org/files/?artifact_id=1188) 1.0 for reference).
 
 ## The Current Situation 
 
-The actual GeoTools SLD Raster Symbolizer implementation is rather poor and takes in account a very
+The actual GeoTools SLD Raster Symbolizer implementation is rather poor and takes in account a very
 limited set of operations. Currently, the Raster Symbolizer functionalities are provided basically
-by the RasterSymbolizerSupport class represented in the diagram below.
+by the RasterSymbolizerSupport class represented in the diagram below.
 
 [[attachments/raster-symbolizer-support/RasterSymbolizerSupport.png]]
 
 The RasterSymbolizerSupport class has basically one method (recolorCoverage()) which extracts the
-color-map  from the provided SLD's RasterSymbolizer element and tries to create a new set of
-Categories for the Coverage. Obviously, this approach only takes into account the ColorMap
-operation, also the result is not guaranted for all the cases, due to the fact that an input
+color-map  from the provided SLD's RasterSymbolizer element and tries to create a new set of
+Categories for the Coverage. Obviously, this approach only takes into account the ColorMap
+operation, also the result is not guaranted for all the cases, due to the fact that an input
 coverage may have no categories at all hence the recolorCoverage method may fail.
 
 ## The Proposed Implementation 
@@ -40,7 +40,7 @@ The work that has been performed can be summarized as follows:
 -   development of piecewise1D transformation support classes for performing generic transformation
     on raster bands.
 -   development of coverage processing nodes implementing all the functionalities of the Raster
-    Symbolizer as a processing chain.
+    Symbolizer as a processing chain.
 
 The benefits are:
 
@@ -54,12 +54,12 @@ The benefits are:
             -   Logarithmic Enhancement
             -   Exponential Enhancement
     -   Opacity
-    -   Gamma Correction 
+    -   Gamma Correction 
 -   this architecture allows to easily add more functionalities as needed, by
-    simply implementing specific coverage processing nodes
--   piecewise transformations allow full control for raster classification
+    simply implementing specific coverage processing nodes
+-   piecewise transformations allow full control for raster classification
 
-The diagrams below provides an overview of the proposed infrastructure for supporting piecewise
+The diagrams below provides an overview of the proposed infrastructure for supporting piecewise
 transformation on raster values (click to enlarge diagram).
 
 [[attachments/raster-symbolizer-support/piecewise.png]]
@@ -71,10 +71,10 @@ rastersymbolizer (click to enlarge diagram).
 
 Depending on the type of the CoveerageProcessingNode, it can be nested at different levels and
 invoked at different steps of the processing chain. The structure of the proposed API allows a
-developer to chain nodes as desired. The execute method produces an output GridCoverage2D used as
+developer to chain nodes as desired. The execute method produces an output GridCoverage2D used as
 input for the next node on the chain.
 
-In order to improve the raster classification using categories, a new RasterClassifier JAI operation
+In order to improve the raster classification using categories, a new RasterClassifier JAI operation
 is proposed. This class inspects the raster classifing the raw values and range of values into
 categories, like for instance No-Data, but also prepares the image layout of the portrayal taking
 into account the original sample model of the raster, which usually cannot be directly represented
@@ -82,18 +82,18 @@ as an image.
 
 Note that [javadoc](attachments/raster-symbolizer-support/apidocs.zip)s for this work are attached.
 
-## Tests and Code Coverage  
+## Tests and Code Coverage  
 
 As shown by the picture below particular care has been put on testing the provided capabilities.
 However, given the extensive refactor that this work has been undergoing lately to incorporate
-suggestions from the community we cannot guarantee to be 100% bug free (click to enlarge diagram). 
+suggestions from the community we cannot guarantee to be 100% bug free (click to enlarge diagram). 
 
 [[attachments/raster-symbolizer-support/coverage.png]]
 
 ## Usage 
 
-From the user point of view, the Raster Symbolizer intervention support is fully transparent since
-it is hidden within the GridCoverageRender. Let's show some example how usage.
+From the user point of view, the Raster Symbolizer intervention support is fully transparent since
+it is hidden within the GridCoverageRender. Let's show some example how usage.
 
 ### Symbolizing Sea Bottom Data 
 
@@ -123,7 +123,7 @@ final RasterSymbolizer rs_1 = (RasterSymbolizer) rule.getSymbolizers()[0];
 rsh_SLD.visit(rs_1).show();
 ```
 
-StyleBuilder can also be used to manually build the Raster Symboliser element, see below.
+StyleBuilder can also be used to manually build the Raster Symboliser element, see below.
 
 ```java
 // ////////////////////////////////////////////////////////////////////
@@ -159,7 +159,7 @@ rsb_1.setOverlap(sldBuilder.literalExpression("AVERAGE"));
 rsh_StyleBuilder.visit(rsb_1).show();
 ```
 
-Here below the results of the code above with an input sonar image at which an Histogram Contrast
+Here below the results of the code above with an input sonar image at which an Histogram Contrast
 Enhancement has been applied
 
 
@@ -354,8 +354,8 @@ Sample output:
 
 ## Final Remarks
 
-The proposed approach should be backward compatible, since it does not require any kind of intrusive
-intervent to the GridCoverageRenderer since it completely replace the old RasterSymbolizerSupport
+The proposed approach should be backward compatible, since it does not require any kind of intrusive
+intervent to the GridCoverageRenderer since it completely replace the old RasterSymbolizerSupport
 class.The diagram depicted at the beginning of the document will change as shown below
 
 [[attachments/raster-symbolizer-support/RasterSymbolizerHelper.png]]
@@ -383,8 +383,8 @@ Tasks
 ------------|--------------------|------------|-------------------------|-------------------------------|
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
-1.  Do a quick check to make sure the classes mentioned in the proposal are non public 
-2.  :white_check_mark:  Implement the Raster Symbolizer support
+1.  Do a quick check to make sure the classes mentioned in the proposal are non public 
+2.  :white_check_mark:  Implement the Raster Symbolizer support
 3.  :negative_squared_cross_mark: Porting of the RS stuff on GeoTools 2.4.x
 4.  Porting of the RS stuff on GeoTools trunk
 5.  Copy the examples on this page over ot the user guide

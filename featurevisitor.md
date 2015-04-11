@@ -48,9 +48,9 @@ try {
 System.out.println("Count:"+count);
 ```
 
- 
+ 
 
- 
+ 
 
 There are a couple things wrong with this picture:
 
@@ -85,9 +85,9 @@ interface FeatureVisitor {
 }
 ```
 
- 
+ 
 
- 
+ 
 
 :yellow_heart: Yes that really is just the inside of the for
 loop}
@@ -100,9 +100,9 @@ aFeatureCollection.accepts( new FeatureVisitor() {
 });
 ```
 
- 
+ 
 
- 
+ 
 
 -   Note: To try this out we will need FeatureCollections.visit( FeatureCollection, FeatureVisitor )
 
@@ -148,9 +148,9 @@ class Count implements FeatureCalculate {
 }
 ```
 
- 
+ 
 
- 
+ 
 
 ...
 
@@ -162,9 +162,9 @@ aFeatureCollection.accepts(uniqueVisitor);
 Set value1 = uniqueVisitor.getResult().toSet();
 ```
 
- 
+ 
 
- 
+ 
 
 or alternatively:
 
@@ -177,9 +177,9 @@ double sum = sumResult.toDouble();
 System.out.println( "Sum = " + sum );
 ```
 
- 
+ 
 
- 
+ 
 
 or even better:
 
@@ -190,9 +190,9 @@ double sum = ((Number) expr.getValue(aFeatureCollection)).doubleValue();
 System.out.println( "Sum = " + sum );
 ```
 
- 
+ 
 
- 
+ 
 
 and we can do more fun stuff too:
 
@@ -204,9 +204,9 @@ CalcResult averageResult = sumResult.merge(countResult);
 System.out.println( "Average = " + averageResult.toDouble() );
 ```
 
- 
+ 
 
- 
+ 
 
 Other stuff that Jody wrote that hasn't been implemented yet:
 
@@ -217,9 +217,9 @@ aFeatureCollection.accepts( new FeatureVisitor[]{ length,  count } );
 System.out.println( "Average length:"+ length.getTotal()/count.getCount() );
 ```
 
- 
+ 
 
- 
+ 
 
 Pros:
 

@@ -1,33 +1,6 @@
+* Contact: [Cliff Broadbent](https://github.com/djseverin)
 
-
-Contact:
-
-[Cliff Broadbent](https://github.com/djseverin)
-
-Tracker:
-
-[GEOT-3615](https://osgeo-org.atlassian.net/browse/GEOT-3615)
-
-Tagline:
-
-
-
-
-
-
-
--   [Description](#AllowbuildwithMaven2orMaven3-Description)
--   [Status](#AllowbuildwithMaven2orMaven3-Status)
--   [Tasks](#AllowbuildwithMaven2orMaven3-Tasks)
-
-
-
-
-Children:
-
-
-
-
+* Tracker: [GEOT-3615](https://osgeo-org.atlassian.net/browse/GEOT-3615)
 
 Description 
 ===========
@@ -57,25 +30,6 @@ Tasks
 =====
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: AA - Write patch to allow build using Maven 2 and 3

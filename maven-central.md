@@ -1,41 +1,13 @@
+* Contact: [Rich Fecher](https://github.com/rfecher)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
 
-Contact:
-
-[Rich Fecher](https://github.com/rfecher)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-XXXX>
-Tagline:
-
-Publish to Maven Central
-
-
-
-
-
-
-
--   [Description](#MavenCentral-Description)
--   [Research](#MavenCentral-Research)
--   [Status](#MavenCentral-Status)
--   [Tasks](#MavenCentral-Tasks)
-    -   [Documentation Changes](#MavenCentral-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: Publish to Maven Central
 
 Description 
 ===========
 
-I'm interested in publishing geotools artifacts to maven central.  The [maven central
+I'm interested in publishing geotools artifacts to maven central.  The [maven central
 guidelines](http://maven.apache.org/guides/mini/guide-central-repository-upload.html) require all of
 the dependencies be already published to maven central, or you can publish a fork under your own
 groupId to avoid confusion.
@@ -54,43 +26,40 @@ From what I can tell, here are the dependencies that need further investigation:
 -   org.eclipse.emf:common:2.6.0 - basically same issue as above
 -   org.apache.xml:xml-commons-resolver:1.2
     -   Q: There is a xml-resolver:xml-resolver:1.2 which seems equivalent
--   <span style="line-height: 1.4285715;"><span
-    style="line-height: 1.4285715;">it.geosolutions.imageio-ext:imageio-ext-\*  - such
-    as </span></span>imageio-ext-streams, <span
-    style="line-height: 1.4285715;">imageio-ext-geocore, </span><span
-    style="line-height: 1.4285715;">imageio-ext-tiff</span>
--   <span style="line-height: 1.4285715;">net.sourceforge.groboutils:groboutils-core:5 is used with
-    test scope in gt-epsg-hsql in one class: CrsCreationDeadlockTest</span>
-    -   <span style="line-height: 1.4285715;"><span style="line-height: 1.4285715;">Options could be
-        to replace this with something equivalent</span></span>
-    -   <span style="line-height: 1.4285715;">Or we could look at porting the classes into GeoTools
-        (the original product is under the MIT license though)</span>
+-   style="line-height: 1.4285715;">it.geosolutions.imageio-ext:imageio-ext-\*  - such
+    as imageio-ext-streams, style="line-height: 1.4285715;">imageio-ext-geocore, style="line-height: 1.4285715;">imageio-ext-tiff
+-   net.sourceforge.groboutils:groboutils-core:5 is used with
+    test scope in gt-epsg-hsql in one class: CrsCreationDeadlockTest
+    -   Options could be
+        to replace this with something equivalent
+    -   Or we could look at porting the classes into GeoTools
+        (the original product is under the MIT license though)
     -   Or we could upload just a pom.xml (saying where to download it from)
--   <span style="line-height: 1.4285715;">jgridshift:jgridshift:1.0</span>
-    -   <span style="line-height: 1.4285715;">Seems to be dead, we could upload the jar unchanged as
-        org.geotools.jgridshift </span>
-    -   <span style="line-height: 1.4285715;">Or we could look at porting the classes into
-        GeoTools</span>
-    -   <span style="line-height: 1.4285715;">Or we could upload just a pom.xml (saying where to
-        download it from)</span>
-    -   <span style="line-height: 1.4285715;">Or downstream apps could exclude this and support
-        fewer CRS's?</span>
--   <span style="line-height: 1.4285715;">For the JAI dependencies the following poms exist, but the
+-   jgridshift:jgridshift:1.0
+    -   Seems to be dead, we could upload the jar unchanged as
+        org.geotools.jgridshift 
+    -   Or we could look at porting the classes into
+        GeoTools
+    -   Or we could upload just a pom.xml (saying where to
+        download it from)
+    -   Or downstream apps could exclude this and support
+        fewer CRS's?
+-   For the JAI dependencies the following poms exist, but the
     jars no longer exist on maven central
-    (<https://issues.sonatype.org/browse/MVNCENTRAL-341>)</span>\
-    -   <span style="color: rgb(0,0,0);">javax.media:jai\_codec:1.1.3</span>
-        -   <span style="color: rgb(0,0,0);">Older version available with different groupId /
-            version: com.sun.media:jai\_codec:1.1.2\_01</span>
-    -   <span style="color: rgb(0,0,0);">javax.medai:jai\_imageio:1.1 - available under a different
-        groupId: com.sun.media:jai\_imageio:1.1</span><span style="color: rgb(255,0,0);">\
-        </span>
+    (<https://issues.sonatype.org/browse/MVNCENTRAL-341>)\
+    -   javax.media:jai\_codec:1.1.3
+        -   Older version available with different groupId /
+            version: com.sun.media:jai\_codec:1.1.2\_01
+    -   javax.medai:jai\_imageio:1.1 - available under a different
+        groupId: com.sun.media:jai\_imageio:1.1
+        
     -   The suggest workaround will be to go ahead and publish to maven central and expect
         downstream applications to add an additional repository that provides JAI
         -   here's a guide describing this
-            workaround: <http://maven.apache.org/guides/mini/guide-coping-with-sun-jars.html>
+            workaround: <http://maven.apache.org/guides/mini/guide-coping-with-sun-jars.html>
 -   to be continued ...
 
-Initially thought we would need to update our **ogc **and **w3c** artifacts. Reviewing the pom.xml
+Initially thought we would need to update our **ogc **and **w3c** artifacts. Reviewing the pom.xml
 shows they should be okay.
 
 ```java
@@ -98,7 +67,7 @@ shows they should be okay.
 <artifactId>net.opengis.csw</artifactId>
 ```
 
-So it appears all our artifacts are listed under **org.geotools.\*** as required by maven central.
+So it appears all our artifacts are listed under **org.geotools.\*** as required by maven central.
 
 Not sure if the internals of each artifact need to match up (as an example the gt-opengis artifact
 contains interfaces from the GeoAPI project).
@@ -109,14 +78,14 @@ Research
 As a little background the backup plan for any artifact that we cannot resolve automatically with
 the maven central repository is to publish a pom.xml for each unresolved artifact with instructions
 for downstream applications to get the artifact (basically the suggested workaround for JAI above).
- With that said, here is an initial attempt to minimize the number of artifacts that will need to
-resort to that as a backup plan.  Additionally the app-schema packaging was out of date and was
-updated to pull from current resource locations.  Here's the
-diff: <https://github.com/geotools/geotools/compare/master...ngageoint:maven-central>
+ With that said, here is an initial attempt to minimize the number of artifacts that will need to
+resort to that as a backup plan.  Additionally the app-schema packaging was out of date and was
+updated to pull from current resource locations.  Here's the
+diff: <https://github.com/geotools/geotools/compare/master...ngageoint:maven-central>
 
 Note that there the 'repositories' and 'pluginRepositories' tags remain unchanged in pom.xml but
 there is an additional pom.xml.mavencentral with these tags removed to comply with maven central
-rules.  I think it should be the responsibility of deploy/release scripts to use the .mavencentral
+rules.  I think it should be the responsibility of deploy/release scripts to use the .mavencentral
 file for the published artifact, and I'm open to suggestions as to where this logic should go.
 
 After this set of changes I was able to minimize the artifacts that were not already on
@@ -125,7 +94,7 @@ aforementioned changes.
 
 I organized the list by grouping artifacts together by a suggested resolution.
 
-**Proposed Solution:** *Publish a pom on maven central with instructions to download jar.  This is
+**Proposed Solution:** *Publish a pom on maven central with instructions to download jar.  This is
 the catch-all for artifacts I didn't have a better solution for but welcome suggestions.*
 
 javax.media:jai\_codec:jar:1.1.3\
@@ -135,7 +104,7 @@ net.sourceforge.hatbox:hatbox:jar:1.0.b7 (used by org.opengeo.geodb oin gt-jdbc-
 org.xerial:spatialite-jdbc:jar:3.7.2-2.4 (used in gt-jdbc-spatialite)\
 jfree:eastwood:jar:1.1.1-20090908 (used by gt-charts)
 
- 
+ 
 
 **Proposed Solution:** *GeoSolutions publish artifacts to maven central?*
 
@@ -168,16 +137,16 @@ it.geosolutions.imageio-ext:imageio-ext-streams:jar:1.1.10\
 it.geosolutions.imageio-ext:imageio-ext-tiff:jar:1.1.10\
 it.geosolutions.imageio-ext:imageio-ext-utilities:jar:1.1.10
 
- 
+ 
 
 **Proposed Solution:** *Boundless publish 'OpenGeo' artifacts to maven central?*
 
 org.opengeo:geodb:jar:0.7-RC2\
 org.opengeo:geodb-parent:pom:0.7-RC2
 
- 
+ 
 
-**Proposed Solution:** *Eclipse publish these artifacts or update gt-swt to latest eclipse
+**Proposed Solution:** *Eclipse publish these artifacts or update gt-swt to latest eclipse
 dependencies available on maven central (I tried the latest, and changes need to be made in
 gt-swt)?*
 
@@ -189,7 +158,7 @@ org.eclipse:swt.gtk.linux.x86:jar:3.6.1.v3655c\
 org.eclipse:swt.win32.win32.x86\_64:jar:3.6.1.v3655c\
 org.eclipse:ui.workbench:jar:3.6.1.M20100826-1330
 
- 
+ 
 
 **Proposed Solution:** *Oracle publish artifacts? If thats not going to happen move these to the
 catch-all with JAI and others.*
@@ -197,19 +166,19 @@ catch-all with JAI and others.*
 com.oracle:dummy\_spatial:jar:8.1.8\
 com.oracle:ojdbc14:jar:10.2.0.3.0
 
- 
+ 
 
 **Proposed Solution:** *Publish as org.geotools.jgridshift?*
 
 jgridshift:jgridshift:jar:1.0
 
- 
+ 
 
 **Proposed Solution:** *Upgrade to latest version (0.9.2) which is available on maven central?*
 
 jsqlparser:jsqlparser:jar:0.3.14
 
- 
+ 
 
 **Proposed Solution:** *Replace with something similar?*
 
@@ -235,25 +204,6 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  Review dependencies and compare to maven central

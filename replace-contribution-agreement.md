@@ -1,42 +1,8 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
+ 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4381> Replace Contribution Agreement
 
-
-Contact
-
-Jody Garnett
- 
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-4381> Replace Contribution Agreement
-Tagline:
-
-contemplating contrubution
-
-
-
-
-
-
-
--   [Description](#ReplaceContributionAgreement-Description)
-    -   [Individual Contributor
-        Agreement](#ReplaceContributionAgreement-IndividualContributorAgreement)
-    -   [Corporate Contributor
-        Agreement](#ReplaceContributionAgreement-CorporateContributorAgreement)
-    -   [License Page](#ReplaceContributionAgreement-LicensePage)
--   [Discussion](#ReplaceContributionAgreement-Discussion)
--   [Status](#ReplaceContributionAgreement-Status)
--   [Tasks](#ReplaceContributionAgreement-Tasks)
--   [Documentation Changes](#ReplaceContributionAgreement-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: contemplating contrubution
 
 Description 
 ===========
@@ -62,7 +28,7 @@ With that in mind:
 We have an example of similar approach here:\
 <https://www.qubit-toolkit.org/wiki/Contribute_code>
 
-One key advantage of this approach is the use of an <info@osgeo.org> email address providing an
+One key advantage of this approach is the use of an <info@osgeo.org> email address providing an
 avenue for electronic contribution agreement submissions, rather than only snail mail.
 
 Individual Contributor Agreement 
@@ -388,59 +354,39 @@ The following proposed text for osgeo.org/licenses
 
 
 
-<div>
-
 ***Open Source License***
 
-
-<div>
 
 ***\
 ***
 
-
-<div>
 
 *The Open Source Geospatial Foundation projects are all freely available and useable under an
 OSI-certified open source license.*
 
 
-<div>
-
 *\
 *
 
 
-<div>
-
 ***Contributor License***
 
-
-<div>
 
 ***\
 ***
 
 
-<div>
-
 *Each OSGeo project has its own procedure for accepting contribution of documentation, ideas and
-code. *
+code. *
 
-
-<div>
 
 *\
 *
 
 
-<div>
-
 *The following contribution licenses are available to projects seeking to assign copyright directly
 to the Open Source Geospatial Foundation:*
 
-
-<div>
 
 -   *Individual Contribution License Agreement*
 -   *Corporate Contribution License Agreement*
@@ -448,7 +394,7 @@ to the Open Source Geospatial Foundation:*
 
 
 
- 
+ 
 
 Discussion 
 ==========
@@ -470,12 +416,12 @@ Status
 
 PMC support:
 
--   [Andrea Aime](https://github.com/aaime) +1
--   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
--   [Christian Mueller](https://github.com/mcrmcr) 
--   [Ian Turton](https://github.com/ianturton) +1
+-   [Andrea Aime](https://github.com/aaime) +1
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
+-   [Christian Mueller](https://github.com/mcrmcr) 
+-   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive)
--   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Community support:
@@ -491,54 +437,35 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  Put together the new contribution agreement\
-    -   :white_check_mark: See individual contributor agreement above
-    -   :white_check_mark: See corporate contributor agreement above
+    -   :white_check_mark: See individual contributor agreement above
+    -   :white_check_mark: See corporate contributor agreement above
 
 2.  Submit to OSGeo board for discussion and approval\
-    -   :white_check_mark: Q: Is <secretary@osgeo.org> for email correct?
-        A: Use <info@osgeo.org> 
-    -   :white_check_mark: Q: Do we have a fax number for the foundation?
+    -   :white_check_mark: Q: Is <secretary@osgeo.org> for email correct?
+        A: Use <info@osgeo.org> 
+    -   :white_check_mark: Q: Do we have a fax number for the foundation?
         A: No.
-    -   :white_check_mark: Q: Do we need to contact pervious contributors?
+    -   :white_check_mark: Q: Do we need to contact pervious contributors?
         A: No previous contributors clearly provided code to the foundation so we are good.
-    -   :white_check_mark: Q: Do we need to contact current contributors?
+    -   :white_check_mark: Q: Do we need to contact current contributors?
         A: Perhaps, if only so we are all operating on the same terms & conditions.
 
 3.  Add to the developer documentation\
-    -   :white_check_mark: Create TXT files
+    -   :white_check_mark: Create TXT files
     -   :white_check_mark:Attach to
         [comitters](http://docs.geotools.org/latest/developer/roles/commit.html) page
 
 4.  Update OSGeo website\
-    -   :white_check_mark: Create web
-        page <http://www.osgeo.org/content/foundation/legal/licenses.html>\
+    -   :white_check_mark: Create web
+        page <http://www.osgeo.org/content/foundation/legal/licenses.html>\
         -   Added the explicit version numbers of apache licenses we are derived from
-    -   :white_check_mark: Host the two attachments
+    -   :white_check_mark: Host the two attachments
 
 5.  Contact current individual contributors to sign the new paper work\
-    -   Print, sign, scan (or photo), email to <info@osgeo.org>
+    -   Print, sign, scan (or photo), email to <info@osgeo.org>
 
 6.  Contact current contributing organisations to sign the new paper work\
     -   Print, sign, scan (or photo), email to <info@osgeo.org>
@@ -550,9 +477,9 @@ Documentation Changes
 
 The Developer Guide updates:
 
--   <http://docs.geotools.org/latest/developer/roles/commit.html> - need to attach and link to PDFs
+-   <http://docs.geotools.org/latest/developer/roles/commit.html> - need to attach and link to PDFs
 
- 
+ 
 
 
 

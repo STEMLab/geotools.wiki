@@ -1,36 +1,8 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2376>
 
-Contact:
-
-[full name](https://github.com/username)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-2376>
-
-Tagline:
-
-modifyFeatures(Name,Value,Filter)
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#FeatureStoremodifyFeaturebyName-Description)
-    -   [API CHANGE](#FeatureStoremodifyFeaturebyName-APICHANGE)
--   [Status](#FeatureStoremodifyFeaturebyName-Status)
-    -   [Tasks](#FeatureStoremodifyFeaturebyName-Tasks)
-
-
-
-
-
-
-
+* Tagline: modifyFeatures(Name,Value,Filter)
 
 Description 
 ===========

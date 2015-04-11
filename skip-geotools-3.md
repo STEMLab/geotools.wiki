@@ -1,41 +1,8 @@
+* Contact: [Jody Garnett](https://github.com/jodygarnett)
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3500>
 
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Tracker:
-
-<https://osgeo-org.atlassian.net/browse/GEOT-3500>
-
-Tagline:
-
-GeoTools 8-SNAPSHOT
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
-
-
--   [Description](#SkipGeoTools3-Description)
-    -   [Drop the 2](#SkipGeoTools3-Dropthe2)
-    -   [Version Numbers](#SkipGeoTools3-VersionNumbers)
-    -   [Release Examples](#SkipGeoTools3-ReleaseExamples)
--   [Status](#SkipGeoTools3-Status)
-    -   [Tasks](#SkipGeoTools3-Tasks)
-    -   [API Changes](#SkipGeoTools3-APIChanges)
-
-
-
-
-Children:
-
-
-
-
+* Tagline: GeoTools 8-SNAPSHOT
 
 This proposal does not change our project project procedures or policy, it reflects confidence in
 our approach.
@@ -236,8 +203,8 @@ Voting has not started yet:
 -   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive) +1 (wanted doc changes above)
 -   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](https://github.com/mbedward) +0
--   [Simone Giannecchini](https://github.com/simboss) +0
+-   [Michael Bedward](https://github.com/mbedward) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 Community feedback:
 

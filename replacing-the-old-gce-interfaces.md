@@ -63,7 +63,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 API 
 ---
 
- A UML diagram capturing the actual version of the API can be found here below:\
+ A UML diagram capturing the actual version of the API can be found here below:\
 
 [[attachments/replacing-old-gce-interfaces/coverage-api.png]]
 
@@ -71,7 +71,7 @@ Relevant classes are:\
 
 Class/Interface | Description
 ---------------:|----------------------
-[Driver](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/Driver.java) | A driver adding the ability to work with a coverage format or service. Classes implementing this interface basically act as factory for creating connections to coverage sources like files, WCS services, WMS services,  databases, etc... This class also offers basic create / delete functionality (which can be  useful for file based coverage formats). Purpose of this class is to provide basic information about a certain coverage service/format as well as about the parameters needed in order to connect to a source which such a service/format is able to work against.  Notice that as part as the roll of a "factory" interface this class makes available an isAvailable() method which should check if all the needed dependencies which can be jars as well as native libs or configuration files.
+[Driver](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/Driver.java) | A driver adding the ability to work with a coverage format or service. Classes implementing this interface basically act as factory for creating connections to coverage sources like files, WCS services, WMS services,  databases, etc... This class also offers basic create / delete functionality (which can be  useful for file based coverage formats). Purpose of this class is to provide basic information about a certain coverage service/format as well as about the parameters needed in order to connect to a source which such a service/format is able to work against.  Notice that as part as the roll of a "factory" interface this class makes available an isAvailable() method which should check if all the needed dependencies which can be jars as well as native libs or configuration files.
 [CoverageAccess](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageAccess.java) | Represents a Physical storage of coverage data (that we have a connection to). Please note that this service may be remote (or otherwise slow). You are doing IO here and should treat this class with respect - please do not access these methods from a display thread.
 [CoverageSource](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageSource.java) | Allows read-only access to a Coverage
 [CoverageStore](https://github.com/geotools/geotools/blob/master/modules/plugin/coverage-multidim/coverage-api/src/main/java/org/geotools/coverage/io/CoverageStore.java) | Provides read-write access to a coverage data product
@@ -94,7 +94,7 @@ We still need to cope with some topics:
 See TBD comments on [CoverageSource
 javadoc](http://docs.geotools.org/latest/javadocs/org/geotools/coverage/io/CoverageSource.html).
 
-##### UML Diagrams  
+##### UML Diagrams  
 
 Here below, more detailed UML class diagrams with available methods:\
 

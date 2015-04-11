@@ -1,13 +1,10 @@
-Motivation: Allow concurrent access to a CRS authority with caching support
+* Motivation: Allow concurrent access to a CRS authority with caching support
 
-Contact: [Jody Garnett](https://github.com/jodygarnett), Cory Horner
+* Contact: [Jody Garnett](https://github.com/jodygarnett), Cory Horner
 
-Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1286>
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1286>
 
-Tagline: Got CRS?
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: Got CRS?
 
 Description 
 -----------

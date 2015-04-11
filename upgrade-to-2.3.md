@@ -1,25 +1,12 @@
-
-
-[Upgrade to 2.2](Upgrade-to-2.2)
-
-**Upgrade to 2.3**
-
-[Upgrade to 2.4](Upgrade-to-2.4)
-
-
 The following is needed when upgrading to 2.3:
 
--   [Transition to FeatureCollection](Upgrade-to-2.3)
--   [\#Transition to GridCoverageRenderer](Upgrade-to-2.3)
-
-Transition to FeatureCollection <span id="Upgradeto2.3-featurecollection" class="confluence-anchor-link"></span> 
-----------------------------------------------------------------------------------------------------------------
+## Transition to FeatureCollection 
 
 FeatureResults was deprecated for the 2.1 release, and it is passing out\
  of existence for 2.3. All methods were deprecated and their\
  replacements documented.
 
-#### Before (GeoTools 2.1 Code) 
+### Before (GeoTools 2.1 Code) 
 
 ```java
 public example(FeatureSource featureSource) throws IOException ){
@@ -39,7 +26,7 @@ public example(FeatureSource featureSource) throws IOException ){
 }
 ```
 
-#### Quick Alternative (GeoTools 2.3 Code) 
+### Quick Alternative (GeoTools 2.3 Code) 
 
 ```java
     FeatureCollection results = featureSource.getFeatures();
@@ -69,7 +56,7 @@ public example(FeatureSource featureSource) throws IOException ){
 
 You may need to remove IOException handling code.
 
-#### Recommended Alternative (GeoTools 2.x Code) 
+### Recommended Alternative (GeoTools 2.x Code) 
 
 You can also transition directly to use of java.util.Iterator; this will put you in better standing
 for the transition to GeoAPI FeatureCollection.
@@ -91,8 +78,7 @@ for the transition to GeoAPI FeatureCollection.
     -   (Feature) reader.next(); // was reader.next();
     -   results.close( reader ); // was reader.close();
 
-Transition to GridCoverageRenderer 
-----------------------------------
+### Transition to GridCoverageRenderer 
 
 It seems we did not meet our guidlines here and the GridCoveargeAPI has been moved and completly
 changed!
@@ -119,7 +105,4 @@ RasterSymbolizer rasterSymbolizer = factory.createRasterSymbolizer();
                   
 renderer.paint( destination, gc, rasterSymbolizer );
 ```
-
-
-
 

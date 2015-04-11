@@ -49,11 +49,11 @@ being sent an event.
 
 
 ```xml
-<span style="text-decoration: line-through;">addListener(CollectionListener)</span>
-<span style="text-decoration: line-through;">removeListener(CollectionListener)</span>
+addListener(CollectionListener)
+removeListener(CollectionListener)
 ```
 
-Note: These listeners have been deprecated as part of  [[Clean up
+Note: These listeners have been deprecated as part of  [[Clean up
 FeatureEvents]] since this proposal was written.
 
 DefaultFeatureCollection 
@@ -89,7 +89,7 @@ documented way of avoiding all this streaming nonsense and loading your data int
 SimpleFeatureCollection collection = DataUtilities.collection( featureCollection );
 ```
 
-If we find a lot of users go on to call **add** we can change the DataUtilities.collection methods
+If we find a lot of users go on to call **add** we can change the DataUtilities.collection methods
 to explicitly return a DefaultFeatureCollectionOption.
 
 **Alternatives**
@@ -195,7 +195,7 @@ Points raised during discussion:
     implementation? Is this another good intension? Probably. Could be replaced with a DataUtilities
     method
 -   subCollection & sort functionality have been covered by Query these days; and could be removed.\
-    Alternative: subCollection( Query ) would be more useful. 
+    Alternative: subCollection( Query ) would be more useful. 
 -   contains and containsAll are interesting; would almost expect look up by FeatureId instead
 -   getID() is left from a time when FeatureCollection implemented Feature; it is still used when
     encoding
@@ -206,7 +206,7 @@ Points raised during discussion:
     [Andrea Aime](https://github.com/aaime) wants the javadocs cleaned up so it is
     obvious that the feature being visited is a Flyweight (ie the same object with just the values
     changing inside each time)
--   Minimal baseline: minimum that is functional (if we want more we need to justify it):
+-   Minimal baseline: minimum that is functional (if we want more we need to justify it):
 
 ```java
 public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeatureType,SimpleFeature> {
@@ -219,7 +219,7 @@ public interface SimpleFeatureCollection extends FeatureCollection<SimpleFeature
 }
 ```
 
-DataUtilities  
+DataUtilities  
 --------------
 
 During the review process many additional utility methods were added to DataUtilities in order to
@@ -230,14 +230,10 @@ Specific changes to functionality:
 -   visit( FeatureVisitor, Progress ) now throws an IOException in the case of problems, rather then
     just reporting via the supplied progress
 
-<div>
-
 Here are the new DataUtilities methods:
 
 
-<div>
-
- 
+ 
 
 ```java
 DataUtilities.visit( FeatureCollection, FeatureVisitor, ProgerssListener )
@@ -259,24 +255,24 @@ FeatureCollection Implementations
 
 Base FeatureCollection classes available for extending:
 
--   **AbstractFeatureCollection** - requires an **openIterator** method and attempts to track all
-    the outstanding iterators and clean up after them with a **purge** method.
--   **BaseFeatureCollection / BaseSimpleFeatureCollection** - requires a **features() **method, all
-    other methods are implemented by calling features(), recommend supply **size()**
-    and **bounds()** methods.\
-    -   ****ProcessingCollection / SimpleProcessingCollection ****-
-        requires**** **features()**, **getBounds()**, **size()**, and **buildTargetFeatureType()\
+-   **AbstractFeatureCollection** - requires an **openIterator** method and attempts to track all
+    the outstanding iterators and clean up after them with a **purge** method.
+-   **BaseFeatureCollection / BaseSimpleFeatureCollection** - requires a **features() **method, all
+    other methods are implemented by calling features(), recommend supply **size()**
+    and **bounds()** methods.\
+    -   ****ProcessingCollection / SimpleProcessingCollection ****-
+        requires**** **features()**, **getBounds()**, **size()**, and **buildTargetFeatureType()\
         **
--   **DecoratingFeatureCollection** / **DecoratingSimpleFeatureCollection **- each method calls
+-   **DecoratingFeatureCollection** / **DecoratingSimpleFeatureCollection **- each method calls
     through to an internal delegate FeatureCollection
--   **AdaptorFeatureCollection - ** copy of AbstractFeatureCollection used as a base class by uDig
+-   **AdaptorFeatureCollection - ** copy of AbstractFeatureCollection used as a base class by uDig
     (should replace with BaseFeatureCollection )
 -   **DataFeatureCollection** - requires a **reader()** method and implementation of
     **FeatureReader**, also **getSchema()**, **getBounds()**, **getCount()** and **collection()**
 
 Working FetaureCollection implementations for day to day use in your own code:
 
--   ****DefaultFeatureCollection**** - uses a TreeSet sorted by FeatureId internally 
+-   ****DefaultFeatureCollection**** - uses a TreeSet sorted by FeatureId internally 
 -   **ListFeatureCollection**
 -   **SpatialIndexFeatureCollection**
 -   **TreeSetFeatureCollection**
@@ -285,12 +281,12 @@ Implementation specific FeatureCollection classes:
 
 -   **MemoryFeatureCollection** - used internally by MemoryDataStore storing Features in a TreeSet
     sorted by FeatureId
--   **SubFeatureCollection **- uses a Filter to reduce the number of features returned\
-    -   **SubFeatureList - **tries to implement SortBy using a List\<FeatureId\> with determined
+-   **SubFeatureCollection **- uses a Filter to reduce the number of features returned\
+    -   **SubFeatureList - **tries to implement SortBy using a List\<FeatureId\> with determined
         order
--   **ContentFeatureCollection - **delegates most work to ContentFeatureSource for the win
+-   **ContentFeatureCollection - **delegates most work to ContentFeatureSource for the win
 -   **DefaultVersionedFeatureCollection** - does not appear complete
--   **SimpleFeatureCollectionBridge **- wraps a FeatureCollection\<SimpleFeatureType,SimpleFeature\>
+-   **SimpleFeatureCollectionBridge **- wraps a FeatureCollection\<SimpleFeatureType,SimpleFeature\>
     up as a SimpleFeatureCollection
 
 
@@ -302,14 +298,14 @@ revolution is on going and will not be televised.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime) +0
--   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
--   [Christian Mueller](https://github.com/mcrmcr) +0
--   [Ian Turton](https://github.com/ianturton) +0
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Michael Bedward](https://github.com/mbedward) +0
--   [Simone Giannecchini](https://github.com/simboss) +0
+-   [Andrea Aime](https://github.com/aaime) +0
+-   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +0
+-   [Christian Mueller](https://github.com/mcrmcr) +0
+-   [Ian Turton](https://github.com/ianturton) +0
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Michael Bedward](https://github.com/mbedward) +0
+-   [Simone Giannecchini](https://github.com/simboss) +0
 
 ## Tasks 
 
@@ -318,36 +314,36 @@ Voting has not started yet:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-1.  :white_check_mark: JG: Deprecate methods for 8.0 release\
-    -   :white_check_mark: FeatureCollection Deprecate Collection methods
-    -   :white_check_mark: FeatureCollection Deprecate CollectionListener
+1.  :white_check_mark: JG: Deprecate methods for 8.0 release\
+    -   :white_check_mark: FeatureCollection Deprecate Collection methods
+    -   :white_check_mark: FeatureCollection Deprecate CollectionListener
         (and methods)
-    -   :white_check_mark: FeatureCollection Deprecate FeatureCollection
+    -   :white_check_mark: FeatureCollection Deprecate FeatureCollection
         Iterator methods
 
 2.  JG: Changes for 9.0 master\
-    -   :white_check_mark: FeatureCollection Remove Collection methods
-    -   :white_check_mark: FeatureCollection Remove CollectionListener (and
+    -   :white_check_mark: FeatureCollection Remove Collection methods
+    -   :white_check_mark: FeatureCollection Remove CollectionListener (and
         methods)
-    -   :white_check_mark: FeatureCollection Remove FeatureCollection
+    -   :white_check_mark: FeatureCollection Remove FeatureCollection
         Iterator methods
-    -   :white_check_mark: Deprecate FeatureCollections factory
+    -   :white_check_mark: Deprecate FeatureCollections factory
 
-3.  Fix support classes (:warning: used to mark anything that
+3.  Fix support classes (:warning: used to mark anything that
     did not go smoothly)\
-    -   :white_check_mark: DataFeatureCollection remains based on
+    -   :white_check_mark: DataFeatureCollection remains based on
         FeatureReader
-    -   :white_check_mark: AbstractFeatureCollection will remain based on
+    -   :white_check_mark: AbstractFeatureCollection will remain based on
         iteartor()\
         -   ForceCoordinateSystemFeatureResults
         -   MemoryFeatureCollection
         -   ReprojectFeatureResults
         -   TransformFeatureCollection
-    -   :white_check_mark: BaseFeatureCollection created to be based on
+    -   :white_check_mark: BaseFeatureCollection created to be based on
         features()\
-        -   :white_check_mark: SubCollection migrated to
+        -   :white_check_mark: SubCollection migrated to
             BaseFeatureCollection
-        -   :white_check_mark: SortFeatureList migrated to
+        -   :white_check_mark: SortFeatureList migrated to
             BaseFeatureCollection
     -   AdaptorFeatureCollection - base class used by uDig
     -   :white_check_mark:ContentFeatureCollection
@@ -356,79 +352,74 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
             FilteringFeatureIterator (from FilteringIterator)
         -   :white_check_mark:MaxSimpleFeatureCollection: migrated to
             MaxFeaturesSimpleFeatureIterator (from MaxFeaturesIterator)
-        -   :white_check_mark: ReprojectingFeatureCollection: migrated to
+        -   :white_check_mark: ReprojectingFeatureCollection: migrated to
             ReprojectingFeatureIterator (from ReprojectingIterator)
-        -   :white_check_mark: ReTypingFeatureCollection: migrated to
+        -   :white_check_mark: ReTypingFeatureCollection: migrated to
             ReTypingFeatureIterator (from ReTypingIterator)
     -   :white_check_mark:DefaultFeatureCollection - remains based on
         TreeSet\
         -   GMLFeatureCollection: subclass of DefaultFeatureCollection
-        -   :white_check_mark: MemoryFeatureCollection: copy of
+        -   :white_check_mark: MemoryFeatureCollection: copy of
             DefaultFeatureCollection
-        -   :warning: TreeSetFeatureCollection: copy of
+        -   :warning: TreeSetFeatureCollection: copy of
             DefaultFeatureCollection changed to no longer implement Collection
-    -   :white_check_mark: DefaultVersionedFeatureCollection: add is now
+    -   :white_check_mark: DefaultVersionedFeatureCollection: add is now
         protected and use during init to populate the collection
-    -   :warning: <span
-        style="color: rgb(0,0,0);">PropertyValueCollection - this is not a FeatureCollection it was
+    -   :warning:     style="color: rgb(0,0,0);">PropertyValueCollection - this is not a FeatureCollection it was
         being used to return Collection\<Attribute\> I have changed it to return a Feature
         (containing the expected Attribute) but cannot untangle the Encoder well enough to make the
-        test pass.</span>
+        test pass.
 
 4.  Fix geotools modules (notes on any thing interesting, also check commit logs)\
-    -   :white_check_mark: In general pretty smooth transition
-    -   :warning: app-schema makes "dangerous" use of feature
+    -   :white_check_mark: In general pretty smooth transition
+    -   :warning: app-schema makes "dangerous" use of feature
         collection support classes (that internally assume SimpleFeature)
-    -   :warning: StreamingRenderer required code duplication
+    -   :warning: StreamingRenderer required code duplication
         to handle Collection.iterator() and FeatureCollection.features()
-    -   :white_check_mark: Many cases where try/finally was used to ensure
+    -   :white_check_mark: Many cases where try/finally was used to ensure
         featureIterator.close() was called
-    -   :warning: PropertyValueCollection and
+    -   :warning: PropertyValueCollection and
         ValueCollectionTypeBindingTest is broken as is conflicted between FeatureCollection and
         Collection\<Attribute\>\
-        -   :white_check_mark: Thanks to Justin for redoing the EMF
+        -   :white_check_mark: Thanks to Justin for redoing the EMF
             bindings to support a Collection\<Attribute\> so this could be handled
 
-5.  Documentation - see Documentation Changes below 
+5.  Documentation - see Documentation Changes below 
 6.  Integration party\
-    1.  :white_check_mark: JG: Stage work on
-        branch: <https://github.com/geotools/geotools/tree/featurecollection_cleanup>
-    2.  :white_check_mark: JG: Submit pull
-        request: <https://github.com/geotools/geotools/pull/44>
-    3.  :white_check_mark: JG: deploy 9.0-M0-SNAPSHOT as a migration target
-    4.  :white_check_mark: JD: GeoServer pull
-        request: <https://github.com/geoserver/geoserver/pull/61>
-    5.  :white_check_mark: JG: uDig pull
-        request: <https://github.com/uDig/udig-platform/pull/161>
+    1.  :white_check_mark: JG: Stage work on
+        branch: <https://github.com/geotools/geotools/tree/featurecollection_cleanup>
+    2.  :white_check_mark: JG: Submit pull
+        request: <https://github.com/geotools/geotools/pull/44>
+    3.  :white_check_mark: JG: deploy 9.0-M0-SNAPSHOT as a migration target
+    4.  :white_check_mark: JD: GeoServer pull
+        request: <https://github.com/geoserver/geoserver/pull/61>
+    5.  :white_check_mark: JG: uDig pull
+        request: <https://github.com/uDig/udig-platform/pull/161>
 
 Documentation Changes 
 ---------------------
 
 The following documentation needs to be updated:
 
--   :white_check_mark: Fix up
-    the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) instructions
--   :white_check_mark: Update [feature
-    tutorial](http://docs.geotools.org/latest/userguide/tutorial/feature/csv2shp.html) to use
+-   :white_check_mark: Fix up
+    the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) instructions
+-   :white_check_mark: Update [feature
+    tutorial](http://docs.geotools.org/latest/userguide/tutorial/feature/csv2shp.html) to use
     ListFeatureCollection (to preserve order)
--   :white_check_mark: Update [feature collection
+-   :white_check_mark: Update [feature collection
     examples](http://docs.geotools.org/latest/userguide/library/main/collection.html#performance-options)
 
 Upgrade Instructions 
 --------------------
 
-<div>
-
 These examples are taken
-from [upgrade.rst](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) (included in the
+from [upgrade.rst](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) (included in the
 pull request).
 
 
-<div>
-
 1.  add( Feature )\
     -   Use DefaultFeatureCollection so Collection.add( feature ) is visible
-    -   Change FeatureCollections.newCollection() → new DefaultFeatureCollection() 
+    -   Change FeatureCollections.newCollection() → new DefaultFeatureCollection() 
 
 2.  FeatureCollection.close( Iterator )\
     -   Preferred: use FeatureIterator.close()
@@ -449,7 +440,7 @@ supports adding content.
 BEFORE:
 
 
- 
+ 
 
 ```java
 SimpleFeatureCollection features = FeatureCollections.newCollection();
@@ -459,7 +450,7 @@ for( SimpleFeature feature : list ){
 }
 ```
 
- 
+ 
 
 
 AFTER:
@@ -491,7 +482,7 @@ else {
 }
 ```
 
- 
+ 
 
 
 
@@ -541,7 +532,7 @@ try ( FeatureIterator i=featureCollection.features()){
 }
 ```
 
- 
+ 
 
 
 

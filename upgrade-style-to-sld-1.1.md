@@ -1,5 +1,5 @@
 
-1.  :white_check_mark: Deprecate (or just remove) the Style event
+1.  :white_check_mark: Deprecate (or just remove) the Style event
     notification code; it is broken unused and a bad idea
 2.  Upgrade GeoTools style classes to match SE 1.1 in place via a proposal
 3.  Rename org.opengis.sld to org.opengis.stlye and update with the interfaces matching GeoTools

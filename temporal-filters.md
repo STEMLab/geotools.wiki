@@ -50,9 +50,9 @@ t1.end \< t2.start
 
 Begins
 
- 
+ 
 
- 
+ 
 
 t1 = t2.start
 
@@ -60,29 +60,29 @@ t1.start = t2.start and t1.end \< t2.end
 
 BegunBy
 
- 
+ 
 
 t1.start = t2
 
- 
+ 
 
 t1.start = t2.start and t1.end \> t2.end
 
 TContains
 
- 
+ 
 
 t1.start \< t2 \< t1.end
 
- 
+ 
 
 t1.start \< t2.start and t2.end \< t1.end
 
 During
 
- 
+ 
 
- 
+ 
 
 t2.start \< t1 \< t2.end
 
@@ -90,19 +90,19 @@ t1.start \> t2.start and t1.end \< t2.end
 
 EndedBy
 
- 
+ 
 
 t1.end = t2
 
- 
+ 
 
 t1.start \< t2.start and t1.end = t2.end
 
 Ends
 
- 
+ 
 
- 
+ 
 
 t1 = t2.end
 
@@ -112,61 +112,61 @@ TEquals
 
 t1 = t2
 
- 
+ 
 
- 
+ 
 
 t1.start = t2.start and t1.end = t2.end
 
 Meets
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 t1.end = t2.start
 
 MetBy
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 t1.start = t2.end
 
 TOverlaps
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 t1.start \< t2.start and t1.end \> t2.start and t1.end \< t2.end
 
 OverlappedBy
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 t1.start \> t2.start and t1.start \< t2.end and t1.end \> t2.end
 
 AnyInteracts
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 
 The `gt-temporal` module contains classes that implement many of the parts of .... They are used as
@@ -189,25 +189,6 @@ Tasks
 =====
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: Roll gt-temporal into gt-main

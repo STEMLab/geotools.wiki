@@ -1,19 +1,9 @@
-
-
-Contact:
-
-[Jody Garnett](https://github.com/jodygarnett), [Johann
+* Contact: [Jody Garnett](https://github.com/jodygarnett), [Johann
 Sorel](https://github.com/eclesia)
 
-Tracker:
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-1657>
 
-<https://osgeo-org.atlassian.net/browse/GEOT-1657>
-Tagline:
-
-What is this? No really...
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
+* Tagline: What is this? No really...
 
 Description 
 -----------
@@ -53,65 +43,65 @@ description
 
 title
 
- 
+ 
 
- 
+ 
 
- 
- 
+ 
+ 
 for display in user interface
 
 keywords
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 description
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 publisher
 
- 
+ 
 
- 
+ 
 
- 
- 
- 
+ 
+ 
+ 
 
 schema
 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
 type of service
 
 source
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 icon
 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
 for display in user interface
 
- 
+ 
 
 shapefile
 
@@ -125,13 +115,13 @@ additions
 
 access fees
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 do not care
 
@@ -151,89 +141,89 @@ notes
 
 title
 
- 
+ 
 
- 
+ 
 
- 
- 
+ 
+ 
 for display in user interface
 
 keywords
 
- 
+ 
 
- 
+ 
 
- 
- 
- 
+ 
+ 
+ 
 
 description
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 name
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 already part of data access api?
 
 schema
 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
 type of data
 
 source
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 icon
 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
 for display in user interface
 
 bounds
 
- 
- 
- 
- 
- 
+ 
+ 
+ 
+ 
+ 
 
 crs
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
- 
+ 
 
 matches bounds crs
 
- 
+ 
 
 shapefile
 
@@ -247,12 +237,12 @@ additions
 
 latlonextent
 
- 
+ 
 
- 
+ 
 
- 
- 
+ 
+ 
 do we care?
 
 
@@ -299,13 +289,13 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 6.  :white_check_mark: Add getInfo method to DataStore and stub at the
     AbstractDataStore, JDBCDataStore, ContentDataStore, Implement for stand alone implementations
     like ArcSDE
-7.  :white_check_mark: Take the best of geotools or udig getInfo code as
+7.  :white_check_mark: Take the best of geotools or udig getInfo code as
     the implementation
-8.  :white_check_mark: Cut over uDig to use this code as the final sanity
+8.  :white_check_mark: Cut over uDig to use this code as the final sanity
     check\
-    This was done to communicate WFS GetCapabilities information 
-9.  :white_check_mark: Provide an example use in the user
-    guide: <http://docs.geotools.org/latest/userguide/library/api/datastore.html>
+    This was done to communicate WFS GetCapabilities information 
+9.  :white_check_mark: Provide an example use in the user
+    guide: <http://docs.geotools.org/latest/userguide/library/api/datastore.html>
 
 API Changes 
 -----------

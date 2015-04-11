@@ -65,7 +65,7 @@ Voting:
 -   [Ian Turton](https://github.com/ianturton) +1
 -   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett) +1 (current OSGeo representative)
--   [Michael Bedward](https://github.com/mbedward) +1
+-   [Michael Bedward](https://github.com/mbedward) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
@@ -78,7 +78,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 3.  Update assembly to produce doc artifacts :white_check_mark:
 4.  Add doc build to build server :white_check_mark:
 5.  Modify doc build to push out new website on updates:white_check_mark:
-6.  Port wiki content :white_check_mark:
+6.  Port wiki content :white_check_mark:
 
 API Changes 
 -----------

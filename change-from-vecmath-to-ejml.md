@@ -8,54 +8,41 @@ Details:
 Description
 ===========
 
-We have a long standing technical debt to Replace Vecmath (see link for technical and license
-reasons). <span style="line-height: 1.4285715;">The EJML has been suggested as a good alternative
-for the project. </span><span style="line-height: 1.4285715;">This task is a blocker
-for </span>[Publish to Maven Central
-Repository](Publish-to-Maven-Central-Repository)<span
-style="line-height: 1.4285715;"> and will need to be resolved for GeoGig and uDig incubation with
-LocationTech.</span>
+We have a long standing technical debt to Replace Vecmath (see link for technical and license reasons).  The EJML has been suggested as a good alternative for the project. This task is a blocker for [Publish to Maven Central Repository](Publish-to-Maven-Central-Repository) and will need to be resolved for GeoGig and uDig incubation with LocationTech.
 
 We have two uses of vecmath:
 
--   As a data structure GeneralMatrix (which extends GMatrix) with the operations that are used
-    are<span style="line-height: 1.4285715;"> multiply, invert, negate, and transform.</span>
--   <span style="line-height: 1.4285715;">Delegating to Matrix3d multiply and
-    Matrix4d.muiltiply</span>
+-   As a data structure GeneralMatrix (which extends GMatrix) with the operations that are used are multiply, invert, negate, and transform.
+-   Delegating to `Matrix3d.multiply` and `Matrix4d.muiltiply`
 
 References:
 
 -   [Replace Vecmath](Replace-Vecmath)
 -   [efficient-java-matrix-library](http://efficient-java-matrix-library)
--   [geotools-devel email
-    discussion](http://osgeo-org.1560.x6.nabble.com/Replacing-Vecmath-td5185578.html)
+-   [geotools-devel email discussion](http://osgeo-org.1560.x6.nabble.com/Replacing-Vecmath-td5185578.html)
 -   [SimpleMatrix](http://ejml.org/javadoc/org/ejml/simple/SimpleMatrix.html) (javadoc)
--   [SimpleMatrix.java](https://code.google.com/p/efficient-java-matrix-library/source/browse/trunk/src/org/ejml/simple/SimpleMatrix.java)
-    (src)
+-   [SimpleMatrix.java](https://code.google.com/p/efficient-java-matrix-library/source/browse/trunk/src/org/ejml/simple/SimpleMatrix.java) (src)
 
-<span style="font-size: 24.0px;line-height: 1.25;">Status</span>
+## Status
 
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
--   [Christian Mueller](https://github.com/mcrmcr) +1
+-   [Christian Mueller](https://github.com/mcrmcr) +1
 -   [Ian Turton](https://github.com/ianturton)
--   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
 Tasks
 =====
 
-
 1.  Bench mark reprojection performance
-2.  Add dependency on EJML and use SimpleMatrix for the two cases where we need to delegate a 3D and
-    4D Matrix
-3.  Change GeneralMatrix to delegate to DenseMatrix64F (using SimpleMatrix / BaseMatrix as a guide
-    on how to do this).
+2.  Add dependency on EJML and use SimpleMatrix for the two cases where we need to delegate a 3D and 4D Matrix
+3.  Change GeneralMatrix to delegate to DenseMatrix64F (using SimpleMatrix / BaseMatrix as a guide on how to do this).
     1.  It is tempting to extend BaseMatrix, but it always creates a new matrix
 
 4.  Implement the XMatrix and Matrix (for method compatibility) using the DenseMatrix64F delegate
@@ -98,7 +85,7 @@ AFTER:
             if( !CommonOps.invert(mat,mat) ) {
                 throw new SingularMatrixException();
             }
-       }
+       }
        ...
     }
 ```
@@ -107,7 +94,3 @@ Documentation Changes
 ---------------------
 
 No documentation changes are expected.
-
-
-
-

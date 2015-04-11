@@ -1,41 +1,6 @@
+* Contact: [Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
 
-
-Contact:
-
-[Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
-
-Tracker:
-
- 
-Tagline:
-
- 
-
-
-
-
-
-
-
--   [Description](#JAI-EXTintegrationinGeoTools-Description)
-    -   [Implementation](#JAI-EXTintegrationinGeoTools-Implementation)
--   [Status](#JAI-EXTintegrationinGeoTools-Status)
--   [Tasks](#JAI-EXTintegrationinGeoTools-Tasks)
--   [API Changes](#JAI-EXTintegrationinGeoTools-APIChanges)
-    -   [ImageWorker](#JAI-EXTintegrationinGeoTools-ImageWorker)
-    -   [ImagingParameterDescriptors](#JAI-EXTintegrationinGeoTools-ImagingParameterDescriptors)
-    -   [CoverageProcessor](#JAI-EXTintegrationinGeoTools-CoverageProcessor)
-    -   [GridCoverage2DRIA](#JAI-EXTintegrationinGeoTools-GridCoverage2DRIA)
-    -   [OperationJAI](#JAI-EXTintegrationinGeoTools-OperationJAI)
-    -   [Crop](#JAI-EXTintegrationinGeoTools-Crop)
-    -   [CoverageUtilities](#JAI-EXTintegrationinGeoTools-CoverageUtilities)
-    -   [modules/library/coverage/pom.xml](#JAI-EXTintegrationinGeoTools-modules/library/coverage/pom.xml)
--   [Documentation Changes](#JAI-EXTintegrationinGeoTools-DocumentationChanges)
-
-
-
-
-
+* Tracker: 
 
 Description 
 ===========
@@ -50,17 +15,17 @@ when reading or processing raster data. Geospatial processing softwares like GDA
 recognize NoData.
 
 The main effort of the **JAI-EXT** project is support those *NoData* values in order to achieve
-better results when processing raster. Another important **JAI-EXT **feature is the ability to
+better results when processing raster. Another important **JAI-EXT **feature is the ability to
 support external *ROI* object for masking image regions and reducing active computation area.\
 With the following proposal we would like to allow users to switch between JAI and JAI-EXT
-operations; this should be done by using the **JAIExt** class inside the JAI-EXT modules. This class
+operations; this should be done by using the **JAIExt** class inside the JAI-EXT modules. This class
 will be able to do switching between JAI and JAI-EXT operations.
 
 It should be pointed out that users should no more employ the **OperationDescriptor**
 implementations for executing an image operation; they should instead call the **ImageWorker** class
-or directly call the **JAI.create()** method with a **ParameterBlock** implementation (not
+or directly call the **JAI.create()** method with a **ParameterBlock** implementation (not
 **ParameterBlockJAI**). These recommendations are required because otherwise an Exception could be
-thrown when switching from JAI-EXT to JAI operation and continuing to use  ROI or NoData values.
+thrown when switching from JAI-EXT to JAI operation and continuing to use  ROI or NoData values.
 
 More information about JAI-EXT may be found at the [JAI-EXT Wiki
 page](https://github.com/geosolutions-it/jai-ext/wiki).
@@ -69,26 +34,26 @@ Implementation
 --------------
 
 This proposal provides various modifications on the GeoTools modules in order to replace all the
-**OperationDescriptor** calls into **ImageWorker** or direct **JAI** calls. Anyway most of the work
+**OperationDescriptor** calls into **ImageWorker** or direct **JAI** calls. Anyway most of the work
 has been done inside the **gt-coverage** and **gt-render** modules, since these two ones are the
 mostly involved into image processing.
 
-Another section of the **gt-coverage** module which have been highly modified is the
-Coverage **Operations** one. In this section we have change the operation constructors in order to
+Another section of the **gt-coverage** module which have been highly modified is the
+Coverage **Operations** one. In this section we have change the operation constructors in order to
 support switching between JAI and JAI-EXT registered operations. These modifications also involve
-the **CoverageProcessor** class in order to support update/removal of the Coverage **Operations**
+the **CoverageProcessor** class in order to support update/removal of the Coverage **Operations**
 after switching JAI and JAI-EXT.
 
-<span style="line-height: 1.4285715;">On the **gt-render** side,  the main changes involve the
+On the **gt-render** side,  the main changes involve the
 modifications to the **CoverageProcessingNode** implementation in order to support the JAI/JAI-EXT
-switching. </span>
+switching. 
 
 It should be noticed that a few classes has been moved from GeoTools to JAI-EXT. These classes are:
 
--   **ColorIndexer** in the **gt-coverage** module;
--   **GenericPiecewise** in the **gt-render** module;
--   **RasterClassifier** in the **gt-render** module;
--   **ArtifactsFilter** in the **gt-imagemosaic** module.
+-   **ColorIndexer** in the **gt-coverage** module;
+-   **GenericPiecewise** in the **gt-render** module;
+-   **RasterClassifier** in the **gt-render** module;
+-   **ArtifactsFilter** in the **gt-imagemosaic** module.
 
 Another interesting point is the move of the **BandMerge** operation from the **gt-process-raster**
 module to the gt-coverage one, also by removing its related classes, since they are all inside the
@@ -116,31 +81,12 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
-1.  API changed based on BEFORE / AFTER :white_check_mark:
+1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Update default implementation of the gt-coverage/gt-render modules in order to accept both JAI
-    and JAI-EXT data :white_check_mark:
-3.  Move JAI related code from GeoTools to JAI-EXT :white_check_mark:
+    and JAI-EXT data :white_check_mark:
+3.  Move JAI related code from GeoTools to JAI-EXT :white_check_mark:
 4.  Update the user guide
 
 API Changes 
@@ -158,7 +104,7 @@ AFTER:
 public ImageWorker(RenderingHints hints) {
         setRenderingHints(hints);
 }
- 
+ 
 /**
   * The NoData range to check nodata, or {@code null} if none.
   */
@@ -182,7 +128,7 @@ public final Range getNoData() {
 public final double[] getDestinationNoData() {
       return destNoData;
 }
- 
+ 
 /**
   * Set the <cite>NoData Range</cite> for checking NoData during computation.
   * 
@@ -220,19 +166,19 @@ public final ImageWorker setDestinationNoData(final double[] destNoData) {
         invalidateStatistics();
         return this;
 }
- 
+ 
 public final ImageWorker removeRenderingHints() {
         if (commonHints != null) {
             commonHints = null;
         }
          return this;
 }
- 
+ 
 /**
   * Returns the mean value for each band.
   */
 public double[] getMean() {...}
- 
+ 
 /**
   * Returns the histogram of an image.
   */
@@ -242,7 +188,7 @@ public Histogram getHistogram(int[] numBins, double[] lowValues, double[] highVa
 These are only a part of the various methods added to the ImageWorker class. We added only the most
 important ones.
 
-<span>ImagingParameterDescriptors</span> 
+ImagingParameterDescriptors 
 ----------------------------------------
 
 BEFORE:
@@ -266,8 +212,8 @@ private static final Object[] AUTHORITIES = {
 };
 ```
 
-<span>\
-</span>
+\
+
 
 CoverageProcessor 
 -----------------
@@ -278,7 +224,7 @@ BEFORE:
 public CoverageProcessor() {
         this(null);
 }
- 
+ 
 public CoverageProcessor(final RenderingHints hints) {...}
 ```
 
@@ -290,7 +236,7 @@ protected CoverageProcessor() {
 }
 
 protected CoverageProcessor(final RenderingHints hints) {...}
- 
+ 
 /**
   * This method is called when the user has registered another {@link OperationDescriptor} for an operation
   * and requires to update the various CoverageProcessors.
@@ -322,7 +268,7 @@ public static synchronized void removeOperationFromProcessors(String operationNa
             }
         }
 }  
- 
+ 
 /**
   * Removes the specified operation to this processor. This method is usually invoked at construction time before this processor is made accessible.
   * 
@@ -350,13 +296,13 @@ public static GridCoverage2DRIA create(final GridCoverage2D src, final GridGeome
          return create(src, dst, nodata, null);
 }  
 
- 
+ 
 public static GridCoverage2DRIA create(GridCoverage2D src, GridGeometry2D dst,
             double nodata, Hints hints) {...}
- 
+ 
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridCoverage2D dst,
             final double nodata) {...}
- 
+ 
 protected GridCoverage2DRIA(final GridCoverage2D src, final GridGeometry2D dst,
              final Vector sources, final ImageLayout layout, final Map configuration,
              final boolean cobbleSources, final BorderExtender extender, final Interpolation interp,
@@ -386,12 +332,12 @@ public static GridCoverage2DRIA create(GridCoverage2D src, GridGeometry2D dst,
 
 public static GridCoverage2DRIA create(final GridCoverage2D src, final GridCoverage2D dst,
             final double nodata, ROI roi) {...}
- 
+ 
 protected GridCoverage2DRIA(final GridCoverage2D src, final GridGeometry2D dst,
              final Vector sources, final ImageLayout layout, final Map configuration,
              final boolean cobbleSources, final BorderExtender extender, final Interpolation interp,
              final double[] nodata, ROI roi) {...}
- 
+ 
 /**
   * This property generator computes the properties for the operation "GridCoverage2DRIA" dynamically.
   */
@@ -414,7 +360,7 @@ AFTER:
 public OperationJAI(final String operationName, final OperationDescriptor operation) {
         this(operation, new ExtendedImagingParameterDescriptors(operationName, operation));
 }
- 
+ 
     
 protected void handleJAIEXTParams(ParameterBlockJAI parameters, ParameterValueGroup parameters2) {
         return;
@@ -519,11 +465,11 @@ public Crop() {
                         CROP_ENVELOPE, CROP_ROI,
                         ROI_OPTIMISATION_TOLERANCE,
                         FORCE_MOSAIC, NODATA, DEST_NODATA}));
- 
- 
+ 
+ 
 public static final String PARAMNAME_NODATA = "NoData";
 public static final String PARAMNAME_DEST_NODATA = "destNoData";
- 
+ 
     
 /**
   * The parameter descriptor used to tell this operation to check NoData
@@ -551,8 +497,8 @@ public static final ParameterDescriptor<double[]> DEST_NODATA = new DefaultParam
                         null, // Unit of measure
                         true); // Parameter is optional 
 
- 
- 
+ 
+ 
 ```
 
 CoverageUtilities 
@@ -713,7 +659,7 @@ AFTER:
 </dependency>
 ```
 
- 
+ 
 
 Documentation Changes 
 =====================

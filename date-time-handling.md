@@ -1,7 +1,7 @@
 
 **Problem:** Mapping to Java Date is not specific enough\
 **Solution:** Map to java.sql classes\
-**Scope: **Update DataStore implementations; SQL DataStores should be easy
+**Scope: **Update DataStore implementations; SQL DataStores should be easy
 
 
 Data Input
@@ -34,13 +34,13 @@ Property Binding
 
 Data Ouput
 
- 
+ 
 
 java.util.Date
 
 [xs:dateTime](http://xsdateTime)
 
- 
+ 
 
 java.util.Calendar
 

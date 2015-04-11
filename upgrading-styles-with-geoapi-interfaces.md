@@ -48,36 +48,21 @@ To tests on the go-renderer, I committed a basic implementation in the unsupport
 
 **Some changes may be more or less a problem like :**
 
--   <span style="text-decoration: line-through;">arrays[] replaced by lists or collections</span>
--   <span style="text-decoration: line-through;">raster symbolizer functions</span>
-    <div class="aui-message success shadowed information-macro">
+
+
+    
+
+-   *arrays[] replaced by lists or collections*
 
     Solution for array versus collection
 
-    <span class="aui-icon icon-success">Icon</span>
-    <div class="message-content">
+    :information_source: A solution is to rename GeoAPI " getRules() " method to " rules() " .
 
-    A solution is to rename GeoAPI " getRules() " method to " rules() " .
+-   *raster symbolizer functions*
 
-    </div>
+    :information_source: Raster function test
 
-    </div>
-
-    <div class="aui-message success shadowed information-macro">
-
-    Raster function test
-
-    <span class="aui-icon icon-success">Icon</span>
-    <div class="message-content">
-
-    Jody provided a version of Categorize function and I tryed to use it.\
-     It looks usable, we can get back all attributs from the function.\
-     We can also extends the function with a special "categorizeFunction" interface\
-     which provide more convinient methods to grab parameters.
-
-    </div>
-
-    </div>
+    > Jody provided a version of Categorize function and I tryed to use it. It looks usable, we can get back all attributs from the function. We can also extends the function with a special "categorizeFunction" interface which provide more convinient methods to grab parameters.
 
     The GeoAPI interfaces are new and have never been implemented before, if while implementing some
     interface raise problems then a solution is to backport changes in GeoAPI.
@@ -402,25 +387,6 @@ Tasks
 has enough paid or volunteer time lined up to be a success*
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 July 15th deadline:
