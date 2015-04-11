@@ -278,7 +278,7 @@ These how now been merged.
 
 ## First Draft
 
-[[attachments/feature-model-discussion/ProposedAttributeTypeAPI.png]]
+[[feature-model-discussion/ProposedAttributeTypeAPI.png]]
 
 Differences
 

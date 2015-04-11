@@ -73,11 +73,11 @@ Developer Community feedback:
 
 -   GeoTools:
 
-    [[attachments/java-6/geotools-poll.png]]
+    [[java-6/geotools-poll.png]]
 
 -   GeoServer
 
-    [[attachments/java-6/geoserver-poll.png]]
+    [[java-6/geoserver-poll.png]]
 
 -   GeoMajas: no feedback
 

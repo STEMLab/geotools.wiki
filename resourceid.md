@@ -15,7 +15,7 @@ of a Feature. This concept is captured as a **ResourceId** as part of this propo
 
 \***Current GeoTools FeatureId**\*
 
-[[attachments/resourceid/identifier.png]]
+[[resourceid/identifier.png]]
 
 The GeoTools FeatureId comes from an earlier version of these concepts as shown:
 
@@ -52,7 +52,7 @@ Metadata:
 -   You may determine the time range must be determined by hand using "FIRST", "LAST" and comparing
     the dates attached to these records
 
-[[attachments/resourceid/resourceid_proposal.png]]
+[[resourceid/resourceid_proposal.png]]
 
 The following "syntactic sugar" methods are added to **Query** after the existing getVersion and
 setVersion:
@@ -212,7 +212,7 @@ into ChangeSets:
 
 ### Implementation 
 
-[[attachments/resourceid/resourceid_impl.png]]
+[[resourceid/resourceid_impl.png]]
 
 The following is added to FilterFactory:
 
@@ -305,7 +305,7 @@ The Filter 2.0 specification defines the concept of ResourceID:
 -   Formally the WFS 2.0 specification allows you to only "select" one of Filter, ResourceID or BBox
     at a time. This restriction is lifted for the GeoTools implementation of Filter.
 
-[[attachments/resourceid/WFS2Figure9ResouceId.jpg]]
+[[resourceid/WFS2Figure9ResouceId.jpg]]
 
  (Figure 9 - ResourceId from OGC 09-026r1 OpenGIS Filter Encoding 2.0 Encoding Standard)
 
@@ -330,7 +330,7 @@ expectations:
 
 ### Original ResourceId Patch (jdeolive) 
 
-[[attachments/resourceid/filter_id.PNG]]
+[[resourceid/filter_id.PNG]]
 
 The first option is to make ResourceId a straight extension of FeatureId.
 
@@ -380,7 +380,7 @@ ResourceId resourceId = factory.resourceId(fid, featureVersion, previousRid, ver
 
 ### Just use FeatureId (jody) 
 
-[[attachments/resourceid/resourceid.png]]
+[[resourceid/resourceid.png]]
 
 This option is proposed by Jody as a simplification of the current statue of play.
 

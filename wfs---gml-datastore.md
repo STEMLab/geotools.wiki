@@ -17,7 +17,7 @@ Currently GML is parsed using the GMLDataSource. It is my understanding that thi
 out. As such I intend to create a new module with a set of GML parsers, GML Writers, a GMLDataStore
 and a WFSDataStore. An overview of the module interactions can be seen in the following diagram:\
 
-[[attachments/gml-datastore/101.gif]]
+[[gml-datastore/101.gif]]
 
 As can be seen in the preceding diagram, the GMLDataStore and WFSDataStore both use the GML parsers
 and writers. We can also see that there is not a functional dependence between the parsers and
@@ -52,9 +52,9 @@ Other non-functional development goals for this module include:
 At this time we envision the GMLParser module to resemble the class structure depicted in the
 following Figure.
 
-[[attachments/gml-datastore/100.gif]]
+[[gml-datastore/100.gif]]
 
-[[attachments/gml-datastore/parser.gif]]
+[[gml-datastore/parser.gif]]
 
 GML Writer
 ----------
@@ -80,7 +80,7 @@ Other non-functional development goals for this module include:
 At this time we envision the GMLWriter module to resemble the class structure depicted in the
 following Figure.
 
-[[attachments/gml-datastore/102.gif]]
+[[gml-datastore/102.gif]]
 
 GMLDataStore
 ------------
@@ -100,7 +100,7 @@ GMLDataStore functional requirements:
 At this time we envision the GMLDataStore module to resemble the class structure depicted in the
 following Figure.
 
-[[attachments/gml-datastore/103.gif]]
+[[gml-datastore/103.gif]]
 
 WFSDataStore
 ------------
@@ -129,15 +129,15 @@ will make extensive use of the GML parsers, and will implement the DataSource AP
 At this time we envision the WFSDataStore module to resemble the class structure depicted in the
 following Figure.
 
-[[attachments/gml-datastore/104.gif]]
+[[gml-datastore/104.gif]]
 
 Attachments:
 ------------
 
-* [[attachments/gml-datastore/WFS-Design.doc]]
-* [[attachments/gml-datastore/parser.gif]]
-* [[attachments/gml-datastore/100.gif]]
-* [[attachments/gml-datastore/101.gif]]
-* [[attachments/gml-datastore/102.gif]]
-* [[attachments/gml-datastore/103.gif]]
-* [[attachments/gml-datastore/104.gif]]
+* [[gml-datastore/WFS-Design.doc]]
+* [[gml-datastore/parser.gif]]
+* [[gml-datastore/100.gif]]
+* [[gml-datastore/101.gif]]
+* [[gml-datastore/102.gif]]
+* [[gml-datastore/103.gif]]
+* [[gml-datastore/104.gif]]

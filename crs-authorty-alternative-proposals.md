@@ -23,7 +23,7 @@ The star above indicates the current proposal.
 -   Connection: Use ObjectPool lifecycle methods to close connection, tune ObjectPool within limits
     of provided DataSource
 
-[[attachments/crs-authority-alternative-proposals/RuntimeOverviewDAO.png]]
+[[crs-authority-alternative-proposals/RuntimeOverviewDAO.png]]
 
 Pros:
 
@@ -111,7 +111,7 @@ cache check\
  Connection: Use ObjectPool lifecycle methods to close connection, tune ObjectPool within limts of
 provided DataSource
 
-[[attachments/crs-authority-alternative-proposals/RuntimeOverview.png]]
+[[crs-authority-alternative-proposals/RuntimeOverview.png]]
 
 #### Question: How will 2 threads would know that the same object is under construction? 
 
@@ -164,7 +164,7 @@ By providing hints to tune the `ObjectPool` we can allow an application to:
 -   Cache: Workers can keep a back pointer, and call the parent to check the cache
 -   Connection: Workers must limit connection use to just the duration of the executeStatement
 
-[[attachments/crs-authority-alternative-proposals/RuntimeOverviewFireAndForget.png]]
+[[crs-authority-alternative-proposals/RuntimeOverviewFireAndForget.png]]
 
 Pros:
 

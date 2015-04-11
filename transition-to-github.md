@@ -24,7 +24,7 @@ topic](http://geotoolsnews.blogspot.com.au/2012/01/geotools-considering-switch-t
 
 The results of this poll were:
 
-[[attachments/transition-to-github/github-poll.png]]
+[[transition-to-github/github-poll.png]]
 
 Support | Question
 --------|--------------- 

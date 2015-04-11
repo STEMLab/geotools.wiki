@@ -4,7 +4,7 @@ This page captures ideas for improving expression handling over the course of
 
 Filter Brainstorming at Refractions:
 
-[[attachments/expression-improvements/Filter.jpg]]
+[[expression-improvements/Filter.jpg]]
 
 Literal Expressions 
 ===================

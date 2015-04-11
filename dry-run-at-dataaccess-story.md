@@ -89,11 +89,11 @@ on the type and content it serves (`<FeatureType, Feature>` vs `SimpleFeatureTyp
 
 DataStore before:
 
-[[attachments/dry-run-at-dataaccess-story/DataStore_before.gif]]
+[[dry-run-at-dataaccess-story/DataStore_before.gif]]
 
 DataStore after:
 
-[[attachments/dry-run-at-dataaccess-story/DataStore_after.gif]]
+[[dry-run-at-dataaccess-story/DataStore_after.gif]]
 
 ### Generics + FeatureSource Hierarchy 
 
@@ -112,11 +112,11 @@ Introduce a full hierarchy by pulling up parametrized versions of `DataStore`, `
 
 FeatureSource Before
 
-[[attachments/dry-run-at-dataaccess-story/FeatureSource_before.gif]]
+[[dry-run-at-dataaccess-story/FeatureSource_before.gif]]
 
 FeatureSource After:
 
-[[attachments/dry-run-at-dataaccess-story/FeatureSource_after.gif]]
+[[dry-run-at-dataaccess-story/FeatureSource_after.gif]]
 
 ### Nogenerics 
 

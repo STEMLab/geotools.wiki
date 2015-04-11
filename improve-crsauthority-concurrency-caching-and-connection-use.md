@@ -22,15 +22,15 @@ subsystem in a highly threaded environment with thousands of users some shortcom
 
 CRS Authority at Runtime
 
-[[attachments/improve-crsauthority/CRSAuthorityAtRuntime.png]]
+[[improve-crsauthority/CRSAuthorityAtRuntime.png]]
 
 Concurrency Object
 
-[[attachments/improve-crsauthority/concurrency-object.jpg]]
+[[improve-crsauthority/concurrency-object.jpg]]
 
 Concurrency Class
 
-[[attachments/improve-crsauthority/concurrency-class.jpg]]
+[[improve-crsauthority/concurrency-class.jpg]]
 
 #### Status 
 
@@ -179,7 +179,7 @@ Requests:
 
 BEFORE               | Proposed | AFTER | Role and Responsibility
 ---------------------|----------|-------|--------------------------
-[[attachments/improve-crsauthority/ReferencingOrigional.png]] | [[attachments/improve-crsauthority/ReferencingWorker.png]] |   | Class diagrams, additional diagrams follow.
+[[improve-crsauthority/ReferencingOrigional.png]] | [[improve-crsauthority/ReferencingWorker.png]] |   | Class diagrams, additional diagrams follow.
 `AbstractFactory`    | unchanged | unchanged |
 `ReferencingFactory` | unchanged | unchanged |
 `AbstractAuthorityFactory` | `AbstractAuthority` | `AbstractAuthorityFactory`  | Authority providing the definition of referencing objects for a code
@@ -213,15 +213,15 @@ please review the comments of [GEOT-1286](https://osgeo-org.atlassian.net/browse
 
 Runtime Overview
 
-[[attachments/improve-crsauthority/RuntimeOverviewOrigional.png]]
+[[improve-crsauthority/RuntimeOverviewOrigional.png]]
 
 Class Diagram
 
-[[attachments/improve-crsauthority/ReferencingOrigional.png]]
+[[improve-crsauthority/ReferencingOrigional.png]]
 
 Sequence Diagram
 
-[[attachments/improve-crsauthority/FactoryUsingOracleCascade.png]]
+[[improve-crsauthority/FactoryUsingOracleCascade.png]]
 
 #### Allowing Multiple Users 
 
@@ -263,7 +263,7 @@ The referencing module functions as normal, classes have been renamed according 
 
 Runtime Overview
 
-[[attachments/improve-crsauthority/RuntimeOverview.png]]
+[[improve-crsauthority/RuntimeOverview.png]]
 
    | Dispatch and Adapters
 ---|------------------------
@@ -293,7 +293,7 @@ in the event of a cache miss.
 
 Class Diagram
 
-[[attachments/improve-crsauthority/ReferencingWorker.png]]
+[[improve-crsauthority/ReferencingWorker.png]]
 
 To build compound objects the workers will need to share the cache with the parent.
 
@@ -312,7 +312,7 @@ retrieved from the `ObjectPool` and used to perform the work. Of interest is the
 
 Sequence Diagram
 
-[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityCascade.png]]
+[[improve-crsauthority/ThreadedOracleEPSGAuthorityCascade.png]]
 
 
 #### Cache Handling 
@@ -337,7 +337,7 @@ placeholder | Placed into the cache to block readers, used to indicate work in p
 
 Sequence Diagram
 
-[[attachments/improve-crsauthority/ThreadedOracleEPSGAuthorityConcurrent.png]]
+[[improve-crsauthority/ThreadedOracleEPSGAuthorityConcurrent.png]]
 
 
 As noted above the `ReferencingObjectCache` class is thread safe.

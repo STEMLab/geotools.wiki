@@ -64,7 +64,7 @@ API
 
  A UML diagram capturing the actual version of the API can be found here below:\
 
-[[attachments/replacing-old-gce-interfaces/coverage-api.png]]
+[[replacing-old-gce-interfaces/coverage-api.png]]
 
 Relevant classes are:\
 
@@ -97,11 +97,11 @@ javadoc](http://docs.geotools.org/latest/javadocs/org/geotools/coverage/io/Cover
 
 Here below, more detailed UML class diagrams with available methods:\
 
-[[attachments/replacing-old-gce-interfaces/details.png]]
+[[replacing-old-gce-interfaces/details.png]]
 
-[[attachments/replacing-old-gce-interfaces/requests.png]]
+[[replacing-old-gce-interfaces/requests.png]]
 
-[[attachments/replacing-old-gce-interfaces/range-type.png]]
+[[replacing-old-gce-interfaces/range-type.png]]
 
 Out of scope 
 ------------

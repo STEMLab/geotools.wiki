@@ -25,7 +25,7 @@ simply does not apply to your problem domain).
 -   [feature/type](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/type/)
 -   [feature/schema](https://github.com/geotools/geotools/tree/master/spike/opengis/src/org/opengis/feature/schema/)
 
-[[attachments/feature-model-proposal/featuremodel.gif]]
+[[feature-model-proposal/featuremodel.gif]]
 
 (Javadocs have not been generated at this time)
 
@@ -36,7 +36,7 @@ simply does not apply to your problem domain).
 I would like to "reward" those with simple content with a simple API. If your data is a shapefile
 (or otherwise "Flat"), you should be able to ignore all Complex & Multiplicity issues.
 
-[[attachments/feature-model-proposal/simple.gif]]
+[[feature-model-proposal/simple.gif]]
 
 The gold standard would be able to work from the Type description, ignore the middle layer and
 actually have the simple content view of life that XPath maintains:

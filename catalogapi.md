@@ -58,7 +58,7 @@ Fixes
 ### Resolution Manager 
 
 We need to include an extention mechanism - see the following picture:\
- [[attachments/catalogapi/resolve.png]]
+ [[catalogapi/resolve.png]]
 
 Basically we cannot assume as library designers what manager of class/interface client code wants to
 interact with the resource through. As an example a raster may be accessed through GeoTools
@@ -201,7 +201,7 @@ Pain for the uDig developers. Doesn't really fit in with the idea of Lazy Loadin
 Sounds similar, but Icon does not say anything about whether the implementation has the image ready
 or uses lazy loading. Both is possible.\
  I have an adapter class for this which supports lazy loading. It it attached:
-[[attachments/30367/SwingImageDescriptor.java]]
+[[30367/SwingImageDescriptor.java]]
  The idea is: API returns Icon interface, Icon gets wrapped in SWT image descriptor. Only when SWT
 image is to be created will the adapter ask the icon to paint itself. Then the icon implementation
 fetches the data and paints.\

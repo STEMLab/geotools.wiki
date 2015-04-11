@@ -63,10 +63,10 @@ Feature and FeatureType flavor they use.
 
 Class | Diagram
 ------|--------
-DataStore | [[attachments/dataaccess-super-class-for-datastore/DataStore_after.gif]]
-FeatureSource | [[attachments/dataaccess-super-class-for-datastore/featuresource.gif]]
-FeatureStore | [[attachments/dataaccess-super-class-for-datastore/featurestore.gif]]
-FeatureLocking | [[attachments/dataaccess-super-class-for-datastore/featurelocking.gif]]
+DataStore | [[dataaccess-super-class-for-datastore/DataStore_after.gif]]
+FeatureSource | [[dataaccess-super-class-for-datastore/featuresource.gif]]
+FeatureStore | [[dataaccess-super-class-for-datastore/featurestore.gif]]
+FeatureLocking | [[dataaccess-super-class-for-datastore/featurelocking.gif]]
 
 BEFORE 
 ------

@@ -19,9 +19,9 @@ The BufferedAuthorityFactory currently managed cached objects in a Map called **
 (associated with the find method). If we isolate this concept into a seperate class we can inject
 the same buffer into each worker Factory.
 
-[[attachments/crs-authority-cache-handling/cache-inject.jpg]]
+[[crs-authority-cache-handling/cache-inject.jpg]]
 
-[[attachments/crs-authority-cache-handling/FactoryUsingOracleIsolatedCache.png]]
+[[crs-authority-cache-handling/FactoryUsingOracleIsolatedCache.png]]
 
 #### Pros 
 
@@ -53,7 +53,7 @@ Basically arrange to be in a situtation where we can ignore the problem. We can 
 time we use a connection open to **just** the amount needed to process the result set into a Map of
 properties.
 
-[[attachments/crs-authority-cache-handling/cache-MinimalConnection.jpg]]
+[[crs-authority-cache-handling/cache-MinimalConnection.jpg]]
 
 Actually turning the Map of properties into the the next call to create should darn well occur when
 the connection has been returned).
@@ -76,11 +76,11 @@ then strictly needed, but what the heck if they are not tieing up connections.
 We can make the **get** method package visible so FactoryUsingOracleSQL can check the cache, and if
 needed perform the operation itself in the case of a cache miss.
 
-[[attachments/crs-authority-cache-handling/cache-hack.jpg]]
+[[crs-authority-cache-handling/cache-hack.jpg]]
 
 Sequence Diagram
 
-[[attachments/crs-authority-cache-handling/FactoryUsingOracleGetHack.png]]
+[[crs-authority-cache-handling/FactoryUsingOracleGetHack.png]]
 
 #### Pros 
 
@@ -95,13 +95,13 @@ Hack
 We can maintain a map of Thread to FactoryUsingOracleSQL object, this information can be be used to
 route a cache miss back to the FactoryUsingOracleSQL object making the cascading request.
 
-[[attachments/crs-authority-cache-handling/cache-WorkerPerThread.jpg]]
+[[crs-authority-cache-handling/cache-WorkerPerThread.jpg]]
 
 The **backingStore** method below locates the correct FactoryUsingOracleSQL instance for the current
 Thread. During the first call any free implementation in the pool is returned, during the second the
 instance associated with the thread is returned (again).
 
-[[attachments/crs-authority-cache-handling/FactoryUsingOracleCascade.png]]
+[[crs-authority-cache-handling/FactoryUsingOracleCascade.png]]
 
 The diagram shows a cascade while creating a Datum, the createEllipsoid value is not available in
 the cache and needs to be retrieved with a seperate query.

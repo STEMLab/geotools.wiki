@@ -38,7 +38,7 @@ Taking part in GeoTools Development:
 Attachments
 -----------
 
-* [[attachments/development/GTSteering.odt]]
-* [[attachments/development/Individual Contributor
+* [[development/GTSteering.odt]]
+* [[development/Individual Contributor
 Agreement.pdf]]
-* [[attachments/development/GTSteering.pdf]]
+* [[development/GTSteering.pdf]]

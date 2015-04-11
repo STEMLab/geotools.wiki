@@ -12,7 +12,7 @@ Handle many users by modifying FactoryOnOracleSQL to store an ObjectPool of Fact
 workers. These workers would be created as needed to handle cache misses, and evicted (along with
 their connection) when their was no longer any work for them to do.
 
-[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-ObjectPool.jpg]]
+[[crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-ObjectPool.jpg]]
 
 
 We can make use of the ObjectPool lifecycle methods in order to close the connection when there is
@@ -46,7 +46,7 @@ All other fields significant to FactoryUsingOracleSQL operation would need to be
 accessors and synchronized. Per connection information like prepaired statements could no longer be
 stored.
 
-[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-Threadsafe.jpg]]
+[[crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-Threadsafe.jpg]]
 
 
 #### Pros 
@@ -69,7 +69,7 @@ allow community applications to maintain their current performance.
 We could handle multiple threads by using FactoryUsingOracleSQL strictly a wrapper around a
 connection and create them **just** as needed - and throw them away after each use.
 
-[[attachments/crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-FireForget.jpg]]
+[[crs-authority-allowing-multiple-users/FactoryUsingOracleSQL-FireForget.jpg]]
 
 FactoryOnOracle would be responsible for using the DataSource to create a connection, creating a
 FactoryUsingOracleSQL to handle the request, and finally closing the connection.

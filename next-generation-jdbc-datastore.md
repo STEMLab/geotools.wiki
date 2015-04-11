@@ -64,7 +64,7 @@ Rating = 4/5
 
 ### Test Coverage 
 
-[[attachments/next-generation-jdbc-datastore/tc.jpg]]
+[[next-generation-jdbc-datastore/tc.jpg]]
 
 Note: This is somewhat inaccurate since it only shows the test results of the non prepared statement
 path. So in actuality test coverage is higher. But regardless it meets the requirements.

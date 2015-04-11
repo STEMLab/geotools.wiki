@@ -23,7 +23,7 @@ A join query consists of a single query object, like in a non join query, and mu
 A join object exists for each additional feature type in the join, referred to here as a "joined
 feature type". The query refers to the "primary feature type".
 
-[[attachments/join-support/model.png]]
+[[join-support/model.png]]
 
 Each join specifies the condition on which to join the primary feature type to each joined feature
 type. This condition is specified by a "join filter". This filter can be a standard binary
@@ -37,7 +37,7 @@ the primary feature type, and the other references the joined feature type.
 
 To illustrate further with an example consider the following feature types:
 
-[[attachments/join-support/types.png]]
+[[join-support/types.png]]
 
 We want to perform a query that tells us what points of interest (poi's) are located within our
 favourite park. In SQL this would be accomplished with a SQL statement like:
@@ -50,7 +50,7 @@ SELECT a.name, a.type FROM POI a, Park b
 
 In our query/join model the above looks like:
 
-[[attachments/join-support/join1.png]]
+[[join-support/join1.png]]
 
 In code the above would look like:
 

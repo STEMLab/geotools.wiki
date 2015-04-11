@@ -154,7 +154,7 @@ space.
 This sections contains a review of the relevant XML Schema types that the API should support in
 order to allow a bidirectional mapping of an XML Schema and a FeatureType instance.
 
-[[attachments/featuretype-survey/1216.gif]]
+[[featuretype-survey/1216.gif]]
 
 This diagram shows primitive and derived built in data type of XML Schema that needs to be
 supported by the AttributeType model for strongly mapping a GML schema.
@@ -2220,6 +2220,6 @@ This is an API change proposal to address the previously stated needs.
 
 ## Feature API architecture proposal 
 
-[[attachments/featuretype-survey/1287.png]]
+[[featuretype-survey/1287.png]]
 
 Refer to the [[feature-model-discussion]] document, and specially to the *Discussion* section for an insight on the process the lead to this proposal.

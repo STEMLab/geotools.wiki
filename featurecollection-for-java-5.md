@@ -23,7 +23,7 @@ People have tried to implement an abstract base implementation of feature collec
 more or less been a failed attempt and now we are left with three different hierarchies of feature
 collections. The following is the class diagram:
 
-[[attachments/featurecollection-for-java-5/featureCollection.gif]]
+[[featurecollection-for-java-5/featureCollection.gif]]
 
 Not very appealing. To add insult to injury it gets worse. FeatureCollection was come up with to
 replace FeatureReader and FeatureWriter. The motivation was the following:
@@ -285,7 +285,7 @@ can cleanly with a deprecation cycle.
 Part of this proposal is cleaning up the internal api. As stated above the internal api for feature
 collections is a mess. Ideally, we would like to transform the class diagram shown above into this:
 
-[[attachments/featurecollection-for-java-5/featureCollection2.gif]]
+[[featurecollection-for-java-5/featureCollection2.gif]]
 
 Unfortunately getting to the above picture is where most breakages occur. All of the implementations
 of FeatureCollection in geotools will have to be modified to fit into this picture. Also, this is

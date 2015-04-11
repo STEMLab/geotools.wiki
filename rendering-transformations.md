@@ -180,18 +180,18 @@ In this case we have a raster layer with two float64 bands containing the u and 
 
 The following map shows a zoomed out result (click on the image to see it full size):
 
-[[attachments/rendering-transformations/wind.png]]
+[[rendering-transformations/wind.png]]
 
 and here is a detail of the same map:
 
-[[attachments/rendering-transformations/wind-zoomin.png]]
+[[rendering-transformations/wind-zoomin.png]]
 
 Conflict resolution is optional (and actually takes a toll performance wise), here is a screenshot
 without conflict resolution enabled:
 
-[[attachments/rendering-transformations/wind-noconflict.png]]
+[[rendering-transformations/wind-noconflict.png]]
 
-[[attachments/rendering-transformations/wind-noconflict-zoomin.png]]
+[[rendering-transformations/wind-noconflict-zoomin.png]]
 
 The SLD generating the first two maps is attached as [garrows.sld](attachments/rendering-transformations/garrows.sld), the one for the last map is [garrows2.sld](attachments/rendering-transformations/arrows2.sld)
 
@@ -204,13 +204,13 @@ paints them labeling them according to their elevation.
 
 Here is the result:
 
-[[attachments/rendering-transformations/contours.png]]
+[[rendering-transformations/contours.png]]
 
 The above map is still affected by tile border effects which occasionally break the contour lines
 (the source DEM is inner tiled) Zooming in we also used the pixel to point transformation to label each pixel with its altitude,
 providing a label with the pixel value:
 
-[[attachments/rendering-transformations/contours-pixelvalue.png]]
+[[rendering-transformations/contours-pixelvalue.png]]
 
 The style used to generate the contours has been attached as
 [gcontour.sld](attachments/rendering-transformations/gcontour.sld) whilst the one that extracts each single pixel
@@ -222,11 +222,11 @@ In this case the transformation extracts the polygons of all the cells between 1
 second range between 1700 and 1900m. The polygons are then colored according to the range they are associated to, red for the first,
 green for the second. The result looks as follows:
 
-[[attachments/rendering-transformations/dem-ranges.png]]
+[[rendering-transformations/dem-ranges.png]]
 
 Zooming in we can see the polygon extraction working against cell borders:
 
-[[attachments/rendering-transformations/dem-ranges-zoomin.png]]
+[[rendering-transformations/dem-ranges-zoomin.png]]
 
 While this may look ugly it's accurate and geometrically correct: trying to smooth the polygons
 would likely generate either polygon overlaps or gaps between the polygons (especially visible in case of compact set of

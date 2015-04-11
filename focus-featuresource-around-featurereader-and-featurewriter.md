@@ -37,7 +37,7 @@ decorator is implemented, it is implemented up to 3 times. To add to the mess a 
 have been created to go back and forth between the 3 types of iterator. The following diagram
 illustrates:
 
-[[attachments/focus-featuresource-around-featurereader-and-featurewriter/duplication.png]]
+[[focus-featuresource-around-featurereader-and-featurewriter/duplication.png]]
 
 #### Implementation Complexity 
 
@@ -49,7 +49,7 @@ of these drivers could be saved.
 Data store implementors having to implement `FeatureCollection` is something that has been a
 disaster. The following diagram illustrates:
 
-[[attachments/focus-featuresource-around-featurereader-and-featurewriter/featureCollection.gif]]
+[[focus-featuresource-around-featurereader-and-featurewriter/featureCollection.gif]]
 
 ### The Solution 
 

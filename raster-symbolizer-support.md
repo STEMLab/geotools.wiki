@@ -22,7 +22,7 @@ The actual GeoTools SLD Raster Symbolizer implementation is rather poor and take
 limited set of operations. Currently, the Raster Symbolizer functionalities are provided basically
 by the RasterSymbolizerSupport class represented in the diagram below.
 
-[[attachments/raster-symbolizer-support/RasterSymbolizerSupport.png]]
+[[raster-symbolizer-support/RasterSymbolizerSupport.png]]
 
 The RasterSymbolizerSupport class has basically one method (recolorCoverage()) which extracts the
 color-map  from the provided SLD's RasterSymbolizer element and tries to create a new set of
@@ -62,12 +62,12 @@ The benefits are:
 The diagrams below provides an overview of the proposed infrastructure for supporting piecewise
 transformation on raster values (click to enlarge diagram).
 
-[[attachments/raster-symbolizer-support/piecewise.png]]
+[[raster-symbolizer-support/piecewise.png]]
 
 Here below the UML class diagram for the classes responsible for implementing SLD 1.0
 rastersymbolizer (click to enlarge diagram).
 
-[[attachments/raster-symbolizer-support/gridcoverage.png]]
+[[raster-symbolizer-support/gridcoverage.png]]
 
 Depending on the type of the CoveerageProcessingNode, it can be nested at different levels and
 invoked at different steps of the processing chain. The structure of the proposed API allows a
@@ -88,7 +88,7 @@ As shown by the picture below particular care has been put on testing the provid
 However, given the extensive refactor that this work has been undergoing lately to incorporate
 suggestions from the community we cannot guarantee to be 100% bug free (click to enlarge diagram). 
 
-[[attachments/raster-symbolizer-support/coverage.png]]
+[[raster-symbolizer-support/coverage.png]]
 
 ## Usage 
 
@@ -165,11 +165,11 @@ Enhancement has been applied
 
 Original Image 
 
-[[attachments/raster-symbolizer-support/hs.png]]
+[[raster-symbolizer-support/hs.png]]
 
 Symbolized Image
 
-[[attachments/raster-symbolizer-support/output.png]]
+[[raster-symbolizer-support/output.png]]
 
 ### Applying SLD to DEM data 
 
@@ -228,15 +228,15 @@ http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd?" version="1.0.0"
 
 *Original Image*
 
-[[attachments/raster-symbolizer-support/smalldem.png]]
+[[raster-symbolizer-support/smalldem.png]]
 
 *Gray Channel*
 
-[[attachments/raster-symbolizer-support/smalldem_gray.png]]
+[[raster-symbolizer-support/smalldem_gray.png]]
 
 *Symbolized Gray Channel*
 
-[[attachments/raster-symbolizer-support/smalldem_graych_recolored.png]]
+[[raster-symbolizer-support/smalldem_graych_recolored.png]]
 
 ### An example using an input ASCII-Grid file produced by the SWAN processing 
 
@@ -295,7 +295,7 @@ Portrayal using an SLD with no Color Map, Gray Channel selection and Histogram C
 
 Sample output:
 
-[[attachments/raster-symbolizer-support/SWAN_Gray_npCMAP_CH.png]]
+[[raster-symbolizer-support/SWAN_Gray_npCMAP_CH.png]]
 
 Portrayal using an& SLD with Color Map and Gray Channel selection
 
@@ -350,7 +350,7 @@ Portrayal using an& SLD with Color Map and Gray Channel selection
 
 Sample output:
 
-[[attachments/raster-symbolizer-support/SWAN_Gray_CMAP.png]]
+[[raster-symbolizer-support/SWAN_Gray_CMAP.png]]
 
 ## Final Remarks
 
@@ -358,7 +358,7 @@ The proposed approach should be backward compatible, since it does not require a
 intervent to the GridCoverageRenderer since it completely replace the old RasterSymbolizerSupport
 class.The diagram depicted at the beginning of the document will change as shown below
 
-[[attachments/raster-symbolizer-support/RasterSymbolizerHelper.png]]
+[[raster-symbolizer-support/RasterSymbolizerHelper.png]]
 
 ## Status
 

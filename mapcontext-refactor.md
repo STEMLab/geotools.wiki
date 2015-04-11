@@ -34,7 +34,7 @@ Over the course of the proposal MapContext and DefaultMapContext were also re-fa
 This proposal does not break any existing API; it provides a safe migration path forward (and like
 the Query proposal) makes use of classes directly for a simplified experience.
 
-[[attachments/mapcontext-refactor/class_diagram.png]]
+[[mapcontext-refactor/class_diagram.png]]
 
 ## Status 
 
@@ -197,7 +197,7 @@ Here is a plan to tame map layer; while not breaking any existing client code:
 -   Change MapLayer over to a class; and make it a pure data object with equals and hashcode based
     on the internal Layer
 
-[[attachments/mapcontext-refactor/map_layer.png]]
+[[mapcontext-refactor/map_layer.png]]
 
 Note the class MapLayer gained the following method:
 
@@ -240,7 +240,7 @@ back:
 -   Set up MapContent \<|-- MapContext \<|-- DefaultMapContext
 -   Isolate "viewport code" into a MapViewport class
 
-[[attachments/mapcontext-refactor/map.png]]
+[[mapcontext-refactor/map.png]]
 
 I would like to move to an abstract class here; I can make DefaultMapContext extend it so that there
 is no code breakage.

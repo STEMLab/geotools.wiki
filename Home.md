@@ -11,7 +11,7 @@ Content:
 * [[Development]]
 * [[Linking to SVN]]
 
-[[attachments/home/osgeo-project.png]]
+[[home/osgeo-project.png]]
 
 ## Wiki Tips and Instructions
 
