@@ -4,8 +4,7 @@
 
 * Tracker: [GEOT-1373](https://osgeo-org.atlassian.net/browse/GEOT-1373)
 
-Description 
------------
+## Description 
 
 Current Geotools JDBC data stores use a home grown ConnectionPool class which is showing its
 limitations quite evidently in production environment.\
@@ -97,7 +96,7 @@ And here is a sample usage in a unit test:
 
 -   [UnWrapperTest](http://svn.geotools.org/geotools/branches/2.4-ds/modules/library/jdbc/src/test/java/org/geotools/data/jdbc/ds/UnWrapperTest.java)
 
-#### Status 
+## Status 
 
 This propsal is ready for discussion and vote.
 
@@ -113,7 +112,7 @@ versioned, H2 and Oracle datastores have been migrated to use DataSource (all th
 passing)
 
 
-### Tasks
+## Tasks
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
 ------------|--------------------|------------|-------------------------|-------------------------------|
@@ -122,7 +121,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
 
 A target release is also provided for each milestone.
 
-*  Milestone 1: 2.4-M4
+Milestone 1: 2.4-M4:
 
 1. :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out DataSourceFactorySPI
 2. :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out Unwrapper
@@ -135,7 +134,7 @@ A target release is also provided for each milestone.
 9. [Andrea Aime](https://github.com/aaime) Provide unwrapper implementation documentation for JDBC Guide
 10. [Gabriel Roldán](https://github.com/groldan) Example JNDI DataSource setup for Tomcat, JBoss, etc...
 
-### API Changes 
+## API Changes 
 
 Old public API users won't notice any change, since the old JDBC factories will be kept in place. If
 you created a JDBC datastore by setting up a map of parameters, and then used either DataStoreFinder
@@ -188,8 +187,7 @@ map.put("dbType", "postgis");
 DataStore store = DataStoreFinder.getDataStore(map);
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 Website:
 
