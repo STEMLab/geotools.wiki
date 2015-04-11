@@ -1,313 +1,180 @@
+* Contact: [Andrea Aime](https://github.com/aaime
 
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4958>
 
-Contact: [Andrea Aime](https://github.com/aaime
+* Tagline: Compositing and blending
 
-Tracker:
+## Description 
 
-<https://osgeo-org.atlassian.net/browse/GEOT-4958>
-Tagline:
+This technical proposal discusses the addition of **color compositing and color blending** in GeoTools/GeoServer map rendering capabilities to get results similar to Mapnik own color compositing, in other words, to support the well known SVG color compositing and blending abilities. References:
 
-Compositing and blending
+-   Mapnik: <https://github.com/mapnik/mapnik/wiki/Compositing>
 
+-   SVG: <http://www.w3.org/TR/compositing-1/>
 
+We will use the SVG nomenclature to name the operations.
 
+The [compositing](http://www.w3.org/TR/compositing-1/#porterduffcompositingoperators) operations that will be supported are the following (within parenthesis, the equivalent Mapnik name):
 
+-   copy (src)
 
+-   destination (dst)
 
+-   source-over (src-over)
 
--   [Description](#Colorblendingandcompositing-Description)
-    -   [Exposing blending and compositing in
-        SLD ](#Colorblendingandcompositing-ExposingblendingandcompositinginSLD)
-    -   [Exposing blending and compositing in
-        CSS](#Colorblendingandcompositing-ExposingblendingandcompositinginCSS)
-    -   [Implementing the new blending Composite
-        objects](#Colorblendingandcompositing-ImplementingthenewblendingCompositeobjects)
--   [Tasks](#Colorblendingandcompositing-Tasks)
--   [API Changes](#Colorblendingandcompositing-APIChanges)
-    -   [Filter](#Colorblendingandcompositing-Filter)
-    -   [Documentation Changes](#Colorblendingandcompositing-DocumentationChanges)
+-   destination-over (dst-over)
 
+-   source-in (src-in)
 
+-   destination-in (dst-in)
 
+-   source-out (src-out)
 
-Children:
+-   destination-out (dst-out)
 
+-   source-atop (src-atop)
 
+-   destination-atop (dst-atop)
 
+-   xor (xor)
 
-
-Description 
-===========
-
-<span style="color: rgb(0,0,0);">This technical proposal discusses the addition of **color
-compositing and color blending** in GeoTools/GeoServer map rendering capabilities to get results
-similar to Mapnik own color compositing, in other words, to support the well known SVG color
-compositing and blending abilities. </span><span style="color: rgb(0,0,0);">References:</span>
-
--   <span>Mapnik: </span>[<span
-    style="color: rgb(17,85,204);text-decoration: underline;">https://github.com/mapnik/mapnik/wiki/Compositing</span>](https://github.com/mapnik/mapnik/wiki/Compositing)
-
--   <span>SVG: </span>[<span
-    style="color: rgb(17,85,204);text-decoration: underline;">http://www.w3.org/TR/compositing-1/</span>](http://www.w3.org/TR/compositing-1/)
-
-<span style="color: rgb(0,0,0);">We will use the SVG nomenclature to name the operations. </span>
-
-<span style="color: rgb(0,0,0);">The
-</span>**[compositing](http://www.w3.org/TR/compositing-1/#porterduffcompositingoperators)**<span
-style="color: rgb(0,0,0);"> operations that will be supported are the following (within parenthesis,
-the equivalent Mapnik name):</span>
-
--   <span>copy (src)</span>
-
--   <span>destination (dst)</span>
-
--   <span>source-over (src-over)</span>
-
--   <span>destination-over (dst-over)</span>
-
--   <span>source-in (src-in)</span>
-
--   <span>destination-in (dst-in)</span>
-
--   <span>source-out (src-out)</span>
-
--   <span>destination-out (dst-out)</span>
-
--   <span>source-atop (src-atop)</span>
-
--   <span>destination-atop (dst-atop)</span>
-
--   <span>xor (xor)</span>
-
-<span style="color: rgb(0,0,0);">All of the above operations are also known as [Porter-Duff
+All of the above operations are also known as [Porter-Duff
 composites](http://www.w3.org/TR/compositing-1/#porterduffcompositingoperators) and are already
 available in Java2D by the AlphaComposite class, but they need to exposed in SLD and properly
-applied by the rendering engine.</span>
-
-<div>
-
-<span style="color: rgb(0,0,0);">\
-</span>
+applied by the rendering engine.
 
 
-<div>
-
-<span
-style="color: rgb(0,0,0);">The** **[**blending**](http://www.w3.org/TR/compositing-1/#blending)operations
-that will be supported are the following:</span>
+The [blending](http://www.w3.org/TR/compositing-1/#blending) operations that will be supported are the following:
 
 
--   <span>multiply</span>
+-   multiply
 
--   <span>screen</span>
+-   screen
 
--   <span>overlay</span>
+-   overlay
 
--   <span>darken</span>
+-   darken
 
--   <span>lighten</span>
+-   lighten
 
--   <span>color-dodge</span>
+-   color-dodge
 
--   <span>color-burn</span>
+-   color-burn
 
--   <span>hard-light</span>
+-   hard-light
 
--   <span>soft-light</span>
+-   soft-light
 
--   <span>difference</span>
+-   difference
 
--   <span>exclusion</span>
+-   exclusion
 
--   <span>hue</span>
+-   hue
 
--   <span>saturation</span>
+-   saturation
 
--   <span>color</span>
+-   color
 
--   <span>luminosity</span><span style="color: rgb(0,0,0);"> </span>
+-   luminosity 
 
-<div>
+None of the above operators is available in Java2D, so they need to be first implemented as new Java2D Composite objects, and then exposed in SLD and properly applied by the rendering engine. Since this implementations will be pure java it is expected to be slower than the color compositing operations.
 
-<span style="color: rgb(0,0,0);">None of the above operators is available in Java2D, so they need to
-be first implemented as new Java2D Composite objects, and then exposed in SLD and properly applied
-by the rendering engine. Since this implementations will be pure java it is expected to be slower
-than the color compositing operations.</span>
-
-<span style="color: rgb(0,0,0);"><span style="color: rgb(0,0,0);"> </span></span>
-<div>
-
-<span style="color: rgb(0,0,0);">\
-</span>
-
-
-<div>
-
-<span style="color: rgb(0,0,0);"><span><span style="color: rgb(0,0,0);">The two lists above leave
-out some Mapnik operators that are not maching the SVG specification, and will not be implemented at
-the moment: plus, minus, contrast, invert, invert-rgb, grain-merge, grain-extract,
-value</span></span></span>
+The two lists above leave out some Mapnik operators that are not maching the SVG specification, and will not be implemented at the moment: plus, minus, contrast, invert, invert-rgb, grain-merge, grain-extract, value
 
 
 
-<span style="color: rgb(0,0,0);">Exposing blending and compositing in SLD</span><span style="color: rgb(0,0,0);"> </span> 
--------------------------------------------------------------------------------------------------------------------------
+## Exposing blending and compositing in SLD
 
-<span style="color: rgb(0,0,0);">At the SLD level the compositing operation will be exposed either
+At the SLD level the compositing operation will be exposed either
 as a symbolizer level operation, or as a FeatureTypeStyle level operation, the first one will act
 only while painting specific symbolizers, the second one while merging inner featuer type styles
-with the already painted image.</span>
+with the already painted image.
 
-<span style="color: rgb(0,0,0);">At the single symbolizer level it is somehow tempting to play
+At the single symbolizer level it is somehow tempting to play
 against the existing CSS properties and add a "fill-composite" or "stroke-composite", however, this
 would be limiting, as it could not apply to external graphics and rasters. Instead, we propose to
-add compositing/blending as a single vendor option:</span>
+add compositing/blending as a single vendor option:
 
+```xml
     <FeatureTypeStyle>
-
-        <Rule>
-
-          ...
-
+        <Rule>
+          ...
           <PolygonSymbolizer>
-
-             ....
-
-             <VendorParameter name=”composite”>multiply</CssParameter>
-
-         </PolygonSymbolizer>  
-
+             ....
+             <VendorParameter name=”composite”>multiply</CssParameter>
+         </PolygonSymbolizer>  
       </Rule>
-
     <FeatureTypeStyle>
+```
 
-<span style="color: rgb(0,0,0);"> </span>
+For the sake of simplicity and to align to other software
+practictes, a single "composite" tag will be used for both compositing and blending.
 
-<span style="color: rgb(0,0,0);">For the sake of simplicity and to align to other software
-practictes, a single "composite" tag will be used for both compositing and blending.</span>
+In order to specify how to composite/blend full layers instead a
+new `<VendorOption>` tag at the end of the FeatureTypeStyle, with the same usage and semantic as the
+symbolizer specific one.
 
-<span style="color: rgb(0,0,0);">In order to specify how to composite/blend full layers instead a
-new \<VendorOption\> tag at the end of the FeatureTypeStyle, with the same usage and semantic as the
-symbolizer specific one.</span>
-
+```xml
     <FeatureTypeStyle>
+        <Rule>
+        ...
+        </Rule>
+        <VendorParameter name=”composite”>multiply</CssParameter>
+    </FeatureTypeStyle>  
+```
 
-        <Rule>
+### Exposing blending and compositing in CSS 
 
-        ...
-
-        </Rule>
-
-        <VendorParameter name=”composite”>multiply</CssParameter>
-
-    </FeatureTypeStyle>  
-
-<span style="color: rgb(0,0,0);">Exposing blending and compositing in CSS</span> 
---------------------------------------------------------------------------------
-
-<span style="color: rgb(0,0,0);">The gt-css CSS syntax will be extended to support compositing at
+The gt-css CSS syntax will be extended to support compositing at
 the symbolizer level by matching the corresponding symbolizer activation property (with the
-exception of the raster case):</span>
+exception of the raster case):
 
--   <span style="color: rgb(0,0,0);">mark-composite</span>
--   <span style="color: rgb(0,0,0);">fill-composite</span>
--   <span style="color: rgb(0,0,0);">stroke-composite</span>
--   <span style="color: rgb(0,0,0);">label-composite</span>
+-   mark-composite
+-   fill-composite
+-   stroke-composite
+-   label-composite
 -   raster-composite
 
-<div>
-
-<span style="color: rgb(0,0,0);">To apply a composite at the feature type style level instead a
-global "composite" property will be used instead.</span>
+To apply a composite at the feature type style level instead a
+global "composite" property will be used instead.
 
 
-<span style="color: rgb(0,0,0);">Implementing the new blending Composite objects</span> 
----------------------------------------------------------------------------------------
+### Implementing the new blending Composite objects 
 
-<div>
+The color blending Composite already have an incomplete open source
+implementation as original provided by Roman Guy on his blog, under the BSD license:
 
-<span style="color: rgb(0,0,0);">The color blending Composite already have an incomplete open source
-implementation as original provided by Roman Guy on his blog, under the BSD license:</span>
-
-
-<div>
-
-<span
-style="color: rgb(0,0,0);"><http://www.curious-creature.com/2006/09/20/new-blendings-modes-for-java2d/comment-page-1/></span>
+<http://www.curious-creature.com/2006/09/20/new-blendings-modes-for-java2d/comment-page-1/>
 
 
-<div>
+This code has then been taken over by the SwingX project, embedded
+in the swingx-graphics module, improved and released under a dual licence, LGPL and BSD:
 
-<span style="color: rgb(0,0,0);">\
-</span>
-
-
-<div>
-
-<span style="color: rgb(0,0,0);">This code has then been taken over by the SwingX project, embedded
-in the swingx-graphics module, improved and released under a dual licence, LGPL and BSD:</span>
-
-
-<div>
-
-<span
-style="color: rgb(0,0,0);"><http://grepcode.com/file/repo1.maven.org/maven2/org.bidib.jbidib.swinglabs.swingx/swingx-graphics/1.6.5-1/org/jdesktop/swingx/graphics/BlendComposite.java#BlendComposite></span>
-
-
-<div>
+<http://grepcode.com/file/repo1.maven.org/maven2/org.bidib.jbidib.swinglabs.swingx/swingx-graphics/1.6.5-1/org/jdesktop/swingx/graphics/BlendComposite.java#BlendComposite>
 
 The project is unfortunately dead, and the functionality provided is still insufficient, as it only
-supports INT RGB(A) images, while GeoTools often paints also against BYTE (A)BGR. 
-
-
-<div>
+supports INT RGB(A) images, while GeoTools often paints also against BYTE (A)BGR. 
 
 The SwingX project is dead, so the most likely outcome is that the class will be merged into
-GeoTools. It is not clean if from an IP management point of view we need to rewrite it from scratch
+GeoTools. It is not clean if from an IP management point of view we need to rewrite it from scratch
 as a consequence, or not
 
 
-<span style="font-size: 24.0px;line-height: 1.25;">Status</span>
+## Status
 
 This proposal is under construction.
 
 Voting has not started yet:
 
--   [Andrea Aime](https://github.com/aaime)
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies)
 -   [Christian Mueller](https://github.com/mcrmcr)
 -   [Ian Turton](https://github.com/ianturton)
--   [Justin Deoliveira](https://github.com/jdeolive)
--   [Jody Garnett](https://github.com/jodygarnett)
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
-
-*This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success*
-
-
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+## Tasks 
 
 1.  API changed based on BEFORE / AFTER
 2.  Update default implementation
@@ -317,8 +184,7 @@ volunteer needed
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes 
-===========
+## API Changes 
 
 Filter 
 ------
@@ -341,8 +207,8 @@ AFTER:
 package org.geotools.styling;
 public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
     
-    ...    
- 
+    ...    
+ 
     /**
      * Determines if a vendor option with the specific key has been set on this FeatureTypeStyle. 
      */
@@ -361,7 +227,3 @@ Documentation Changes
 ---------------------
 
 *I cannot find documentation pages talking about styling? There is just a very basic tutorial*
-
-
-
-
