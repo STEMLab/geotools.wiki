@@ -1,4 +1,3 @@
-
 Description 
 ===========
 
@@ -8,90 +7,28 @@ Change to the release schedule:
 -   extend the release schedule with a 6 month maintenance phase
 
 This results in two release branches (stable and maintenance), we will still release every month -
-alternating between these two branches as appropriate. <span
-style="line-height: 1.4285715;">GeoTools updates will be less frequent, and will be available
-longer.</span>
+alternating between these two branches as appropriate. GeoTools updates will be less frequent, and will be available
+longer.
 
-<span style="line-height: 1.4285715;">\
-</span>
-
-
-Date
-GeoTools 12
-GeoTools 11
-GeoTools 10
-Jan 2014
- 
-<span style="color: rgb(192,192,192);">11-beta</span>
-**10.4**
-Feb 2014
-<span style="color: rgb(192,192,192);">(master)</span>
-<span style="color: rgb(192,192,192);">11-rc1</span>
-**10.5**
-Mar 2014
- 
-<span style="color: rgb(192,192,192);">11-rc2</span>\
-**11.0 **
- 
-Apr 2014
- 
- 
-*10.6*
-May 2014
- 
-**11.1**
-
- 
-Jun 2014
- 
- 
-*10.7*
-
-Jul 2014
-<span style="color: rgb(192,192,192);">12-beta</span>
-**11.2**
- 
-Aug 2014
-<span style="color: rgb(192,192,192);">12-rc1</span>
- 
-*10.8*
-Sep 2014
-<span style="color: rgb(192,192,192);">12-rc2</span>\
-**12.0 **
- 
- 
-Oct 2014
- 
-*11.3*
- 
-Nov 2014
-**12.1**
- 
- 
-Dec 2014
- 
-*11.4*
- 
-Jan 2015
-**12.2**
- 
- 
-Feb 2015
- 
-*11.5*
- 
-Mar 2015
- 
- 
- 
-Apr 2015
-12.3
- 
- 
-
-
- 
-
+Date     |  GeoTools 12 | GeoTools 11 | GeoTools 10
+---------|--------------|-------------|--------------
+Jan 2014 |              | 11-beta     | **10.4**
+Feb 2014 | (master)     | 11-rc1      | **10.5**
+Mar 2014 |              | 11-rc2, **11.0 ** | 
+Apr 2014 |              |             | *10.6*
+May 2014 |              | **11.1**    |
+Jun 2014 |              |             | *10.7*
+Jul 2014 | 12-beta      | **11.2**    |
+Aug 2014 | 12-rc1       |             | *10.8*      
+Sep 2014 | 12-rc2, **12.0 ** |        |
+Oct 2014 |              | *11.3*      |
+Nov 2014 | **12.1**     |             |
+Dec 2014 |              | *11.4*      |
+Jan 2015 | **12.2**     |             |
+Feb 2015 |              | *11.5*      |
+Mar 2015 |              |             |
+Apr 2015 | 12.3         |             |
+ 
 There is a google doc with [alternate
 scheduled](https://docs.google.com/spreadsheet/ccc?key=0Aq3GF1EnUyHEdE9sVG54VzFpWHpXMmNlNkV0QjZVblE&usp=sharing)that
 were considered. The above schedule was the easiest to understand.
@@ -99,13 +36,13 @@ were considered. The above schedule was the easiest to understand.
 Status 
 ======
 
--   [Andrea Aime](https://github.com/aaime) +1
+-   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
 -   [Christian Mueller](https://github.com/mcrmcr)
--   [Ian Turton](https://github.com/ianturton) +1
--   [Justin Deoliveira](https://github.com/jdeolive) +1
--   [Jody Garnett](https://github.com/jodygarnett) +1
--   [Simone Giannecchini](https://github.com/simboss) +1
+-   [Ian Turton](https://github.com/ianturton) +1
+-   [Justin Deoliveira](https://github.com/jdeolive) +1
+-   [Jody Garnett](https://github.com/jodygarnett) +1
+-   [Simone Giannecchini](https://github.com/simboss) +1
 
 Tasks 
 =====
