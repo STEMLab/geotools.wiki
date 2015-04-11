@@ -1,6 +1,4 @@
-
-So we have the go ahead to slice and dice the module structure that has been used by Geotools for
-the 2.0 stream.
+So we have the go ahead to slice and dice the module structure that has been used by Geotools for the 2.0 stream.
 
 ### Research 
 
@@ -33,12 +31,15 @@ already deployed.
 
 **Plugins**
 
-Short Term: placed in a plugin directory next to module\
- Long Term: move into separte projects besides geotools
+Short Term: placed in a plugin directory next to module
 
-**Extensions**\
- Short Term: placed in a ext directory next to module\
- Long Term: move into separte projects besides geotools
+Long Term: move into separte projects besides geotools
+
+**Extensions**
+
+Short Term: placed in a ext directory next to module
+
+Long Term: move into separte projects besides geotools
 
 The directory "ext" is recomended so the directory can capture both demos,validation,graph. Name is
 similar to the ext directory in a jre. Plus it handles **extension** and **extra**.
@@ -62,109 +63,57 @@ Repository:
 
 Where above geotools directory contains:
 
+```
+design/**                 replace with wiki and recent aaime uml diagrams?
 
-+----------------------------------------------------+----------------------------------------------------+
-| **design/**                                        | replace with wiki and recent aaime uml diagrams?   |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **doc/**                                           | Is this the website generation?                    |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/main**                                    | merged modules from the required list              |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/mapinfo/**                                | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/resources/**                              | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/svgsupport**                              | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/imagedatasource**                         | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/vpf**                                     | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/utils**                                   | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/sample-data**                             | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/legend**                                  | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/pickle**                                  | plugin disk serialization                          |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/arcsde**                                  | plugin arcsde access                               |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/geomedia**                                | plugin arcsde access                               |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/gtopo30**                                 | plugin for GTOPO30 file support                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/mysql**                                   | plugin mysql access                                |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/oracle-spatial**                          | plugin oracle access                               |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/postgis**                                 | plugin postgis access                              |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/shapefile**                               | plugin for shapefile support                       |
-+----------------------------------------------------+----------------------------------------------------+
-| **plugin/tiger**                                   | plugin tiger access                                |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **ext/graph**                                      | tree and graph creation/walker/visitor             |
-+----------------------------------------------------+----------------------------------------------------+
-| **ext/validation**                                 | validation framework used by geoserver             |
-+----------------------------------------------------+----------------------------------------------------+
-| **ext/demo**                                       | geotools-demos has moved here                      |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| buildlist.txt                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| geotools\_checks.xml                               |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| build.properties                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| GT2Eclipse.java                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| maven.xml                                          |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| navigation.vm                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| optionalList.txt                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| project.xml                                        | root maven project file                            |
-+----------------------------------------------------+----------------------------------------------------+
-| README.txt                                         |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| requiredList.txt                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| run-maven.xml                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
+doc/**                    Is this the website generation?      
 
+module/main**             merged modules from the required list
+module/mapinfo/**         orphan                               
+module/resources/**       orphan                               
+module/svgsupport**       orphan                               
+module/imagedatasource**  orphan                               
+module/vpf**              orphan                               
+module/utils**            orphan                               
+module/sample-data**      orphan                               
+module/legend**           orphan                               
+
+plugin/pickle**           plugin disk serialization            
+plugin/arcsde**           plugin arcsde access                 
+plugin/geomedia**         plugin arcsde access                 
+plugin/gtopo30**          plugin for GTOPO30 file support      
+plugin/mysql**            plugin mysql access                  
+plugin/oracle-spatial**   plugin oracle access                 
+plugin/postgis**          plugin postgis access                
+plugin/shapefile**        plugin for shapefile support         
+plugin/tiger**            plugin tiger access                  
+
+ext/graph**               tree and graph creation/walker/visito
+ext/validation**          validation framework used by geoserve
+ext/demo**                geotools-demos has moved here        
+
+buildlist.txt                                   
+geotools_checks.xml                            
+build.properties                                
+GT2Eclipse.java                                 
+maven.xml                                       
+navigation.vm                                   
+optionalList.txt                                
+project.xml               root maven project file 
+README.txt                                      
+requiredList.txt                                
+run-maven.xml                                   
+```
 
 Module structure:
 
-
-+----------------------------------------------------+----------------------------------------------------+
-| **src/**                                           | source code for module                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **test/**                                          | junit tests for module                             |
-+----------------------------------------------------+----------------------------------------------------+
-| <span                                              | not part of svn but **is** the structure seen      |
-| style="text-decoration: line-through;">target/</sp | during build                                       |
-| an>                                                |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| project.xml                                        | maven build file                                   |
-+----------------------------------------------------+----------------------------------------------------+
-| <span                                              | <span style="text-decoration: line-through;">would |
-| style="text-decoration: line-through;">build.xml</ | be nice as part of long term plan</span>           |
-| span>                                              |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-
+```
+src/**                    source code for module
+test/**                   junit tests for module
+target/**                 (generated) not part of svn but **is** the structure seen during build
+project.xml               maven build file
+build.xml                 would be nice as part of long term plan plan
+```
 
 ### Merge Branch 
 
@@ -223,11 +172,7 @@ Pickle was not transfered to the plugin folder (intended for caching).
 
 
 
-:warning: I am stuck at this last mv command (it won't let me
-play) - do I have to move files over one at a time?\
- :warning: I am not sure how to merge sdocbook folders as
-their are name conflicts.
+:warning: I am stuck at this last mv command (it won't let me play) - do I have to move files over one at a time?
 
-
-
+:warning: I am not sure how to merge sdocbook folders as their are name conflicts.
 
