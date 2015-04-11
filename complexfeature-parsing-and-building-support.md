@@ -1,97 +1,14 @@
+* Motivation: Add support for ComplexFeatures. GeoTools should be able to parse a complex WFS response and construct a set of Feature objects from it.
 
+* Contact: [Adam Brown](https://github.com/Adam-Brown)
 
-Motivation:
-*Add support for ComplexFeatures. GeoTools should be able to parse a complex WFS response and
-construct a set of Feature objects from it.*
+* Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4147>
 
-Contact: Adam Brown
+* Tagline: complex features FTW
 
-Tracker:
+* Location: <https://github.com/Adam-Brown/geotools>
 
-[ComplexFeature Parsing & Building Support](https://osgeo-org.atlassian.net/browse/GEOT-4147)
-Tagline:
-
-complex features FTW
-
-**Location:**
-<https://github.com/Adam-Brown/geotools>
-
-
-
-
-This page represents the **current** plan; for discussion please check the tracker link above.
-
-
-
-
--   [Description](#ComplexFeatureParsingandBuildingSupport-Description)
--   [Resources](#ComplexFeatureParsingandBuildingSupport-Resources)
--   [Status](#ComplexFeatureParsingandBuildingSupport-Status)
--   [Tasks](#ComplexFeatureParsingandBuildingSupport-Tasks)
--   [API Changes](#ComplexFeatureParsingandBuildingSupport-APIChanges)
-    -   [Public API for making WFS
-        request](#ComplexFeatureParsingandBuildingSupport-PublicAPIformakingWFSrequest)
-        -   [BEFORE (Example of SIMPLE feature
-            request)](#ComplexFeatureParsingandBuildingSupport-BEFORE(ExampleofSIMPLEfeaturerequest))
-        -   [AFTER (Example of COMPLEX feature
-            request)](#ComplexFeatureParsingandBuildingSupport-AFTER(ExampleofCOMPLEXfeaturerequest))
-    -   [Comparison and Contrast between SimpleFeatureBuilder, ComplexFeatureBuilder
-        usage](#ComplexFeatureParsingandBuildingSupport-ComparisonandContrastbetweenSimpleFeatureBuilder,ComplexFeatureBuilderusage)
-        -   [SimpleFeatureBuilder](#ComplexFeatureParsingandBuildingSupport-SimpleFeatureBuilder)
-        -   [ComplexFeatureBuilder](#ComplexFeatureParsingandBuildingSupport-ComplexFeatureBuilder)
-    -   [Excerpt from
-        ComplexFeatureBuilderTests](#ComplexFeatureParsingandBuildingSupport-ExcerptfromComplexFeatureBuilderTests)
--   [Documentation Changes](#ComplexFeatureParsingandBuildingSupport-DocumentationChanges)
-
-
-
-
-Children:
-
-
-
-
-
-Attachments:
-
-
-
- 
-[File](/display/GEOTOOLS/ComplexFeature+Parsing+and+Building+Support?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/ComplexFeature+Parsing+and+Building+Support?sortBy=date&sortOrder=descending)</span>
-<span class="icon icon-section-closed" title="Show more info"></span>
-<span class="icon icon-file-pdf" title="PDF File">PDF File</span>
-[ChangedTypeHierarchies.pdf](/download/attachments/229736622/ChangedTypeHierarchies.pdf?api=v2 "Download")
-<span>Jun 09, 2012</span> <span>by</span> [Jody Garnett](%20%20%20%20/display/~jive%0A)
-
-
-Labels
-
-
-
--   No labels
--   [<span class="icon icon-edit">Edit Labels</span>](# "Edit Labels")
-
-
-
-
-
-
-[\$itemLabel]($itemRenderedUrl "$itemTooltip")
-[\$itemLabel]($itemRenderedUrl&isFromPageView=true "$itemTooltip")
-[\$itemLabel]($itemRenderedUrl&isFromPageView=true "$itemTooltip")
-
-
-
-
-
-<div>
-
-
-
-Description 
-===========
+## Description 
 
 GeoTool's lack of support for parsing XML into complex features limits its utility as a GIS toolkit.
 
@@ -115,16 +32,14 @@ hierarchies:
 -   ComplexFeatureBuilder
 
 The proposed type hierachies can be seen alongside their previous forms here:
-[ChangedTypeHierarchies.pdf](attachments/229736622/229704096.pdf) ([ChangedTypeHierarchies Seegrid
+[ChangedTypeHierarchies.pdf](attachments/complextfeature-parsing-and-building-support/ChangedTypeHierarchies.pdf) ([ChangedTypeHierarchies Seegrid
 Wiki](https://www.seegrid.csiro.au/wiki/ASRDC/ChangedTypeHierarchies)).
 
-Resources 
-=========
+## Resources 
 
 [GML Consumption Library Use cases](https://www.seegrid.csiro.au/wiki/ASRDC/GMLConsumptionLibrary)
 
-Status 
-======
+## Status 
 
 Voting has started:
 
@@ -136,38 +51,18 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett):
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks 
-=====
+## Tasks 
 
 
- 
-
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
 
 
 1.  :white_check_mark: WFSDataAccessFactory integrated into 'Factory'
     hierarchy.
 2.  :white_check_mark: WFSContentDataAccess integrated into 'DataAccess'
     hierarcy.
-3.  :white_check_mark: A new 'GetParser\<...\>' hierarchy created to
+3.  :white_check_mark: A new `GetParser<...>` hierarchy created to
     supplant existing 'GetFeatureParser' hierarchy. XmlComplexFeatureParser integrated into this.
-4.  :white_check_mark: A new 'FeatureBuilder\<...\>' hierarchy created to
+4.  :white_check_mark: A new `FeatureBuilder<...>` hierarchy created to
     generalise functionality from 'SimpleFeatureBuilder' so that it can be used by a new
     ComplexFeatureBuilder class.
 5.  :white_check_mark: Create an AttributeBuilder.
@@ -175,13 +70,9 @@ volunteer needed
 7.  :white_check_mark: Complete the XmlComplexFeatureParser.
 8.  Update documentation. (in progress)
 
- 
+## API Changes 
 
-API Changes 
-===========
-
-Public API for making WFS request 
----------------------------------
+### Public API for making WFS request 
 
 ##### BEFORE (Example of SIMPLE feature request) 
 
@@ -297,8 +188,7 @@ annotate:
     WFSContentDataStore with notable exceptions being its lack of reliance on simple types in
     methods such as getSchema, updateSchema, etc.
 
-Comparison and Contrast between SimpleFeatureBuilder, ComplexFeatureBuilder usage 
----------------------------------------------------------------------------------
+### Comparison and Contrast between SimpleFeatureBuilder, ComplexFeatureBuilder usage 
 
 > The builders are used by their corresponding XML feature parsers to associate attributes with
 > names.
@@ -345,8 +235,7 @@ Feature feature = builder.buildFeature(fid);
 In the case of ComplexFeatures the propertyValue, above, is constructed with an AttributeBuilder and
 bound to a Java Class object.
 
-Excerpt from ComplexFeatureBuilderTests 
----------------------------------------
+### Excerpt from ComplexFeatureBuilderTests 
 
 
 
@@ -483,10 +372,7 @@ public void test_buildFeature_noLocationSet_throwsIllegalStateException() {
 }
 ```
 
- 
-
-Documentation Changes 
-=====================
+## Documentation Changes 
 
 -   New documentation will be required to cover the steps involved in processing a complex WFS
     response.
@@ -494,19 +380,4 @@ Documentation Changes
     -   Add details of new connection parameter 'GML\_COMPLIANCE\_LEVEL'.
     -   Add a new example of a WFS request showing the retrieval and consumption of a complex
         version.
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [ChangedTypeHierarchies.pdf](attachments/229736622/229704096.pdf)
-(application/pdf)\
-
-
-
-
 
