@@ -1,4 +1,3 @@
-
 This page attempts to summarize the work being done to formalize the legal status of the Geotools
 library prior to acceptance as a formal project of the Open Source Geospatial Foundation. The page
 was started summer/fall 2007.
@@ -188,32 +187,3 @@ build system will also need to be reviewed to ensure all the files and licenses 
 correct location.
 
 Jan 22nd 2008
-
-
-
-
-Attachments: 
-------------
-
-
-
-![](images/icons/bullet_blue.gif) [Assignment-Analysis-200708.doc](attachments/9765352/9863202.doc)
-(application/msword)\
- ![](images/icons/bullet_blue.gif) [Gt\_Headers\_prototypes.text](attachments/9765352/9863203.text)
-(application/x-extension-text)\
- ![](images/icons/bullet_blue.gif)
-[AssignmentRenewal-Text-Draft-200708.doc](attachments/9765352/9863204.doc) (application/msword)\
- ![](images/icons/bullet_blue.gif)
-[Assignment-Text-Draft-200708.doc](attachments/9765352/9863205.doc) (application/msword)\
- ![](images/icons/bullet_blue.gif)
-[OSGeo\_CopyrightAssignment\_Draft3\_MeekerResponse1.doc](attachments/9765352/37650433.doc)
-(application/msword)\
- ![](images/icons/bullet_blue.gif) [GeotoolsAssignmentToOSGeo.odt](attachments/9765352/53903361.odt)
-(application/vnd.oasis.opendocument.text)\
- ![](images/icons/bullet_blue.gif) [GeotoolsAssignmentToOSGeo.pdf](attachments/9765352/53903362.pdf)
-(application/pdf)\
-
-
-
-
-

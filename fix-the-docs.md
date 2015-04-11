@@ -161,7 +161,7 @@ information to introduce the information in the rest of the guide.
 
 Just the facts, these serve to keep us for explaining what a Feature is badly on many different
 pages. This gives us\
- a single page to explain what a Feature is badly ![(smile)](images/icons/emoticons/smile.png) This
+ a single page to explain what a Feature is badly :smile: This
 is also where we would link to external resources like OGC\
  and ISO specifications.
 

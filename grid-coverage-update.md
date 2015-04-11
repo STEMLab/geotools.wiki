@@ -66,7 +66,7 @@ to finish CRS and GridCoverage refactoring. It should be done this fall.
 
 
 
-Contribution welcome ![(smile)](images/icons/emoticons/smile.png) .
+Contribution welcome :smile: .
 
 If this work is started before GridCoverage refactoring completion, then it will have to be done
 against legacy GridCoverage implementation (i.e. org.geotools.gc package).
