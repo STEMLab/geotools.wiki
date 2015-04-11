@@ -20,7 +20,7 @@ May 2014 |              | **11.1**    |
 Jun 2014 |              |             | *10.7*
 Jul 2014 | 12-beta      | **11.2**    |
 Aug 2014 | 12-rc1       |             | *10.8*      
-Sep 2014 | 12-rc2, **12.0 ** |        |
+Sep 2014 | 12-rc2, **12.0** |        |
 Oct 2014 |              | *11.3*      |
 Nov 2014 | **12.1**     |             |
 Dec 2014 |              | *11.4*      |
@@ -30,7 +30,7 @@ Mar 2015 |              |             |
 Apr 2015 | 12.3         |             |
  
 There is a google doc with [alternate
-scheduled](https://docs.google.com/spreadsheet/ccc?key=0Aq3GF1EnUyHEdE9sVG54VzFpWHpXMmNlNkV0QjZVblE&usp=sharing)that
+scheduled](https://docs.google.com/spreadsheet/ccc?key=0Aq3GF1EnUyHEdE9sVG54VzFpWHpXMmNlNkV0QjZVblE&usp=sharing) that
 were considered. The above schedule was the easiest to understand.
 
 Status 
@@ -48,8 +48,7 @@ Tasks
 =====
 
 1.  Update developers guide release procedure
-2.  Update [release
-    schedule](http://geoserver.org/display/GEOS/GeoTools+and+GeoServer+release+schedule)
+2.  Update <https://github.com/geoserver/geoserver/wiki/Release-Schedule>
 3.  Check if any changes are needed for release script
 4.  Blog post explaining what is going on
 
