@@ -1,105 +1,61 @@
+We made some recomendations for long term handling of plug-ins and extensions.
 
-We made some recomendations for long term handling of plug-ins and extensions.\
- Here is what that looks like under the cold hard truth of a repository structure.
+Here is what that looks like under the cold hard truth of a repository structure.
 
 Repository:
 
--   <https://github.com/geotools/geotools/tree/master/gt>
--   <https://github.com/geotools/geotools/tree/master/arcsde>
--   <https://github.com/geotools/geotools/tree/master/geomediaimplemenation> (what is geomedia?)
--   <https://github.com/geotools/geotools/tree/master/gtopo30>
--   <https://github.com/geotools/geotools/tree/master/mysql>
--   <https://github.com/geotools/geotools/tree/master/oracle>
--   <https://github.com/geotools/geotools/tree/master/postgis>
--   <https://github.com/geotools/geotools/tree/master/shapefile>
--   <https://github.com/geotools/geotools/tree/master/tiger>
--   <https://github.com/geotools/geotools/tree/master/graph>
--   <https://github.com/geotools/geotools/tree/master/validation>
--   <https://github.com/geotools/geotools/tree/master/demos>
+```
+gt/
+arcsde/
+geomediaimplemenation/ (what is geomedia?)
+gtopo30/
+mysql/
+oracle/
+postgis/
+shapefile/
+tiger/
+graph/
+validation/
+demos/
+```
 
 The structure of the **gt** project:
 
-
-+----------------------------------------------------+----------------------------------------------------+
-| **design/**                                        | replace with wiki and recent aaime uml diagrams?   |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **doc/**                                           | Is this the website generation?                    |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/main**                                    | merged modules from the required list              |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/mapinfo/**                                | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/resources/**                              | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/svgsupport**                              | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/imagedatasource**                         | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/vpf**                                     | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/utils**                                   | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/sample-data**                             | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| **module/legend**                                  | orphan                                             |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| buildlist.txt                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| geotools\_checks.xml                               |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| build.properties                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| GT2Eclipse.java                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| maven.xml                                          |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| navigation.vm                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| project.xml                                        | root maven project file                            |
-+----------------------------------------------------+----------------------------------------------------+
-| README.txt                                         |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| requiredList.txt                                   |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| run-maven.xml                                      |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-
+```
+design/                                        Replace with wiki and recent aaime uml diagrams?
+doc/                                           Is this the website generation?
+module/main**                                  Merged modules from the required list              |
+module/mapinfo/                                Orphan
+module/resources/                              Orphan
+module/svgsupport/                             Orphan
+module/imagedatasource/                        Orphan
+module/vpf/                                    Orphan
+module/utils/                                  Orphan
+module/sample-data/                            Orphan
+module/legend/                                 Orphan
+buildlist.txt
+geotools_checks.xml
+build.properties
+GT2Eclipse.java
+maven.xml
+navigation.vm
+project.xml                                    root maven project file
+README.txt
+requiredList.txt
+run-maven.xml
+```
 
 The structure of the other projects can be as the see fit:
 
 -   ant based?
 -   can we make an ant task for downloading gt jars from from Maven or Ibilio?
 
-
-+----------------------------------------------------+----------------------------------------------------+
-| doc                                                | documentation for project                          |
-+----------------------------------------------------+----------------------------------------------------+
-| doc/<span                                          | generated javadocs                                 |
-| style="text-decoration: line-through;">api</span>  |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| **src/**                                           | source code for project                            |
-+----------------------------------------------------+----------------------------------------------------+
-| **tests/**                                         | junit tests for project                            |
-+----------------------------------------------------+----------------------------------------------------+
-| <span                                              | target directory compile                           |
-| style="text-decoration: line-through;">build/</spa |                                                    |
-| n>                                                 |                                                    |
-+----------------------------------------------------+----------------------------------------------------+
-| <span                                              | lib populated by ant task from maven repo or       |
-| style="text-decoration: line-through;">lib/</span> | ibilio                                             |
-+----------------------------------------------------+----------------------------------------------------+
-| build.xml                                          | amt build file                                     |
-+----------------------------------------------------+----------------------------------------------------+
-
-
-
-
-
+```
+doc/                                             documentation for project
+doc/api                                          (generated) generated javadocs
+src/                                             source code for project
+tests/                                           junit tests for project
+build/                                           (generated) target directory compile
+lib/                                             lib populated by ant task from maven repo or ibilio
+build.xml                                        ant build file
+```
