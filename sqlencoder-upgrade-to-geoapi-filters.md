@@ -1,15 +1,15 @@
 
-A small step on the long road to internal use of GeoAPI Filters 
----------------------------------------------------------------
+### A small step on the long road to internal use of GeoAPI Filters 
 
 There's a long road to internally using GeoAPI filters rather than Geotools filters. This is just a
-little piece of the work.\
+little piece of the work.
 
 #### My motivation: 
 
 I was itching to get the ArcSDE datastore plugin moved completely off of the "old" filters and
-completely onto the "new" filters.\
- Most of the ArcSDE datastore plugin moved quite cleanly over, but there were a few bits of main and
+completely onto the "new" filters.
+
+Most of the ArcSDE datastore plugin moved quite cleanly over, but there were a few bits of main and
 jdbc that were being pulled in, and which were using deprecated interfaces. So I set about to:
 
 1.  Clean up SQLEncoder.java, moving it from using "old" filters to "new" filters
@@ -24,31 +24,16 @@ tests pass and I'm synced to the latest svn revision with no conflicts.
 
 Items need to be completed in descending order.
 
-
-+----------------------------------------------------+----------------------------------------------------+
-| status                                             | task                                               |
-+----------------------------------------------------+----------------------------------------------------+
+|Status                     | Task                  |
+|---------------------------|-----------------------|
 | :white_check_mark:        | class renaming/package questions answered          |
-+----------------------------------------------------+----------------------------------------------------+
 | :white_check_mark:        | code committed to trunk                            |
-+----------------------------------------------------+----------------------------------------------------+
-| pending                                            | code QA'd/reviewed                                 |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    | :warning:   |
-|                                                    | supported datastores moved from SQLEncoder to      |
-|                                                    | 'new' SQLEncoder                                   |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    | :warning:   |
-|                                                    | unsupported datastores moved from SQLEncoder to    |
-|                                                    | 'new' SQLEncoder                                   |
-+----------------------------------------------------+----------------------------------------------------+
-| :white_check_mark:        | SDE datastore moved from SQLEncoder to 'new'       |
-|                                                    | SQLEncoder                                         |
-+----------------------------------------------------+----------------------------------------------------+
+| pending                   | code QA'd reviewed                                 |
+| :warning:                 | supported datastores moved from SQLEncoder to 'new' SQLEncoder  |
+| :warning:                 | unsupported datastores moved from SQLEncoder t 'new' SQLEncoder |
+| :white_check_mark:        | SDE datastore moved from SQLEncoder to 'new' SQLEncoder |
 
-
-:warning: I'm committed to tracking down any code that uses
-the old SQLUnpacker or SQLEncoder classes and either:
+:warning: I'm committed to tracking down any code that uses the old SQLUnpacker or SQLEncoder classes and either:
 
 -   Bugging the maintainer to change it
 -   Changing it myself it it's not maintained (in unsupported)
@@ -56,7 +41,7 @@ the old SQLUnpacker or SQLEncoder classes and either:
 ### Cleaning up SQLEncoder 
 
 Trying to clean up SQLEncoder.java turned out to be a bad idea. There are many datastore plugins
-which subclass this class as a way of getting easy filter-\>SQL encoding support, plus a few
+which subclass this class as a way of getting easy filter `->` SQL encoding support, plus a few
 customizations. Changing the underlying methods of SQLEncoder was no good as I don't really have the
 expertise to fix all the datastores at the same time.
 
@@ -70,59 +55,23 @@ I left a note in SQLEncoder about which class replaces this now-deprecated class
 **QUESTION**: What should the name of the new SQLEncoder class be? Is the new **different** name for
 the class in a different package a good one? Or should it keep the same name, just change package?
 
-
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Saul's original solution          | SQLEncoder gets deprecated. New   |
-| /error.png)                       |                                   | GeoAPI filter encoder is named    |
-|                                   |                                   | GeoAPIFilterToSQLEncoder          |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Saul's alternate suggestion       | SQLEncoder gets deprecated. New   |
-| /error.png)                       |                                   | GeoAPI filter encoder is named    |
-|                                   |                                   | identically, but is in different  |
-|                                   |                                   | package. Possible confusion due   |
-|                                   |                                   | to identical names for different  |
-|                                   |                                   | classes.                          |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(tick)](images/icons/emoticons/ | Jody's suggestion 1               | SQLEncoder gets deprecated. Long: |
-| check.png) -                      |                                   | "FilterToSQL" -                   |
-| chosen because saul liked it      |                                   | ArcsdeFilterToSQL,                |
-|                                   |                                   | OracleFilterToSQL,                |
-|                                   |                                   | PostgisFilterToSQL                |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Jody's suggestion 2               | SQLEncoder gets deprecated.       |
-| /error.png)                       |                                   | Medium: "FilterEncoder" -         |
-|                                   |                                   | ArcsdeFilterEncoder,              |
-|                                   |                                   | OracleFilterEncoder,              |
-|                                   |                                   | PostgisFilterEncoder              |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Jody's suggestion 3               | SQLEncoder gets deprecated.       |
-| /error.png)                       |                                   | Short: "QL" - ArcsdeSQL,          |
-|                                   |                                   | OracleQL, PostGISQL               |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Jody's suggestion 4               | SQLEncoder gets deprecated.       |
-| /error.png)                       |                                   | Abstract: "Dialect" -             |
-|                                   |                                   | ArcsdeDialect, OracleDialect,     |
-|                                   |                                   | PostGISDialect,                   |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-
+| status             | proposal                          | approach |
+|--------------------|-----------------------------------|----------|
+| :no_entry:         | Saul's original solution          | SQLEncoder gets deprecated. New GeoAPI filter encoder is named GeoAPIFilterToSQLEncoder |
+| :no_entry:         | Saul's alternate suggestion       | SQLEncoder gets deprecated. New GeoAPI filter encoder is named identically, but is in different package. Possible confusion due to identical names for different classes. |
+| :white_check_mark: | Jody's suggestion 1               | SQLEncoder gets deprecated. Long: "FilterToSQL" ArcsdeFilterToSQL, OracleFilterToSQL,  PostgisFilterToSQL                |
+| :no_entry:         | Jody's suggestion 2               | SQLEncoder gets deprecated. Medium: "FilterEncoder" ArcsdeFilterEncoder, OracleFilterEncoder, PostgisFilterEncoder              |
+| :no_entry:         | Jody's suggestion 3               | SQLEncoder gets deprecated. Short: "QL" - ArcsdeSQL, OracleQL, PostGISQL               |
+| :no_entry:         | Jody's suggestion 4               | SQLEncoder gets deprecated. Abstract: "Dialect" ArcsdeDialect, OracleDialect, PostGISDialect,                   |
 
 **QUESTION**: What should the **package** be of the new SQLEncoder class (regardless of its name)?
 The old SQLEncoder lived in org.geotools.filter. SHould the new one live in org.opengis.filter? Or
 is living in org.geotools.data.jdbc good enough/better?
 
-
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(tick)](images/icons/emoticons/ | Saul's original solution          | 'new' SQLEncoder is put into      |
-| check.png)                        |                                   | package org.geotools.data.jdbc.   |
-|                                   |                                   | Jody's comment on this:           |
-|                                   |                                   | 'org.geotools.data.jdbc is        |
-|                                   |                                   | probably for the best'            |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-| ![(error)](images/icons/emoticons | Jody's alternate suggestion       | Copy what was done for CQL -      |
-| /error.png)                       |                                   | 'new' SQLEncoder is put into      |
-|                                   |                                   | packgae org.geotools.sql          |
-+-----------------------------------+-----------------------------------+-----------------------------------+
-
+| status             | proposal                          | approach |
+|--------------------|-----------------------------------|----------|
+| :white_check_mark: | Saul's original solution          | 'new' SQLEncoder is put into package org.geotools.data.jdbc. Jody's comment on this: `org.geotools.data.jdbc` is probably for the best'            |
+| :no_entry:         | Jody's alternate suggestion       | Copy what was done for CQL - 'new' SQLEncoder is put into packgae org.geotools.sql          |
 
 After creating and testing this new class, I then ported the SQLEncoderSDE over to use the new
 class, and everything works great with 100% "new" filters.
@@ -142,62 +91,57 @@ case/bit in each method and use-case.
 **QUESTION**: What do do with FilterCapabilities?
 
 
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    | Dual nature is accepted as an "ok thing", and the  |
-|                                                    | class is re-architected to account for that.       |
-+----------------------------------------------------+----------------------------------------------------+
-|                                                    | Dual nature is rejected as a confusing/bad thing,  |
-|                                                    | and the class is split into an older, deprecated   |
-|                                                    | version and a newer version called                 |
-|                                                    | "FilterCapabilitiesImpl" which implements the      |
-|                                                    | org.opengis.filter.capabilities.FilterCapabilities |
-|                                                    | interface (or whatever the right interface is in   |
-|                                                    | geoapi).                                           |
-+----------------------------------------------------+----------------------------------------------------+
+*  Dual nature is accepted as an "ok thing", and the class is re-architected to account for that.
 
+*  Dual nature is rejected as a confusing/bad thing, and the class is split into an older, deprecated 
+version and a newer version called "FilterCapabilitiesImpl" which implements the org.opengis.filter.capabilities.FilterCapabilitie interface (or whatever the right interface is in  geoapi).                                         
 
 This is not the first time this issue has been raised. It's a part of the 2.5.x timeline and it'll
 raise its head in a few places. Just pointing out some possible routes here. Personally I vote for
 the latter route.
 
-Jody's comment:\
- 'I would like to move towards the opengis.filter.capabilities - but I imagine we will learn a few
-things (and may need to revise the interfaces - justin already ran into some limitations around
-Function?).'
+Jody's comment:
+
+> I would like to move towards the opengis.filter.capabilities - but I imagine we will learn a few things (and may need to revise the interfaces - justin already ran into some limitations around Function?).
 
 ### A list of files changed and the nature of the changes 
 
-deprecation:\
- Index: modules/library/jdbc/src/main/java/org/geotools/filter/SQLEncoder.java\
+deprecation:
+
+```
+ Index: modules/library/jdbc/src/main/java/org/geotools/filter/SQLEncoder.java
  Index: modules/library/jdbc/src/main/java/org/geotools/filter/SQLEncoderException.java
+```
 
-Change to support "new" filters rather than "old" filters\
- Index:
-modules/library/main/src/main/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitor.java
+Change to support "new" filters rather than "old" filters
 
-Minor changes/cleanup to support the new PostPreProcessFilterSplittingVisitor:\
- Index: modules/library/jdbc/src/main/java/org/geotools/data/jdbc/DefaultSQLBuilder.java\
- Index:
-modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitorTest.java\
- Index:
-modules/library/main/src/test/java/org/geotools/filter/visitor/AbstractPostPreProcessFilterSplittingVisitorTests.java\
- Index:
-modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitorSpatialTest.java\
- Index:
-modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplitterVisitorFunctionTest.java\
+```
+ Index: modules/library/main/src/main/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitor.java
+```
+
+Minor changes/cleanup to support the new PostPreProcessFilterSplittingVisitor:
+
+```
+ Index: modules/library/jdbc/src/main/java/org/geotools/data/jdbc/DefaultSQLBuilder.java
+ Index: modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitorTest.java
+ Index: modules/library/main/src/test/java/org/geotools/filter/visitor/AbstractPostPreProcessFilterSplittingVisitorTests.java
+ Index: modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplittingVisitorSpatialTest.java
+ Index: modules/library/main/src/test/java/org/geotools/filter/visitor/PostPreProcessFilterSplitterVisitorFunctionTest.java
  Index: modules/plugin/wfs/src/main/java/org/geotools/data/wfs/WFSDataStore.java
+```
 
-More substantial changes were required to get FilterCapabilities to work as a representation of
-**both** new and old FilterCapabilities.\
+More substantial changes were required to get FilterCapabilities to work as a representation of **both** new and old FilterCapabilities.
+
+```
  Index: modules/library/main/src/main/java/org/geotools/filter/FilterCapabilities.java
+```
 
-New files:\
- modules/library/jdbc/src/main/java/org/geotools/data/jdbc/GeoAPIFilterToSQLEncoderException.java\
- modules/library/jdbc/src/main/java/org/geotools/data/jdbc/GeoAPIFilterToSQLEncoder.java\
- modules/library/jdbc/src/test/java/org/geotools/data/jdbc/SQLFilterSuite.java\
- modules/library/jdbc/src/test/java/org/geotools/data/jdbc/SQLFilterTestSupport.java\
+New files:
+
+```
+ modules/library/jdbc/src/main/java/org/geotools/data/jdbc/GeoAPIFilterToSQLEncoderException.java
+ modules/library/jdbc/src/main/java/org/geotools/data/jdbc/GeoAPIFilterToSQLEncoder.java
+ modules/library/jdbc/src/test/java/org/geotools/data/jdbc/SQLFilterSuite.java
+ modules/library/jdbc/src/test/java/org/geotools/data/jdbc/SQLFilterTestSupport.java
  modules/library/jdbc/src/test/java/org/geotools/data/jdbc/GeoAPIFilterToSQLEncoderTest.java
-
-
-
-
+```
