@@ -67,8 +67,7 @@ Before | After
 `org.geotools.image.imageio.*` | `org.geotools.coverage.grid.io.imageio.*`
 `org.geotools.image.io.SimpleImageReader` subclasses |  Moved to spike/simpleimagereader waiting for Martin to review
 `org.geotools.map.*` | Moved to renderer
-`org.geotools.data.DataUtilities\#wrapGc(GridCoverage gridCoverage)`,
-`org.geotools.data.DataUtilities\#wrapGcReader(AbstractGridCoverage2DReader gridCoverageReader, GeneralParameterValue[] params)` | Moved to org.geotools.resources.coverage.CoverageUtilities
+`org.geotools.data.DataUtilities\#wrapGc(GridCoverage gridCoverage)`,`org.geotools.data.DataUtilities\#wrapGcReader(AbstractGridCoverage2DReader gridCoverageReader, GeneralParameterValue[] params)` | Moved to org.geotools.resources.coverage.CoverageUtilities
 `ext/coverage\_development/imageio/*` | Move to `spike/imageio/*`
 
 Documentation Changes 
