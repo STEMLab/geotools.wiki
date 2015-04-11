@@ -21,25 +21,18 @@ topic](http://geotoolsnews.blogspot.com.au/2012/01/geotools-considering-switch-t
 >
 > [click here to go to the poll](http://t.co/ZN8sBrFB)
 
- 
 
 The results of this poll were:
 
-![](download/temp/chart8161247054777652173.png)\
+[[attachments/transition-to-github/github-poll.png]]
 
-Support
- 
- I'd prefer you to keep on using SVN
-17
-It's the same to me
-14
-I'd like Mecurial better
-6
- I'd like Bazaar better
-0
-Switching to Git is Great
-64
-
+Support | Question
+--------|--------------- 
+17      | I'd prefer you to keep on using SVN
+14      | It's the same to me
+6       | I'd like Mecurial better
+0       | I'd like Bazaar better
+64      | Switching to Git is Great
 
 The poll generated 212 votes (this is greater than our number of comitters!)
 

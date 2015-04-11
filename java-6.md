@@ -72,16 +72,14 @@ Community Feedback
 Developer Community feedback:
 
 -   GeoTools:
-    -   <http://www.micropoll.com/a/MicroPollData?id=423595&mode=html>\
-         ![](download/temp/chart6550710443069789451.png)
+
+    [[attachments/java-6/geotools-poll.png]]
+
 -   GeoServer
-    -   <http://www.micropoll.com/a/MicroPollData?id=423614&mode=html>\
-         ![](download/temp/chart931893109999110954.png)
--   GeoMajas:
-    -   no feedback
--   52 North:
-    -   no feedback
 
+    [[attachments/java-6/geoserver-poll.png]]
 
+-   GeoMajas: no feedback
 
+-   52 North: no feedback
 
