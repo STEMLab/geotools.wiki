@@ -4,12 +4,15 @@ Welcome to GeoTools Development - this page gathers up the work of the developme
 -   Completed features (organized by release) along with appropriate any design notes
 -   Finally [Technical Debt](Technical-Debt) capturing tasks that ran out of budget before being completed
 
+Activity:
+
+-   [[Proposals]]
+-   [Inflight](Inflight)
+-   [Withdrawn](Withdrawn)
+-   [Technical Debt](Technical-Debt)
+
 Contents:
 
--   [2.0.x](2.0.x)
--   [2.2.x](2.2.x)
--   [2.1.x](2.1.x)
--   [Inflight](Inflight)
 -   [13.x](13.x)
 -   [12.x](12.x)
 -   [11.x](11.x)
@@ -21,8 +24,9 @@ Contents:
 -   [2.5.x](2.5.x)
 -   [2.4.x](2.4.x)
 -   [2.3.x](2.3.x)
--   [Withdrawn](Withdrawn)
--   [Technical Debt](Technical-Debt)
+-   [2.2.x](2.2.x)
+-   [2.1.x](2.1.x)
+-   [2.0.x](2.0.x)
 
 Taking part in GeoTools Development:
 
@@ -32,12 +36,15 @@ Taking part in GeoTools Development:
 -   If you would just like to use the GeoTools library please consult our [user
     guide](http://docs.geotools.org/latest/userguide/)
 -   If you would like a scratch pad for wild new ideas visit our [[RnD]] page. Reader beware!
--   We would like to [thank](http://docs.codehaus.org/display/GEOTOOLS/Thanks) all the
+-   We would like to [thank](http://old.geotools.org/Thanks_9159.html) all the
     organizations that support this project by providing facilities.
 
-Attachments
------------
+Documents
+---------
+
+* [Contributor Licenses](http://www.osgeo.org/content/foundation/legal/licenses.html) (OSGeo Legal)
+  
+  * [Individual Contributor Agreement.pdf](development/Individual Contributor Agreement.pdf) (archived)
 
 * [GTSteering.odt](development/GTSteering.odt)
-* [Individual Contributor Agreement.pdf](development/Individual Contributor Agreement.pdf)
 * [GTSteering.pdf](development/GTSteering.pdf)
