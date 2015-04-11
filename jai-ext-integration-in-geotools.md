@@ -2,8 +2,7 @@
 
 * Tracker: 
 
-Description 
-===========
+## Description
 
 This proposal would like to integrate **JAI-EXT** project into **GeoTools**.
 [JAI-EXT](https://github.com/geosolutions-it/jai-ext) is an open-source project developed by
@@ -61,8 +60,7 @@ JAI-EXT project.
 
 Also this proposal will upgrade Guava dependency to 17.0 like for GeoServer and GeoWebCache.
 
-Status 
-======
+## Status
 
 Voting has not started yet:
 
@@ -74,14 +72,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Update default implementation of the gt-coverage/gt-render modules in order to accept both JAI
@@ -89,8 +83,8 @@ has enough paid or volunteer time lined up to be a success*
 3.  Move JAI related code from GeoTools to JAI-EXT :white_check_mark:
 4.  Update the user guide
 
-API Changes 
-===========
+## API Changes 
+
 
 ImageWorker 
 -----------
@@ -661,8 +655,7 @@ AFTER:
 
  
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

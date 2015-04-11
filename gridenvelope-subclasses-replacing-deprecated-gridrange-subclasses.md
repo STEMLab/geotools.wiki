@@ -2,8 +2,7 @@
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-2481>
 
-Description 
-===========
+## Description
 
 During summer 2008 some changes happened inside the coverage module of GeoTools, specifically
 GridRange and its implementations where deprecated in favor of GridEnvelope and its implementations
@@ -30,8 +29,7 @@ different behavior worries me a bit, therefore I'd like to clean u the deprecate
 them with the newest ones and writing some doc for the new behavior (see [upgrade to
 2.6](http://docs.codehaus.org/display/GEOTOOLS/Upgrade+to+2.6).
 
-Status 
-======
+## Status
 
 This proposal is ready the work has been done.
 
@@ -106,8 +104,7 @@ final int maxx = originalGridRange2D.getHigh(0)+1;
 final Rectangle rect = (Rectangle)originalGridRange2D.clone();
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

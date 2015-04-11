@@ -6,8 +6,7 @@
 
 * Tagline: Handling 3d data in a 2d world
 
-Description 
-===========
+## Description
 
 At the time of writing GeoTools is aggressively making sure only 2 dimensional data enters feature
 geometries. In particular, in most data sources that might have a 3D component the code is
@@ -63,8 +62,7 @@ Previous discussion
 The topic has already been publicly discussed on the mailing list in this thread:
 <http://n2.nabble.com/Handling-2D%2B1-data-in-GeoTools-td2739186.html#a2739186>
 
-Status 
-======
+## Status
 
 This proposal is under construction.
 
@@ -120,8 +118,7 @@ Also, it is expected ReferencedEnvelope to gain support for further dimensions. 
 already n-dimensional capable, but fields will need to be added to support dimensions over the first
 two.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [06 FeatureSource](http://docs.codehaus.org/display/GEOTDOC/06+FeatureSource) should be
     modified, and an example of using FEATURE\_2D should be added

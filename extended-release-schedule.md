@@ -1,5 +1,4 @@
-Description 
-===========
+## Description
 
 Change to the release schedule:
 
@@ -33,8 +32,7 @@ There is a google doc with [alternate
 scheduled](https://docs.google.com/spreadsheet/ccc?key=0Aq3GF1EnUyHEdE9sVG54VzFpWHpXMmNlNkV0QjZVblE&usp=sharing) that
 were considered. The above schedule was the easiest to understand.
 
-Status 
-======
+## Status
 
 -   [Andrea Aime](https://github.com/aaime) +1
 -   [Ben Caradoc-Davies](https://github.com/bencaradocdavies) +1
@@ -44,8 +42,7 @@ Status
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
-=====
+## Tasks
 
 1.  Update developers guide release procedure
 2.  Update <https://github.com/geoserver/geoserver/wiki/Release-Schedule>

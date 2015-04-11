@@ -6,8 +6,7 @@
 
 * Tagline: Insert using existing FIDs
 
-Description 
-===========
+## Description
 
 GeoTools data stores always generate a new feature id when a new feature is being inserted. In some
 cases this is a requirement, such as in Shapefiles, where the id is the feature row number in the
@@ -75,8 +74,7 @@ Implementation wise the JDBC data stores and the property data store will be mod
 [GEOT-3120](https://osgeo-org.atlassian.net/browse/GEOT-3120) contains a full working patch to implement
 the above.
 
-Status 
-======
+## Status
 
 This proposal has been implemented
 
@@ -141,8 +139,7 @@ public void testAddFeaturesUseExisting() throws IOException {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 The following page already documents the above (as modified by Jody):
 

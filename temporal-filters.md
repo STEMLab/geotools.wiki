@@ -6,8 +6,7 @@
 
 * Tagline: Temporal filter support based on FES 2.0 spec
 
-Description 
-===========
+## Description
 
 The new version of the filter encoding specification (FES 2.0) adds 14 filter operators for temporal
 filters. Operations take a mix of two types of operands:
@@ -172,8 +171,7 @@ AnyInteracts
 The `gt-temporal` module contains classes that implement many of the parts of .... They are used as
 the basis of implementing above operators.
 
-Status 
-======
+## Status
 
 This proposal is completed.
 
@@ -185,11 +183,10 @@ This proposal is completed.
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
-=====
+## Tasks
 
-
-
+*This section is used to make sure your proposal is complete (did you remember documentation?) and
+has enough paid or volunteer time lined up to be a success*
 
 1.  :white_check_mark: Roll gt-temporal into gt-main
 2.  :white_check_mark: Add temporal filter interfaces to gt-opengis
@@ -224,8 +221,8 @@ There are a number of filter visitor implementations that require update with th
 some cases where temporal constructs are not supported directly or do not apply to the visitor the
 new methods will simply throw `UnsupportdOperationException`.
 
-API Changes 
-===========
+## API Changes 
+
 
 FilterVisitor 
 -------------
@@ -251,8 +248,7 @@ FilterVisitor {
 The only breaking change will be the `FilterVisitor` implementations. All other api changes are
 additions.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   Add to the [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) to 8.0
     instructions

@@ -2,8 +2,7 @@
 
 * Tracker: [GEOT-3615](https://osgeo-org.atlassian.net/browse/GEOT-3615)
 
-Description 
-===========
+## Description
 
 We increasingly have trouble with people downloading Maven 3 (as it is the latest and has been out a
 while) and failing to build GeoTools. Maven 3 is also built into the latest round of IDEs (NetBeans
@@ -13,8 +12,7 @@ Finally Maven 3 is supposed to be faster allowing the build box to consume less 
 
 I propose that the build script be updated to support both Maven 2 and 3.
 
-Status 
-======
+## Status
 
 Voting has started, the activity has been scheduled after the change to Java 6:
 
@@ -26,11 +24,7 @@ Voting has started, the activity has been scheduled after the change to Java 6:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss): +0
 
-Tasks 
-=====
-
-
-
+## Tasks
 
 1.  :white_check_mark: AA - Write patch to allow build using Maven 2 and 3
     and submit via Jira;

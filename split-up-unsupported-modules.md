@@ -6,8 +6,7 @@
 
 * Tagline: split up unsupported
 
-Description 
-===========
+## Description
 
 Back in March there was a discussion on the developers' list about splitting up the unsupported
 modules into new categories: incubator (active development); dormant (keep for a while); legacy (to
@@ -64,8 +63,7 @@ dependencies not hosted in Maven Central. This seems like another good reason to
 -   widgets-swing
 -   widgets-swing-pending
 
-Status 
-======
+## Status
 
 This proposal is under construction.
 

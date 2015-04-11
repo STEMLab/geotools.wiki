@@ -133,8 +133,7 @@ Sample use:
    }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Please list the pages effected by this proposal.
 

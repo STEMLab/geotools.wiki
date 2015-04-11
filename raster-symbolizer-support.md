@@ -360,8 +360,7 @@ class.The diagram depicted at the beginning of the document will change as shown
 
 [[attachments/raster-symbolizer-support/RasterSymbolizerHelper.png]]
 
-Status 
-======
+## Status
 
 Actually the Raster Symbolizer stuff presented here, is implemented on the GeoTools 2.4.x-RS branch.
 In order to complete the proposal the code should be ported to eoTools trunk.
@@ -376,8 +375,7 @@ Voting has not started yet:
 -   [Simone Giannecchini](https://github.com/simboss) +1
 -   Chris Holmes
 
-Tasks 
-=====
+## Tasks
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
 ------------|--------------------|------------|-------------------------|-------------------------------|

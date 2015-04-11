@@ -122,8 +122,7 @@ API Changes
 
 This is a process change, no API will be harmed.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Website:
 

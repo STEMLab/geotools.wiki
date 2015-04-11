@@ -6,8 +6,7 @@
 
 * Tagline: a rose by any other name? type or instance
 
-Description 
-===========
+## Description
 
 In the [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
 proposal a List\<Name\> was introduced to DataAccess. It is not clear if these names refer to the
@@ -34,8 +33,7 @@ This may be tricky where two tables in a database have the same structure. The t
 up as the feature name; the description of the structure would be the type name. By sharing a
 structural description the two tables would be able to reuse Styles definitions.
 
-Status 
-======
+## Status
 
 This proposal is under attack from all sides.
 
@@ -159,8 +157,7 @@ AFTER
 Name getName();
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [User Guide](http://docs.geotools.org/latest/userguide/)
 

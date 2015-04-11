@@ -4,8 +4,7 @@
 
 * Tagline: bbox 3d 
 
-Description 
-===========
+## Description
 
 
 The goal is to enable a geoserver WFS request with a 3D bounding box so that we receive only
@@ -42,8 +41,7 @@ In order to accomplish this, Geotools must support
 
 
 
-Status 
-======
+## Status
 
 Voting has started:
 
@@ -55,16 +53,11 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
 
-
-
-
-\
 1. Update ReferencedEnvelope hierarchy  
 
 
@@ -208,8 +201,8 @@ occasional bug report)
 for your deadline)
 
 
-API Changes 
-===========
+## API Changes 
+
 
 The changes are API additions, rather than changes.\
 There will be the following new interfaces in geoapi:
@@ -277,8 +270,7 @@ BBOX otherFilter = ...
 BBOX filter = filterfac.bbox(propertyName, otherfilter.getBounds());
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

@@ -4,8 +4,7 @@
 
 * Tagline: a function by any other name
 
-Description 
-===========
+## Description
 
 We have officially reached the limits of function lookup using a simple String. This limitation is
 causing us a bit of pain on too fronts:
@@ -19,8 +18,7 @@ Rather than add a namespace; we are going to recycle out **Name** class which is
 feature types; attribute types, process and anywhere else we need a qualified name. The **Name**
 class is similar to Java **QName** but more lightweight and easier to hack with.
 
-Status 
-======
+## Status
 
 This proposal is being fast tracked as it is holding up the existing [Join
 Support](Join-Support) proposal.
@@ -35,14 +33,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  :white_check_mark: Add **Name** to the FunctionFactory interface as
     shown in BEFORE / AFTER ([GEOT-3871](https://osgeo-org.atlassian.net/browse/GEOT-3871))
@@ -52,8 +46,8 @@ has enough paid or volunteer time lined up to be a success*
 4.  :warning: update CQL parser to respect qualified name
     (example "se:interpolate" )
 
-API Changes 
-===========
+## API Changes 
+
 
 Filter 
 ------
@@ -115,8 +109,7 @@ Expression expr = ff.function("buffer",ff.property("geom"), ff.literal(0.3));
 Expression expr = ff.function("jts:buffer",ff.property("geom"), ff.literal(0.3), ff.literal(32), ff.literal("round") );
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 The following documentation pages need attention after this change:
 

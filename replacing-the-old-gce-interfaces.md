@@ -26,8 +26,7 @@ This proposal:
     -   ISO 19108
     -   ISO 19103
 
-Status 
-======
+## Status
 
 This proposal is under construction; please help put it together. You may find the previous proposal
 [Dry Run at DataAccess Story](Dry-Run-at-DataAccess-Story) informative, as well as this
@@ -112,8 +111,7 @@ The following extentions are possible:
 -   GridServiceInfo - we will wait for experience to dictate what extra information is useful
 -   GridResourceInfo - we will wait for experience to dictate what extra information is useful
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

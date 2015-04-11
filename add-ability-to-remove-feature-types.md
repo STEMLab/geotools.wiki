@@ -4,8 +4,7 @@
 
 * Tagline: We add, we update... we don't remove?
 
-Description 
-===========
+## Description
 
 The current DataAccess/DataStore API provides means to create and update a schema, but not a way to
 remove it.\
@@ -52,8 +51,7 @@ an UnsupportedOperationException in the common base classes, and making sure all
 on building.\
  Moreover, the support to actually drop the schemas will be implemented in the JDBC data stores.
 
-Status 
-======
+## Status
 
 This proposal was approved, but has been on hold waiting funding:
 

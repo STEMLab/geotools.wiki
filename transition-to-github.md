@@ -43,8 +43,7 @@ Switching to Git is Great
 
 The poll generated 212 votes (this is greater than our number of comitters!)
 
-Description 
-===========
+## Description
 
 This is not a suggestion to move to git - it is a proposal to move to github:\
 \* uDig found that using <http://gitorious.org/> worked out well - but still failed due to lack of
@@ -78,8 +77,7 @@ Checklist form justin:
 -   decide on hosting, are we ok with github?
 
 
-Status 
-======
+## Status
 
 This proposal is under construction; and won't be submitted until the tasks are sorted out and
 GeoTools 8 is released.
@@ -94,14 +92,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett): +1
 -   [Simone Giannecchini](https://github.com/simboss):
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  JD: Update the documentation for checkout and build (can use the uDig docs as a good starting
     point for this)\

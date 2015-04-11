@@ -7,8 +7,7 @@ Build Change, <https://osgeo-org.atlassian.net/browse/GEOT-1955> Developers Guid
 
 * Background: The introduction of unsupported modules has been a great success; now that we are nearing the release of GeoTools 2.5.0 we need to sort out a few build issues; and nail down exactly how to make modules supported.
 
-Description 
-===========
+## Description
 
 We introduced the "modules/unsupported" directory in an effort to help prevent the development
 community working on branches; and as an effort to introduce new developers to the GeoTools
@@ -33,8 +32,7 @@ The goals here are several fold:
 -   Continue to foster new development
 -   Ensure that GeoTools always builds in a reasonable amount of time
 
-Status 
-======
+## Status
 
 We would like to close up this issue in a timely fashion for the 2.5.0 release:
 
@@ -245,8 +243,7 @@ common -Dall command line setting:
 </project>
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 This proposal requires modification to the Developers Guide:
 

@@ -4,8 +4,7 @@
 
 * Tagline: contemplating contrubution
 
-Description 
-===========
+## Description
 
 In the last year we have had a bit of confusion around our [contribution
 agreement](http://docs.geotools.org/latest/developer/_downloads/GeotoolsAssignmentToOSGeo.pdf), and
@@ -411,8 +410,7 @@ Ben Caradoc-Davies:
 > organisation, which then in turn assigns rights to OSGeo. I am not sure how this situation is
 > accommodated by this agreement.
 
-Status 
-======
+## Status
 
 PMC support:
 
@@ -430,14 +428,10 @@ Community support:
 -   Frank Warmerdam passed on the suggestion that "might want to start over using a stock agreement
     such as Apache's"
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  Put together the new contribution agreement\
     -   :white_check_mark: See individual contributor agreement above
@@ -470,8 +464,7 @@ has enough paid or volunteer time lined up to be a success*
 6.  Contact current contributing organisations to sign the new paper work\
     -   Print, sign, scan (or photo), email to <info@osgeo.org>
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

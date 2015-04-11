@@ -6,8 +6,7 @@
 
 * Tagline: improving the search conditions
 
-Description 
-===========
+## Description
 
 Nowadays, the CQL module does not implement the ILIKE statement. The CQL specification only talks
 about the LIKE statement so it is case-sensitive. Moreover, the GeoTool infrastructure (datastore,
@@ -31,8 +30,7 @@ To begin the impact analysis I copy below some comment taken from our e-mail lis
 -   sql encoders
 -   ....
 
-Status 
-======
+## Status
 
 This work has completed, voting results were not recorded:
 

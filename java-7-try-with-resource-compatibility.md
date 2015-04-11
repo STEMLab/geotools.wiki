@@ -4,8 +4,7 @@
 
 * Tagline: try-with-resource
 
-Description 
-===========
+## Description
 
 Reading the Java 7 planned try-with-resource syntax I am convinced
 that supporting the Closable interface is necessary change for GeoTools 9.x.
@@ -17,8 +16,7 @@ Reading:
 -   [Eclipse Juno try-with-resources
     statement](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2FwhatsNew%2FJava7news%2Fwhats-new-java-7.html)
 
-Status 
-======
+## Status
 
 This proposal is shaping up, ask question on the email list or vote below:
 
@@ -30,11 +28,7 @@ This proposal is shaping up, ask question on the email list or vote below:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
-
-
-
+## Tasks
 
 1.  :white_check_mark: Coordinate API Change (above patches should be
     tested / applied together)
@@ -59,8 +53,8 @@ Tasks
     -   [:white_check_mark: Query
         Tutorial](http://docs.geotools.org/latest/userguide/tutorial/filter/query.html)
 
-API Changes 
-===========
+## API Changes 
+
 
 FeatureIterator 
 ---------------

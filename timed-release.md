@@ -5,8 +5,7 @@ Aime](https://github.com/aaime)
 
 Tagline: is it time?
 
-Description 
-===========
+## Description
 
 Switch to a timed release cycle for GeoTools.
 
@@ -37,8 +36,7 @@ Community support:
 -   uDig PSC supports this release cycle, will remain on trunk and may issue the occasional
     "milestone" release
 
-Status 
-======
+## Status
 
 This proposal has the support of:
 
@@ -50,31 +48,7 @@ This proposal has the support of:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
-=====
-
- 
-
-
- 
-no progress
-
-:white_check_mark:
-
-done
-
-:no_entry:
-
-impeded
-
-:warning:
-
-lack mandate/funds/time
-
-:negative_squared_cross_mark:
-
-volunteer needed
-
+## Tasks
 
 1.  :white_check_mark: JD: Automation for release process
 2.  JG: Updated developers guide\
@@ -90,7 +64,4 @@ volunteer needed
         branch](http://docs.geotools.org/latest/developer/procedures/stable.html)
     -   [Hacking](http://docs.geotools.org/latest/developer/procedures/hack.html) - or how to take
         part
-
-
-
 

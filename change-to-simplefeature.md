@@ -121,8 +121,7 @@ public interface Feature implements SimpleFeature {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Website:
 

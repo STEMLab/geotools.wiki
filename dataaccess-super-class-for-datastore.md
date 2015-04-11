@@ -54,8 +54,8 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
     tools)
 5.  :white_check_mark: Update the user guide
 
-API Changes 
-===========
+## API Changes 
+
 
 The API changes needed are minimal and respect the current interfaces and behaviour. The general
 strategy is to pull up the common methods from DataStore to a superclass and parametrize as per the
@@ -129,8 +129,7 @@ public interface FeatureSource<T extends FeatureType, F extends Feature> {
 }
 ```
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 -   Developers Guide will need a section on adding a DataAccess api that has the right feel
 -   [Data Module](http://docs.geotools.org/latest/userguide/library/data/index.html)

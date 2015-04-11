@@ -4,8 +4,7 @@
 
 * Tagline: Clean up shapefile store implementation
 
-Description 
-===========
+## Description
 
 The current shapefile datastore is based on AbstractDataStore, a base class that while not
 deprecated, is not favoured either for new implementation (the new reference being
@@ -43,8 +42,7 @@ shapefile data store specific methods:
     are in order
 
 
-Status 
-======
+## Status
 
 This proposal is open for discussion and voting.
 
@@ -58,14 +56,10 @@ Current voting status:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  :white_check_mark: Rename gt-shapefile plugin as shapefile-old in
     unsupported land
@@ -79,8 +73,8 @@ has enough paid or volunteer time lined up to be a success*
 
 5.  Initial pull request <https://github.com/geotools/geotools/pull/176>
 
-API Changes 
-===========
+## API Changes 
+
 
 Using ShapefileDataStore directly 
 ---------------------------------

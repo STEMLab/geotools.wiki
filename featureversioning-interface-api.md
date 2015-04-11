@@ -2,16 +2,14 @@
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3770>
 
-Description 
-===========
+## Description
 
 This is a request for an addition to the GeoTools api to provide a framework for FeatureVersioning.
 This is based largely on a simplified form of the defunct versioned PostGIS project. I have altered
 interfaces to use feature instead of simplefeature so that it would be more useful for complex
 features in the future.
 
-Status 
-======
+## Status
 
 This proposal is withdrawn.
 
@@ -25,14 +23,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  API changed based on BEFORE / AFTER
 2.  Update default implementation
@@ -42,8 +36,8 @@ has enough paid or volunteer time lined up to be a success*
 6.  Update or provided sample code in demo
 7.  review user documentation
 
-API Changes 
-===========
+## API Changes 
+
 
 FeatureSourceVersioning 
 -----------------------
@@ -114,8 +108,7 @@ public interface FeatureDiff {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

@@ -4,8 +4,7 @@
 
 * Tagline: Structured grid coverages, multidimensional rasters
 
-Description 
-===========
+## Description
 
 #### Exposing structure 
 
@@ -96,18 +95,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +1
 
- 
-
-Tasks 
-=====
-
- 
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 -   :white_check_mark: Allow granule based readers to expose inner
     structure
@@ -119,8 +110,8 @@ has enough paid or volunteer time lined up to be a success*
     -   <http://docs.geotools.org/latest/userguide/library/coverage/mosaic.html> (code example)
     -   NetCDF page with code example
 
-API Changes 
-===========
+## API Changes 
+
 
 StructuredCoverageGridReader 
 ----------------------------
@@ -372,8 +363,7 @@ public interface GranuleStore extends GranuleSource {
 }
 ```
 
-Documentation changes 
-=====================
+## Documentation Changes
 
 The interfaces are purely additive, so no existing documentation requires to be changed.
 

@@ -23,11 +23,9 @@ Content:
 -   [Proposal to assign our copyright to
     OSGeo](Proposal-to-assign-our-copyright-to-OSGeo)
 
-Description 
-===========
+## Description
 
-2008 
-----
+### 2008
 
 The board has met and approved a letter for us to sign:
 
@@ -37,8 +35,7 @@ GeoTools IRC Meeting of January 21, 2008 accepted this document and made the dec
 After email discussion, [Jody Garnett](https://github.com/jodygarnett) made the decision to
 require new contributors to sign this document prior to handing out svn access.
 
-2007 
-----
+### 2007
 
 Adrian Custer's work leading up to this proposal is found here: [Geotools Legal
 Review](Geotools-Legal-Review)
@@ -57,8 +54,7 @@ We have received conflicting advice from different board members (along the foll
     contacting all the developers; and the record of the developers is to be found in version
     control.
 
-2006 
-----
+### 2006 
 
 The providence review of all the files has previously been done to identify the origin and license
 terms of the files and find any problem areas. These issues have all been marked.
@@ -69,8 +65,7 @@ working assumption was that the new headers would all assign copyright, at least
 Open Source Geospatial Foundation. As part of this change, it was assumed that many developers would
 sign a document formally assigning the contributor's copyright over to OSGeo.
 
-Status 
-======
+## Status
 
 This proposal has been slapped together based on a number of recent irc meetings. Apparently much of
 the initial communication we had with the OSGeo board was complicated by talking with their legal
@@ -111,14 +106,10 @@ assumption; we are no longer accepting new contributors until the sign and send 
 agreement. [Adrian Custer](https://github.com/acuster) was kind enough to update the
 developers guide
 
-Tasks 
-=====
+## Tasks
 
 
-
-
-Get a Contributors Agreement and Sign it 
-----------------------------------------
+### Get a Contributors Agreement and Sign it 
 
 1.  :white_check_mark: acuster: Attend November 2nd [OSGeo Board
     Meeting](http://wiki.osgeo.org/index.php/Thirtieth_Board_Meeting), ask board for a direction
@@ -146,8 +137,7 @@ Get a Contributors Agreement and Sign it
     -   Some members have asked for more time, we will check with osgeo central just before
         graduation and do a final cut
 
-Update Headers 
---------------
+### Update Headers 
 
 1.  module maintainers: update header as shown
     -   cql providence review
@@ -166,19 +156,17 @@ Update Headers
 It would make sense to refresh the providence review at this time; basically a manual sanity check
 of header information. Particularly important for new modules listed above.
 
-Out of Scope - Update License 
------------------------------
+### Out of Scope - Update License 
 
 We are only worried about OSGeo Graduation (signing the contributors agreement and updating our
 headers by hand as part of a providence review). Changing license to LGPL3 is out of scope. If we
 update our license in the future chances are we can do it with a search and replace (something that
 is not an option here).
 
-API Changes 
-===========
+## API Changes 
 
-Updating a Normal Header 
-------------------------
+
+### Updating a Normal Header 
 
 Normal Headers are a mix of boiler plate, initial (c) holders and some license information.
 
@@ -232,8 +220,7 @@ package org.geotools.catalog;
 package org.geotools.catalog;
 ```
 
-Updating an Empty Header 
-------------------------
+### Updating an Empty Header 
 
 Empty Headers are something that was probably just added to the library
 
@@ -272,8 +259,7 @@ package org.geotools.demo.example;
 package org.geotools.demo.example;
 ```
 
-Updating Something Odd 
-----------------------
+### Updating Something Odd 
 
 Something Odd is usuall one of three things:
 
@@ -387,8 +373,7 @@ it from the pom.xml build.
 package org.geotools.feature;
 ```
 
-Documentation Changes 
-=====================
+## Documentation Changes 
 
 Please list the pages effected by this proposal.
 

@@ -87,8 +87,7 @@ DirectPosition here = build.createPosition( 48.44, -123.37 );
 Point point = build.createPoint(here);
 Point point2 = build.createPoint( 48.44, -123.37 );
 ```
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Website:
 

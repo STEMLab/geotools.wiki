@@ -6,8 +6,7 @@
 
 * Tagline: OSGi deployment is hampered by many jars
 
-Description 
-===========
+## Description
 
 Currently, uDig wraps up the GeoTools library (and all its jars) into a single bundle. This has been
 an okay stop-gap solution - but now more projects are making use of OSGi bundles and are being held
@@ -47,8 +46,7 @@ There are a number of organizational prerequisites:
     number of split packages and the use of META-INF/services. In some cases, one has to be prepared
     for extra manual work when external libraries have split packages or cyclic dependencies.)
 
-Status 
-======
+## Status
 
 This proposal is open for discussion.
 
@@ -96,8 +94,7 @@ API Changes
 
 None.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Pages affected by this proposal:
 

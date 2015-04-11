@@ -2,8 +2,7 @@
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-3364>, <https://osgeo-org.atlassian.net/browse/GEOT-3375>
 
-Description 
-===========
+## Description
 
 GeoTools is currently using GeoAPI 2.3-M2; this proposal is to copy the contents of both geoapi and
 geoapi-pending into a new gt-opengis module. The license information (in the pom.xml) is updated to
@@ -42,8 +41,7 @@ Related discussion:
     directory all represent material under the OGC banner and license. This was rejected as it hid
     core interfaces and abstraction out of sight.
 
-Status 
-======
+## Status
 
 This proposal has been updated in response to email discussion and is ready for voting:
 

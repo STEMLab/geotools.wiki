@@ -6,8 +6,7 @@
 
 * Tagline: Programmatically extending SLD Graphic capabilities
 
-Description 
-===========
+## Description
 
 Map creation often calls for usage of symbols that are not supported directly by Mark and
 ExternalGraphic SLD elements.
@@ -264,8 +263,7 @@ Given an URL like `mil2525b://${mil2525Att`} and a Feature whose mil2525Att valu
 `strConcat("mil2525b://",property("mil2525Att"))` that the style factory will evaluate in order to
 get to `"mil2525b://SFGPUCAAA-*****"`.
 
-Status 
-======
+## Status
 
 This proposal has been accepted; the work is done except for the documentation.
 
@@ -278,14 +276,10 @@ Voting has completed:
 -   [Martin Desruisseaux](https://github.com/desruisseaux)
 -   [Simone Giannecchini](https://github.com/simboss) (pending - see email)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  :white_check_mark: Implement the proposed factory interfaces and
     develop a helper class to look for the right factory given a URL (and format) (aaime)
@@ -300,8 +294,7 @@ has enough paid or volunteer time lined up to be a success*
 7.  Implement other factories as time permits (out of the scope of this proposal)
 8.  write change proposal for OGC SLD Specification to pass changes to standard
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

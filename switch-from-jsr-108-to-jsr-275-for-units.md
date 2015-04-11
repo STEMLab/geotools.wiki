@@ -6,8 +6,7 @@
 
 * Tagline: JSR-275 is ready
 
-Description 
-===========
+## Description
 
 We make use of a Units library for keeping track of the difference between meters and feet etc... We
 have been making use of an offical JSR-108 jar.
@@ -35,14 +34,10 @@ Voting results:
 -   [Martin Desruisseaux](https://github.com/desruisseaux) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
-=====
+## Tasks
 
-This section is used to make sure your proposal is complete (did you remember documentation?) and
-has enough paid or volunteer time lined up to be a success.
-
-
-
+*This section is used to make sure your proposal is complete (did you remember documentation?) and
+has enough paid or volunteer time lined up to be a success*
 
 1.  Fix the dependency in GeoAPI, and deploy a new jar
 2.  Fix any and all compile errors (mostly import statements; but may make use of the Quantity
@@ -50,8 +45,8 @@ has enough paid or volunteer time lined up to be a success.
 3.  Update the user guide; there is very little documentation on Units use so this will not take
     long.
 
-API Changes 
-===========
+## API Changes 
+
 
 Change the import; use Quantity package.
 
@@ -91,8 +86,7 @@ UnitFormat.getInstance().label(PPM, "ppm");
 
 Note the class name change from `Converter` to `UnitConverter`.
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 We will need to change the following:
 

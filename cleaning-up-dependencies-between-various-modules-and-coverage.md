@@ -70,8 +70,7 @@ Before | After
 `org.geotools.data.DataUtilities\#wrapGc(GridCoverage gridCoverage)`,`org.geotools.data.DataUtilities\#wrapGcReader(AbstractGridCoverage2DReader gridCoverageReader, GeneralParameterValue[] params)` | Moved to org.geotools.resources.coverage.CoverageUtilities
 `ext/coverage\_development/imageio/*` | Move to `spike/imageio/*`
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Website:
 

@@ -4,8 +4,7 @@
 
 * Tagline: Modifying FunctionName to support detailed info about argument/return parameters.
 
-Description 
-===========
+## Description
 
 Currently the FunctionName interface only represents some limited information about a function in
 terms of its arguments:
@@ -25,8 +24,7 @@ included in a filter capabilities document when describing supported functions.
 The current patch implementing this proposal can be found
 [here](http://jira.codehaus.org/secure/attachment/55041/GEOT-3569.patch).
 
-Status 
-======
+## Status
 
 Voting has not started yet:
 
@@ -38,14 +36,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) (current OSGeo representative): +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  :white_check_mark: API changed based on BEFORE / AFTER
 2.  :white_check_mark: Update default implementation
@@ -55,8 +49,8 @@ has enough paid or volunteer time lined up to be a success*
 -   [GEOT-3569](https://osgeo-org.atlassian.net/browse/GEOT-3569) Add detailed information about Function
     arguments and return type to FunctionName  
 
-API Changes 
-===========
+## API Changes 
+
 
 FunctionName 
 ------------

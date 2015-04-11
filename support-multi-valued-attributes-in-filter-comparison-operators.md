@@ -6,8 +6,7 @@
 
 * Tagline: filter x-path
 
-Description 
-===========
+## Description
 
 The proposal is to modify the following filters:
 
@@ -169,8 +168,7 @@ public boolean evaluate(Object feature) {
 public abstract boolean evaluateInternal(Object value1, Object value2);
 ```
 
-Status 
-======
+## Status
 
 Proposal accepted, work is proceeding on the 8.x branch:
 

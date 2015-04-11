@@ -6,8 +6,7 @@
 
 * Tagline: Remove DataStore.getView method
 
-Description 
-===========
+## Description
 
 DataStore.getView(Query) returns a SimpleFeatureSource. The javadocs are a bit vague on the purpose
 of this method. It doesn't seem to be used in GeoTools or GeoServer (aaime) although Jody says he
@@ -43,8 +42,7 @@ Query query = ...
 SimpleFeatureSource view = DataUtilities.createView( ds, query );
 ```
 
-Status 
-======
+## Status
 
 Done. Patch applied to 2.7.x
 

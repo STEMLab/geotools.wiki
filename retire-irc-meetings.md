@@ -4,8 +4,7 @@
 
 * Tagline: what time was the meeting again?
 
-Description 
-===========
+## Description
 
 We introduced a change procedure a couple of years ago in order to be accountable and focus on
 library stability. One of the reasons this proposal was well recieved by my employer at the time was
@@ -16,8 +15,7 @@ longer being useful (or attended).
 
 As such I would like to end the weekly IRC meetings.
 
-Status 
-======
+## Status
 
 Voting has completed:
 
@@ -32,8 +30,7 @@ Voting has completed:
 
 1.  :white_check_mark: Update the developers guide
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [3.1 Internet Relay Chat](http://docs.codehaus.org/display/GEOT/3.1+Internet+Relay+Chat)
 

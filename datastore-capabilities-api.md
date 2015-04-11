@@ -6,8 +6,7 @@
 
 * Tagline: Datastore capabilities
 
-Description 
-===========
+## Description
 
 Dealing with datastores often means adding instanceof and try/catch blocks around the code to figure
 out what the data store can - actually do. There is no straight way to query the datastore about
@@ -62,8 +61,7 @@ public class DataCapabilities {
 DataCapabilities has been defined as a class so that it can be extended in the future without
 breaking the API.
 
-Status 
-======
+## Status
 
 This proposal is under construction.
 
@@ -161,8 +159,7 @@ By quering the capabilities it's possible to know in advance what can be done wi
    }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 We may need to update the demos.
 

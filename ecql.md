@@ -145,8 +145,7 @@ class ECQL {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages affected by this proposal*
 

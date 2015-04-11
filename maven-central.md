@@ -4,8 +4,7 @@
 
 * Tagline: Publish to Maven Central
 
-Description 
-===========
+## Description
 
 I'm interested in publishing geotools artifacts to maven central.  The [maven central
 guidelines](http://maven.apache.org/guides/mini/guide-central-repository-upload.html) require all of
@@ -184,8 +183,7 @@ jsqlparser:jsqlparser:jar:0.3.14
 
 net.sourceforge.groboutils:groboutils-core:jar:5
 
-Status 
-======
+## Status
 
 Voting has not started yet:
 
@@ -197,14 +195,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  Review dependencies and compare to maven central
 2.  Collaborate on vecmath replacement or change dependency to version 1.3.1
@@ -220,8 +214,7 @@ has enough paid or volunteer time lined up to be a success*
     3.  OSGeo? Would need to ask SAC for a Nexus or similar and set up an arrangement between the
         two organizations.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

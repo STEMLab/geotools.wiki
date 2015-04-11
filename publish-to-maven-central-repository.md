@@ -6,8 +6,7 @@
 
 * Tagline: repo where art thou?
 
-Description 
-===========
+## Description
 
 We have published GeoTools, over the years, to any number of different repositories. And then moved
 on; usually because the repositories cannot handle the strain.
@@ -36,8 +35,7 @@ Reference:
 
 -   <http://docs.codehaus.org/display/HAUSMATES/Maven+Guide>
 
-Status 
-======
+## Status
 
 This proposal is stalled waiting for volunteers to sign up to the tasks section.
 
@@ -129,8 +127,7 @@ Change to codehaus for publication
   </distributionManagement>
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

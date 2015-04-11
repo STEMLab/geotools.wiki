@@ -6,8 +6,7 @@
 
 * Tagline: Promote gt-grid module to supported
 
-Description 
-===========
+## Description
 
 The unsupported gt-grid module contains classes to create vector grids (aka lattices) as described
 in the user guide page (now [here](http://docs.geotools.org/latest/userguide/extension/grid.html)).
@@ -16,8 +15,7 @@ for some time in GeoServer and elsewhere.
 
 It is proposed to promote the module to extension and for the module maintainer to be mbedward.
 
-Status 
-======
+## Status
 
 Voting has started:
 
@@ -41,8 +39,7 @@ API Changes
 
 ### AFTER 
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 None. [A page](http://docs.geotools.org/latest/userguide/extension/grid.html) describing the module
 and giving use examples has been in the user guide for some time.

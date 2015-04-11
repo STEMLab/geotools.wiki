@@ -60,8 +60,7 @@ API Changes
 
 No api changes
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 No documentation changes
 

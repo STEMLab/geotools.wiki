@@ -2,8 +2,7 @@
 
 * Tracker: [GEOT-4344](https://osgeo-org.atlassian.net/browse/GEOT-4344)
 
-Description 
-===========
+## Description
 
 The idea is to split the app-schema module in three:
 
@@ -44,8 +43,7 @@ Considering the 'partly' ported classes.
 
 The gt-complex module will have a dependency on the module gt-app-schema-resolver.
 
-Status 
-======
+## Status
 
 This proposal is currently being voted on:
 
@@ -57,14 +55,10 @@ This proposal is currently being voted on:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  :white_check_mark: NC: move/copy all the classes (specified above) into
     new module 'gt-complex'
@@ -77,13 +71,12 @@ has enough paid or volunteer time lined up to be a success*
 4.  NC: review the geotools documentation and update
     -   upgrade instructions for 9.x will need to mention this new dependency
 
-API Changes 
-===========
+## API Changes 
+
 
 The API will not change because of this.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 gt-complex should get its own page in the GeoTools User Documentation. ** The application-schema
 documentation page says "Key to the configuration of the app-schema module is the *mapping file*".

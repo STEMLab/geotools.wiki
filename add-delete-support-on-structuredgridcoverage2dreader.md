@@ -2,8 +2,7 @@
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4640>
 
-Description 
-===========
+## Description 
 
 This proposal aims on adding the capability to do a cleanup delete of a
 coverageStore/GridCoverageReader.
@@ -24,8 +23,7 @@ do that cleanup operation by also potentially delegating some jobs to the underl
 As an instance, an ImageMosaic made of NetCDFs, will delegate some cleanup to the underlying NetCDF readers (which implements the StructuredGridCoverage2DReader too) to delete hidden files and purge quick access DBs.
 
 
-Implementation changes 
-----------------------
+### Implementation changes 
 
 The updated **StructuredGridCoverage2Dreader** will define a new **delete** method to cleanup
 everything associated to the reader. Moreover, the **removeCoverage** method will be updated by
@@ -34,8 +32,7 @@ deleting the referred files. Finally, a new ***FileSetManager*** interface will 
 to take note of sidecar/auxiliary files, remove or purge them. Specific FileSystem related
 implementation will also phisically remove or purge files from disk.
 
-Status 
-======
+## Status 
 
 Voting has started:
 
@@ -47,8 +44,7 @@ Voting has started:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks 
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
@@ -58,11 +54,9 @@ has enough paid or volunteer time lined up to be a success*
 3.  Implement it on imageMosaic and test it against H2 :white_check_mark:
 4.  Update the user guide
 
-API Changes 
-===========
+## API Changes 
 
-StructuredGridCoverage2DReader 
-------------------------------
+### StructuredGridCoverage2DReader 
 
 BEFORE:
 
@@ -98,8 +92,7 @@ public interface StructuredGridCoverage2DReader extends GridCoverage2DReader {
 }
 ```
 
-FileSetManager 
---------------
+### FileSetManager 
 
 AFTER:
 
@@ -124,8 +117,7 @@ public interface FileSetManager {
 }
 ```
 
-Usage Examples 
---------------
+### Usage Examples 
 
 ```java
     final File file = new File("/data/mosaic");
@@ -135,8 +127,7 @@ Usage Examples
     reader.delete(true);
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 *list the pages effected by this proposal*
 

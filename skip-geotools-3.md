@@ -7,8 +7,7 @@
 This proposal does not change our project project procedures or policy, it reflects confidence in
 our approach.
 
-Description 
-===========
+## Description
 
 The proposal is to skip GeoTools 3 (and the clean break with compatibility it represents) and go
 with\
@@ -190,8 +189,7 @@ Example of svn commands:
 
 
 
-Status 
-======
+## Status
 
 This proposal has been approved for [8.x](8.x).
 

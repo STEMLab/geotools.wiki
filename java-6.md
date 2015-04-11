@@ -4,8 +4,7 @@
 
 * Tagline: I can haz 6?
 
-Description 
-===========
+## Description
 
 Java 5 has gone past it's used by date and is no longer easily available for the developer\
  community to work with. While we have had a large portion of our user community "stuck" with Java 5
@@ -20,8 +19,7 @@ This combination allows us to check out Java 6 issues early; while reducing the 
 must back port bug fixes. Note this overhead is greater than normal due to the requirement to have
 two separate environments.
 
-Status 
-======
+## Status
 
 Voting is underway:
 
@@ -33,11 +31,7 @@ Voting is underway:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss) +0
 
-Tasks 
-=====
-
-
-
+## Tasks
 
 1.  :white_check_mark: aa: check build in Java 6 an apply eventual patches
     -   :white_check_mark: Update pom to indicate 1.6 as a compiler setting

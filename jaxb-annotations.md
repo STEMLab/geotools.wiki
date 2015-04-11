@@ -110,11 +110,7 @@ Community support:
 
 -   [Gabriel Roldán](https://github.com/groldan) +1
 
-Tasks 
-=====
-
-
-
+## Tasks
 
 [Cédric Briançon](https://github.com/cedricbr) will be doing the following work:
 

@@ -325,8 +325,7 @@ public class FeatureIdImpl implements FeatureId {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 There has been little documentation thus far around the behaviour of events during editing; so in
 that sense our work is easy.

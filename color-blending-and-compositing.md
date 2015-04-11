@@ -222,8 +222,7 @@ public interface FeatureTypeStyle extends org.opengis.style.FeatureTypeStyle {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *I cannot find documentation pages talking about styling? There is just a very basic tutorial*
 

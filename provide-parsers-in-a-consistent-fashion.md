@@ -210,8 +210,7 @@ public void exampleMethod( ... ){
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Website:
 

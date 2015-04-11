@@ -6,8 +6,7 @@
 
 * Tagline: OnlineTestCase support for failure on failed connection
 
-Description 
-===========
+## Description
 
 OnlineTestCase provides infrastructure for configuring online test case fixtures. The current
 behaviour disables the test if an exception is thrown in the connect() method. It is proposed that
@@ -36,8 +35,7 @@ Announcement of this proposal, and following discussion:
 
 -   <http://n2.nabble.com/Proposal%3A-OnlineTestCase-support-for-failure-on-failed-connection-td2261751.html>
 
-Status 
-======
+## Status
 
 This proposal has been accepted. The implementation is complete.
 
@@ -74,8 +72,7 @@ skip.on.failure = false
 
 If this key is absent or set to `true`, the original behaviour is retained.
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 A note will be added to the testing page to record this optional behaviour:
 

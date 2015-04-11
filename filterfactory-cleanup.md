@@ -6,8 +6,7 @@
 
 * Tagline: Pull up methods from FilterFactory2
 
-Description 
-===========
+## Description
 
 Out of discussion with Micheal Bedward it seems that FilterFactory2 is the cause for some confusion.
 
@@ -20,8 +19,7 @@ Taking a look at the issue today I also note that many methods accept a literal 
  since we don't use that in practice this results in a lot of useless methods that nobody\
  will ever call.
 
-Status 
-======
+## Status
 
 This proposal is under construction.
 
@@ -89,8 +87,7 @@ public interface FilterFactory2 extends FilterFactory {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *Code examples won't be effected by this proposal.*
 

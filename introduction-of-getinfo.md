@@ -392,8 +392,7 @@ class Layer {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

@@ -4,8 +4,7 @@
 
 * Tagline: Query vs DefaultQuery
 
-Description 
-===========
+## Description
 
 Query is an interface with a single implementation ... DefaultQuery. As such it is not earning its
 keep and represents needless complexity.
@@ -28,8 +27,7 @@ class DefaultQuery extends Query {
 Patch is available on the attached bug report; it also updates the query Java docs (something else
 that can be improved without a proposal).
 
-Status 
-======
+## Status
 
 This proposal is ready; there is a patch that can be applied.
 

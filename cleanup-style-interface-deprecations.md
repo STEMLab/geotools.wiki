@@ -6,8 +6,7 @@
 
 * Jira: [GEOT-2468](https://osgeo-org.atlassian.net/browse/GEOT-2468) used to report progress
 
-Description 
-===========
+## Description
 
 A previous withdrawn proposal, [Upgrading styles with GeoAPI
 Interfaces](Upgrading-styles-with-GeoAPI-Interfaces), introduced GeoAPI interfaces for
@@ -36,8 +35,7 @@ interface) the GeoTools codebase will continue to make use of the GeoTools inter
 offer a read-write extension. This arrangement allows us to use the excellent work that went into
 producing Symbology Encoding 1.1 interfaces while preserving our current work flow.
 
-Status 
-======
+## Status
 
 This proposal is ready to go; however there is no paid contract work behind it; as such it will need
 to be a community effort.
@@ -184,8 +182,7 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 The rendering and style section of the user guide can be updated after this work is complete.
 

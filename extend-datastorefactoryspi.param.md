@@ -61,8 +61,8 @@ We're looking for a cheaper alternative, which may just be adding an extra `isPa
 `DataStoreFactorySpi.Param` with a `Map<String, Object>` of extra metadata accompanied of well known
 keys.
 
-API Changes 
-===========
+## API Changes 
+
 
 BEFORE 
 ------
@@ -136,8 +136,7 @@ if( Boolean.TRUE.equals( param.metadata( IS_PASSWORD ) ) }{
 }
 ```
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 Website:
 

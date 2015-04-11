@@ -1,7 +1,6 @@
 * Contact: [Nicola Lagomarsini](https://github.com/n-lagomarsini), [Daniele Romagnoli](https://github.com/dromagnoli)
 
-Description 
-===========
+## Description
 
 This proposal aims on removing the Views Management on the **GridCoverage2D** class.
 **ViewsManager** machinery has been introduced to deal with packed coverage data whilst, in the vast
@@ -41,8 +40,7 @@ will be removed, since their change will not affect the public APIs.
 It also should be pointed out that, since the *getSampleToGeophysics* method is not part of the OGC
 specification, it will be deprecated from the **SampleDimension** interface.
 
-Status 
-======
+## Status
 
 Voting has not started yet:
 
@@ -54,14 +52,10 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 1.  API changed based on BEFORE / AFTER :white_check_mark:
 2.  Remove Views Management code from GeoTools project :white_check_mark:
@@ -70,8 +64,8 @@ has enough paid or volunteer time lined up to be a success*
 5.  Update Views Management Tests :white_check_mark:
 6.  Remove Views related documentation
 
-API Changes 
-===========
+## API Changes 
+
 
 Category 
 --------
@@ -329,8 +323,7 @@ public static ViewType preferredViewAfterOperation(final GridCoverage2D coverage
 
  
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 *list the pages effected by this proposal*
 

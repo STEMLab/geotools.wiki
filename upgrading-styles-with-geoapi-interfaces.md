@@ -4,8 +4,7 @@
 
 * Tagline: Style Upgrade
 
-Description 
-===========
+## Description
 
 Currently, GeoTools styles package is based on OGC SLD 1.0.0.
 
@@ -359,8 +358,7 @@ NOTES:
 Those are only the most interesting/problematic changes, feel free to explore the interfaces to find
 other changes.
 
-Status 
-======
+## Status
 
 This proposal was started by [Johann Sorel](https://github.com/eclesia) but never
 completed; please see [Cleanup Style Interface
@@ -380,14 +378,10 @@ Community support:
 
 -   [Johann Sorel](https://github.com/eclesia) +1
 
-Tasks 
-=====
+## Tasks
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
-
-
-
 
 July 15th deadline:
 

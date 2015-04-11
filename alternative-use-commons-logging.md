@@ -80,8 +80,7 @@ if(LOGGER.isWarningEnabled())
 // log4b is un-translatable to commons logging
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [02 Integration Basics](http://docs.codehaus.org/display/GEOTDOC/02+Integration+Basics)
 -   [Logging](http://docs.codehaus.org/display/GEOTDOC/Logging)

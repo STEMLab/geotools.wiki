@@ -1,9 +1,8 @@
-* Contact: [Andrea Aime](https://github.com/aaime
+* Contact: [Andrea Aime](https://github.com/aaime)
 
 * Tracker: [GEOT-4827](https://osgeo-org.atlassian.net/browse/GEOT-4827)
 
-Description 
-===========
+## Description
 
 GeoTools ad the moment provides not support for geometries containing arcs of circle, as described
 in GML 3 and supported by various spatial databases. The basics for this proposal have been laid out
@@ -167,26 +166,17 @@ Voting has not started yet:
 -   [Jody Garnett](https://github.com/jodygarnett) +1
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks 
 
 *This section is used to make sure your proposal is complete (did you remember documentation?) and
 has enough paid or volunteer time lined up to be a success*
 
-
-
-
 1.  Update the user guide: add a section on geometries made of circular arcs, how to recognize them,
     how to deal with them
-2.  Update or provided sample code in demo\
-    \
+2.  Update or provided sample code in demo
 
-Documentation Changes 
-=====================
+## Documentation Changes
 
 -   A new tutorial describing curved geometries
 -   One sample showing how to build some, wrap them in features, and encode the result in GML3
-
-
-
 

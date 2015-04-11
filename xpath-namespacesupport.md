@@ -6,8 +6,7 @@
 
 * Tagline: xpath across deep waters
 
-Description 
-===========
+## Description
 
 The goal is to enable the following code example that uses xpath namespaces:
 
@@ -83,8 +82,7 @@ Discussion:
     in a sax support structure. The alternative interface, NamespaceContext is hard to locate a good
     non deprecated implementation (gabriel was still looking at the time of writing)
 
-Status 
-======
+## Status
 
 Work has completed; the jira was marked as resolved.
 

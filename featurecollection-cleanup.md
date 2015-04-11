@@ -290,8 +290,7 @@ Implementation specific FeatureCollection classes:
     up as a SimpleFeatureCollection
 
 
-Status 
-======
+## Status
 
 This proposal is the subject of a grass roots revolution on the geotools-devel list; indeed the
 revolution is on going and will not be televised.
@@ -396,8 +395,7 @@ no progress | done               | impeded    | lack mandate/funds/time | volunt
     5.  :white_check_mark: JG: uDig pull
         request: <https://github.com/uDig/udig-platform/pull/161>
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 The following documentation needs to be updated:
 

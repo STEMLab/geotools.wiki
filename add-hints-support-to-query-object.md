@@ -126,8 +126,7 @@ public void exampleMethodFeatureSource source, Filter filter){
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 :warning: To be filled in when a final design is approved
 

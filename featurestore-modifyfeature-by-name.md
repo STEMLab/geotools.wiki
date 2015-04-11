@@ -4,8 +4,7 @@
 
 * Tagline: modifyFeatures(Name,Value,Filter)
 
-Description 
-===========
+## Description
 
 I have a bug assigned to me, [GEOT-2376](https://osgeo-org.atlassian.net/browse/GEOT-2376) covering what
 appears to be a mistake early on when defining FeatureStore. The modifyFeature methods both take an
@@ -66,8 +65,7 @@ Related:
 -   It would be kind to add SimpleFeatureStore implementations that take a String should that
     proposal be accepted.
 
-Status 
-======
+## Status
 
 This bug report now needs a proposal as it reflects an api change; the patch is ready.
 

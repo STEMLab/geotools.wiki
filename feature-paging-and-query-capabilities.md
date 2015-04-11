@@ -217,8 +217,7 @@ Voting has not started yet:
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   Developers Guide will need a section on handling QueryCapabilities and Query.offset
 -   [Data Module](http://docs.codehaus.org/display/GEOTOOLS/Data+Module) from the [Module

@@ -1,5 +1,4 @@
-Description 
-===========
+## Description
 
 We have a received a [reques](Dual-License-Request)t on geotools-devel to relicense a
 subset of the codebase under the apache license to facilitate collaboration with the apache sis-dev
@@ -153,8 +152,8 @@ Contributor support:
     -   An email sent to geotools-devel notifying of the requested file, followed by approval from
         any PMC member
 
-API Changes 
-===========
+## API Changes 
+
 
 Apache 2.0 License 
 ------------------

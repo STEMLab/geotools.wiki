@@ -141,8 +141,7 @@ import org.geotools.util.Logging;
 private static final Logger LOGGER = Logging.getLogger("org.geotools.rendering");
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [02 Integration Basics](http://docs.codehaus.org/display/GEOTDOC/02+Integration+Basics) -
     including logging redirection in the steps needed to run GeoTools inside a J2EE environment

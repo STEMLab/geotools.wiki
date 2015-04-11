@@ -6,8 +6,7 @@
 
 * Tagline: Sphinx documentation process
 
-Description 
-===========
+## Description
 
 This proposal outlines a process for generating and managing project documentation with Sphinx.
 
@@ -52,8 +51,7 @@ The hudson server will be updated to build docs continuously in the same manner 
 base is built when changes occur. On successful builds the latest version of the documentation will
 be published.
 
-Status 
-======
+## Status
 
 Completed.
 
@@ -85,8 +83,7 @@ API Changes
 
 n/a
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 Docs currently living in `web` will be separated and moved into `docs`.
 

@@ -65,8 +65,7 @@ This proposal is currently underconstruction:
 -   [Richard Gould](https://github.com/rgould)
 -   [Simone Giannecchini](https://github.com/simboss)
 
-Tasks 
-=====
+## Tasks
 
 1.  Fix up ReferencingFactoryFinder with new methods.
 2.  Writes a Ant task performing global search-and-replace. This is a very trivial and low-risk

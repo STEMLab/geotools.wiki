@@ -7,8 +7,7 @@
 * Tagline: I have had enough of generics being used in the core experience of new users; it makes the code
 complicated.
 
-Description 
-===========
+## Description
 
 The [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore) had a
 couple of options for introducing geoapi feature into the codebase; and chose to do so with the
@@ -147,8 +146,7 @@ Branch:
 -   contains both of the above patches
 -   based on email discussion SimpleFeatureIterator was added into the mix
 
-Status 
-======
+## Status
 
 This proposal is made on April 25th, given the nature of the patch I would like to move quickly on
 it.

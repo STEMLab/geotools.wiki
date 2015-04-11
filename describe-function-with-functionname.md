@@ -4,8 +4,7 @@
 
 * Tagline: describe a function
 
-Description 
-===========
+## Description
 
 The gt-opengis interfaces provide the concept of \***FunctionName**\*. We currently make
 FunctionName available through the FunctionFactory interface; this offers a the name of the
@@ -25,8 +24,7 @@ See tasks for a description of the current patch.
 The optional part of this proposal has been carved off as a separate undertaking: [FilterFactory
 cleanup](FilterFactory-cleanup)
 
-Status 
-======
+## Status
 
 This proposal needs some discussion; but it already has a patch on the attached JIRA.
 
@@ -105,8 +103,7 @@ class FunctionFinder {
 }
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   <http://docs.geotools.org/latest/userguide/library/opengis/filter.html>
 -   <http://docs.geotools.org/latest/userguide/library/main/filter.html>

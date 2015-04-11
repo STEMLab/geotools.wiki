@@ -6,8 +6,7 @@
 
 * Tagline: is the server up?
 
-Description 
-===========
+## Description
 
 [Refractions Research](http://refractions.net) has been kind enough to host our svn since around
 2004. At the time GeoTools was hosted on Source Forge and everyone was loosing a day a week due to
@@ -48,8 +47,7 @@ Please understand we are running a couple of days downtime a month; I would rath
 front to improve the situation (and thus be able to plan for it) then have my project deadlines in
 danger.
 
-Status 
-======
+## Status
 
 Voting for this proposal was carried out with the choice between OSGeo and CodeHaus hardware.
 
@@ -192,8 +190,7 @@ Move to osgeo servers:
  </scm>
 ```
 
-Documentation Changes 
----------------------
+## Documentation Changes
 
 -   [Home](http://docs.codehaus.org/display/GEOT/Home) SVN checkout instructions need to be updated
 
