@@ -6,23 +6,18 @@
 
 * Tagline: Publish / Find / Bind for EPSG Authority
 
-Description 
------------
+## Description 
 
 Use of an EPSG Authority implementation in a Java EE container.
 
 -   Need to supply a Hint that an EPSG Authority can use to look up a DataSource using JNDI
 -   Create seperate EPSGAuthorityFactory for this use
 
-#### Status 
+## Status 
 
 Initial research completed [J2EE and Connection
 Pools](http://docs.codehaus.org/display/GEOTOOLS/J2EE+and+Connection+Pools), this first proposal
 only touches on the use of data source with respect to EPSG Authority.
-
-
-
-
 
 This proposal was reviewed and accepted:
 
@@ -32,126 +27,31 @@ This proposal was reviewed and accepted:
 -   martin +1
 -   .... proposal accepted by default w/ two weeks and no negative votes
 
-
-
-
-
-
-
-
-
-
-
-#### Resources 
-
-
-
-
-
-
-
- 
-[File](/display/GEOTOOLS/DataSource+Hint+for+EPSG?sortBy=name&sortOrder=ascending)
-<span
-class="propersortedby $sortOrder">[Modified](/display/GEOTOOLS/DataSource+Hint+for+EPSG?sortBy=date&sortOrder=descending)</span>
-
-
-
-
-
-No files shared here yet.
-
-
-
-
-<span>Drag and drop to upload or browse for files</span> ![](images/icons/wait.gif)
-
-Upload file
-
-
-
-File description
-
-
-
-
-
-
-<div>
-
-
-
-
-
-
-
-
+## Tasks
 
             | :white_check_mark: | :no_entry: | :warning:               | :negative_squared_cross_mark: |
 ------------|--------------------|------------|-------------------------|-------------------------------|
 no progress | done               | impeded    | lack mandate/funds/time | volunteer needed              |
 
-
 A target release is also provided for each milestone.
 
 
-Milestone 1
+Milestone 1: 2.4-M2:
 
-2.4-M2
+1. [Jody Garnett](https://github.com/jodygarnett) Initial Implementation for oracle-epsg
+2. [Jody Garnett](https://github.com/jodygarnett) Testing and review
 
- 
+Milestone 2: 2.5-M1
 
- 
+3. [Jody Garnett](https://github.com/jodygarnett) test and release
+4. [Jody Garnett](https://github.com/jodygarnett) update documentation
 
-[Jody Garnett](https://github.com/jodygarnett)
+Milestone 3: 2.5.0
 
-Initial Implementation for oracle-epsg
+5. verify user documentation
+6. include in release
 
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-Testing and review
-
-Milestone 2
-
-2.5-M1
-
- 
-
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-test and release
-
- 
-
-[Jody Garnett](https://github.com/jodygarnett)
-
-update documentation
-
-Milestone 3
-
-2.5.0
-
- 
-
- 
-
- 
-
-verify user documentation
-
- 
-
- 
-
-include in release
-
-
-API Changes 
------------
+## API Changes 
 
 Before this change GeoTools relies on a javadoc comment - to wit: use of the the hard coded JNDI
 look up String "epsg/authority".
@@ -211,14 +111,12 @@ public CoordinateReferenceSystem acquireCRS(){
 
 It appears that we should control the "default" (ie when Hints is null) by use of a System property.
 
-Documentation Changes 
----------------------
+## Documentation Changes 
 
 Website:
 
--   Update [Module matrix](http://docs.codehaus.org/display/GEOTOOLS/Module+Matrix) page with
-    oracle-epsg
--   Update [Upgrade to 2.5](Upgrade-to-2.5) instructions
+-   Update Module matrix page with oracle-epsg
+-   Update Upgrade to 2.5 instructions
 
 User Guide:
 
@@ -229,7 +127,4 @@ Issue Tracker:
 -   create a jira to track this proposal
 -   update jira when proposal is accepted
 -   close created jira when release is made
-
-
-
 
