@@ -113,6 +113,7 @@ Milestone 2 | 2.4.M0 | Test Project Procedure
 :negative_squared_cross_mark: |  | Adjust process based on feedback
 
 Milestone 3 | 2.4.0 | Publish Project Procedure
+-------------|--------|--------------
 |   | [Andrea Aime](https://github.com/aaime) | Review modified developers guide and remove "pending" tags
 | :negative_squared_cross_mark: |  | Included modified developers guide in 2.4.0 release
 
@@ -126,21 +127,17 @@ Documentation Changes
 
 Website:
 
--   Update [Development](Development) page with a [Proposals](Proposals) child
+-   Update wiki with a [Proposals](Proposals) page and [[Template]]
 
 Developers Guide:
 
 -   Create a developers guide procedure page: [GeoTools change
-    proposal](http://docs.codehaus.org/display/GEOT/GeoTools+change+proposal)
--   Update (or remove): [Making a major API
-    shift](http://docs.codehaus.org/display/GEOT/Making+a+major+API+shift)
+    proposal](http://docs.geotools.org/latest/developer/procedures/proposal.html)
+-   Update (or remove): [Working on the stable branch](http://docs.geotools.org/latest/developer/procedures/stable.html)
 -   Provide a page on continuum care and feeding: [Continuous
-    Integration](http://docs.codehaus.org/display/GEOT/Continuous+Integration)
+    Integration](http://docs.geotools.org/latest/developer/procedures/build_server.html)
 
 Issue Tracker:
 
 -   Look into making a proposals component
-
-
-
 
