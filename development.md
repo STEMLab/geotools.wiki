@@ -39,6 +39,5 @@ Attachments
 -----------
 
 * [[development/GTSteering.odt]]
-* [[development/Individual Contributor
-Agreement.pdf]]
+* [[development/Individual Contributor Agreement.pdf]]
 * [[development/GTSteering.pdf]]
