@@ -124,16 +124,16 @@ A target release is also provided for each milestone.
 
 *  Milestone 1: 2.4-M4
 
-# :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out DataSourceFactorySPI
-# :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out Unwrapper
-# :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle, MySql)
-# :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch DB2 to DataSource and the old factories to DBCP
-#  Switch GeoMedia to DataSource and the old factories to DBCP (this may just lead GeoMedia datastore out of the build, it's unmantained afaik)
-# :white_check_mark: [Andrea Aime](https://github.com/aaime) Create new "advanced" factories that use the DataSource parameter
-# [Jody Garnett](https://github.com/jodygarnett) update use documentation
-# [Jody Garnett](https://github.com/jodygarnett) Outline JDBC Guide
-# [Andrea Aime](https://github.com/aaime) Provide unwrapper implementation documentation for JDBC Guide
-# [Gabriel Roldán](https://github.com/groldan) Example JNDI DataSource setup for Tomcat, JBoss, etc...
+1. :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out DataSourceFactorySPI
+2. :white_check_mark: [Andrea Aime](https://github.com/aaime) Prototype out Unwrapper
+3. :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch all mainstream JDBC data stores to DataSource and the old factories to DBCP (Postgis, Oracle, MySql)
+4. :white_check_mark: [Andrea Aime](https://github.com/aaime) Switch DB2 to DataSource and the old factories to DBCP
+4. Switch GeoMedia to DataSource and the old factories to DBCP (this may just lead GeoMedia datastore out of the build, it's unmantained afaik)
+6. :white_check_mark: [Andrea Aime](https://github.com/aaime) Create new "advanced" factories that use the DataSource parameter
+7. [Jody Garnett](https://github.com/jodygarnett) update use documentation
+8. [Jody Garnett](https://github.com/jodygarnett) Outline JDBC Guide
+9. [Andrea Aime](https://github.com/aaime) Provide unwrapper implementation documentation for JDBC Guide
+10. [Gabriel Roldán](https://github.com/groldan) Example JNDI DataSource setup for Tomcat, JBoss, etc...
 
 ### API Changes 
 
