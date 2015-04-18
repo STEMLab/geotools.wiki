@@ -1,7 +1,5 @@
 This file is a temporary workaround as our issue tracker is currently unavailable. The issues marked have been resolved.
 
-## GeoTools 12.3
-
 * [GEOT-4853](http://jira.codehaus.org/browse/GEOT-4853)  Reprojection Color Banding Issue
 * [GEOT-4873](http://jira.codehaus.org/browse/GEOT-4873)  Provide useful error message in GeoTiffReader when path cannot be read.
 * [GEOT-4877](http://jira.codehaus.org/browse/GEOT-4877)  Adding null checks
