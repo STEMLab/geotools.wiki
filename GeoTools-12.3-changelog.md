@@ -24,7 +24,6 @@ This file is a temporary workaround as our issue tracker is currently unavailabl
 * [GEOT-5053](http://jira.codehaus.org/browse/GEOT-5053)  DuplicatingStyleVisitor does not duplicate FeatureTypeStyleImpl completely
 * [GEOT-5056](http://jira.codehaus.org/browse/GEOT-5056)  Mosaic issue when reprojecting a GridCoverage
 * [GEOT-5057](http://jira.codehaus.org/browse/GEOT-5057)  WMS cascading reader can leak native memory and bring to OOM
-* [GEOT-5057](http://jira.codehaus.org/browse/GEOT-5057)  WMS cascading reader can leak native memory and bring to OOM
 * [GEOT-5063](http://jira.codehaus.org/browse/GEOT-5063)  Crop operation fails to render ROI correctly in openJDK7
 * [GEOT-5068](https://osgeo-org.atlassian.net/browse/GEOT-5068)  ECQL cannot parse a quoted attribute comparison, e.g., "a"="b"
 * [GEOT-5071](https://osgeo-org.atlassian.net/browse/GEOT-5071)  GeoTiffReader unable to parse CRS definition with undefined unit of measure definition
