@@ -46,8 +46,11 @@ Tasks
     1.  It is tempting to extend BaseMatrix, but it always creates a new matrix
 
 4.  Implement the XMatrix and Matrix (for method compatibility) using the DenseMatrix64F delegate
-5.  Benchmark again to ensure we do not have a performance regression
-6.  No documentation changes are expected, but we should warn users in the update instructions
+5.  replace other uses of vecmath classes (in org.geotools.math.Line and org.geotools.math.Plane classes)
+    1. Point3d - can probably use one of the java classes or roll our own here
+    2. Change from MismatchedSizeException to IllegalStateException 
+6. Remove the pom.xml dependency on vecmath.
+7. No documentation changes are expected, but we should warn users in the update instructions
 
 API Changes
 ===========
