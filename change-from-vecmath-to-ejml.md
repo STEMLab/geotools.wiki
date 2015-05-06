@@ -47,7 +47,12 @@ Tasks
 6.  :white_check_mark: replace other uses of vecmath classes (in org.geotools.math.Line and org.geotools.math.Plane classes)
     1. Point3d - can probably use one of the java classes or roll our own here
     2. Change from MismatchedSizeException to IllegalArgumentException 
-7. Warn users about the change in the update instructions
+7. Ask downstream applications for a sanity check
+   * GeoServer: [GEOS-7009](https://osgeo-org.atlassian.net/browse/GEOS-7009) two regressions based on accuracy change
+   * GeoMesa
+   * GeoWave
+   * uDig
+8. Warn users about the change in the update instructions
 
 API Changes
 ===========
