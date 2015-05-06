@@ -43,11 +43,11 @@ Tasks
 2.  :white_check_mark: Add dependency on EJML and use SimpleMatrix for the two cases where we need to delegate a 3D and 4D Matrix
 3.  :white_check_mark: Change GeneralMatrix to delegate to DenseMatrix64F (using SimpleMatrix / BaseMatrix as a guide on how to do this).
 4.  :white_check_mark: Implement the XMatrix and Matrix (for method compatibility) using the DenseMatrix64F delegate
-5.  replace other uses of vecmath classes (in org.geotools.math.Line and org.geotools.math.Plane classes)
+5. :white_check_mark: Remove the pom.xml dependency on vecmath.
+6.  :white_check_mark: replace other uses of vecmath classes (in org.geotools.math.Line and org.geotools.math.Plane classes)
     1. Point3d - can probably use one of the java classes or roll our own here
-    2. Change from MismatchedSizeException to IllegalStateException 
-6. Remove the pom.xml dependency on vecmath.
-7. No documentation changes are expected, but we should warn users in the update instructions
+    2. Change from MismatchedSizeException to IllegalArgumentException 
+7. Warn users about the change in the update instructions
 
 API Changes
 ===========
