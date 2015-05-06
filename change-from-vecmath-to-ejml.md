@@ -1,7 +1,7 @@
 Details:
 
 * Contact: tyler
-* Tracker: GEOT-22
+* Tracker: [GEOT-22](https://osgeo-org.atlassian.net/browse/GEOT-22)
 * Tagline: matrix magic
 * Branch: <https://github.com/geotools/geotools/tree/matrix>
 
