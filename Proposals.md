@@ -30,8 +30,8 @@ Proposals that have been approved and completed are listed under the release in 
 
 ## [14.x](14.x) (Master)
 
--   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
 -   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
+-   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
     
     -   [Replace Vecmath](Replace-Vecmath)
 
