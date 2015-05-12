@@ -6,7 +6,6 @@ Recently modified proposals are first:
 
 -   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
--   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
 -   [Add delete support on
     StructuredGridCoverage2DReader](Add-delete-support-on-StructuredGridCoverage2DReader)
 -   [ComplexFeature Parsing and Building
@@ -24,19 +23,15 @@ Recently modified proposals are first:
 -   [ISO Geometry Integration](ISO-Geometry-Integration)
 -   [Upgrade Style to SLD 1.1](Upgrade-Style-to-SLD-1.1)
 
-The following approved proposals are considered [Inflight](Inflight):
-
--   [Datastore Capabilities API](Datastore-Capabilities-API) — Datastore capabilities
-
 Completed
 =========
-
 
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 
 ## [14.x](14.x) (Master)
 
 -   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
+-   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
     
     -   [Replace Vecmath](Replace-Vecmath)
 
@@ -230,6 +225,7 @@ Proposals that have been approved and completed are listed under the release in 
 Withdrawn
 =========
 
+-   [Datastore Capabilities API](Datastore-Capabilities-API)
 -   [Improve support of RGB coverages](Improve-support-of-RGB-coverages)
 -   [Upgrading styles with GeoAPI Interfaces](Upgrading-styles-with-GeoAPI-Interfaces)
     — Style Upgrade
@@ -252,7 +248,6 @@ Withdrawn
 -   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — GCE is dead, lets move on
 -   [Split up unsupported modules](Split-up-unsupported-modules) — split up unsupported
 -   [Dual License Request](Dual-License-Request)
-
 
 
 
