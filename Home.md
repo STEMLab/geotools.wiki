@@ -3,6 +3,7 @@ Welcome to the GeoTools wiki used for collaboration by the development team.
 Development:
 
 * [[Proposals]] - change proposals
+* [Technical Debt](Technical-Debt)
 
 Content:
 
