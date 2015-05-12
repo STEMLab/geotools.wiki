@@ -6,7 +6,6 @@ Recently modified proposals are first:
 
 -   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
--   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
 -   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
 -   [Add delete support on
     StructuredGridCoverage2DReader](Add-delete-support-on-StructuredGridCoverage2DReader)
@@ -36,11 +35,15 @@ Completed
 
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 
-## [13.x](13.x) (Master) 
+## [14.x](14.x] (Master)
+
+-   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
+
+## [13.x](13.x) (Stable) 
 
 -   [Color blending and compositing](Color-blending-and-compositing) — Compositing and blending
 
-## [12.x](12.x) (Stable) 
+## [12.x](12.x) (Maintenance) 
 
 -   [Add partial support for geometries with circular
     segments](Add-partial-support-for-geometries-with-circular-segments) — Curves
@@ -48,7 +51,7 @@ Proposals that have been approved and completed are listed under the release in 
     org.geotools.filter.Filter](Remove-Assumption-of-org.geotools.filter.Filter)
 -   [Upgrade master to Java 7](Upgrade-master-to-Java-7) — upgrade master to java 7
 
-## [11.x](11.x) (Maintenance) 
+## [11.x](11.x)
 
 ## [10.x](10.x) 
 
