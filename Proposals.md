@@ -38,6 +38,9 @@ Proposals that have been approved and completed are listed under the release in 
 
 ## [11.x](11.x)
 
+-   [Add ability to remove feature types](Add-ability-to-remove-feature-types) —
+    We add, we update... we don't remove?
+
 ## [10.x](10.x) 
 
 -   [Efficient support for multiple coverages in
@@ -226,8 +229,6 @@ Withdrawn
 -   [FeatureVersioning interface api](FeatureVersioning-interface-api)
 -   [Improve CRSAuthority Concurrency Caching and Connection
     Use](Improve-CRSAuthority-Concurrency-Caching-and-Connection-Use) — Got CRS?
--   [Add ability to remove feature types](Add-ability-to-remove-feature-types) —
-    We add, we update... we don't remove?
 -   [Publish to Maven Central Repository](Publish-to-Maven-Central-Repository) —
     repo where art thou?
 -   [FeatureCollection Descriptor for
@@ -237,6 +238,5 @@ Withdrawn
 -   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — GCE is dead, lets move on
 -   [Split up unsupported modules](Split-up-unsupported-modules) — split up unsupported
 -   [Dual License Request](Dual-License-Request)
-
 
 
