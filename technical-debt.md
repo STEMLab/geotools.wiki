@@ -1,13 +1,11 @@
 
 In a library as old as GeoTools we have managed to accumulate some technical debt over time; this is
-often work that was undone or\
- incomplete.
+often work that was undone or incomplete.
 
 -   [Date Time handling](Date-Time-handling)
 -   [Document Rendering](Document-Rendering)
 -   [Hide Function Implementations](Hide-Function-Implementations)
 -   [ISO Geometry Integration](ISO-Geometry-Integration)
--   [Replace Vecmath](Replace-Vecmath)
 -   [Review referencing factories and transform
     builders](Review-referencing-factories-and-transform-builders)
 -   [SQL Encoding for LikeFilter](SQL-Encoding-for-LikeFilter)
@@ -16,6 +14,8 @@ often work that was undone or\
 For all of these the developers involve feel pretty bad; chances are they were out of time (or were
 on a branch with little feedback). So be kind and concentrate on the fixing.
 
+h2. Resolved
 
+-   [Replace Vecmath](Replace-Vecmath) - [14.x]
 
 
