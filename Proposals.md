@@ -4,6 +4,7 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
+-   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
 -   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
 -   [Add delete support on
@@ -30,7 +31,6 @@ Proposals that have been approved and completed are listed under the release in 
 
 ## [14.x](14.x) (Master)
 
--   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
 -   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
     
     -   [Replace Vecmath](Replace-Vecmath)
