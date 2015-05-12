@@ -15,7 +15,6 @@ Recently modified proposals are first:
 
 [Technical Debt](Technical-Debt)
 
--   [Replace Vecmath](Replace-Vecmath)
 -   [Hide Function Implementations](Hide-Function-Implementations)
 -   [SQL Encoding for LikeFilter](SQL-Encoding-for-LikeFilter)
 -   [Date Time handling](Date-Time-handling)
@@ -38,6 +37,8 @@ Proposals that have been approved and completed are listed under the release in 
 ## [14.x](14.x] (Master)
 
 -   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
+    
+    -   [Replace Vecmath](Replace-Vecmath)
 
 ## [13.x](13.x) (Stable) 
 
