@@ -7,7 +7,6 @@ Welcome to GeoTools Development - this page gathers up the work of the developme
 Activity:
 
 -   [[Proposals]]
--   [Inflight](Inflight)
 -   [Withdrawn](Withdrawn)
 -   [Technical Debt](Technical-Debt)
 
