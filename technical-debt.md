@@ -14,7 +14,7 @@ often work that was undone or incomplete.
 For all of these the developers involve feel pretty bad; chances are they were out of time (or were
 on a branch with little feedback). So be kind and concentrate on the fixing.
 
-h2. Resolved
+## Resolved
 
 -   [Replace Vecmath](Replace-Vecmath) - [14.x]
 
