@@ -13,17 +13,6 @@ Recently modified proposals are first:
     Support](ComplexFeature-Parsing-and-Building-Support)
 -   [FilterFactory cleanup](FilterFactory-cleanup)
 
-[Technical Debt](Technical-Debt)
-
--   [Hide Function Implementations](Hide-Function-Implementations)
--   [SQL Encoding for LikeFilter](SQL-Encoding-for-LikeFilter)
--   [Date Time handling](Date-Time-handling)
--   [Review referencing factories and transform
-    builders](Review-referencing-factories-and-transform-builders)
--   [Document Rendering](Document-Rendering)
--   [ISO Geometry Integration](ISO-Geometry-Integration)
--   [Upgrade Style to SLD 1.1](Upgrade-Style-to-SLD-1.1)
-
 Completed
 =========
 
