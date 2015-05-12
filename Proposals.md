@@ -34,7 +34,7 @@ Completed
 
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 
-## [14.x](14.x] (Master)
+## [14.x](14.x) (Master)
 
 -   [Change from vecmath to EJML](Change-from-vecmath-to-EJML)
     
