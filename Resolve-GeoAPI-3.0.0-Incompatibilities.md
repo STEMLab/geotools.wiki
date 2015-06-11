@@ -76,7 +76,7 @@ Expect minor but annoying changes, a careful method by method audit is needed he
 
 Not familiar with the details, careful audit needed here.
 
-## Consideration
+## Alternative: GeoAPI 3.1
 
 It may be worth targeting GeoAPI 3.1 currently available as a SNAPSHOT:
 
