@@ -156,16 +156,16 @@ _This section is used to make sure your proposal is complete (did you remember d
 
 # API Change
 
-This section will need to be fill in after a comparison between gt-opengis interfaces and geoapi 3.0.0:
+This section will need to be fill in after a comparison between gt-opengis interfaces and geoapi 3.0.0.
 
-Before:
+Before contents of gt-opengis include:
 
 ````Java
-// unknown pending review of geoapi 3.0.0 differences
+// example of conflict needed
 ````
 
 After:
 
 ````Java
-// unknown pending review of geoapi 3.0.0 differences
+// example of conflict needed
 ````
