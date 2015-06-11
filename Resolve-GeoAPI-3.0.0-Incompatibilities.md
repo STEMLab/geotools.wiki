@@ -1,5 +1,5 @@
 * Contact: [jodygarnett](https://github.com/jodygarnett)
-* Interested Parties: George Percivall (OGC), Stephane Fellah (Image Matters LLC)
+* Interested Parties: George Percivall (OGC), Stephane Fellah (Image Matters LLC), Kirk Jensen (Image Matters LLC)
 * Tracker: N/A
 * TLDR: Upgrade to GeoAPI 3.0.0 interfaces
 * Branch: N/A
