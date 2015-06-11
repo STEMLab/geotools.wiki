@@ -1,4 +1,4 @@
-* Contact: [jodygarnett](https://github.com/jodygarnett
+* Contact: [jodygarnett](https://github.com/jodygarnett)
 * Interested Parties: George Percivall (OGC), Stephane Fellah (Image Matters LLC)
 * Tracker: N/A
 * TLDR: Upgrade to GeoAPI 3.0.0 interfaces
