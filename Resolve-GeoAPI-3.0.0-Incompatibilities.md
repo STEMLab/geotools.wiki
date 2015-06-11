@@ -16,13 +16,10 @@ References:
 
 * http://docs.geotools.org/latest/javadocs/
 * http://www.geoapi.org/snapshot/javadoc/index.html
-* Proposals:
-  
-  * [Refactor OpenGIS](Refactor-OpenGIS)
-  * [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
-  * [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
-  *  [Update Style Interfaces to use GeoAPI
-    Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
+* [Refactor OpenGIS](Refactor-OpenGIS)
+* [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
+* [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
+* [Update Style Interfaces to use GeoAPI Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
 
 ## Expected Changes
 
