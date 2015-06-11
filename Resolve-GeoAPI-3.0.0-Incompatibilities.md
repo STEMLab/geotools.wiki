@@ -12,14 +12,14 @@ GeoTools makes use of the *org.opengis* packages to define common data structure
 
 I am providing this proposal to determine the amount of work required to upgrade to GeoAPI 3.0.0 interfaces, and determine if any parties are interested in doing the work.
 
-:no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
-
 References:
 
 * http://docs.geotools.org/latest/javadocs/
 * http://www.geoapi.org/snapshot/javadoc/index.html
 
 ## Expected Changes
+
+:no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
 **Feature and coverage**:
 
