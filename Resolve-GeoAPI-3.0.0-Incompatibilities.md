@@ -1,20 +1,41 @@
 * Contact: [jodygarnett](https://github.com/jodygarnett
 * Interested Parties: George Percivall (OGC), Stephane Fellah (Image Matters LLC)
 * Tracker: N/A
-* TLDR: upgrade to GeoAPI 3.0.0, or remove references to org.opengis packages
+* TLDR: Upgrade to GeoAPI 3.0.0 interfaces
 * Branch: N/A
 
 # Description
+
+_We expect proposals to be used to bounce ideas off the community before you have secured budget for the work. This is your chance to ask for a sanity check, confirm the technical approach and see if you forgot anything (such as documentation or QA requirements). Please present this proposal requirement to your management or customer as a way to reduce risk._
 
 GeoTools makes use of the *org.opengis* packages to define common data structures for interoperability. These interfaces were defined in collaboration with the GeoAPI project - sadly we are not using the latest stable GeoAPI 3.0.0 release.
 
 I am providing this proposal to determine the amount of work required to upgrade to GeoAPI 3.0.0 interfaces, and determine if any parties are interested in doing the work.
 
-```Java
-// As a Java Library most proposals will include a code example
-```
+Packages overlapping with geoapi 3.0.0: the subject of this proposal.
 
-_We expect proposals to be used to bounce ideas off the community before you have secured budget for the work. This is your chance to ask for a sanity check, confirm the technical approach and see if you forgot anything (such as documentation or QA requirements). Please present this proposal requirement to your management or customer as a way to reduce risk._
+* org.opengis.metdata.* - details to be determined
+* org.opengis.referencing.* - details to be determined
+
+Packages overlapping with geoapi "pending": for future consideration.
+
+* org.opengis.feature.* - details to be determined
+
+*Consideration:* It may be worth targeting GeoAPI 3.1 currently available as a SNAPSHOT.
+
+* As long as the standard is not fixed there may be room to resolve any differences that have occurred.
+* This would require an OGC member to participate with the GeoAPI project an iron out any differences.
+
+*Alternative:* effected applications can use seperate classloaders to load both *geoapi-3.0.0* and *gt-opengis* concurrently.
+
+* This approach represents fairly advanced use of Java.
+* Stephane Fellah (Image Matters LLC) indicates this inconvenient for downstream developers
+
+*Alternative:* migrating interfaces to org.geotools and avoiding the use of org.opengis packages?
+  
+* While this would only take weeks to do in GeoTools it would necisitate hundreds of hours in downstream applications.
+* Method level incompatibilities would prevent an an object implementing both interfaces concurrently - requiring the use of wrappers for interoperability
+* Significantly this would preclude further involvement in the GeoAPI project for both GeoTools and downstream projects
 
 References:
 
