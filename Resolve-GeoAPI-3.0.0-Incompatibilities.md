@@ -12,37 +12,87 @@ GeoTools makes use of the *org.opengis* packages to define common data structure
 
 I am providing this proposal to determine the amount of work required to upgrade to GeoAPI 3.0.0 interfaces, and determine if any parties are interested in doing the work.
 
-Packages overlapping with geoapi 3.0.0: the subject of this proposal.
+:no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
-* org.opengis.metdata.* - details to be determined
-* org.opengis.referencing.* - details to be determined
+References:
 
-Packages overlapping with geoapi "pending": for future consideration.
+* http://docs.geotools.org/latest/javadocs/
+* http://www.geoapi.org/snapshot/javadoc/index.html
 
-* org.opengis.feature.* - details to be determined
+## Expected Changes
 
-*Consideration:* It may be worth targeting GeoAPI 3.1 currently available as a SNAPSHOT.
+**Feature and coverage**:
+
+* :no_entry: org.opengis.feature	Defines the structure and content of views of real-world phenomenon.
+* :no_entry: org.opengis.feature.type	 
+
+I am under the impression the proposed interfaces used by GeoTools were not maintained for GeoAPI 3.0.0.
+
+**Geometry and Topology**:
+
+* :warning: org.opengis.geometry	 
+* :warning: org.opengis.geometry.coordinate	 
+* :warning: org.opengis.geometry.primitive	 
+
+Expect only minor changes; these interfaces are not heavily used in GeoTools. We may need to propose some "expandToInclude" methods for GeoAPI 3.1.0.
+ 
+**Spatial Referencing by Coordinates**:
+
+* :warning: org.opengis.parameter	Description and storage of parameter values.
+* :warning: org.opengis.referencing	Base interfaces for reference systems.
+* :warning: org.opengis.referencing.crs	Coordinate reference systems (coordinate systems with a datum).
+* :warning: org.opengis.referencing.cs	Coordinate systems and their axis.
+* :warning: org.opengis.referencing.datum	Geodetic datum (the relationship of a coordinate system to the earth).
+* :warning: org.opengis.referencing.operation	Coordinate operations (relationship between any two coordinate reference systems).
+* :warning: org.opengis.temporal	 
+
+Expect minor but annoying changes, a careful method by method audit is needed here.
+ 
+**Metadata:**
+
+* :warning: org.opengis.metadata	The metadata root entity.
+* :warning: org.opengis.metadata.acquisition	Acquisition information.
+* :warning: org.opengis.metadata.citation	Type for citing a resource and information about the responsible party.
+* :warning: org.opengis.metadata.constraint	Restrictions placed on data (legal and security constraints).
+* :warning: org.opengis.metadata.content	Identification of the feature catalogue used, or description of the content of a coverage dataset.
+* :warning: org.opengis.metadata.distribution	Information concerning the distributor of, and options for obtaining, a resource.
+* :warning: org.opengis.metadata.extent	Geographic, vertical and temporal extents.
+* :warning: org.opengis.metadata.identification	Information to uniquely identify the data or service.
+* :warning: org.opengis.metadata.lineage	Sources and production processes used in producing a dataset.
+* :warning: org.opengis.metadata.maintenance	Scope and frequency of updating data.
+* :warning: org.opengis.metadata.quality	Data quality and positional accuracy.
+* :warning: org.opengis.metadata.spatial	Information concerning the mechanisms used to represent spatial information in a dataset.
+
+Expect minor but annoying changes, a careful method by method audit is needed here.
+
+**Base package**
+
+* :warning: org.opengis.annotation	Set of annotations mapping GeoAPI interfaces to Open Geospatial UML or XML schemas.
+* :warning: org.opengis.util	A set of base types from ISO 19103 which can not be mapped directly from Java, plus utilities.
+
+Not familiar with the details, careful audit needed here.
+
+## Consideration
+
+It may be worth targeting GeoAPI 3.1 currently available as a SNAPSHOT:
 
 * As long as the standard is not fixed there may be room to resolve any differences that have occurred.
 * This would require an OGC member to participate with the GeoAPI project an iron out any differences.
 
-*Alternative:* effected applications can use seperate classloaders to load both *geoapi-3.0.0* and *gt-opengis* concurrently.
+## Alternative: Classloaders
+
+Effected applications can use seperate classloaders to load both *geoapi-3.0.0* and *gt-opengis* concurrently.
 
 * This approach represents fairly advanced use of Java.
 * Stephane Fellah (Image Matters LLC) indicates this inconvenient for downstream developers
 
-*Alternative:* migrating interfaces to org.geotools and avoiding the use of org.opengis packages?
+## Alternative: Migrate Interfaces to org.geotools
+
+What would it take to migrating interfaces to org.geotools and avoiding the use of org.opengis packages?
   
 * While this would only take weeks to do in GeoTools it would necisitate hundreds of hours in downstream applications.
 * Method level incompatibilities would prevent an an object implementing both interfaces concurrently - requiring the use of wrappers for interoperability
 * Significantly this would preclude further involvement in the GeoAPI project for both GeoTools and downstream projects
-
-References:
-
-* OGC documents
-* design docs
-* [geotools-devel email discussion](http://osgeo-org.1560.x6.nabble.com/Replacing-Vecmath-td5185578.html)
-* [GeoTools change proposal](http://docs.geotools.org/latest/developer/procedures/proposal.html)
 
 # Status
 
