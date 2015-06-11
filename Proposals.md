@@ -4,6 +4,7 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
+-   [Resolve GeoAPI 3.0.0 Incompatibilities]
 -   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
 -   [Add delete support on
@@ -239,5 +240,4 @@ Withdrawn
 -   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — GCE is dead, lets move on
 -   [Split up unsupported modules](Split-up-unsupported-modules) — split up unsupported
 -   [Dual License Request](Dual-License-Request)
-
 
