@@ -23,6 +23,8 @@ References:
 
 ## Expected Changes
 
+This section can be filled in with details based on a code audit, described in the tasks section below.
+
 :no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
 **Feature and coverage**:
@@ -122,24 +124,35 @@ Voting:
 
 _This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success. Use initials to indicate volunteer, or :warning: where volunteer is neededs. Proposals that lack resources to be successful are unlikely to be approved._
 
-1. Add dependency on geoapi 3.0.0
-2. Remove duplicated interfaces from opengis module
-3. Migrate implementations to changed interfaces
+1. Code Audit of changes between gt-opengis and geoapi 3.0.0:
    
-   * we need a list here to determine scope
+   We need to determine what has changed prior to planning the upgrade. It may be easier to do this on a branch by changing the dependency and seeing what has broken.
 
-4. Migrate documentation and code examples to changed interfaces.
-5. Provide update instructions for geotools user manual
+2. Change dependency:
+   
+   * Add dependency on geoapi 3.0.0
+   * Remove duplicated interfaces from opengis module
+   * Extend interfaces as required for compatibility or clarification
+     (see code example below for an example)
+
+3. Migrate implementations to changed interfaces.
+   
+   * This task will need to be filled in based on the result of the code audit above.
+
+5. Migrate GeoTools documentation and code examples to changed interfaces
+6. Provide update instructions for geotools user manual
 
    * [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
 
-6. Coordinate migration with effected downstream projects:
+7. Coordinate migration with effected downstream projects:
    
    * GeoServer:
    * GeoGig:
    * GeoMesa:
    * GeoScript
    * uDig
+
+8. Issue a milestone release for early feedback.
 
 # API Change
 
