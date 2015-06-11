@@ -14,12 +14,28 @@ I am providing this proposal to determine the amount of work required to upgrade
 
 References:
 
-* http://docs.geotools.org/latest/javadocs/
-* http://www.geoapi.org/snapshot/javadoc/index.html
-* [Refactor OpenGIS](Refactor-OpenGIS)
-* [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
-* [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
-* [Update Style Interfaces to use GeoAPI Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
+* source code:
+  
+  https://github.com/opengeospatial/geoapi/tree/3.0.0
+  
+  https://github.com/geotools/geotools/tree/master/modules/library/opengis
+  
+  
+* javadocs:
+  
+  http://docs.geotools.org/latest/javadocs/
+  
+  http://www.geoapi.org/snapshot/javadoc/index.html
+
+* proposals:
+  
+  [Refactor OpenGIS](Refactor-OpenGIS)
+  
+  [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
+  
+  [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
+  
+  [Update Style Interfaces to use GeoAPI Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
 
 ## Expected Changes
 
