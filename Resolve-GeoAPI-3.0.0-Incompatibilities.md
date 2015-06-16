@@ -10,6 +10,13 @@ _We expect proposals to be used to bounce ideas off the community before you hav
 
 GeoTools makes use of the *org.opengis* packages to define common data structures for interoperability. These interfaces were defined in collaboration with the GeoAPI project - sadly we are not using the latest stable GeoAPI 3.0.0 release.
 
+GeoAPI 2.3-M3 is the last version used by the GeoTools project:
+
+- GeoTools has made some changes to org.opengis interfaces since that time, for example the Filter interfaces have been upgraded for compatibility with Filter 2.0 multi value use
+- GeoAPI has split into the geoapi and geoapi-pending to isolate stable data structures for the 3.0.0 release
+
+This proposal only covers the overlap with geoapi 3.0.0.
+
 I am providing this proposal to determine the amount of work required to upgrade to GeoAPI 3.0.0 interfaces, and determine if any parties are interested in doing the work.
 
 Discussion:
@@ -30,8 +37,8 @@ References:
   
   http://www.geoapi.org/snapshot/javadoc/index.html
 
-* background:
-  
+* context and changes:
+
   [GeoAPI 2.3](http://www.geoapi.org/2.3/index.html)
   
   [End of GeoAPI involvement](http://geotoolsnews.blogspot.ca/2011/01/end-of-geoapi-involvement.html)
@@ -44,62 +51,85 @@ References:
   
   [Update Style Interfaces to use GeoAPI Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
 
-## Expected Changes
+## Proposal: Migrate to GeoAPI 3.0.0
 
-This section can be filled in with details based on a code audit, described in the tasks section below.
+Proposal is to depend on GeoAPI 3.0.0 for stable *annotation*, *geometry*, *metadata*, *parameter*, *referencing* data structures. Along with a few utility classes such as CodeList and InternationalString.
+
+In cases where interfaces have been modified will introduce a geotools extension allowing client applications a chance to migrate.
+
+````Java
+interace CompoundCRS2 extends CompoundCRS,CoordinateReferenceSystem {
+    /**
+     * @deprecated Please use CompoundCRS.getComponents()
+     */
+    List<CoordinateReferenceSystem> getCoordinateReferenceSystems();
+}
+````
+
+In cases where interfaces have been renamed we will maintain a deprecated extension allowing client applications a clear migration path.
+
+````Java
+/**
+ * @deprecated See MetadataExtensionInformation
+ */
+interface MetaData extends Metadata {
+   ...
+}
+````
+
+This section can be filled in with details based on a code audit. To start the discussion I am making use of:
+
+* [this page](http://www.geoapi.org/changes/2.3-M6/since-M3.html) describing the changes made between GeoAPI 2.3 M3 and 2.3-M6.
+* [org.opengis](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis) github 3.0.0 tag
 
 :no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
-**Feature and coverage**:
+## [annotation](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/annotation) Package
 
-* :no_entry: org.opengis.feature	Defines the structure and content of views of real-world phenomenon.
-* :no_entry: org.opengis.feature.type	 
+* ComplianceLevel
+* Obligation
+* Profile
+* Specification
+* UML
 
-I am under the impression the proposed interfaces used by GeoTools were not maintained for GeoAPI 3.0.0.
+Changes to annotation (such as the removal of Extension) should not effect compatibility with downstream applications.
 
-**Geometry and Topology**:
+## [geometry](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/geometry) package
 
-* :warning: org.opengis.geometry	 
-* :warning: org.opengis.geometry.coordinate	 
-* :warning: org.opengis.geometry.primitive	 
+* coordinate/Position
+* DirectPosition
+* Envelope
+* MismatchedDimensionException
 
-Expect only minor changes; these interfaces are not heavily used in GeoTools. We may need to propose some "expandToInclude" methods for GeoAPI 3.1.0.
- 
-**Spatial Referencing by Coordinates**:
+GeoTools includes considerable "pending" geometry api, which we do not use in our core library. It may be possible to remove the *gt-jts-wrapper* to *gt-geometry* modules out and proceed with the minimal interfaces represented above.
 
-* :warning: org.opengis.parameter	Description and storage of parameter values.
-* :warning: org.opengis.referencing	Base interfaces for reference systems.
-* :warning: org.opengis.referencing.crs	Coordinate reference systems (coordinate systems with a datum).
-* :warning: org.opengis.referencing.cs	Coordinate systems and their axis.
-* :warning: org.opengis.referencing.datum	Geodetic datum (the relationship of a coordinate system to the earth).
-* :warning: org.opengis.referencing.operation	Coordinate operations (relationship between any two coordinate reference systems).
-* :warning: org.opengis.temporal	 
+Expect only minor changes; although we may wish to propose some "expandToInclude" methods for GeoAPI 3.1.0.
 
-Expect minor but annoying changes, a careful method by method audit is needed here.
- 
-**Metadata:**
+## [metadata](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/metadata) package
 
-* :warning: org.opengis.metadata	The metadata root entity.
-* :warning: org.opengis.metadata.acquisition	Acquisition information.
-* :warning: org.opengis.metadata.citation	Type for citing a resource and information about the responsible party.
-* :warning: org.opengis.metadata.constraint	Restrictions placed on data (legal and security constraints).
-* :warning: org.opengis.metadata.content	Identification of the feature catalogue used, or description of the content of a coverage dataset.
-* :warning: org.opengis.metadata.distribution	Information concerning the distributor of, and options for obtaining, a resource.
-* :warning: org.opengis.metadata.extent	Geographic, vertical and temporal extents.
-* :warning: org.opengis.metadata.identification	Information to uniquely identify the data or service.
-* :warning: org.opengis.metadata.lineage	Sources and production processes used in producing a dataset.
-* :warning: org.opengis.metadata.maintenance	Scope and frequency of updating data.
-* :warning: org.opengis.metadata.quality	Data quality and positional accuracy.
-* :warning: org.opengis.metadata.spatial	Information concerning the mechanisms used to represent spatial information in a dataset.
+* MetaData renamed to Metadata
+* CitationFactory removed
+* OnLineResource renamed to onlineResource - used as an example below
+* Conversion - api changed
+* Tranform - api changed
+* Operation removed
+* RecordType - api changed
+* ComplianceLevel - several fields removed
+* MetadataExtensionInformation api changed - used as example below
+* many small interface changes
 
-Expect minor but annoying changes, a careful method by method audit is needed here.
+Many small interface changes (and new interfaces) so an audit will be required here.
 
-**Base package**
+## [parameter](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/parameter)
 
-* :warning: org.opengis.annotation	Set of annotations mapping GeoAPI interfaces to Open Geospatial UML or XML schemas.
-* :warning: org.opengis.util	A set of base types from ISO 19103 which can not be mapped directly from Java, plus utilities.
+Many small changes noted, audit will be required here.
 
-Not familiar with the details, careful audit needed here.
+## [referencing](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/referencing)
+
+Many small changes noted, audit will be required here:
+
+* OperationMethod api change from InternationalString to Formula, int to Integer etc...
+* CompoundCRS method removed - used as an example below 
 
 ## Alternative: GeoAPI 3.1
 
@@ -181,14 +211,71 @@ _This section is used to make sure your proposal is complete (did you remember d
 
 This section will need to be fill in after a comparison between gt-opengis interfaces and geoapi 3.0.0.
 
+## Handling a modified Interface
+
 Before contents of gt-opengis include:
 
 ````Java
-// example of conflict needed
+interface CompoundCRS {
+    List<CoordinateReferenceSystem> getComponents();
+}
 ````
 
 After:
 
 ````Java
-// example of conflict needed
+interface CompoundCRS2 extends CompoundCRS {
+    /**
+     * @deprecated Please use CompoundCRS.getComponents()
+     */
+    List<CoordinateReferenceSystem> getCoordinateReferenceSystems();
+}
 ````
+
+Client code inside GeoTools should be updated to reference the getComponents() method.
+
+Downstream projects will no longer compile:
+- Where possible interfaces such as CompoundCRS2 will be introduced providing the expected method signature
+- This will allow client code to blinding replace CompoundCRS with CompoundCRS2 to get their application to compile
+
+## Handling a renamed Interface
+
+Before contents of gt-opengis include:
+
+````Java
+interface OnLineResource {
+   ...   
+}
+
+interface MetadataExtensionInformation {
+   ...
+   OnLineResource getExtensionOnLineResource();
+   ...
+}
+````
+
+After:
+
+````Java
+/**
+ * @deprecated The interface MetaData has been renamed as Metadata
+ */
+interface OnLineResource extends OnLineResource {
+   ...
+}
+
+/**
+ * @deprecated See MetadataExtensionInformation
+ */
+interface MetadataExtensionInformation2 extends MetadataExtensionInformation {
+   ...
+   OnLineResource getExtensionOnLineResource();
+   ...
+}
+````
+
+Client code inside GeoTools should be updated to reference the renamed OnlineResource interface.
+
+Downstream projects will no longer compile:
+- Client code will be advised of the rename with deprecation warnings
+- Where possible interfaces such as MetadataExtensionInformation2 will be provided - making use of type narrowing to explicitly return the expected type
