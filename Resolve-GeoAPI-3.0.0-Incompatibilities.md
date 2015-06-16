@@ -30,8 +30,12 @@ References:
   
   http://www.geoapi.org/snapshot/javadoc/index.html
 
-* proposals:
+* background:
   
+  [GeoAPI 2.3](http://www.geoapi.org/2.3/index.html)
+  
+  [End of GeoAPI involvement](http://geotoolsnews.blogspot.ca/2011/01/end-of-geoapi-involvement.html)
+
   [Refactor OpenGIS](Refactor-OpenGIS)
   
   [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
