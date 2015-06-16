@@ -12,6 +12,10 @@ GeoTools makes use of the *org.opengis* packages to define common data structure
 
 I am providing this proposal to determine the amount of work required to upgrade to GeoAPI 3.0.0 interfaces, and determine if any parties are interested in doing the work.
 
+Discussion:
+
+* [geotools-gt2-users|http://osgeo-org.1560.x6.nabble.com/Unethical-use-of-GeoAPI-library-in-Geotools-td5188705.html]
+
 References:
 
 * source code:
@@ -19,7 +23,6 @@ References:
   https://github.com/opengeospatial/geoapi/tree/3.0.0
   
   https://github.com/geotools/geotools/tree/master/modules/library/opengis
-  
   
 * javadocs:
   
