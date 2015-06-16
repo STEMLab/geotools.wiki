@@ -84,7 +84,7 @@ This section can be filled in with details based on a code audit. To start the d
 
 :no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
-## [annotation](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/annotation) Package
+[annotation](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/annotation) Package
 
 * ComplianceLevel
 * Obligation
@@ -94,7 +94,7 @@ This section can be filled in with details based on a code audit. To start the d
 
 Changes to annotation (such as the removal of Extension) should not effect compatibility with downstream applications.
 
-## [geometry](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/geometry) package
+[geometry](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/geometry) package
 
 * coordinate/Position
 * DirectPosition
@@ -105,7 +105,7 @@ GeoTools includes considerable "pending" geometry api, which we do not use in ou
 
 Expect only minor changes; although we may wish to propose some "expandToInclude" methods for GeoAPI 3.1.0.
 
-## [metadata](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/metadata) package
+[metadata](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/metadata) package
 
 * MetaData renamed to Metadata
 * CitationFactory removed
@@ -120,16 +120,24 @@ Expect only minor changes; although we may wish to propose some "expandToInclude
 
 Many small interface changes (and new interfaces) so an audit will be required here.
 
-## [parameter](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/parameter)
+[parameter](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/parameter)
 
 Many small changes noted, audit will be required here.
 
-## [referencing](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/referencing)
+[referencing](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/referencing)
 
 Many small changes noted, audit will be required here:
 
 * OperationMethod api change from InternationalString to Formula, int to Integer etc...
 * CompoundCRS method removed - used as an example below 
+
+[util](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/util)
+
+* CodeList - api change
+* NameFactory - api change
+* Record - api change
+* RecordSchema - api change
+* RecordType - api change
 
 ## Alternative: GeoAPI 3.1
 
