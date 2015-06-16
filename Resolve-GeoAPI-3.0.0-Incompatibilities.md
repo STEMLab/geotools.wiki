@@ -55,7 +55,7 @@ References:
 
 Proposal is to depend on GeoAPI 3.0.0 for stable api (annotation,geometry,metadata,parameter,referencing, util packages). GeoTools will continue to maintain feature, filter and other interfaces that do not conflict with the GeoAPI 3.0.0 release.
 
-In cases where interfaces have been modified will introduce a geotools extension allowing client applications a chance to migrate:
+In cases where interfaces have been modified introduce an extension allowing client applications a chance to migrate:
 
 ````Java
 interace CompoundCRS2 extends CompoundCRS,CoordinateReferenceSystem {
@@ -66,7 +66,7 @@ interace CompoundCRS2 extends CompoundCRS,CoordinateReferenceSystem {
 }
 ````
 
-In cases where interfaces have been renamed we will maintain a deprecated extension allowing client applications a clear migration path:
+In cases where interfaces have been renamed maintain a deprecated extension allowing client applications a clear migration path:
 
 ````Java
 /**
@@ -84,7 +84,7 @@ This section can be filled in with details based on a code audit. To start the d
 
 :no_entry: conflict, :warning: upgrade, :white_check_mark: no change.
 
-[annotation](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/annotation) Package
+[annotation](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/annotation) package
 
 * ComplianceLevel
 * Obligation
@@ -120,18 +120,18 @@ Expect only minor changes; although we may wish to propose some "expandToInclude
 
 Many small interface changes (and new interfaces) so an audit will be required here.
 
-[parameter](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/parameter)
+[parameter](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/parameter) package
 
 Many small changes noted, audit will be required here.
 
-[referencing](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/referencing)
+[referencing](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/referencing) package
 
 Many small changes noted, audit will be required here:
 
 * OperationMethod api change from InternationalString to Formula, int to Integer etc...
 * CompoundCRS method removed - used as an example below 
 
-[util](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/util)
+[util](https://github.com/opengeospatial/geoapi/tree/3.0.0/geoapi/src/main/java/org/opengis/util) package
 
 * CodeList - api change
 * NameFactory - api change
