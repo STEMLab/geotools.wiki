@@ -14,7 +14,7 @@ I am providing this proposal to determine the amount of work required to upgrade
 
 Discussion:
 
-* [geotools-gt2-users|http://osgeo-org.1560.x6.nabble.com/Unethical-use-of-GeoAPI-library-in-Geotools-td5188705.html]
+* [geotools-gt2-users](http://osgeo-org.1560.x6.nabble.com/Unethical-use-of-GeoAPI-library-in-Geotools-td5188705.html)
 
 References:
 
