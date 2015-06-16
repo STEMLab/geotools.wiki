@@ -70,7 +70,7 @@ In cases where interfaces have been renamed we will maintain a deprecated extens
 
 ````Java
 /**
- * @deprecated See MetadataExtensionInformation
+ * @deprecated See Metadata
  */
 interface MetaData extends Metadata {
    ...
