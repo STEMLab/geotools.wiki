@@ -53,9 +53,9 @@ References:
 
 ## Proposal: Migrate to GeoAPI 3.0.0
 
-Proposal is to depend on GeoAPI 3.0.0 for stable *annotation*, *geometry*, *metadata*, *parameter*, *referencing* data structures. Along with a few utility classes such as CodeList and InternationalString.
+Proposal is to depend on GeoAPI 3.0.0 for stable api (annotation,geometry,metadata,parameter,referencing, util packages). GeoTools will continue to maintain feature, filter and other interfaces that do not conflict with the GeoAPI 3.0.0 release.
 
-In cases where interfaces have been modified will introduce a geotools extension allowing client applications a chance to migrate.
+In cases where interfaces have been modified will introduce a geotools extension allowing client applications a chance to migrate:
 
 ````Java
 interace CompoundCRS2 extends CompoundCRS,CoordinateReferenceSystem {
@@ -66,7 +66,7 @@ interace CompoundCRS2 extends CompoundCRS,CoordinateReferenceSystem {
 }
 ````
 
-In cases where interfaces have been renamed we will maintain a deprecated extension allowing client applications a clear migration path.
+In cases where interfaces have been renamed we will maintain a deprecated extension allowing client applications a clear migration path:
 
 ````Java
 /**
