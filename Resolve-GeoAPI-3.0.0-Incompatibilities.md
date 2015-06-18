@@ -25,9 +25,9 @@ Discussion:
 
 References:
 
-* source code: ([GeoTools gt-opengis|https://github.com/geotools/geotools/tree/master/modules/library/opengis]|[GeoAPI 3.0.0 tag|https://github.com/opengeospatial/geoapi/tree/3.0.0])
+* source code: ( [GeoTools gt-opengis](https://github.com/geotools/geotools/tree/master/modules/library/opengis)|[GeoAPI 3.0.0 tag](https://github.com/opengeospatial/geoapi/tree/3.0.0) )
 
-* javadocs: ([GeoTools Latest|http://docs.geotools.org/latest/javadocs/] | [GeoAPI Latest|http://www.geoapi.org/snapshot/javadoc/index.html])
+* javadocs: ([GeoTools Latest](http://docs.geotools.org/latest/javadocs/) | [GeoAPI Latest](http://www.geoapi.org/snapshot/javadoc/index.html) )
   
 * [GeoAPI 2.3](http://www.geoapi.org/2.3/index.html) - excellent resource covering changes made between GeoAPI 2.3-M3 and GeoAPI 3.0.0.
 
