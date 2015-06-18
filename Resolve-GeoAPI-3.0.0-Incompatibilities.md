@@ -25,31 +25,17 @@ Discussion:
 
 References:
 
-* source code:
-  
-  https://github.com/opengeospatial/geoapi/tree/3.0.0
-  
-  https://github.com/geotools/geotools/tree/master/modules/library/opengis
-  
-* javadocs:
-  
-  http://docs.geotools.org/latest/javadocs/
-  
-  http://www.geoapi.org/snapshot/javadoc/index.html
+* source code: ([GeoTools gt-opengis|https://github.com/geotools/geotools/tree/master/modules/library/opengis]|[GeoAPI 3.0.0 tag|https://github.com/opengeospatial/geoapi/tree/3.0.0])
 
-* context and changes:
+* javadocs: ([GeoTools Latest|http://docs.geotools.org/latest/javadocs/] | [GeoAPI Latest|http://www.geoapi.org/snapshot/javadoc/index.html])
+  
+* [GeoAPI 2.3](http://www.geoapi.org/2.3/index.html) - excellent resource covering changes made between GeoAPI 2.3-M3 and GeoAPI 3.0.0.
 
-  [GeoAPI 2.3](http://www.geoapi.org/2.3/index.html)
+* [gt-opengis github commits](https://github.com/geotools/geotools/commits/master/modules/library/opengis?page=1) - record of changes made to geotools in that timeframe
   
-  [End of GeoAPI involvement](http://geotoolsnews.blogspot.ca/2011/01/end-of-geoapi-involvement.html)
+* [End of GeoAPI involvement](http://geotoolsnews.blogspot.ca/2011/01/end-of-geoapi-involvement.html)
 
-  [Refactor OpenGIS](Refactor-OpenGIS)
-  
-  [DataAccess super class for DataStore](DataAccess-super-class-for-DataStore)
-  
-  [SQLEncoder Upgrade to GeoAPI Filters](SQLEncoder-Upgrade-to-GeoAPI-Filters)
-  
-  [Update Style Interfaces to use GeoAPI Filter](Update-Style-Interfaces-to-use-GeoAPI-Filter)
+* [Refactor OpenGIS](Refactor-OpenGIS)
 
 ## Proposal: Migrate to GeoAPI 3.0.0
 
