@@ -34,19 +34,19 @@ will now expect the parameter:
 
 This change will affect public methods of this classes:
 
-* modules/library/opengis/src/main/java/org/opengis/style/Stroke.java
-* modules/library/opengis/src/main/java/org/opengis/style/StyleFactory.java
-* modules/library/api/src/main/java/org/geotools/styling/Stroke.java
-* modules/library/api/src/main/java/org/geotools/styling/StyleFactory.java
-* modules/library/main/src/main/java/org/geotools/styling/StrokeImpl.java
-* modules/library/main/src/main/java/org/geotools/styling/AbstractStyleFactory.java
-* modules/library/main/src/main/java/org/geotools/styling/StyleFactoryImpl.java
-* modules/library/main/src/main/java/org/geotools/styling/StyleFactoryImpl2.java 
-* modules/extension/brewer/src/main/java/org/geotools/styling/builder/StrokeBuilder.java
+* library/opengis/src/main/java/org/opengis/style/Stroke.java
+* library/opengis/src/main/java/org/opengis/style/StyleFactory.java
+* library/api/src/main/java/org/geotools/styling/Stroke.java
+* library/api/src/main/java/org/geotools/styling/StyleFactory.java
+* library/main/src/main/java/org/geotools/styling/StrokeImpl.java
+* library/main/src/main/java/org/geotools/styling/AbstractStyleFactory.java
+* library/main/src/main/java/org/geotools/styling/StyleFactoryImpl.java
+* library/main/src/main/java/org/geotools/styling/StyleFactoryImpl2.java 
+* extension/brewer/src/main/java/org/geotools/styling/builder/StrokeBuilder.java
 
 The method lineDash of class: 
 
-* modules/library/main/src/main/java/org/geotools/styling/SLD.java
+* library/main/src/main/java/org/geotools/styling/SLD.java
 
 currently is:
 
