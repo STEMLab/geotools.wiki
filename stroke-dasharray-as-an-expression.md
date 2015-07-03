@@ -19,8 +19,26 @@ Voting has not started yet.
 # Tasks
 
 1. Update implementation
+   
+   * Update Stroke Interface - deprecate float[] references, and add new methods
+   * Update StyleFactory - deprecate float[] array method and add Expression method
+   * Update StyleBuilder - existing float[] array methods can generate a Literal expression
+   
 2. Verify with test case
-3. Remove deprecated code
+   
+   * Add additional methods, existing float[] methods should still work
+
+3. Update documentation
+   
+   * The [upgrade](http://docs.geotools.org/latest/userguide/welcome/upgrade.html) before and after examples are important here.
+   * The [Symbology Encoding](http://docs.geotools.org/latest/userguide/library/opengis/se.html) page and [style tutorial](http://docs.geotools.org/latest/userguide/tutorial/map/style.html)
+
+4. Release API change in GeoTools 14.0
+
+3. Remove deprecated code from master after 14-RC is created.
+   
+   * StyleBuilder can retain existing float[] methods allowing many clients to remain unmodified
+
 
 # API Change
 
