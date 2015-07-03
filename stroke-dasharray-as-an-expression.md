@@ -36,15 +36,12 @@ This change will affect public methods of this classes:
 
 * modules/library/opengis/src/main/java/org/opengis/style/Stroke.java
 * modules/library/opengis/src/main/java/org/opengis/style/StyleFactory.java
-
 * modules/library/api/src/main/java/org/geotools/styling/Stroke.java
 * modules/library/api/src/main/java/org/geotools/styling/StyleFactory.java
-
 * modules/library/main/src/main/java/org/geotools/styling/StrokeImpl.java
 * modules/library/main/src/main/java/org/geotools/styling/AbstractStyleFactory.java
 * modules/library/main/src/main/java/org/geotools/styling/StyleFactoryImpl.java
 * modules/library/main/src/main/java/org/geotools/styling/StyleFactoryImpl2.java 
-
 * modules/extension/brewer/src/main/java/org/geotools/styling/builder/StrokeBuilder.java
 
 The method lineDash of class: 
