@@ -4,7 +4,7 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
--   [SourceForge exit strategy]
+-   [SourceForge exit strategy](SourceForge exit strategy)
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities)
 -   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
