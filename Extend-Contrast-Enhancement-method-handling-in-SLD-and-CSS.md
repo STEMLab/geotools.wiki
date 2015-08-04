@@ -9,15 +9,16 @@ The goal is to add some standards remote sensing linear contrast enhancement met
 
 We need to extend SLD parsing and processing to apply at least linear contrast stretch as per the following elements:
 
-   <ContrastEnhancement>
-     <Normalize>
-      <Algorithm>ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</Algorithm>
-       <Parameter name=”minValue”>1</Parameter>
-      <Parameter name=”maxValue”>1</Parameter>
-   </Normalize>
-   </ContrastEnhancement>
+    <ContrastEnhancement>`
+      <Normalize>`
+       <Algorithm>ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</Algorithm>`
+        <Parameter name=”minValue”>1</Parameter>`
+        <Parameter name=”maxValue”>1</Parameter>`
+      </Normalize>`
+    </ContrastEnhancement>`
 
 and 
+  
     * {
 	raster-channels: auto;
 	raster-contrast-enhancement: normalize;
