@@ -4,6 +4,7 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
+-   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS)
 -   [SourceForge exit strategy](SourceForge exit strategy)
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities)
 -   [Views Management removal](Views-Management-removal)
