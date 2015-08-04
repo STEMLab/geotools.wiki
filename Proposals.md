@@ -5,14 +5,12 @@ The following are proposals considered by the GeoTools community, following our 
 Recently modified proposals are first:
 
 -   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS)
+
+Stalled:
+
 -   [SourceForge exit strategy](SourceForge exit strategy)
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities)
--   [Views Management removal](Views-Management-removal)
 -   [Maven Central](Maven-Central)
--   [Add delete support on
-    StructuredGridCoverage2DReader](Add-delete-support-on-StructuredGridCoverage2DReader)
--   [ComplexFeature Parsing and Building
-    Support](ComplexFeature-Parsing-and-Building-Support)
 -   [FilterFactory cleanup](FilterFactory-cleanup)
 
 Completed
@@ -27,6 +25,11 @@ Proposals that have been approved and completed are listed under the release in 
     -   [Replace Vecmath](Replace-Vecmath)
 
 -   [JAI-EXT integration in GeoTools](JAI-EXT-integration-in-GeoTools)
+-   [ComplexFeature Parsing and Building
+    Support](ComplexFeature-Parsing-and-Building-Support)
+-   [Add delete support on
+    StructuredGridCoverage2DReader](Add-delete-support-on-StructuredGridCoverage2DReader)
+-   [Views Management removal](Views-Management-removal)
 
 ## [13.x](13.x) (Stable) 
 
