@@ -1,4 +1,4 @@
-* Contact: [Ian Turton](https://github.com/ianturton)
+* Contact: [Ian Turton](https://github.com/ianturton) [Daniele Romagnoli](daniele.romagnoli@geo-solutions.it)
 * Tracker: [GEOT-5180](https://osgeo-org.atlassian.net/browse/GEOT-5180)
 * TLDR: Add support for specific parameterized contrast enhancement methods in SLD & CSS
 * Branch: [https://github.com/ianturton/geotools/tree/contrast](https://github.com/ianturton/geotools/tree/contrast)
@@ -23,13 +23,41 @@ and
 	raster-channels: auto;
 	raster-contrast-enhancement: normalize;
 	raster-contrast-enhancement-algorithm: ClipToMinimumMaximum;
-	raster-contrast-enhancement-parameter: min 20 max 30;
+	raster-contrast-enhancement-parameter: minValue 20 maxValue 30;
 	raster-gamma : 0.5;
 	raster-color-map: color-map-entry(#008000, 70)
 		color-map-entry(#663333, 256);
 	raster-gamma: 0.5;
    }
 
+The parsers, translators and XSD-SLD will be updated to allow input and output of existing and new forms of ContrastMethod. 
+
+The new methods will be implemented in `gt-rendering` but will continue to work as before on unparameterized methods.
+
+
+## Algorithms
+
+The following Algorithms will be implemented for Normalization (initially):
+
++ StretchToMinimumMaximum
++ ClipToMinimumMaximum
++ ClipToZeroMaximum 
+
+## Parameters
+
+All parameters will be implemented by using the `<Parameter name="NAME">VALUE</Parameter>` style in SLD and a `raster-contrast-enhancement-parameter: NAME VALUE [NAME VALUE]` in CSS. 
+
+For the Normalization algorithms named parameters will be:
+
++ minValue
++ maxValue
+
+For Logarithmic & Exponential methods the following will be supported:
+
++ normalizationFactor
++ correctionFactor 
+
+In all cases any `Expression` may be used.
 
 References:
 
