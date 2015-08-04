@@ -66,7 +66,7 @@ Voting:
 
 # API Change
 
-The proposal has been implemented in such a way that existing code will compile without change. One item to note is that `ContrastMethod.NORMALIZE` and `ContrastMethod.HISTOGRAM` are no longer enums but are actual `ContrastMethod` objects of the relevant type.
+The proposal has been implemented in such a way that existing code will compile without change. One item to note is that `ContrastMethod.NORMALIZE` and `ContrastMethod.HISTOGRAM` are no longer enums but are now Strings.
 
 Two new classes are added `Exponential` and `Logarithmic` to allow processing of the new method types, they extend `ContrastMethod` 
 
