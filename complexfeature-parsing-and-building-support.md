@@ -4,6 +4,8 @@
 
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-4147>
 
+* Merged pull request: <https://github.com/geotools/geotools/pull/841>
+
 * Tagline: complex features FTW
 
 * Location: <https://github.com/Adam-Brown/geotools>
