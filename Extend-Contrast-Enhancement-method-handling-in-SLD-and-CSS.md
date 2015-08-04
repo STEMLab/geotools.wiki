@@ -76,7 +76,7 @@ Choose one of:
 Voting:
 
 * Andrea Aime
-* Ben Caradoc-Davies
+* Ben Caradoc-Davies: +0
 * Christian Mueller
 * Ian Turton
 * Justin Deoliveira
