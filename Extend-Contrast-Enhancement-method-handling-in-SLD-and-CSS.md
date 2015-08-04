@@ -57,8 +57,6 @@ Voting:
 
 # Tasks
 
-_This section is used to make sure your proposal is complete (did you remember documentation?) and has enough paid or volunteer time lined up to be a success. Use initials to indicate volunteer, or :warning: where volunteer is neededs. Proposals that lack resources to be successful are unlikely to be approved._
-
 1. Update implementation
 2. Verify with test case
 3. Remove deprecated code
@@ -68,18 +66,59 @@ _This section is used to make sure your proposal is complete (did you remember d
 
 # API Change
 
-Before:
+The proposal has been implemented in such a way that existing code will compile without change. One item to note is that `ContrastMethod.NORMALIZE` and `ContrastMethod.HISTOGRAM` are no longer enums but are actual `ContrastMethod` objects of the relevant type.
 
-    import org.geotools.filter.Filter;
-    public void exampleMethod( DataStore store, Filter filter){
-        FeatureCollection collection = store.getFeatures( filter )
-         ...   
+Two new classes are added `Exponential` and `Logarithmic` to allow processing of the new method types, they extend `ContrastMethod` 
+
+The new `ContrastMethod` class goes from:
+
+    @XmlElement("ContrastEnchancement:type")
+    public final class ContrastMethod extends CodeList<ContrastMethod> {
+    private static final List<ContrastMethod> VALUES = new ArrayList<ContrastMethod>(3);
+
+    @XmlElement("Normalize")
+    public static final ContrastMethod NORMALIZE = new ContrastMethod("NORMALIZE");
+
+    @XmlElement("Histogram")
+    public static final ContrastMethod HISTOGRAM = new ContrastMethod("HISTOGRAM");
+
+    public static final ContrastMethod NONE = new ContrastMethod("NONE");
+
+    private ContrastMethod(final String name) {
+        super(name, VALUES);
     }
 
-After:
-
-    import org.opengis.filter.Filter;
-    public void exampleMethod( Source source, Filter filter){
-        Collection collection = source.content( filter )
-        ...   
+    public static ContrastMethod[] values() {
+        synchronized (VALUES) {
+            return VALUES.toArray(new ContrastMethod[VALUES.size()]);
+        }
     }
+
+    public ContrastMethod[] family() {
+        return values();
+    }
+
+    public static ContrastMethod valueOf(String code) {
+        return valueOf(ContrastMethod.class, code);
+    }
+}
+
+to: 
+    
+    @XmlElement("ContrastEnhancement:type")
+    public interface ContrastMethod {
+       public static final String NORMALIZE = "normalize";
+       public static final String LOGARITHMIC = "logarithmic";
+       public static final String EXPONENTIAL = "exponential";
+       public static final String HISTOGRAM = "histogram";
+       public Expression getType();
+       public Expression getAlgorithm();
+       public Map<String, Expression> getParameters();
+       public String name();
+       public void accept(StyleVisitor visitor);
+       public FilterFactory getFilterFactory();
+       public void addParameter(String key, Expression value);
+       public void setAlgorithm(Expression name);
+
+}
+    
