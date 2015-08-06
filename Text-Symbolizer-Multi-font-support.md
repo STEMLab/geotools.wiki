@@ -1,0 +1,75 @@
+* Contact: [jodygarnett](https://github.com/jodygarnett
+* Tracker: pending
+* TLDR: Restore SLD 1.0 multi font support
+
+# Description
+
+Restore the multi-fon support that was removed in the switch to SE 1.1:
+
+* SLD 1.0 is still supported, and so we should avoid throwing away the extra fonts that can be declared as fallbacks like the current TextSymbolizerImpl does (in order to align with that deprecation)
+* SLD 1.0 is for once more expressive than SE 1.1, so deprecating those methods is a functional regression.
+
+This is part of work Andrea is doing to support multi-script labels.
+
+Here is the change to FontSymbolizer:
+{code}
+public interface TextSymbolizer extends org.opengis.style.TextSymbolizer,Symbolizer {
+    /**
+     * Device independent Fonts used to render the label. Fonts are used in order
+     * of priority given.
+     */
+   List<Font> fonts();
+
+    // Font[] getFonts(); // removed
+    
+    /**
+     * Initial Font recommended for rendering this symbolizer.
+     */
+    Font getFont();
+
+    /**
+     * Initial Font recommended for rendering this symbolizer.
+     * @param font
+     */
+    public void setFont( org.opengis.style.Font font );
+}
+{code}
+
+The existing FontSymbolizer.getFonts() method can be removed.
+
+References:
+
+* [Un-deprecating multi-font support in TextSymbolizer](http://osgeo-org.1560.x6.nabble.com/Un-deprecating-multi-font-support-in-TextSymbolizer-tt5218596.html) (geotools-devel discussion)
+
+# Status
+
+Choose one of:
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected,
+* [ ] Deferred
+
+Voting:
+
+* Andrea Aime
+* Ben Caradoc-Davies
+* Christian Mueller
+* Ian Turton
+* Justin Deoliveira
+* Jody Garnett +1
+* Simone Giannecchini
+
+# Tasks
+
+1. Update implementation of FontSymbolizerImpl to use a List<Font> 
+3. Remove deprecated code FontSymblizer.getFonts() method.
+4. Documentation changes
+   * API change make a note [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
+   * Existing code examples should be fine
+5. This proposal is *just* to restore the data structure, hooking multi-font support into the renderer is a bug fix Andrea is working on.
+
+# API Change
+
+Described above.
