@@ -66,12 +66,11 @@ Voting:
 
 # Tasks
 
-1. (/) Update implementation of FontSymbolizerImpl to use a List<Font> internally
-3. (/) Remove deprecated methods
-   
-   * Remove references FontSymblizer.getFonts() method
-   * Remove references FontSymblizer.addFont( Font ) method
-
+1. :white_check_mark: Update implementation of FontSymbolizerImpl to use a List<Font> internally
+2. :white_check_mark: Remove references to deprecated methods
+   * Remove internal references to FontSymblizer.getFonts() method
+   * Remove internal references to FontSymblizer.addFont( Font ) method
+3. Remove deprecated methods - can wait until after 14.0 release
 4. Documentation changes
    * API change make a note [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
    * Existing code examples should be fine
