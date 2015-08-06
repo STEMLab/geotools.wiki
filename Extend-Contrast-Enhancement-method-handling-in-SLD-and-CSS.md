@@ -11,9 +11,9 @@ We need to extend SLD parsing and processing to apply at least linear contrast s
 
     <ContrastEnhancement>`
       <Normalize>`
-       <Algorithm>ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</Algorithm>`
-        <Parameter name=”minValue”>1</Parameter>`
-        <Parameter name=”maxValue”>1</Parameter>`
+       <VendorOption name="algorithm">ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</VendorOption>`
+        <VendorOption name=”minValue”>1</VendorOption>`
+        <VendorOption name=”maxValue”>1</VendorOption>`
       </Normalize>`
     </ContrastEnhancement>`
 
@@ -45,7 +45,7 @@ The following Algorithms will be implemented for Normalization (initially):
 
 ## Parameters
 
-All parameters will be implemented by using the `<Parameter name="NAME">VALUE</Parameter>` style in SLD and a `raster-contrast-enhancement-parameter: NAME VALUE [NAME VALUE]` in CSS. 
+All parameters will be implemented by using the `<VendorOption name="NAME">VALUE</VendorOption>` style in SLD and a `raster-contrast-enhancement-parameter: NAME VALUE [NAME VALUE]` in CSS. 
 
 For the Normalization algorithms named parameters will be:
 
@@ -67,18 +67,18 @@ References:
 
 Choose one of:
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected,
 * [ ] Deferred
 
 Voting:
 
-* Andrea Aime
+* Andrea Aime +1
 * Ben Caradoc-Davies: +0
 * Christian Mueller
-* Ian Turton
+* Ian Turton +1
 * Justin Deoliveira
 * Jody Garnett +1
 * Simone Giannecchini +0
