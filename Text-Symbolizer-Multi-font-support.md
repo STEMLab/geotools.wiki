@@ -12,6 +12,7 @@ Restore the multi-fon support that was removed in the switch to SE 1.1:
 This is part of work Andrea is doing to support multi-script labels.
 
 Here is the change to FontSymbolizer:
+
 {code}
 public interface TextSymbolizer extends org.opengis.style.TextSymbolizer,Symbolizer {
     /**
