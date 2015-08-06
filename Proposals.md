@@ -5,12 +5,10 @@ The following are proposals considered by the GeoTools community, following our 
 Recently modified proposals are first:
 
 -   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS)
-
-Stalled:
-
+-   [Text Symbolizer Multi-font support](Text Symbolizer Multi-font support)
 -   [SourceForge exit strategy](SourceForge exit strategy)
--   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities)
--   [Maven Central](Maven-Central)
+-   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
+-   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
 -   [FilterFactory cleanup](FilterFactory-cleanup)
 
 Completed
