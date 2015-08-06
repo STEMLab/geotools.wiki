@@ -13,7 +13,7 @@ This is part of work Andrea is doing to support multi-script labels.
 
 Here is the change to FontSymbolizer:
 
-{code}
+````
 public interface TextSymbolizer extends org.opengis.style.TextSymbolizer,Symbolizer {
     /**
      * Device independent Fonts used to render the label. Fonts are used in order
@@ -34,7 +34,7 @@ public interface TextSymbolizer extends org.opengis.style.TextSymbolizer,Symboli
      */
     public void setFont( org.opengis.style.Font font );
 }
-{code}
+````
 
 The existing FontSymbolizer.getFonts() method can be removed.
 
