@@ -1,4 +1,4 @@
-* Contact: [jodygarnett](https://github.com/jodygarnett
+* Contact: [jodygarnett](https://github.com/jodygarnett)
 * Tracker: [GEOT-5183](https://osgeo-org.atlassian.net/browse/GEOT-5183)
 * TLDR: Restore SLD 1.0 multi font support
 
