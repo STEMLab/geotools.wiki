@@ -33,6 +33,8 @@ public interface TextSymbolizer extends org.opengis.style.TextSymbolizer,Symboli
      * @param font
      */
     public void setFont( org.opengis.style.Font font );
+
+    //addFont( org.opengis.style.Font font ); // removed (unused in GeoTools)
 }
 ````
 
