@@ -1,5 +1,6 @@
 * Contact: [jodygarnett](https://github.com/jodygarnett)
 * Tracker: [GEOT-5183](https://osgeo-org.atlassian.net/browse/GEOT-5183)
+* Pull Request: https://github.com/geotools/geotools/pull/928
 * TLDR: Restore data structure for SLD 1.0 multi font support
 
 # Description
@@ -69,14 +70,17 @@ Voting:
 # Tasks
 
 1. :white_check_mark: Update implementation of FontSymbolizerImpl to use a List<Font> internally
+   * Fixed DuplicatingStyleVisitor to copy fonts
+   * Fixed StyleBuilder to avoid creating List with a single null font by default
 2. :white_check_mark: Remove references to deprecated methods
    * Remove internal references to FontSymblizer.getFonts() method
    * Remove internal references to FontSymblizer.addFont( Font ) method
-3. Remove deprecated methods - can wait until after 14.0 release
-4. Documentation changes
+   * etc..
+3. :white_check_mark: Documentation changes
    * API change make a note [upgrading page](http://docs.geotools.org/latest/userguide/welcome/upgrade.html).
-   * Existing code examples should be fine
-5. This proposal is *just* to restore the data structure, hooking multi-font support into the renderer is a bug fix Andrea is working on.
+4. Remove deprecated methods - Can wait until after 14.0 release.
+
+This proposal is *just* to restore the data structure, hooking multi-font support into the renderer is a bug fix Andrea is working on.
 
 # API Change
 
