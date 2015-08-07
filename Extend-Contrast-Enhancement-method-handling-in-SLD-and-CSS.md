@@ -103,27 +103,52 @@ Draft: Two new classes are added `Exponential` and `Logarithmic` to allow proces
 
 Revised: Remove the deprecation on ContrastEnhancement.setType( Expression ) and add getOptions() map for vendor options.
 
+Further Revised: set/getType are no longer needed and have been removed. 
+
 ````
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement {	
 
     ...
 
-    /**
-     * Expression determining ContrastMethod value.
-     * @param type Should be a Literal of "Normalize" or "Histogram" or "None", if null supplied "None" is assumed
+/**
+     * Return vendor options relating to the enhancement method
+     * 
+     * @return a Map containing expressions with string keys.
      */
-    public void setType(Expression type);
-
+    public Map<String, Expression> getOptions();
     /**
-     * Returns a literal expression (one of ContrastMethod values such as NORMALIZE, HISTOGRAM, NONE)
-     * indicating which ContrastMethod value is to be used.
+     * check if vendor option key is available
+     * @param key - the name of the option to check
+     * @return true if present
      */
-    public Expression getType();
+    public boolean hasOption(String key);
     
     /**
-     * Map of vendor options for the contrast enhancement.
+     * Store a vendor option
+     * @param key - the name of the option
+     * @param value an expression that evaluates to it's value
      */
-    Map<String,String> getOptions();
+    public void addOption(String key, Expression value);
+
+     /**
+     * @param options a Map of VendorOptions 
+     */
+    public void setOptions(Map<String, Expression> options);
+
+    /**
+     * @param string
+     * @return An expression for the matching VendorOption
+     */
+    public Expression getOption(String string);
+
+    /**
+     * Convenience method to allow users to pass in a 
+     * {@link ContrastEnhancementMethod} to update {@link Method} 
+     * and {@link Options} in one go.
+     * 
+     * @param method the {@link ContrastEnhancementMethod} that underlies this enhancement
+     */
+    public void setRealMethod(ContrastEnhancementMethod method);
 }
 ````
 
