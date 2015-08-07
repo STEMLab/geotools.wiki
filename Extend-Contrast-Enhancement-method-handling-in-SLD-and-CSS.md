@@ -12,7 +12,7 @@ We need to extend SLD parsing and processing to apply at least linear contrast s
 ````
     <ContrastEnhancement>`
       <Normalize>`
-       <VendorOption name="algorithm">ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</VendorOption>`
+       <VendorOption name="algorithm">ClipToMinimumMaximum|StretchToMinimumMaximum|ClipToZero</VendorOption>`
         <VendorOption name=”minValue”>1</VendorOption>`
         <VendorOption name=”maxValue”>1</VendorOption>`
       </Normalize>`
@@ -46,7 +46,7 @@ The following Algorithms will be implemented for Normalization (initially):
 
 + StretchToMinimumMaximum
 + ClipToMinimumMaximum
-+ ClipToZeroMaximum 
++ ClipToZero
 
 ## Parameters
 
