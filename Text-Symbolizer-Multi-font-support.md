@@ -59,7 +59,7 @@ Voting:
 
 * Andrea Aime
 * Ben Caradoc-Davies
-* Christian Mueller
+* Christian Mueller +1
 * Ian Turton
 * Justin Deoliveira
 * Jody Garnett +1
