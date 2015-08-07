@@ -1,6 +1,5 @@
 * Contact: [jodygarnett](https://github.com/jodygarnett)
 * Tracker: [GEOT-5183](https://osgeo-org.atlassian.net/browse/GEOT-5183)
-* Pull Request: https://github.com/geotools/geotools/pull/926
 * TLDR: Restore data structure for SLD 1.0 multi font support
 
 # Description
@@ -44,6 +43,8 @@ The existing FontSymbolizer.getFonts() method can be removed.
 References:
 
 * [Un-deprecating multi-font support in TextSymbolizer](http://osgeo-org.1560.x6.nabble.com/Un-deprecating-multi-font-support-in-TextSymbolizer-tt5218596.html) (geotools-devel discussion)
+* GEOT-5183 pull request: https://github.com/geotools/geotools/pull/926 (jody)
+* GEOT-5185 pull request: https://github.com/geotools/geotools/pull/927 (andrea)
 
 # Status
 
