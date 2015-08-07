@@ -5,7 +5,7 @@
 
 # Description
 
-Restore the multi-fon support that was removed in the switch to SE 1.1:
+Restore the multi-font support that was removed in the switch to SE 1.1:
 
 * SLD 1.0 is still supported, and so we should avoid throwing away the extra fonts that can be declared as fallbacks like the current TextSymbolizerImpl does (in order to align with that deprecation)
 * SLD 1.0 is for once more expressive than SE 1.1, so deprecating those methods is a functional regression.
