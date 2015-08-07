@@ -1,5 +1,6 @@
 * Contact: [jodygarnett](https://github.com/jodygarnett)
 * Tracker: [GEOT-5183](https://osgeo-org.atlassian.net/browse/GEOT-5183)
+* Pull Request: https://github.com/geotools/geotools/pull/926
 * TLDR: Restore SLD 1.0 multi font support
 
 # Description
