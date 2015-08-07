@@ -37,7 +37,7 @@ With CSS representation following vendor option naming conventions:
 
 The parsers, translators and XSD-SLD will be updated to allow input and output of existing and new forms of ContrastMethod. 
 
-The new methods will be implemented in `gt-rendering` but will continue to work as before on unparameterized methods. Implementing branch: [https://github.com/dromagnoli/geotools/tree/contrastenhancement](https://github.com/dromagnoli/geotools/tree/contrastenhancement)
+The new methods will be implemented in `gt-rendering` but will continue to work as before on unparameterized methods. 
 
 
 ## Algorithms
