@@ -109,12 +109,13 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
     ...
 
     /**
+     * Expression determining ContrastMethod value.
      * @param type Should be a Literal of "Normalize" or "Histogram" or "None", if null supplied "None" is assumed
      */
     public void setType(Expression type);
 
     /**
-     * Returns a literal expression (one of NORMALIZE, HISTOGRAM, NONE)
+     * Returns a literal expression (one of ContrastMethod values such as NORMALIZE, HISTOGRAM, NONE)
      * indicating which ContrastMethod value is to be used.
      */
     public Expression getType();
@@ -132,7 +133,7 @@ With additional method types:
 public final class ContrastMethod extends CodeList<ContrastMethod> {
     ...
     public static final ContrastMethod LOGARITHMIC = new ContrastMethod("LOGARITHMIC");
-    public static final ContrastMethod EXPONENTIAL = new ContrastMethod("Exponential");
+    public static final ContrastMethod EXPONENTIAL = new ContrastMethod("EXPONENTIAL");
     ...
 }
 ````
