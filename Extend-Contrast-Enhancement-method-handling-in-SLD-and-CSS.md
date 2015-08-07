@@ -9,6 +9,7 @@ The goal is to add some standards remote sensing linear contrast enhancement met
 
 We need to extend SLD parsing and processing to apply at least linear contrast stretch as per the following elements:
 
+````
     <ContrastEnhancement>`
       <Normalize>`
        <VendorOption name="algorithm">ClipToMinimumMaximum|StretchToMinimumMaximum|StretchAndClipToMinimumMaximum</VendorOption>`
@@ -16,9 +17,11 @@ We need to extend SLD parsing and processing to apply at least linear contrast s
         <VendorOption name=”maxValue”>1</VendorOption>`
       </Normalize>`
     </ContrastEnhancement>`
+````
 
-and 
-  
+First draft of CSS:
+
+````  
     * {
 	raster-channels: auto;
 	raster-contrast-enhancement: normalize;
@@ -29,6 +32,23 @@ and
 		color-map-entry(#663333, 256);
 	raster-gamma: 0.5;
    }
+````
+
+Alternate respecting convention for vendor parameters:
+
+````
+    * {
+	raster-channels: auto;
+	raster-contrast-enhancement: normalize;
+	-gt-raster-contrast-enhancement-algorithm: ClipToMinimumMaximum;
+	-gt-raster-contrast-enhancement-min-value: 20;
+	-gt-raster-contrast-enhancement-max-value: 30;
+	raster-gamma : 0.5;
+	raster-color-map: color-map-entry(#008000, 70)
+		color-map-entry(#663333, 256);
+	raster-gamma: 0.5;
+   }
+````
 
 The parsers, translators and XSD-SLD will be updated to allow input and output of existing and new forms of ContrastMethod. 
 
@@ -94,6 +114,29 @@ Voting:
 
 # API Change
 
-Two new classes are added `Exponential` and `Logarithmic` to allow processing of the new method types, they extend `ContrastEnhancmentMethod` 
+Draft: Two new classes are added `Exponential` and `Logarithmic` to allow processing of the new method types, they extend `ContrastEnhancmentMethod` 
+
+Revised: Remove the deprecation on ContrastEnhancement.setType( Expression ) and add getOptions() map for vendor options.
+
+````
+public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement {	
+    ...
+    /**
+     * @param type Should be a Literal of "Normalize" or "Histogram" or "None", if null supplied "None" is assumed
+     */
+    public void setType(Expression type);
+
+    /**
+     * Returns a literal expression (one of NORMALIZE, HISTOGRAM, NONE)
+     * indicating which ContrastMethod value is to be used.
+     */
+    public Expression getType();
+    
+    /**
+     * Map of vendor options for the contrast enhancement.
+     */
+    Map<String,String> getOptions();
+}
+````
 
     
