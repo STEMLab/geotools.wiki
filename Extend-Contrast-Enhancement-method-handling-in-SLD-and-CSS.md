@@ -19,22 +19,7 @@ We need to extend SLD parsing and processing to apply at least linear contrast s
     </ContrastEnhancement>`
 ````
 
-First draft of CSS:
-
-````  
-    * {
-	raster-channels: auto;
-	raster-contrast-enhancement: normalize;
-	raster-contrast-enhancement-algorithm: ClipToMinimumMaximum;
-	raster-contrast-enhancement-parameter: minValue 20 maxValue 30;
-	raster-gamma : 0.5;
-	raster-color-map: color-map-entry(#008000, 70)
-		color-map-entry(#663333, 256);
-	raster-gamma: 0.5;
-   }
-````
-
-Alternate respecting convention for vendor parameters:
+With CSS representation following vendor option naming conventions:
 
 ````
     * {
@@ -120,7 +105,9 @@ Revised: Remove the deprecation on ContrastEnhancement.setType( Expression ) and
 
 ````
 public interface ContrastEnhancement extends org.opengis.style.ContrastEnhancement {	
+
     ...
+
     /**
      * @param type Should be a Literal of "Normalize" or "Histogram" or "None", if null supplied "None" is assumed
      */
@@ -136,6 +123,17 @@ public interface ContrastEnhancement extends org.opengis.style.ContrastEnhanceme
      * Map of vendor options for the contrast enhancement.
      */
     Map<String,String> getOptions();
+}
+````
+
+With additional method types:
+
+````
+public final class ContrastMethod extends CodeList<ContrastMethod> {
+    ...
+    public static final ContrastMethod LOGARITHMIC = new ContrastMethod("LOGARITHMIC");
+    public static final ContrastMethod EXPONENTIAL = new ContrastMethod("Exponential");
+    ...
 }
 ````
 
