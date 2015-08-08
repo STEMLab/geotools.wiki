@@ -5,7 +5,6 @@ The following are proposals considered by the GeoTools community, following our 
 Recently modified proposals are first:
 
 -   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS)
--   [Text Symbolizer Multi-font support](Text Symbolizer Multi-font support)
 -   [SourceForge exit strategy](SourceForge exit strategy)
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
 -   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
@@ -28,6 +27,7 @@ Proposals that have been approved and completed are listed under the release in 
 -   [Add delete support on
     StructuredGridCoverage2DReader](Add-delete-support-on-StructuredGridCoverage2DReader)
 -   [Views Management removal](Views-Management-removal)
+-   [Text Symbolizer Multi-font support](Text Symbolizer Multi-font support)
 
 ## [13.x](13.x) (Stable) 
 
