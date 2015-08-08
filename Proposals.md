@@ -9,6 +9,7 @@ Recently modified proposals are first:
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
 -   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
 -   [FilterFactory cleanup](FilterFactory-cleanup)
+-   [Z order control during map production](Z-order-control-during-map-production)
 
 Completed
 =========
