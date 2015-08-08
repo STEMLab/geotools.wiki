@@ -114,7 +114,7 @@ Voting:
 * Christian Mueller
 * Ian Turton +1 
 * Justin Deoliveira
-* Jody Garnett
+* Jody Garnett +1
 * Simone Giannecchini +0
 
 # Tasks
