@@ -1,7 +1,6 @@
 * Contact: [aaime](https://github.com/aaime)
 * Tracker: <https://osgeo-org.atlassian.net/browse/GEOT-5179>
 * TLDR: The real world has things above, things below, and does not care about data source native order
-* Branch: <https://github.com/geotools/geotools/wiki/14.x>
 
 # Description
 
@@ -102,7 +101,7 @@ CSS wise the z-index property is already used to drive FeatureTypeStyle generati
 Choose one of:
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected,
 * [ ] Deferred
@@ -119,6 +118,12 @@ Voting:
 
 # Tasks
 
-1. Implement code and add suitable test coverage
-2. Documentation changes
-   * Add examples
+1. :white_check_mark: Implement single layer z-order control
+
+   See https://github.com/geotools/geotools/pull/930
+
+2. Implement cross layer z-ordering control
+3. Documentation changes for [gt-renderer|http://docs.geotools.org/latest/userguide/library/render/style.html#featuretypestyle] docs for FeatureTypeStyle.
+  
+  * :white_check_mark: document sortBy
+  * document sortByGroup
