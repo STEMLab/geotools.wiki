@@ -6,15 +6,66 @@
 
 Allow SLD stroke-dasharray property to support expressions.
 
+Approach used is similar to how Symbolizer was extended to support PropertyName.
+
+The interface [org.opengis.style.Stroke](https://github.com/geotools/geotools/blob/master/modules/library/opengis/src/main/java/org/opengis/style/Stroke.java) provides a float[] (and is only useful when all the expressions are literals):
+
+```
+package org.opengis.style;
+public interface Stroke {
+    ...
+    @XmlParameter("stroke-dasharray")
+    float[] getDashArray();
+    ...
+}
+```
+
+GeoTools [org.geotools.styling.Stroke](https://github.com/geotools/geotools/blob/master/modules/library/api/src/main/java/org/geotools/styling/Stroke.java) interface provides access to a List<Expressions> for dash array.
+
+```
+package org.geotools.styling;
+public interface Stroke extends org.opengis.style.Stroke {
+    /** Shortcut to retrieve dash array in the case where all expressions are literal numbers */
+    float[] getDashArray();
+
+    /** Shortcut to define dash array using literal numbers */
+    void setDashArray(float[] dashArray);
+    
+    /** Sequence defining dash array pattern as a series of floats.
+     * <p>
+     * The first number gives the length in pixels of the dash to draw, the
+     * second gives the amount of space to leave, and this pattern repeats.<br>
+     * If an odd number of values is given, then the pattern is expanded by
+     * repeating it twice to give an even number of values.
+     */
+    List<Expression> dashArray();
+}
+```
+
+
 References:
 
 * [geotools-devel email discussion](http://osgeo-org.1560.x6.nabble.com/SLD-Stroke-Dasharray-Property-td5083512.html)
 
 # Status
 
-This proposal is under construction.
+Choose one of:
 
-Voting has not started yet.
+* [x] Under Discussion
+* [x] In Progress
+* [ ] Completed
+* [ ] Rejected,
+* [ ] Deferred
+
+Voting:
+
+* Andrea Aime
+* Ben Caradoc-Davies
+* Christian Mueller
+* Ian Turton
+* Justin Deoliveira
+* Jody Garnett +1
+* Simone Giannecchini
 
 # Tasks
 
@@ -39,16 +90,15 @@ Voting has not started yet.
    
    * StyleBuilder can retain existing float[] methods allowing many clients to remain unmodified
 
-
 # API Change
 
 Public API methods that expected the parameter:
 
 * float[] dashArray
 
-will now expect the parameter:
+Will now expect the parameter:
 
-* Expression dashArray
+* List<Expression> dashArray
 
 This change will affect public methods of this classes:
 
@@ -62,14 +112,19 @@ This change will affect public methods of this classes:
 * library/main/src/main/java/org/geotools/styling/StyleFactoryImpl2.java 
 * extension/brewer/src/main/java/org/geotools/styling/builder/StrokeBuilder.java
 
+## SLD
+
 The method lineDash of class: 
 
 * library/main/src/main/java/org/geotools/styling/SLD.java
 
-currently is:
+Currently is:
+````
+public static float[] lineDash(LineSymbolizer symbolizer) { ... }
+````
 
-* public static float[] lineDash(LineSymbolizer symbolizer) { ... }
+Now it will return the dasharray represented as a string:
 
-now it will return the dasharray represented as a string:
-
-* public static String lineDash(LineSymbolizer symbolizer) { ... }
+````
+public static List<Expression> lineDash(LineSymbolizer symbolizer) { ... }
+````
