@@ -1,6 +1,7 @@
 * Contact: [Nuno Oliveira](https://github.com/nmco)
 * Tracker: https://osgeo-org.atlassian.net/browse/GEOT-3776
 * Tagline: stroke-dasharray as an expression
+* Pull request: https://github.com/geotools/geotools/pull/933
 
 # Description
 
