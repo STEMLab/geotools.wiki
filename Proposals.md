@@ -10,7 +10,7 @@ Recently modified proposals are first:
 -   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
 -   [FilterFactory cleanup](FilterFactory-cleanup)
 -   [Z order control during map production](Z-order-control-during-map-production)
-
+-   [stroke dasharray as an expression](stroke dasharray as an expression)
 Completed
 =========
 
