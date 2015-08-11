@@ -52,7 +52,7 @@ References:
 Choose one of:
 
 * [x] Under Discussion
-* [x] In Progress
+* [ ] In Progress
 * [ ] Completed
 * [ ] Rejected,
 * [ ] Deferred
