@@ -4,13 +4,14 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
--   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS)
--   [SourceForge exit strategy](SourceForge exit strategy)
+-   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS) - in progress
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
 -   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
+-   [Z order control during map production](Z-order-control-during-map-production) - in progress
+-   [stroke dasharray as an expression](stroke dasharray as an expression) - in progress
+-   [SourceForge exit strategy](SourceForge exit strategy) - only if needed
 -   [FilterFactory cleanup](FilterFactory-cleanup)
--   [Z order control during map production](Z-order-control-during-map-production)
--   [stroke dasharray as an expression](stroke dasharray as an expression)
+
 Completed
 =========
 
