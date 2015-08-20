@@ -1,7 +1,7 @@
 * Contact: [Nuno Oliveira](https://github.com/nmco)
 * Tracker: https://osgeo-org.atlassian.net/browse/GEOT-3776
 * Tagline: stroke-dasharray as an expression
-* Pull request: https://github.com/geotools/geotools/pull/933
+* Pull request: https://github.com/geotools/geotools/pull/943
 
 # Description
 
@@ -90,42 +90,3 @@ Voting:
 3. Remove deprecated code from master after 14-RC is created.
    
    * StyleBuilder can retain existing float[] methods allowing many clients to remain unmodified
-
-# API Change
-
-Public API methods that expected the parameter:
-
-* float[] dashArray
-
-Will now expect the parameter:
-
-* List<Expression> dashArray
-
-This change will affect public methods of this classes:
-
-* library/opengis/src/main/java/org/opengis/style/Stroke.java
-* library/opengis/src/main/java/org/opengis/style/StyleFactory.java
-* library/api/src/main/java/org/geotools/styling/Stroke.java
-* library/api/src/main/java/org/geotools/styling/StyleFactory.java
-* library/main/src/main/java/org/geotools/styling/StrokeImpl.java
-* library/main/src/main/java/org/geotools/styling/AbstractStyleFactory.java
-* library/main/src/main/java/org/geotools/styling/StyleFactoryImpl.java
-* library/main/src/main/java/org/geotools/styling/StyleFactoryImpl2.java 
-* extension/brewer/src/main/java/org/geotools/styling/builder/StrokeBuilder.java
-
-## SLD
-
-The method lineDash of class: 
-
-* library/main/src/main/java/org/geotools/styling/SLD.java
-
-Currently is:
-````
-public static float[] lineDash(LineSymbolizer symbolizer) { ... }
-````
-
-Now it will return the dasharray represented as a string:
-
-````
-public static List<Expression> lineDash(LineSymbolizer symbolizer) { ... }
-````
