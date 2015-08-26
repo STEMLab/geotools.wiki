@@ -4,6 +4,7 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
+-   [Replace JSR-275 Units Library](Replace JSR-275 Units Library)
 -   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS) - in progress
 -   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
 -   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
