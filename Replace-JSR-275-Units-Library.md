@@ -28,7 +28,9 @@ Use [JSR-363](https://jcp.org/en/jsr/detail?id=363) replacement proposal started
 
 * [units-api](https://github.com/unitsofmeasurement/unit-api)
   
-  *BLOCKER* The interfaces are provided under a very odd non-open source [specification license|https://github.com/unitsofmeasurement/unit-api/blob/master/LICENSE.txt] which self destructs after two years or something. Kind of odd that they would let something like that into maven central.
+  *BLOCKER* The interfaces are provided under a very odd non-open source [specification license](https://github.com/unitsofmeasurement/unit-api/blob/master/LICENSE.txt) which self destructs after two years or something.
+  
+  Kind of odd that they would let something this destructive into maven central.
 
 * [uom-re](https://github.com/unitsofmeasurement/unit-ri) - for Java 8 and ME
   
@@ -38,7 +40,7 @@ Use [JSR-363](https://jcp.org/en/jsr/detail?id=363) replacement proposal started
   
   BSD License for the implementation, depends on units-api above.
   
-This would require changing imports, and some refactoring as outlined below. 
+Upgrading would require changing the dependency, and perhaps a small bit of refactoring.
 
 ## UOMO
 
