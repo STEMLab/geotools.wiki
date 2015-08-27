@@ -26,22 +26,54 @@ References:
 
 Use [JSR-363](https://jcp.org/en/jsr/detail?id=363) replacement proposal started with [unitofmeasurement](https://github.com/unitsofmeasurement) organization on github.
 
+* [units-api](https://github.com/unitsofmeasurement/unit-api)
+  
+  *BLOCKER* The interfaces are provided under a very odd non-open source [specification license|https://github.com/unitsofmeasurement/unit-api/blob/master/LICENSE.txt] which self destructs after two years or something. Kind of odd that they would let something like that into maven central.
+
 * [uom-re](https://github.com/unitsofmeasurement/unit-ri) - for Java 8 and ME
+  
+  BSD License for the implementation, depends on on units-api above.
+
 * [uom-se](https://github.com/unitsofmeasurement/uom-se) - for Java 8 and above  
   
-These are available on maven central, BSD license, look good to go.
+  BSD License for the implementation, depends on units-api above.
   
 This would require changing imports, and some refactoring as outlined below. 
 
 ## UOMO
 
+Seems okay, API has an open source and a commercial implementation. More set up as an OSGi bundle, than as a jar we can use.
+
 [uomo](https://github.com/eclipse/uomo/tree/master/bundles/org.eclipse.uomo.units)
-  
-Require change of imports, but perhaps less refactoring.
 
-## Wait release of JSR-363
+## Hang tough and wait for release of JSR-363
 
-We have the option of using JSR-275 (as long as the distribution license works) until such time as JSR-363 is approved (at which point no package changes would be required).
+We have the option of using JSR-275 (as long as the BSD-3 license on the beta holds up to review) until such time as JSR-363 is approved (at which point no package changes would be required).
+
+As an example the header from NonSI.java:
+```
+/*
+ * JScience - Java(TM) Tools and Libraries for the Advancement of Sciences.
+ * Copyright (C) 2006 - JScience (http://jscience.org/)
+ * All rights reserved.
+ * 
+ * Permission to use, copy, modify, and distribute this software is
+ * freely granted, provided that this notice is preserved.
+ */
+```
+
+And the pom.xml contained in the jar manifest has:
+
+```
+  <licenses>
+    <license>
+      <name>BSD License</name>
+      <url>http://jscience.org/doc/license.txt</url>
+      <distribution>repo</distribution>
+      <comments>A business-friendly OSS license</comments>
+    </license>
+  </licenses>
+```
 
 # Status
 
