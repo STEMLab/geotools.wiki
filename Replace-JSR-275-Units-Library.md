@@ -46,7 +46,7 @@ Seems okay, API has an open source and a commercial implementation. More set up 
 
 [uomo](https://github.com/eclipse/uomo/tree/master/bundles/org.eclipse.uomo.units)
 
-## Hang tough and wait for release of JSR-363
+## Hang tough (wait for release of JSR-363)
 
 We have the option of using JSR-275 (as long as the BSD-3 license on the beta holds up to review) until such time as JSR-363 is approved (at which point no package changes would be required).
 
@@ -74,6 +74,10 @@ And the pom.xml contained in the jar manifest has:
     </license>
   </licenses>
 ```
+
+## Roll our own
+
+Similar to the idea of [removing geoapi interfaces](Resolve GeoAPI 3.0.0 Incompatibilities) we could roll our own unit classes, even using the JScience beta code as a starting point.
 
 # Status
 
