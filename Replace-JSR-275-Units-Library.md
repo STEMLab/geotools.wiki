@@ -5,15 +5,18 @@
 
 # Description
 
-The JSR-275 units library responsible for javax.measure packages including SI and NonSI used to handle reference system measurement conversions.
+The JScience beta units library responsible for javax.measure packages including SI and NonSI used to handle reference system measurement conversions.
 
-JSR-275 was rejected, leaving several available alternatives.
+JSR-275 was rejected, so we are stuck on a beta or consider one of several alternatives.
 
-Reference code example using current JSR-275:
+Reference code example using current JScience beta:
 ```Java
 Measurable<Duration> time = Measure.valueOf(2, MINUTE);
 long milliseconds = time.longValue( MILLI(SECOND));
 ```
+
+The beta is method compatible with JSR-275. 
+
 
 References:
 
@@ -48,9 +51,9 @@ Seems okay, API has an open source and a commercial implementation. More set up 
 
 [uomo](https://github.com/eclipse/uomo/tree/master/bundles/org.eclipse.uomo.units)
 
-## Hang tough (wait for release of JSR-363)
+## Hang tough on JScience beta (wait for release of JSR-363)
 
-We have the option of using JSR-275 (as long as the BSD-3 license on the beta holds up to review) until such time as JSR-363 is approved (at which point no package changes would be required).
+We have the option of using JScience Beta of JSR-275 (as long as the BSD-3 license on the beta holds up to review) until such time as JSR-363 is approved (at which point no package changes would be required).
 
 As an example the header from NonSI.java:
 ```
