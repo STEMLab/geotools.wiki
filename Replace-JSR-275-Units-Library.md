@@ -5,9 +5,9 @@
 
 # Description
 
-The JScience beta units library responsible for javax.measure packages including SI and NonSI used to handle reference system measurement conversions.
+The JScience beta units library is responsible for javax.measure packages including SI and NonSI. We use this library to handle reference system measurement conversions.
 
-JSR-275 was rejected, so we are stuck on a beta or consider one of several alternatives.
+JSR-275 was rejected and cannot be considered for use. We are stuck using the JScience beta (or considering one of the alternatives).
 
 Reference code example using current JScience beta:
 ```Java
@@ -15,8 +15,7 @@ Measurable<Duration> time = Measure.valueOf(2, MINUTE);
 long milliseconds = time.longValue( MILLI(SECOND));
 ```
 
-The beta is method compatible with JSR-275. 
-
+The beta is method compatible with JSR-275.
 
 References:
 
@@ -27,29 +26,33 @@ References:
 
 ## JSR-363 unitsofmeasure library
 
-Use [JSR-363](https://jcp.org/en/jsr/detail?id=363) replacement proposal started with [unitofmeasurement](https://github.com/unitsofmeasurement) organization on github.
+[JSR-363](https://jcp.org/en/jsr/detail?id=363) is the replacement proposal. The proposal is well underway with a [unitofmeasurement](https://github.com/unitsofmeasurement) organization on github.
 
 * [units-api](https://github.com/unitsofmeasurement/unit-api)
   
-  *BLOCKER* The interfaces are provided under a very odd non-open source [specification license](https://github.com/unitsofmeasurement/unit-api/blob/master/LICENSE.txt) which self destructs after two years or something.
+  *BLOCKER* The interfaces are provided under a non-open source [specification license](https://github.com/unitsofmeasurement/unit-api/blob/master/LICENSE.txt) which self destructs after two years or something.
   
   Kind of odd that they would let something this destructive into maven central.
 
-* [uom-re](https://github.com/unitsofmeasurement/unit-ri) - for Java 8 and ME
+* [unit-ri](https://github.com/unitsofmeasurement/unit-ri) - for Java 7 and ME
   
   BSD License for the implementation, depends on on units-api above.
 
 * [uom-se](https://github.com/unitsofmeasurement/uom-se) - for Java 8 and above  
   
   BSD License for the implementation, depends on units-api above.
-  
-Upgrading would require changing the dependency, and perhaps a small bit of refactoring.
+
+We cannot upgrade at this time, due to the specification license. Once this JSR is approved we would be in position to change our dependency, and perform a small bit of refactoring.
+
+Critically the package names used for the API are similar to JSR-275 and the JScience beta.
 
 ## UOMO
 
-Seems okay, API has an open source and a commercial implementation. More set up as an OSGi bundle, than as a jar we can use.
+Seems okay, API has an open source and a commercial implementation.
 
 [uomo](https://github.com/eclipse/uomo/tree/master/bundles/org.eclipse.uomo.units)
+
+More set up as an OSGi bundle, than as a jar we can use.
 
 ## Hang tough on JScience beta (wait for release of JSR-363)
 
