@@ -4,14 +4,9 @@ The following are proposals considered by the GeoTools community, following our 
 
 Recently modified proposals are first:
 
--   [Replace JSR-275 Units Library](Replace JSR-275 Units Library)
 -   [Extend Contrast Enhancement method handling in SLD and CSS](Extend Contrast Enhancement method handling in SLD and CSS) - in progress
--   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
--   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
--   [Z order control during map production](Z-order-control-during-map-production) - in progress
+-   [Z order control during map production](Z-order-control-during-map-production) - waiting docs
 -   [stroke dasharray as an expression](stroke dasharray as an expression) - in progress
--   [SourceForge exit strategy](SourceForge exit strategy) - only if needed
--   [FilterFactory cleanup](FilterFactory-cleanup)
 
 Completed
 =========
@@ -246,3 +241,8 @@ Withdrawn
 -   [Replacing the OLD GCE interfaces](Replacing-the-OLD-GCE-interfaces) — GCE is dead, lets move on
 -   [Split up unsupported modules](Split-up-unsupported-modules) — split up unsupported
 -   [Dual License Request](Dual-License-Request)
+-   [Maven Central](Maven-Central) - requires volunteers, stuck on jai dependency
+-   [Replace JSR-275 Units Library](Replace JSR-275 Units Library)
+-   [Resolve GeoAPI 3.0.0 Incompatibilities](Resolve GeoAPI 3.0.0 Incompatibilities) - requires volunteers
+-   [SourceForge exit strategy](SourceForge exit strategy) - only if needed
+-   [FilterFactory cleanup](FilterFactory-cleanup)
