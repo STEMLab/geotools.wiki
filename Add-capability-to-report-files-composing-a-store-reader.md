@@ -37,7 +37,7 @@ Finally, a Metadata map will be used to contain any kind of information we need 
 
 References:
 
-* [geotools-devel email discussion](EMPTY)
+* [geotools-devel email discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-Add-capability-to-report-files-composing-a-store-reader-td5229048.html)
 
 # Status
 
