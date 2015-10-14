@@ -57,7 +57,7 @@ Voting:
 * Ian Turton
 * Justin Deoliveira
 * Jody Garnett
-* Simone Giannecchini
+* Simone Giannecchini +1
 
 # Tasks
 
