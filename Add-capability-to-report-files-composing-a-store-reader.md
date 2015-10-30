@@ -43,9 +43,9 @@ References:
 
 Choose one of:
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
-* [ ] Completed
+* [X] Completed
 * [ ] Rejected,
 * [ ] Deferred
 
