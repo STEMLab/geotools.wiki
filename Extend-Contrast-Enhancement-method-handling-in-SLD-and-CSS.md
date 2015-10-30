@@ -73,8 +73,8 @@ References:
 Choose one of:
 
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [x] Completed
 * [ ] Rejected,
 * [ ] Deferred
 
