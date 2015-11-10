@@ -21,7 +21,7 @@ Also, the **IndexManager** class now inherits from a new **DbaseIndexManager** c
 
 As I said, the code only supports CDX-index files generated with foxpro (Our client uses this format) but It is possible write mdx, ndx or idx file managers implementing a new little set of interfaces (http://www.clicketyclick.dk/databases/xbase/format/)
 
-In order to support full integration of spatial and alphanumeric filters I am developing an experimental branch (See: https://github.com/geotools/geotools/commit/d7470ead62970c947ee4cdb6f11ee43413b8b738).
+In order to support full integration of spatial and alphanumeric filters I am developing an experimental branch (See: https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex-Full).
 
 # Status
 
