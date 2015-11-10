@@ -13,11 +13,11 @@ I would propose a new set of classes to revolve a filter (Initially to resolve p
 
 I have implemented the CDX-index file reader, and I get great performance compared than current bruteforce behavior. The code evaluate the filter for each node managed in the Dbase-index file and save valid records in a temporary buffer. 
 
-The code provides a filter visitor [**ExpressionFilterExtractor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-85ae7e3b6775037cecf9d03d71b0b392R49) that resolve the expression for each key-value pair present in the tree.
+The code provides a filter visitor [**ExpressionFilterExtractor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-85ae7e3b6775037cecf9d03d71b0b392R47) that resolve the expression for each key-value pair present in the tree.
 
-I need to define a new interface [**ComplexPropertyAccessor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d2129eb2eeb1ed825c6629b259a37036R26) and few classes to do this. The evaluation of the node manages a property array and I dont have a SimpleFeature to be extracted by a registered [property accessor](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-64fb2627fc755c5476255100d6668b77R47). This new interface is generic and it can be useful add it to default list of registered property accessors.
+I need to define a new interface [**ComplexPropertyAccessor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d2129eb2eeb1ed825c6629b259a37036R24) and few classes to do this. The evaluation of the node manages a property array and I dont have a SimpleFeature to be extracted by a registered [property accessor](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-64fb2627fc755c5476255100d6668b77R47). This new interface is generic and it can be useful add it to default list of registered property accessors.
 
-Also, the **IndexManager** class now inherits from a new [**DbaseIndexManager**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d3c9fd1ed12da228db3062e72a935b33R44) class who manages the alphanumeric indexing, and avoiding edit current **IndexManager** class as far as possible.
+Also, the **IndexManager** class now inherits from a new [**DbaseIndexManager**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d3c9fd1ed12da228db3062e72a935b33R42) class who manages the alphanumeric indexing, and avoiding edit current **IndexManager** class as far as possible.
 
 As I said, the code only supports CDX-index files generated with foxpro (Our client uses this format) but It is possible write mdx, ndx or idx file managers implementing a new little set of interfaces (http://www.clicketyclick.dk/databases/xbase/format/)
 
