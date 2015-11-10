@@ -30,7 +30,7 @@ Choose one of:
 * [x] Under Discussion
 * [x] In Progress
 * [ ] Completed
-* [ ] Rejected,
+* [ ] Rejected
 * [ ] Deferred
 
 Voting:
