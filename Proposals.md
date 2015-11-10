@@ -12,6 +12,7 @@ Completed
 Proposals that have been approved and completed are listed under the release in which they first make a public appearance.
 ## [15.x](15.x) (Master)
 -   [Add capability to report files composing a store reader](Add-capability-to-report-files-composing-a-store-reader)
+-   [Implement a pure java Dbase indexing](Implement-a-pure-java-Dbase-indexing-to-optimize-shapefile-access)
 
 ## [14.x](14.x) (Stable) 
 
