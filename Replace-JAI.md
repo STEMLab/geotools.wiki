@@ -7,6 +7,14 @@ There are two problems with JAI:
 
 With this in mind we would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
 
+Interested Parties:
+
+* Boundless
+* GeoSolutions
+* LocationTech
+* H2Gis
+* projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
+
 Notes from initial meeting:
 ````
 ImageProcessing
