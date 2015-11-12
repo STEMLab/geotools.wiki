@@ -5,7 +5,11 @@ There are two problems with JAI:
 * The Binary License / Research License is not open source
 * The project has been abandoned by Oracle
 
-With this in mind we would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
+Goal: With this in mind we would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
+
+Approach: GeoTools operations currently wrap JAI operations. We are not in position to reuse JAI Interfaces (due to license restrictions). Our approach is to create a new API, and update the GeoTools wrappers, carefully shielding downstream projects from the change of image proccecssing library.
+
+Clarification: JAI provides both tile process (loading data into an in-memory tile cache) and image processing (working on the individual tiles). This is a key point of difference allowing GeoTools to work with images larger than memory.
 
 Interested Parties:
 
@@ -16,6 +20,12 @@ Interested Parties:
 * OSGeo?
 
 Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
+
+First Phase:
+
+* Define scope / planning
+* Define API
+
 
 Notes from initial meeting:
 ````
