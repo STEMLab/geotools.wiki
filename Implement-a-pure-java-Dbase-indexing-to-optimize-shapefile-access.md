@@ -46,8 +46,6 @@ Voting:
 
 # Tasks
 
-1. Full integration of spatial and alphanumeric filters, more resources?. The code needs more work and tests.
-
 # API Change
 
 New interfaces and classes
