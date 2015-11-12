@@ -43,7 +43,7 @@ Second Phase:
 * Boundless
 * GeoSolutions
 * H2Gis
-* LocationTech
+* Eclipse Foundation (LocationTech and Science working groups)
 * OSGeo
 
 Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
