@@ -5,6 +5,9 @@ There are two problems with JAI:
 * The Binary License / Research License is not open source
 * The project has been abandoned by Oracle
 
+
+Note: In 2015 we took the first step on this road addressing - replacing the [Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. This page is the next step allowing GeoTools to provide a similar freedom to those working with raster data.
+
 # Goal
 
 We would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
