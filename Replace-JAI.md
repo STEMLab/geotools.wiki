@@ -11,9 +11,11 @@ Interested Parties:
 
 * Boundless
 * GeoSolutions
-* LocationTech
 * H2Gis
-* projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
+* LocationTech
+* OSGeo?
+
+Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
 
 Notes from initial meeting:
 ````
