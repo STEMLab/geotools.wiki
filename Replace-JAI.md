@@ -41,7 +41,7 @@ Second Phase:
 * GeoSolutions
 * H2Gis
 * LocationTech
-* OSGeo?
+* OSGeo
 
 Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
 
