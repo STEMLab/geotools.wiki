@@ -35,7 +35,6 @@ Second Phase:
 * API Documentation and Tutorials
 * Update GeoTools wrapper and pass test cases
 * Call out to downstream projects for testing
-
   * Update GeoServer and pass tests
 
 ## Interested Parties
