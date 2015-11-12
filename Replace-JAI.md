@@ -1,27 +1,6 @@
+
 Notes from meeting:
 ````
-OpenCV Discussion
------------------
-
-Jeff Bower has a proposal sent out, Andrea has had a quick glance at the
-proposal.
-
-Discussion:
-- possible replacement for native JAI replacment? Ie implement JAI
-Operators we care about in terms of OpenCV (Scale, Translate, General
-Affine, Warp, Crop, Lookup) and then give the a higher priority so they
-are used if OpenCV plugin they are used.
-- discussion focused on WMS optimization above, Jeff's customers may be
-using WPS for "image analyitics" - so they may be using WPS?!
-- standard operations may be worse because of latency in calling JAI
-operations via an accelerator.
-- concern about moving data on and off GPU? OpenCV can be configured to
-stay on CPU
-- note: GIS procesing is not normal image processing - requires region
-of interest (similar to a mask), and 'no data' (some values should not
-be processed).
-- OpenCV has some support for the above :)
-
 ImageProcessing
 ---------------
 To review - Java Advanced Imaging is "end of life" and we are looking at
@@ -76,4 +55,26 @@ subclass.
 - requires data to be broken into tiles before use, making use of sparc
 to handle concurrent processing.
 - Not sure about no_data and ROI support.
+
+OpenCV Discussion
+-----------------
+
+Jeff Bower has a proposal sent out, Andrea has had a quick glance at the
+proposal.
+
+Discussion:
+- possible replacement for native JAI replacment? Ie implement JAI
+Operators we care about in terms of OpenCV (Scale, Translate, General
+Affine, Warp, Crop, Lookup) and then give the a higher priority so they
+are used if OpenCV plugin they are used.
+- discussion focused on WMS optimization above, Jeff's customers may be
+using WPS for "image analyitics" - so they may be using WPS?!
+- standard operations may be worse because of latency in calling JAI
+operations via an accelerator.
+- concern about moving data on and off GPU? OpenCV can be configured to
+stay on CPU
+- note: GIS procesing is not normal image processing - requires region
+of interest (similar to a mask), and 'no data' (some values should not
+be processed).
+- OpenCV has some support for the above :)
 ````
