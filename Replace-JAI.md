@@ -5,13 +5,37 @@ There are two problems with JAI:
 * The Binary License / Research License is not open source
 * The project has been abandoned by Oracle
 
-Goal: With this in mind we would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
+# Goal
 
-Approach: GeoTools operations currently wrap JAI operations. We are not in position to reuse JAI Interfaces (due to license restrictions). Our approach is to create a new API, and update the GeoTools wrappers, carefully shielding downstream projects from the change of image proccecssing library.
+We would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
 
-Clarification: JAI provides both tile process (loading data into an in-memory tile cache) and image processing (working on the individual tiles). This is a key point of difference allowing GeoTools to work with images larger than memory.
+## Approach
 
-Interested Parties:
+GeoTools operations currently wrap JAI operations. We are not in position to reuse JAI Interfaces (due to license restrictions). Our approach is to create a new API, and update the GeoTools wrappers, carefully shielding downstream projects from the change of image proccecssing library.
+
+## Clarification
+
+JAI provides both tile process (loading data into an in-memory tile cache) and image processing (working on the individual tiles). This is a key point of difference allowing GeoTools to work with images larger than memory. Indeed image processing libraries can be used to implement "native" JAI Operations at this stage.
+
+To keep this goal in mind we will focus on "Tile Processing" when discussing scope.
+
+# Planning
+
+First Phase:
+
+* Define scope / planning
+* Define API
+* Initial Implementation (crop, sample, ...)
+
+Second Phase:
+
+* API Documentation and Tutorials
+* Update GeoTools wrapper and pass test cases
+* Call out to downstream projects for testing
+
+  * Update GeoServer and pass tests
+
+## Interested Parties
 
 * Boundless
 * GeoSolutions
@@ -21,11 +45,7 @@ Interested Parties:
 
 Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
 
-First Phase:
-
-* Define scope / planning
-* Define API
-
+# Background
 
 Notes from initial meeting:
 ````
