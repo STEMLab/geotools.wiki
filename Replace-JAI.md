@@ -6,7 +6,7 @@ There are two problems with JAI:
 * The project has been abandoned by Oracle
 
 
-Note: In 2015 we took the first step on this road addressing - replacing the [Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. This page is the next step allowing GeoTools to provide a similar freedom to those working with raster data.
+Note: In 2015 we took the first step on this road - replacing the [Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. This page is the next step allowing GeoTools to provide a similar freedom to those working with raster data.
 
 # Goal
 
