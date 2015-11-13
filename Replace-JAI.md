@@ -5,7 +5,6 @@ There are two problems with JAI:
 * The Binary License / Research License is not open source
 * The project has been abandoned by Oracle
 
-
 Note: In 2015 we took the first step on this road - replacing the [Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. This page is the next step allowing GeoTools to provide a similar freedom to those working with raster data.
 
 # Goal
@@ -43,9 +42,12 @@ Second Phase:
 * GeoSolutions
 * H2Gis
 * Eclipse Foundation (LocationTech and Science working groups)
-* OSGeo
+* OSGeo (GeoTools, GeoServer, ...)
 
-Projects: GeoTools, GeoServer, H2Gis, JAI-EXT, JAI-Tools, uDig
+Projects:
+
+* GeoTools, GeoServer, H2Gis, JAI-EXT, ImageIO-EXT, JAI-Tools, uDig
+* Image-IO - need to sort out approach here
 
 # Background
 
