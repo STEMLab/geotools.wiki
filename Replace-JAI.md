@@ -30,20 +30,17 @@ JAI provides both tile staging (loading data into an in-memory tile cache) and i
 
 To keep this goal in mind we will focus on "Tile Processing" when discussing scope.
 
+## ImageIO and ImageIO-EXT
+
+We should double check the relationship with ImageIO and ImageIO-Ext.
+
+The ImageIO project was also abandoned by Oracle. It has been picked up in the form of https://java.net/projects/jai-imageio-core:
+
+* jai-imageio-core version 1.1 is available under a BSD style license
+
+By excluding the dependencies (and CODECLib library) ImageIO can be used as a BSD project. Some glue code may be required to connect this subset up to the tile processing engine.
+
 # Planning
-
-First Phase:
-
-* Define scope / planning
-* Define API
-* Initial Implementation (crop, sample, ...)
-
-Second Phase:
-
-* API Documentation and Tutorials
-* Update GeoTools wrapper and pass test cases
-* Call out to downstream projects for testing
-  * Update GeoServer and pass tests
 
 ## Interested Parties
 
@@ -57,6 +54,31 @@ Projects:
 
 * GeoTools, GeoServer, H2Gis, JAI-EXT, ImageIO-EXT, JAI-Tools, uDig
 * Image-IO - need to sort out approach here
+
+## Fund Raising
+
+* Define scope / planning
+
+## First Phase
+
+First phase is the creation of a "TileProcessingEngine" and porting the JAI-Ext operators over to new API.
+
+* Define API
+  * Review with interested parties
+* Initial Implementation
+  * Tile Processing Engine, TileCache
+* Port JAI-EXT Operators
+  * crop, sample, ...
+
+## Second Phase
+
+Second stage is migrating GeoTools over to TileProcessingEngine and testing in affected applications.
+
+* Tile Processing Engine API Documentation and Tutorials
+* Update GeoTools Operation wrappers and pass test cases
+* Call out to downstream projects for testing
+  * Update GeoServer and pass tests
+  * Update uDig dependencies and pass tests
 
 # Background and Discussion
 
