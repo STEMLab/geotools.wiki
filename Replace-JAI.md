@@ -60,7 +60,32 @@ Projects:
 
 # Background and Discussion
 
-From GeoTools mailing list:
+From GeoTools 11-17-2015 meeting:
+
+````
+JAI Replacement Update
+----------------------
+
+- Technical debt page: https://github.com/geotools/geotools/wiki/Replace-JAI (please help update this)
+- LocationTech Steeting Committee: will worth with LocationTech to fundraise for development.
+- OSGeo Board has responded positively: Will work with OSGeo to update downstream GeoTools / GeoServer and related project
+- EclipseCon Europe - had a good discussion the "science working group", and the GeoTrellis lead Rob Emanuele
+- The replacement should be a joint LocationTech/OSGeo project.
+- Still need a good name for this project (TileProcessingEngine, OpenJI, OpenTI (for tile imaging, OpenTIP)?
+````
+
+From OSGeo Board [11-12-2015 meeting](https://wiki.osgeo.org/wiki/Board_Meeting_2015-11-12):
+````
+14:50 Quick GeoTools update from Jody
+* We have been working to make GeoTools depend only on open source
+this year we have a much harder task: https://github.com/geotools/geotools/wiki/Replace-JAI
+* I wanted to bring this effort, established at the last geotools/geoserver meeting to the attention of the board.
+* jeff: OSGeo is interested as it affects several projects
+* helena: we need to check this kind of support with the conditions of our non profit status
+* mike: as part of our 501c4, organizations could support this but they wouldn't receive a tax deduction for doing so
+````
+
+Andrea from GeoTools Developer mailing list:
 
 ````
 Two pretty important aspects to take into account:
@@ -71,7 +96,7 @@ Two pretty important aspects to take into account:
 Retaining the ability for native libs accelerate processing if installed and available is a definite plus though
 ````
 
-Notes from initial meeting:
+From GeoTools 11-03-2015 meeting:
 ````
 ImageProcessing
 ---------------
