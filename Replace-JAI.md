@@ -5,19 +5,28 @@ There are two problems with JAI:
 * The Binary License / Research License is not open source
 * The project has been abandoned by Oracle
 
-Note: In 2015 we took the first step on this road - replacing the [Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. This page is the next step allowing GeoTools to provide a similar freedom to those working with raster data.
+In 2015 we took the first step on this road - [replacing the Vecmath](Replace-Vecmath) library used for matrix calculations. This allows GeoTools to be used, on a pure open source platform, for vector processing tasks. The next step is Replacing JAI allowing GeoTools to provide a similar freedom to those working with raster data.
 
-# Goal
+# Scope
 
-We would like to *carefully* construct a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
+Create a *Tile Processing Engine*:
+
+* New modern Java API
+* Pure Java implementation
+* Ability to stage tiles in memory and process tiles in parallel
+* Clear image processing operations, allowing installations to use native libs to accelerate processing if available
+
+Backwards compatibility is not a requirement - it is explicitly to be avoided. This is a new project providing a functional replacement free of any Oracle encumbrance.
 
 ## Approach
+
+We would like to *carefully* create a replacement, with a minimal disruption, keeping in mind that applications (and organizations) world wide are dependent on this functionality.
 
 GeoTools operations currently wrap JAI operations. We are not in position to reuse JAI Interfaces (due to license restrictions). Our approach is to create a new API, and update the GeoTools wrappers, carefully shielding downstream projects from the change of image proccecssing library.
 
 ## Clarification
 
-JAI provides both tile process (loading data into an in-memory tile cache) and image processing (working on the individual tiles). This is a key point of difference allowing GeoTools to work with images larger than memory. Indeed image processing libraries can be used to implement "native" JAI Operations at this stage.
+JAI provides both tile staging (loading data into an in-memory tile cache) and image processing (working on the individual tiles once in memory). This is a key point of difference allowing GeoTools to work with images larger than memory. Indeed image processing libraries can be used to implement "native" JAI Operations at this stage.
 
 To keep this goal in mind we will focus on "Tile Processing" when discussing scope.
 
@@ -49,7 +58,18 @@ Projects:
 * GeoTools, GeoServer, H2Gis, JAI-EXT, ImageIO-EXT, JAI-Tools, uDig
 * Image-IO - need to sort out approach here
 
-# Background
+# Background and Discussion
+
+From GeoTools mailing list:
+
+````
+Two pretty important aspects to take into account:
+* Ability to process tiles in parallel
+* The basic implementation must all be pure java, we cannot have core depend on native libs (it makes deployment
+  significantly harder, in some enviroment native deps are simply banned)
+
+Retaining the ability for native libs accelerate processing if installed and available is a definite plus though
+````
 
 Notes from initial meeting:
 ````
