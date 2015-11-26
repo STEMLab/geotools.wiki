@@ -4,7 +4,7 @@ Proposal: Implement a pure java Dbase indexing to optimize shapefile access.
 * Tracker: 
 * TLDR: Optimize shapefile filter access
 * Branch1: <https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex>
-* Branch2: <https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex-Full>
+* Branch2: https://github.com/geotools/geotools/pull/1056
 
 # Description
 
