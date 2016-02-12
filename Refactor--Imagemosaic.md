@@ -84,10 +84,11 @@ public interface MosaicHarvester {
 /**
  * Reader. Implements the proper interfaces and delegates different tasks to other classes
  */
-public class ImageMosaicReader() {
+public class ImageMosaicReader() extends AbstractGridCoverage2DReader implements StructuredGridCoverage2DReader {
      private MosaicHarvester harvester;
      private ImageMosaic mosaic;
      
+     ...
 }
 ```
 
