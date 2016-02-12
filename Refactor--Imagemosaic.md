@@ -7,7 +7,7 @@
 
 The goal is to make it possible to use imagemosaic as a base to extend upon to make stores that do similar things, to replace certain implementations with alternative implementations and use only that which we want to use. For this we want to introduce a new API existing out of interfaces and default implementations. The main principle is "separation of concerns" so we can easily choose which parts to reuse and which to reimplement when we want to make a new store.
 
-The following interfaces and its default implementations will take take functionality that is currently inside ImageMosaicConfigHandler, CatalogManager, CatalogBuilderConfiguration, Indexer and even RasterLayerResponse (creation of SortBy).  The idea is to completely encapsulate the current Indexer class (inside the default implementation of MosaicIndexConfiguration) so that an alternative way of creating the index schema and content can be provided through a different implementation of these interfaces.
+The following interfaces and its default implementations will take take functionality that is currently inside ImageMosaicConfigHandler, CatalogManager, CatalogBuilderConfiguration, Indexer and even RasterLayerResponse (creation of SortBy) and ImageMosaicWalker (creation of the reader).  The idea is to completely encapsulate the current Indexer class (inside the default implementation of MosaicIndexConfiguration) so that an alternative way of creating the index schema and content can be provided through a different implementation of these interfaces.
 
 ```Java
 /**
@@ -54,8 +54,7 @@ public interface GranuleCatalogManager {
 }
 ```
 
-The following interfaces and classes will take over functionality that is currently inside the ImageMosaicReader,
-ImageMosaicWalker. We want to separate the harvesting process from the mosaic creation logic. Instead of passing on the ImageMosaicReader as 'parent' to several other classes (such as RasterManager), which is only done to retrieve data but thereby forcing the use of the ImageMosaicReader (and all its specifics about harvesting etc), we will instead pass on the ImageMosaic class, keeping the reader out of all other classes need to produce the mosaic.
+The following interfaces and classes will take over functionality that is currently inside the ImageMosaicReader. We want to separate the harvesting process from the mosaic creation logic. Instead of passing on the ImageMosaicReader as 'parent' to several other classes (such as RasterManager), which is only done to retrieve data but thereby forcing the use of the ImageMosaicReader (and all its specifics about harvesting etc), we will instead pass on the ImageMosaic class, keeping the reader out of all other classes needed to produce the mosaic.
 
 ```Java
 /**
