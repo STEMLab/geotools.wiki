@@ -1,3 +1,5 @@
+# Replace Java Advanced Imaging
+
 GeoTools has long been hosted on top of closed source software - up until OpenJDK Java was only available under a dual Sun Binary License / Sun Research License. The image processing library we use, Java Advanced Imaging (JAI), was originally released as a Java extension using these two licenses.
 
 There are two problems with JAI:
