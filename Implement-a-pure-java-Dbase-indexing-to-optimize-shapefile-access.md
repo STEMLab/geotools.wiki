@@ -16,8 +16,6 @@ I have implemented a CDX-index file reader and other new open DBX-index file rea
 
 The code provides a filter visitor [**ExpressionFilterExtractor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-85ae7e3b6775037cecf9d03d71b0b392R45) that resolve the expression for each key-value pair present in the tree. The full integration provides other new filter visitor [**ShapeFileExpressionFilterVisitor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex-Full#diff-6484cabe8d1efbee3c4a0e72129755b5R48) that add spatial capabilities.
 
-I need to define a new interface [**ComplexPropertyAccessor**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d2129eb2eeb1ed825c6629b259a37036R22) and few classes to do this. The evaluation of the node manages a property array and I don't have a SimpleFeature to be extracted by a registered [property accessor](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-64fb2627fc755c5476255100d6668b77R47). This new interface is generic and it can be useful add it to default list of registered property accessors.
-
 Also, the **IndexManager** class now inherits from a new [**DbaseIndexManager**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex#diff-d3c9fd1ed12da228db3062e72a935b33R40) class who manages the alphanumeric indexing, and avoiding edit current **IndexManager** class as far as possible.
 
 The Dbase-index managers are implemented in "unsupported" plugins. First plugin supports CDX-index files generated with foxpro (Our client uses this format) and second plugin uses a new open DBX-index manager that supports the creation of these indexes. It is possible write mdx, ndx or idx file managers implementing a new little set of interfaces (http://www.clicketyclick.dk/databases/xbase/format/)
@@ -48,7 +46,4 @@ Voting:
 
 # API Change
 
-New interfaces and classes
-
-* New **ComplexPropertyAccessor** interface and **ComplexPropertyAccessorFactory** class that uses it.
 * **IndexManager** class inherits from new **DbaseIndexManager** class.
