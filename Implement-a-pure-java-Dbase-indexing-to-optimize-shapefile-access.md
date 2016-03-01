@@ -19,7 +19,7 @@ Also, the **IndexManager** class now inherits from a new [**DbaseIndexManager**]
 
 The Dbase-index managers are implemented in "unsupported" plugins. First plugin supports CDX-index files generated with foxpro (Our client uses this format) and second plugin uses a new open DBX-index manager that supports the creation of these indexes. It is possible write mdx, ndx or idx file managers implementing a new little set of interfaces (http://www.clicketyclick.dk/databases/xbase/format/)
 
-The pull supports [**full integration of spatial and alphanumeric filters**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex-Full) also fixes invalid results of filters who mix spatial and alphanumeric operators and that they do not share same spatial envelopes. Now, the shapefile provider uses the total BBOX present in the query to filter all geometries even when they belong to other child of the filter where the spatial operation must not applied.
+The pull supports [**full integration of spatial and alphanumeric filters**](https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex-Full), also it fixes invalid results of filters who mix spatial and alphanumeric operators and that they do not share same spatial envelopes. Now, the shapefile provider uses the total BBOX present in the query to filter all geometries even when they belong to other child of the filter where the spatial operation must not applied.
 
 # Status
 
