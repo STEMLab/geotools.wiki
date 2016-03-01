@@ -3,7 +3,7 @@ Proposal: Implement a pure java Dbase indexing to optimize shapefile access.
 * Contact: [Alvaro Huarte](https://github.com/ahuarte47)
 * Tracker: 
 * TLDR: Optimize shapefile filter access
-* Branch2: https://github.com/geotools/geotools/pull/1056
+* Branch: https://github.com/geotools/geotools/pull/1056
 
 # Description
 
