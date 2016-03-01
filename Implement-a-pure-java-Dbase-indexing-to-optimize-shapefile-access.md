@@ -3,14 +3,13 @@ Proposal: Implement a pure java Dbase indexing to optimize shapefile access.
 * Contact: [Alvaro Huarte](https://github.com/ahuarte47)
 * Tracker: 
 * TLDR: Optimize shapefile filter access
-* Branch1: <https://github.com/geotools/geotools/compare/master...ahuarte47:GEOS-6842_CdxDbaseIndex>
 * Branch2: https://github.com/geotools/geotools/pull/1056
 
 # Description
 
 The goal of this work is to implement a pure java Dbase indexing to optimize shapefile access. Now, the shapefile provider read all features from data file in order to resolve a filter (When it does not contain spatial or fid items).
 
-I would propose a new set of classes to resolve a filter using an optional Dbase-index file (Initially to resolve pure alphanumeric filters - _**branch1**_, but there is other most elaborated pull that **fully integrates spatial and alphanumeric filters** - _**branch2**_). The code defines a few set of interfaces and classes that we can override for each format required.
+I would propose a new set of classes to resolve a filter using an optional Dbase-index file (Also the code **integrates spatial and alphanumeric filters**). The code defines a few set of interfaces and classes that we can override for each format required.
 
 I have implemented a CDX-index file reader and other new open DBX-index file reader, and I get great performance compared than current bruteforce behavior (https://github.com/geotools/geotools/pull/1056#issuecomment-164694852). The code evaluate the filter for each node managed in the Dbase-index file and save valid records in a temporary buffer. 
 
